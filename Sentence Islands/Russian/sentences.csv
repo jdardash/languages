@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hello! (polite),Здравствуйте!,Zdrávstvuyte!,0,,0,SEED
+2,greetings,Hi!,Привет!,Privét!,0,,0,SEED
+3,greetings,Good morning!,Доброе утро!,Dóbroye útro!,0,,0,SEED
+4,greetings,How are you?,Как у вас дела?,Kak u vas delá?,0,,0,ASK
+5,greetings,"Good, thanks. And you?","Хорошо, спасибо. А у вас?","Khoroshó, spasíbo. A u vas?",0,,0,SEED
+6,greetings,My name is Josh.,Меня зовут Джош.,Menyá zovút Dzhosh.,0,,0,SEED
+7,greetings,What's your name?,Как вас зовут?,Kak vas zovút?,0,,0,ASK
+8,greetings,Nice to meet you.,Очень приятно.,Óchen' priyátno.,0,,0,SEED
+9,greetings,Goodbye!,До свидания!,Do svidániya!,0,,0,SEED
+10,greetings,"Bye, see you tomorrow!","Пока, до завтра!","Poká, do závtra!",0,,0,SEED
+11,learning,Please speak more slowly.,"Говорите, пожалуйста, медленнее.","Govoríte, pozháluysta, médlenneye.",0,,0,SEED
+12,learning,Please say that again.,"Повторите, пожалуйста.","Povtoríte, pozháluysta.",0,,0,SEED
+13,learning,What does this word mean?,Что значит это слово?,Chto znáchit éto slóvo?,0,,0,ASK
+14,learning,How do you say this in Russian?,Как это сказать по-русски?,Kak éto skazát' po-rússki?,0,,0,ASK
+15,learning,I don't understand.,Я не понимаю.,Ya ne ponimáyu.,0,,0,SEED
+16,learning,I speak a little Russian.,Я немного говорю по-русски.,Ya nemnógo govoryú po-rússki.,0,,0,SEED
+17,learning,Please write it down.,"Напишите, пожалуйста.","Napishíte, pozháluysta.",0,,0,SEED
+18,learning,I'm learning Russian so I can talk with you.,"Я учу русский, чтобы говорить с вами.","Ya uchú rússkiy, chtóby govorít' s vámi.",0,,0,SEED
+19,learning,Correct me if I make a mistake.,"Поправляйте меня, если я ошибаюсь.","Popravlyáyte menyá, yésli ya oshibáyus'.",0,,0,SEED
+20,learning,What is this called?,Как это называется?,Kak éto nazyváyetsya?,0,,0,ASK
+21,about-me,"I'm from America, from California.","Я из Америки, из Калифорнии.","Ya iz Amériki, iz Kalifórnii.",0,,0,SEED
+22,about-me,I'm a student.,Я студент.,Ya studént.,0,,0,SEED
+23,about-me,I study computer science.,Я изучаю информатику.,Ya izucháyu informátiku.,0,,0,SEED
+24,about-me,I'm interested in artificial intelligence.,Меня интересует искусственный интеллект.,Menyá interesúyet iskússtvennyy intellékt.,0,,0,SEED
+25,about-me,I live near the ocean.,Я живу недалеко от океана.,Ya zhivú nedalekó ot okeána.,0,,0,SEED
+26,about-me,In my free time I read.,В свободное время я читаю.,V svobódnoye vrémya ya chitáyu.,0,,0,SEED
+27,about-me,I like going for walks.,Я люблю гулять.,Ya lyublyú gulyát'.,0,,0,SEED
+28,about-me,And where are you from?,А вы откуда?,A vy otkúda?,0,,0,ASK
+29,about-me,What do you do for a living?,Чем вы занимаетесь?,Chem vy zanimáyetes'?,0,,0,ASK
+30,about-me,What do you like to do in your free time?,Что вы любите делать в свободное время?,Chto vy lyúbite délat' v svobódnoye vrémya?,0,,0,ASK
+31,food,I'm hungry.,Я хочу есть.,Ya khochú yest'.,0,,0,SEED
+32,food,What do you recommend?,Что вы посоветуете?,Chto vy posovétuyete?,0,,0,ASK
+33,food,"A coffee for me, please.","Мне кофе, пожалуйста.","Mne kófe, pozháluysta.",0,,0,SEED
+34,food,"Can I have the menu, please?","Можно меню, пожалуйста?","Mózhno menyú, pozháluysta?",0,,0,SEED
+35,food,Is this spicy?,Это острое?,Éto óstroye?,0,,0,SEED
+36,food,It's very tasty!,Очень вкусно!,Óchen' vkúsno!,0,,0,SEED
+37,food,"The check, please.","Счёт, пожалуйста.","Schot, pozháluysta.",0,,0,SEED
+38,food,What is this dish?,Что это за блюдо?,Chto éto za blyúdo?,0,,0,ASK
+39,food,What's your favorite dish?,Какое ваше любимое блюдо?,Kakóye váshe lyubímoye blyúdo?,0,,0,ASK
+40,food,What Russian food should I try?,Что из русской кухни стоит попробовать?,Chto iz rússkoy kúkhni stóit popróbovat'?,0,,0,ASK
+41,directions,"Excuse me, where is the metro?","Извините, где метро?","Izviníte, gde metró?",0,,0,SEED
+42,directions,Where is the restroom here?,Где здесь туалет?,Gde zdes' tualét?,0,,0,SEED
+43,directions,How do I get to the center?,Как добраться до центра?,Kak dobrát'sya do tséntra?,0,,0,ASK
+44,directions,Is it far?,Это далеко?,Éto dalekó?,0,,0,SEED
+45,directions,Go straight ahead.,Идите прямо.,Idíte pryámo.,0,,0,SEED
+46,directions,Turn left.,Поверните налево.,Poverníte nalévo.,0,,0,SEED
+47,directions,Then right at the corner.,Потом на углу направо.,Potóm na uglú naprávo.,0,,0,SEED
+48,directions,I'm lost.,Я заблудился.,Ya zabludílsya.,0,,0,SEED
+49,directions,Can you show me on the map?,Можете показать на карте?,Mózhete pokazát' na kárte?,0,,0,SEED
+50,directions,Where is the nearest pharmacy?,Где ближайшая аптека?,Gde blizháyshaya aptéka?,0,,0,SEED
+51,shopping,How much does this cost?,Сколько это стоит?,Skól'ko éto stóit?,0,,0,SEED
+52,shopping,Do you have a smaller size?,У вас есть размер поменьше?,U vas yest' razmér pomén'she?,0,,0,SEED
+53,shopping,Can I try it on?,Можно примерить?,Mózhno primérit'?,0,,0,SEED
+54,shopping,I'm just looking.,Я просто смотрю.,Ya prósto smotryú.,0,,0,SEED
+55,shopping,That's too expensive.,Это слишком дорого.,Éto slíshkom dórogo.,0,,0,SEED
+56,shopping,I'll take it.,Я это возьму.,Ya éto voz'mú.,0,,0,SEED
+57,shopping,Can I pay by card?,Можно оплатить картой?,Mózhno oplatít' kártoy?,0,,0,SEED
+58,shopping,"I don't need a bag, thanks.","Пакет не нужен, спасибо.","Pakét ne núzhen, spasíbo.",0,,0,SEED
+59,shopping,What would you suggest as a gift?,Что посоветуете в подарок?,Chto posovétuyete v podárok?,0,,0,ASK
+60,shopping,"Which one is better, this one or that one?","Какой лучше, этот или тот?","Kakóy lúchshe, étot íli tot?",0,,0,ASK
+61,time,What time is it?,Который час?,Kotóryy chas?,0,,0,SEED
+62,time,It's three o'clock.,Сейчас три часа.,Seychás tri chasá.,0,,0,SEED
+63,time,What time do you open?,Во сколько вы открываетесь?,Vo skól'ko vy otkryváyetes'?,0,,0,SEED
+64,time,Today is Monday.,Сегодня понедельник.,Segódnya ponedél'nik.,0,,0,SEED
+65,time,Let's meet at seven.,Давайте встретимся в семь.,Daváyte vstrétimsya v sem'.,0,,0,SEED
+66,time,"Sorry, I'm running late.","Извините, я опаздываю.","Izviníte, ya opázdyvayu.",0,,0,SEED
+67,time,Do you have time tomorrow?,У вас есть время завтра?,U vas yest' vrémya závtra?,0,,0,SEED
+68,time,In five minutes.,Через пять минут.,Chérez pyat' minút.,0,,0,SEED
+69,time,When is your birthday?,Когда у вас день рождения?,Kogdá u vas den' rozhdéniya?,0,,0,ASK
+70,time,How long have you lived here?,Как давно вы здесь живёте?,Kak davnó vy zdes' zhivyóte?,0,,0,ASK
+71,plans,What are you doing tonight?,Что вы делаете сегодня вечером?,Chto vy délayete segódnya vécherom?,0,,0,ASK
+72,plans,I want to go to the museum.,Я хочу сходить в музей.,Ya khochú skhodít' v muzéy.,0,,0,SEED
+73,plans,Shall we go together?,Пойдём вместе?,Poydyóm vméste?,0,,0,SEED
+74,plans,I'm free on Saturday.,В субботу я свободен.,V subbótu ya svobóden.,0,,0,SEED
+75,plans,Let's go to a café.,Давайте сходим в кафе.,Daváyte skhódim v kafé.,0,,0,SEED
+76,plans,"Sorry, I can't today.","Извините, сегодня я не могу.","Izviníte, segódnya ya ne mogú.",0,,0,SEED
+77,plans,Maybe next week.,"Может быть, на следующей неделе.","Mózhet byt', na sléduyushchey nedéle.",0,,0,SEED
+78,plans,What are your plans for the weekend?,Какие у вас планы на выходные?,Kakíye u vas plány na výkhodnyye?,0,,0,ASK
+79,plans,I'll call you.,Я вам позвоню.,Ya vam pozvonyú.,0,,0,SEED
+80,plans,Message me on Telegram.,Напишите мне в Телеграм.,Napishíte mne v Telegrám.,0,,0,SEED
+81,feelings,I'm tired.,Я устал.,Ya ustál.,0,,0,SEED
+82,feelings,I'm very glad.,Я очень рад.,Ya óchen' rad.,0,,0,SEED
+83,feelings,I'm a little nervous.,Я немного волнуюсь.,Ya nemnógo volnúyus'.,0,,0,SEED
+84,feelings,Everything's fine.,Всё хорошо.,Vsyo khoroshó.,0,,0,SEED
+85,feelings,I'm bored.,Мне скучно.,Mne skúchno.,0,,0,SEED
+86,feelings,I don't feel well.,Я плохо себя чувствую.,Ya plókho sebyá chúvstvuyu.,0,,0,SEED
+87,feelings,That's great!,Это здорово!,Éto zdórovo!,0,,0,SEED
+88,feelings,How are you feeling?,Как вы себя чувствуете?,Kak vy sebyá chúvstvuyete?,0,,0,ASK
+89,feelings,Don't worry.,Не волнуйтесь.,Ne volnúytes'.,0,,0,SEED
+90,feelings,What happened?,Что случилось?,Chto sluchílos'?,0,,0,ASK
+91,work,Where do you work?,Где вы работаете?,Gde vy rabótayete?,0,,0,ASK
+92,work,I'm looking for a job.,Я ищу работу.,Ya ishchú rabótu.,0,,0,SEED
+93,work,I want to work as a programmer.,Я хочу работать программистом.,Ya khochú rabótat' programmístom.,0,,0,SEED
+94,work,I write code.,Я пишу код.,Ya pishú kod.,0,,0,SEED
+95,work,I have a meeting today.,У меня сегодня встреча.,U menyá segódnya vstrécha.,0,,0,SEED
+96,work,I work from home.,Я работаю из дома.,Ya rabótayu iz dóma.,0,,0,SEED
+97,work,Do you like your job?,Вам нравится ваша работа?,Vam nrávitsya vásha rabóta?,0,,0,ASK
+98,work,I'm busy right now.,Я сейчас занят.,Ya seychás zányat.,0,,0,SEED
+99,work,How did you get into that?,Как вы к этому пришли?,Kak vy k étomu prishlí?,0,,0,ASK
+100,work,I have a lot of work.,У меня много работы.,U menyá mnógo rabóty.,0,,0,SEED
+101,travel,I'm here on vacation.,Я здесь в отпуске.,Ya zdes' v ótpuske.,0,,0,SEED
+102,travel,Where is the train station?,Где вокзал?,Gde vokzál?,0,,0,SEED
+103,travel,"One ticket to Petersburg, please.","Один билет до Петербурга, пожалуйста.","Odín bilét do Peterbúrga, pozháluysta.",0,,0,SEED
+104,travel,I have a room booked.,У меня забронирован номер.,U menyá zabronírovan nómer.,0,,0,SEED
+105,travel,Where can I buy a SIM card?,Где можно купить сим-карту?,Gde mózhno kupít' sim-kártu?,0,,0,SEED
+106,travel,What's worth seeing here?,Что здесь стоит посмотреть?,Chto zdes' stóit posmotrét'?,0,,0,ASK
+107,travel,How do I get to the airport?,Как доехать до аэропорта?,Kak doyékhat' do aeropórta?,0,,0,SEED
+108,travel,Is there Wi-Fi here?,Здесь есть вайфай?,Zdes' yest' vayfáy?,0,,0,SEED
+109,travel,This is my first time in Russia.,Я впервые в России.,Ya vpervýye v Rossíi.,0,,0,SEED
+110,travel,Where would you suggest I go?,Куда вы посоветуете поехать?,Kudá vy posovétuyete poyékhat'?,0,,0,ASK
+111,small-talk,How are you doing?,Как ты?,Kak ty?,0,,0,ASK
+112,small-talk,What's new?,Что нового?,Chto nóvogo?,0,,0,ASK
+113,small-talk,The weather is great today!,Сегодня отличная погода!,Segódnya otlíchnaya pogóda!,0,,0,SEED
+114,small-talk,What music do you like?,Какую музыку ты любишь?,Kakúyu múzyku ty lyúbish'?,0,,0,ASK
+115,small-talk,I think so too.,Я тоже так думаю.,Ya tózhe tak dúmayu.,0,,0,SEED
+116,small-talk,Really?,Правда?,Právda?,0,,0,SEED
+117,small-talk,What are you reading these days?,Что ты сейчас читаешь?,Chto ty seychás chitáyesh'?,0,,0,ASK
+118,small-talk,Let's grab a coffee.,Давай выпьем кофе.,Daváy výp'yem kófe.,0,,0,SEED
+119,small-talk,It was great to see you.,Рад был тебя видеть.,Rad byl tebyá vídet'.,0,,0,SEED
+120,small-talk,Text me!,Напиши мне!,Napishí mne!,0,,0,SEED

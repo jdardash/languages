@@ -1,0 +1,2934 @@
+{
+ "language": "russian",
+ "bcp47": "ru-RU",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "____ из Калифорнии.",
+   "answer": "Я",
+   "en": "I'm from California.",
+   "gloss": "I (меня, мне: me)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "Я ____ знаю.",
+   "answer": "не",
+   "en": "I don't know.",
+   "gloss": "not"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ сейчас дома?",
+   "answer": "Ты",
+   "en": "Are you home now?",
+   "gloss": "you (informal; тебя, тебе)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "____ ты делаешь?",
+   "answer": "Что",
+   "en": "What are you doing?",
+   "gloss": "what; that (said shto)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "____ мой друг.",
+   "answer": "Это",
+   "en": "This is my friend.",
+   "gloss": "this, that, it"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "Мы ____ кафе.",
+   "answer": "в",
+   "en": "We're at a café.",
+   "gloss": "in, at; to (also во)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "Чай ____ кофе, пожалуйста.",
+   "answer": "и",
+   "en": "Tea and coffee, please.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "____ мой брат.",
+   "answer": "Он",
+   "en": "He's my brother.",
+   "gloss": "he, it (его, ему: him)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "Вчера ____ хороший день.",
+   "answer": "был",
+   "en": "Yesterday was a good day.",
+   "gloss": "was (быть: to be; будет: will be)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "____ идём в кино.",
+   "answer": "Мы",
+   "en": "We're going to the movies.",
+   "gloss": "we (нас, нам: us)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "____ говорите по-английски?",
+   "answer": "Вы",
+   "en": "Do you speak English?",
+   "gloss": "you (polite or plural; вас, вам)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "Я живу ____ другом.",
+   "answer": "с",
+   "en": "I live with a friend.",
+   "gloss": "with; from, off (also со)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "Ключи ____ столе.",
+   "answer": "на",
+   "en": "The keys are on the table.",
+   "gloss": "on, at; to (an event)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "____ работает врачом.",
+   "answer": "Она",
+   "en": "She works as a doctor.",
+   "gloss": "she, it (её, ей: her)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____ тебя зовут?",
+   "answer": "Как",
+   "en": "What's your name?",
+   "gloss": "how; like, as"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "____ живут в Москве.",
+   "answer": "Они",
+   "en": "They live in Moscow.",
+   "gloss": "they (их, им: them)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "Она ____ прийти завтра.",
+   "answer": "может",
+   "en": "She can come tomorrow.",
+   "gloss": "can, may (мочь; могу: I can)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____, я из Калифорнии.",
+   "answer": "Да",
+   "en": "Yes, I am from California.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ меня есть кот.",
+   "answer": "У",
+   "en": "I have a cat.",
+   "gloss": "at, by; у меня есть: I have"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "____, спасибо, не надо.",
+   "answer": "Нет",
+   "en": "No, thanks, there is no need.",
+   "gloss": "no; there is no"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "Я не ____, где он.",
+   "answer": "знаю",
+   "en": "I don't know where he is.",
+   "gloss": "I know (знать; знаешь: you know)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "Не говори ____ быстро.",
+   "answer": "так",
+   "en": "Don't talk so fast.",
+   "gloss": "so, like that, this way"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "Дорого, ____ вкусно.",
+   "answer": "но",
+   "en": "Expensive, but tasty.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "Я пью чай, ____ он кофе.",
+   "answer": "а",
+   "en": "I drink tea, and he drinks coffee.",
+   "gloss": "and, but (contrast)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "Расскажи ____ себе.",
+   "answer": "о",
+   "en": "Tell me about yourself.",
+   "gloss": "about (also об, обо)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "Я ____ чаю.",
+   "answer": "хочу",
+   "en": "I want some tea.",
+   "gloss": "I want (хотеть; хочешь: you want)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "____ уже здесь.",
+   "answer": "Все",
+   "en": "Everyone is already here.",
+   "gloss": "everyone, all (plural)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "____ автобус идёт в центр?",
+   "answer": "Этот",
+   "en": "Does this bus go downtown?",
+   "gloss": "this (эта, это, эти)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "____ хочешь, пойдём.",
+   "answer": "Если",
+   "en": "If you want, let's go.",
+   "gloss": "if"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "Мне нравится ____ дом.",
+   "answer": "тот",
+   "en": "I like that house.",
+   "gloss": "that, that one (та, то, те)"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "Что он ____?",
+   "answer": "сказал",
+   "en": "What did he say?",
+   "gloss": "said (сказать: to say; говорить)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "Спасибо ____ помощь.",
+   "answer": "за",
+   "en": "Thanks for the help.",
+   "gloss": "behind; for (thanks for)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "Хорошо ____ отдохнуть.",
+   "answer": "бы",
+   "en": "It would be nice to rest.",
+   "gloss": "would (makes conditionals)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "Я ____, это хорошая идея.",
+   "answer": "думаю",
+   "en": "I think it's a good idea.",
+   "gloss": "I think (думать; подумать)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "Я звоню, ____ спросить про завтра.",
+   "answer": "чтобы",
+   "en": "I'm calling to ask about tomorrow.",
+   "gloss": "so that, in order to (said shtoby)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "Я иду ____ врачу.",
+   "answer": "к",
+   "en": "I'm going to the doctor.",
+   "gloss": "to, toward (a person; also ко)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "Здесь ____ банкомат?",
+   "answer": "есть",
+   "en": "Is there an ATM here?",
+   "gloss": "there is; have (у меня есть); to eat"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "Это ____ так просто!",
+   "answer": "же",
+   "en": "But it's so simple!",
+   "gloss": "(emphasis) really, after all"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "Это ____ шутка.",
+   "answer": "просто",
+   "en": "It's just a joke.",
+   "gloss": "just, simply"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "Он ____ Москвы.",
+   "answer": "из",
+   "en": "He's from Moscow.",
+   "gloss": "from, out of"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "Можно ____ кофе?",
+   "answer": "ещё",
+   "en": "Can I have more coffee?",
+   "gloss": "still, more, yet"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "Она спала ____ день.",
+   "answer": "весь",
+   "en": "She slept all day.",
+   "gloss": "all, the whole (вся, всё, все)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "Это подарок ____ тебя.",
+   "answer": "для",
+   "en": "This is a present for you.",
+   "gloss": "for"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "____, как тебе фильм?",
+   "answer": "Ну",
+   "en": "So, how did you like the movie?",
+   "gloss": "well, so"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "____ начинается фильм?",
+   "answer": "Когда",
+   "en": "When does the movie start?",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "Ты ____ говоришь по-русски.",
+   "answer": "хорошо",
+   "en": "You speak Russian well.",
+   "gloss": "well, good, OK"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "____ это на фото?",
+   "answer": "Кто",
+   "en": "Who's that in the photo?",
+   "gloss": "who (кого, кому)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "____ можно сесть?",
+   "answer": "Здесь",
+   "en": "Can I sit here?",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "Поговорим ____ телефону.",
+   "answer": "по",
+   "en": "Let's talk on the phone.",
+   "gloss": "along, by, on (по телефону)"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "Это друг, ____ живёт в Москве.",
+   "answer": "который",
+   "en": "This is the friend who lives in Moscow.",
+   "gloss": "which, who, that"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "Если дождь, ____ сидим дома.",
+   "answer": "то",
+   "en": "If it rains, we stay in.",
+   "gloss": "that; then (если... то)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "У меня ____ пять минут.",
+   "answer": "только",
+   "en": "I only have five minutes.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ будет хорошо.",
+   "answer": "Всё",
+   "en": "Everything will be fine.",
+   "gloss": "everything, all"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ кофе, пожалуйста.",
+   "answer": "Один",
+   "en": "One coffee, please.",
+   "gloss": "one; alone (одна, одно)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "Он хороший ____.",
+   "answer": "человек",
+   "en": "He's a good person.",
+   "gloss": "person (plural люди: people)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "____ мой номер.",
+   "answer": "Вот",
+   "en": "Here's my number.",
+   "gloss": "here is, there is (pointing)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "Это письмо ____ мамы.",
+   "answer": "от",
+   "en": "This letter is from Mom.",
+   "gloss": "from, away from"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "____ ты не спишь?",
+   "answer": "Почему",
+   "en": "Why aren't you asleep?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "В чём ____?",
+   "answer": "дело",
+   "en": "What's the matter?",
+   "gloss": "matter, business (в чём дело?)"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "Мне ____ нравится Москва.",
+   "answer": "очень",
+   "en": "I really like Moscow.",
+   "gloss": "very, very much"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "Они ____ приехали.",
+   "answer": "уже",
+   "en": "They've already arrived.",
+   "gloss": "already"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____ дом совсем рядом.",
+   "answer": "Наш",
+   "en": "Our house is very close.",
+   "gloss": "our"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "У тебя есть ____?",
+   "answer": "время",
+   "en": "Do you have time?",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "____, всё было вкусно.",
+   "answer": "Спасибо",
+   "en": "Thanks, everything was delicious.",
+   "gloss": "thank you"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "Чай ____ кофе?",
+   "answer": "или",
+   "en": "Tea or coffee?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "____ очень красиво.",
+   "answer": "Там",
+   "en": "It's very beautiful there.",
+   "gloss": "there"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "Я ____ приду.",
+   "answer": "сейчас",
+   "en": "I'll be right there.",
+   "gloss": "now, right away (spoken щас)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "Мне ____ идти.",
+   "answer": "нужно",
+   "en": "I need to go.",
+   "gloss": "need to, it's necessary"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "____ ты сейчас?",
+   "answer": "Где",
+   "en": "Where are you now?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "Спасибо, ____ не нужно.",
+   "answer": "ничего",
+   "en": "Thanks, I don't need anything.",
+   "gloss": "nothing; it's OK (said nichevo)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "____ домой, уже поздно.",
+   "answer": "Пошли",
+   "en": "Let's go home, it's late.",
+   "gloss": "let's go; they went (пойти)"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "____, до завтра.",
+   "answer": "Ладно",
+   "en": "OK, see you tomorrow.",
+   "gloss": "OK, fine"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "Я не могу ____ ключи.",
+   "answer": "найти",
+   "en": "I can't find my keys.",
+   "gloss": "to find (perf.; нашёл: found)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "____ встретимся завтра.",
+   "answer": "Давай",
+   "en": "Let's meet tomorrow.",
+   "gloss": "let's (давайте: polite; давать)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "Магазин работает ____ десяти.",
+   "answer": "до",
+   "en": "The store is open until ten.",
+   "gloss": "until, up to, before"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "Я не пойду, ____ что идёт дождь.",
+   "answer": "потому",
+   "en": "I'm not going because it's raining.",
+   "gloss": "потому что: because"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "Сегодня ____ день.",
+   "answer": "хороший",
+   "en": "Today is a good day.",
+   "gloss": "good, nice"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "____ я живу в Москве.",
+   "answer": "Теперь",
+   "en": "Now I live in Moscow.",
+   "gloss": "now (as opposed to before)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "Я ____ не хочу.",
+   "answer": "больше",
+   "en": "I don't want any more.",
+   "gloss": "more; bigger"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "____ твой любимый цвет?",
+   "answer": "Какой",
+   "en": "What's your favorite color?",
+   "gloss": "which, what kind (какая, какое)"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Это мой лучший ____.",
+   "answer": "друг",
+   "en": "This is my best friend.",
+   "gloss": "friend (plural друзья)"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "Скажите ещё ____, пожалуйста.",
+   "answer": "раз",
+   "en": "Say it once more, please.",
+   "gloss": "time, once (ещё раз: again)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "____ купить хлеб.",
+   "answer": "Надо",
+   "en": "We need to buy bread.",
+   "gloss": "need to, must"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "____ в Москве дорогая.",
+   "answer": "Жизнь",
+   "en": "Life in Moscow is expensive.",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "Неужели это ____?",
+   "answer": "правда",
+   "en": "Is that really true?",
+   "gloss": "truth; really?"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "Здесь ____ не так.",
+   "answer": "что-то",
+   "en": "Something's wrong here.",
+   "gloss": "something"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____ мне ручку, пожалуйста.",
+   "answer": "Дай",
+   "en": "Give me a pen, please.",
+   "gloss": "give (me) (дать; давать)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "Не знаю, придёт ____ он.",
+   "answer": "ли",
+   "en": "I don't know if he's coming.",
+   "gloss": "whether (question particle)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "____ всё хорошо.",
+   "answer": "Пока",
+   "en": "So far so good.",
+   "gloss": "bye (casual); for now, while"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "Он ____ не позвонил.",
+   "answer": "даже",
+   "en": "He didn't even call.",
+   "gloss": "even"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "____, как дела?",
+   "answer": "Привет",
+   "en": "Hi, how's it going?",
+   "gloss": "hi"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "Дайте ____ размер, пожалуйста.",
+   "answer": "другой",
+   "en": "Give me a different size, please.",
+   "gloss": "other, different"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "Я ____ люблю чай.",
+   "answer": "тоже",
+   "en": "I love tea too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "Вы можете мне ____?",
+   "answer": "помочь",
+   "en": "Can you help me?",
+   "gloss": "to help (perf.; помогать)"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "Я ____, но говорю плохо.",
+   "answer": "понимаю",
+   "en": "I understand, but I speak badly.",
+   "gloss": "I understand (понимать; понять)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "Она ____ не опаздывает.",
+   "answer": "никогда",
+   "en": "She's never late.",
+   "gloss": "never"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "____, подожди меня!",
+   "answer": "Эй",
+   "en": "Hey, wait for me!",
+   "gloss": "hey"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "Я не ____ прийти.",
+   "answer": "смогу",
+   "en": "I won't be able to come.",
+   "gloss": "I'll be able to (смочь; мочь)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "____ до завтра.",
+   "answer": "Тогда",
+   "en": "Then see you tomorrow.",
+   "gloss": "then, in that case"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "Он хороший ____.",
+   "answer": "парень",
+   "en": "He's a good guy.",
+   "gloss": "guy; boyfriend"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "Я ____ готовить.",
+   "answer": "люблю",
+   "en": "I love to cook.",
+   "gloss": "I love, like (любить; любишь)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Я не знаю ____ слова.",
+   "answer": "ни",
+   "en": "I don't know a single word.",
+   "gloss": "not a single; ни... ни: neither... nor"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "____ очень уютно.",
+   "answer": "Тут",
+   "en": "It's very cozy here.",
+   "gloss": "here (colloquial)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "____, я помогу.",
+   "answer": "Конечно",
+   "en": "Of course I'll help.",
+   "gloss": "of course (said kaneshna)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "У меня новая ____.",
+   "answer": "работа",
+   "en": "I have a new job.",
+   "gloss": "work, job"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "Он хочет ____ врачом.",
+   "answer": "стать",
+   "en": "He wants to become a doctor.",
+   "gloss": "to become (perf.; стал: became)"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "Он ____ домой поздно.",
+   "answer": "пришёл",
+   "en": "He came home late.",
+   "gloss": "came, arrived (прийти; приходить)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "Это ____ свободно?",
+   "answer": "место",
+   "en": "Is this seat free?",
+   "gloss": "place, seat"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "Мой ____ работает в школе.",
+   "answer": "отец",
+   "en": "My father works at a school.",
+   "gloss": "father"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "____ готовит ужин.",
+   "answer": "Мама",
+   "en": "Mom is making dinner.",
+   "gloss": "mom"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "____ зонтик, будет дождь.",
+   "answer": "Возьми",
+   "en": "Take an umbrella, it's going to rain.",
+   "gloss": "take (it) (взять; брать)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "Стакан воды, ____.",
+   "answer": "пожалуйста",
+   "en": "A glass of water, please.",
+   "gloss": "please; you're welcome (said pazhalsta)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "Мне ____ врач.",
+   "answer": "нужен",
+   "en": "I need a doctor.",
+   "gloss": "needed (нужна, нужны)"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "____ очень холодно.",
+   "answer": "Сегодня",
+   "en": "It's very cold today.",
+   "gloss": "today (said sevodnya)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "____ билета, пожалуйста.",
+   "answer": "Два",
+   "en": "Two tickets, please.",
+   "gloss": "two (две with feminine nouns)"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "Так гораздо ____.",
+   "answer": "лучше",
+   "en": "That's much better.",
+   "gloss": "better"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "Иди ____, посмотри!",
+   "answer": "сюда",
+   "en": "Come here, look!",
+   "gloss": "here (to here)"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "____, до завтра?",
+   "answer": "Значит",
+   "en": "So, see you tomorrow?",
+   "gloss": "means; so (значить)"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "____, какой красивый закат!",
+   "answer": "Смотри",
+   "en": "Look, what a beautiful sunset!",
+   "gloss": "look! (смотреть; посмотреть)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "Она ____ пьёт чай.",
+   "answer": "всегда",
+   "en": "She always drinks tea.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "____ не знает.",
+   "answer": "Никто",
+   "en": "Nobody knows.",
+   "gloss": "nobody (никого, никому)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ мне войти?",
+   "answer": "Можно",
+   "en": "May I come in?",
+   "gloss": "may I, can; it's possible"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "Чай ____ сахара, пожалуйста.",
+   "answer": "без",
+   "en": "Tea without sugar, please.",
+   "gloss": "without"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "____ на карту, пожалуйста.",
+   "answer": "Посмотри",
+   "en": "Please look at the map.",
+   "gloss": "take a look (посмотреть, perf.)"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "Я здесь в ____ раз.",
+   "answer": "первый",
+   "en": "I'm here for the first time.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ стучит в дверь.",
+   "answer": "Кто-то",
+   "en": "Someone's knocking at the door.",
+   "gloss": "someone"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "Я ____ в Москву.",
+   "answer": "собираюсь",
+   "en": "I'm planning a trip to Moscow.",
+   "gloss": "I'm going to, plan to (собираться)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "Мне ____ этот город.",
+   "answer": "нравится",
+   "en": "I like this city.",
+   "gloss": "is pleasing (мне нравится: I like)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "Ты ____ работаешь.",
+   "answer": "много",
+   "en": "You work a lot.",
+   "gloss": "a lot, many, much"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "Позвоню ____ работы.",
+   "answer": "после",
+   "en": "I'll call after work.",
+   "gloss": "after"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "У тебя ____ телефон?",
+   "answer": "новый",
+   "en": "Do you have a new phone?",
+   "gloss": "new"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "Что с тобой ____?",
+   "answer": "случилось",
+   "en": "What happened to you?",
+   "gloss": "happened (случиться)"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "Это ____ вкусный торт.",
+   "answer": "самый",
+   "en": "This is the tastiest cake.",
+   "gloss": "the most (makes superlatives)"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "Я гуляю ____ день.",
+   "answer": "каждый",
+   "en": "I go for a walk every day.",
+   "gloss": "every, each"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "Нам надо ____.",
+   "answer": "поговорить",
+   "en": "We need to talk.",
+   "gloss": "to have a talk (perf.)"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Ты ____ знаешь мою маму.",
+   "answer": "ведь",
+   "en": "You know my mom, right?",
+   "gloss": "after all, you know"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "____ вас, садитесь.",
+   "answer": "Прошу",
+   "en": "Please, have a seat.",
+   "gloss": "I ask, request (просить; попросить)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "Сначала работа, ____ отдых.",
+   "answer": "потом",
+   "en": "First work, then rest.",
+   "gloss": "then, later"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "У них ____ дом.",
+   "answer": "большой",
+   "en": "They have a big house.",
+   "gloss": "big, large"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "Увидимся ____ час.",
+   "answer": "через",
+   "en": "See you in an hour.",
+   "gloss": "in (time); through, across"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "У тебя есть ____?",
+   "answer": "машина",
+   "en": "Do you have a car?",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "____, завтра будет дождь.",
+   "answer": "Возможно",
+   "en": "Maybe it will rain tomorrow.",
+   "gloss": "maybe, possibly"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "Кто эта ____?",
+   "answer": "женщина",
+   "en": "Who is that woman?",
+   "gloss": "woman"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Подождите ____, пожалуйста.",
+   "answer": "немного",
+   "en": "Please wait a little.",
+   "gloss": "a little"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Хочу ____ Красную площадь.",
+   "answer": "увидеть",
+   "en": "I want to see Red Square.",
+   "gloss": "to see (perf.; видеть)"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Здесь ____ шумно.",
+   "answer": "слишком",
+   "en": "It's too noisy here.",
+   "gloss": "too (much)"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "____, у меня идея!",
+   "answer": "Слушай",
+   "en": "Listen, I have an idea!",
+   "gloss": "listen! (слушать; послушать)"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "____ ты это говоришь?",
+   "answer": "Зачем",
+   "en": "Why are you saying that?",
+   "gloss": "what for, why"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "Это ____ автобус?",
+   "answer": "последний",
+   "en": "Is this the last bus?",
+   "gloss": "last, latest"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "____ на работе.",
+   "answer": "Папа",
+   "en": "Dad is at work.",
+   "gloss": "dad"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "Мне ____ идти.",
+   "answer": "пора",
+   "en": "It's time for me to go.",
+   "gloss": "it's time (мне пора: I must go)"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "____ сказал отдыхать.",
+   "answer": "Доктор",
+   "en": "The doctor said to rest.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "Мне ____, она дома.",
+   "answer": "кажется",
+   "en": "I think she's home.",
+   "gloss": "it seems (казаться)"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "Ужин уже ____!",
+   "answer": "готов",
+   "en": "Dinner's ready!",
+   "gloss": "ready (готова, готовы)"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "Ты ____ придёшь?",
+   "answer": "точно",
+   "en": "Are you definitely coming?",
+   "gloss": "exactly, for sure"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "Можно ____ сумку здесь?",
+   "answer": "оставить",
+   "en": "Can I leave my bag here?",
+   "gloss": "to leave (behind) (perf.)"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "Кот спит ____ столом.",
+   "answer": "под",
+   "en": "The cat is sleeping under the table.",
+   "gloss": "under"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "____, вы не подскажете, который час?",
+   "answer": "Извините",
+   "en": "Excuse me, do you know what time it is?",
+   "gloss": "excuse me, sorry (polite; извини: informal)"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "Они приехали неделю ____.",
+   "answer": "назад",
+   "en": "They arrived a week ago.",
+   "gloss": "ago; back"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "Мы опоздали ____ дождя.",
+   "answer": "из-за",
+   "en": "We were late because of the rain.",
+   "gloss": "because of; from behind"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "Я хочу увидеть ____.",
+   "answer": "мир",
+   "en": "I want to see the world.",
+   "gloss": "world; peace"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "Давай пообедаем ____.",
+   "answer": "вместе",
+   "en": "Let's have lunch together.",
+   "gloss": "together"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "Ты ____ его имя?",
+   "answer": "помнишь",
+   "en": "Do you remember his name?",
+   "gloss": "you remember (помнить; помню: I remember)"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "Какое красивое ____!",
+   "answer": "имя",
+   "en": "What a beautiful name!",
+   "gloss": "(first) name"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "____ вы идёте?",
+   "answer": "Куда",
+   "en": "Where are you going?",
+   "gloss": "where (to)"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "Шёл дождь, ____ мы остались дома.",
+   "answer": "поэтому",
+   "en": "It was raining, so we stayed home.",
+   "gloss": "that's why, so"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "Сколько ____ билет?",
+   "answer": "стоит",
+   "en": "How much is a ticket?",
+   "gloss": "costs; is worth it (стоить)"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "У меня ____.",
+   "answer": "вопрос",
+   "en": "I have a question.",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "____ тебе лет?",
+   "answer": "Сколько",
+   "en": "How old are you?",
+   "gloss": "how much, how many"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "Я хочу ____ сюда приехать.",
+   "answer": "снова",
+   "en": "I want to come here again.",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "Я ____ себя лучше.",
+   "answer": "чувствую",
+   "en": "I feel better.",
+   "gloss": "I feel (чувствовать; first в silent)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "____ и дочь очень похожи.",
+   "answer": "Мать",
+   "en": "The mother and daughter look very alike.",
+   "gloss": "mother"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "У меня большая ____.",
+   "answer": "семья",
+   "en": "I have a big family.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "Его ____ учится в школе.",
+   "answer": "сын",
+   "en": "His son is in school.",
+   "gloss": "son"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "У нас ____ кошки.",
+   "answer": "три",
+   "en": "We have three cats.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "Хочешь ____ выпить?",
+   "answer": "что-нибудь",
+   "en": "Do you want something to drink?",
+   "gloss": "anything, something"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "Всё ____, спасибо!",
+   "answer": "отлично",
+   "en": "Everything's great, thanks!",
+   "gloss": "excellent, great"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "____, будет дождь.",
+   "answer": "Похоже",
+   "en": "Looks like it's going to rain.",
+   "gloss": "it looks like, seems"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "Его ____ готовит пельмени.",
+   "answer": "жена",
+   "en": "His wife is making dumplings.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "Я иду ____.",
+   "answer": "домой",
+   "en": "I'm going home.",
+   "gloss": "home (direction)"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "У тебя есть ____?",
+   "answer": "девушка",
+   "en": "Do you have a girlfriend?",
+   "gloss": "young woman; girlfriend"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "Мне надо ____ здесь.",
+   "answer": "выйти",
+   "en": "I need to get off here.",
+   "gloss": "to go out, get off (perf.; вышел)"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "Тебе звонил ____ человек.",
+   "answer": "какой-то",
+   "en": "Some guy called you.",
+   "gloss": "some (kind of)"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "Нам ____ подождать.",
+   "answer": "придётся",
+   "en": "We'll have to wait.",
+   "gloss": "will have to (прийтись; пришлось: had to)"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "Из окна красивый ____.",
+   "answer": "вид",
+   "en": "There's a beautiful view from the window.",
+   "gloss": "view, look (иметь в виду: to mean)"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "____ так и было.",
+   "answer": "Именно",
+   "en": "That's exactly how it was.",
+   "gloss": "exactly, precisely"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "Его ____ живёт в Техасе.",
+   "answer": "брат",
+   "en": "His brother lives in Texas.",
+   "gloss": "brother"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "____ эту песню.",
+   "answer": "Послушай",
+   "en": "Listen to this song.",
+   "gloss": "listen (послушать, perf.)"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "Идите ____, потом налево.",
+   "answer": "прямо",
+   "en": "Go straight, then left.",
+   "gloss": "straight; right (there)"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "____, всё хорошо.",
+   "answer": "Надеюсь",
+   "en": "I hope everything is OK.",
+   "gloss": "I hope (надеяться)"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "____ уже поздно?",
+   "answer": "Разве",
+   "en": "Is it really late already?",
+   "gloss": "really? (surprised question)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "Осталось ____ одно место.",
+   "answer": "лишь",
+   "en": "Only one seat is left.",
+   "gloss": "only, just (bookish; = только)"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____, я тоже так думаю.",
+   "answer": "Ага",
+   "en": "Yeah, I think so too.",
+   "gloss": "uh-huh, yeah"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "Подождите ____ минут.",
+   "answer": "несколько",
+   "en": "Wait a few minutes.",
+   "gloss": "several, a few"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "Я ____ собак.",
+   "answer": "боюсь",
+   "en": "I'm afraid of dogs.",
+   "gloss": "I'm afraid (бояться)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "У меня болит ____.",
+   "answer": "голова",
+   "en": "I have a headache.",
+   "gloss": "head"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "Я ____, что он прав.",
+   "answer": "считаю",
+   "en": "I believe he's right.",
+   "gloss": "I think, consider; count (считать)"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "Запишите мой номер на всякий ____.",
+   "answer": "случай",
+   "en": "Write down my number just in case.",
+   "gloss": "case (на всякий случай: just in case)"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "Он очень ____ человек.",
+   "answer": "добрый",
+   "en": "He's a very kind person.",
+   "gloss": "kind, good (доброе утро)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "Что здесь ____?",
+   "answer": "происходит",
+   "en": "What's going on here?",
+   "gloss": "is happening (происходить)"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "Я тебе ____.",
+   "answer": "верю",
+   "en": "I believe you.",
+   "gloss": "I believe (верить; поверить)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "Как ____ вашу собаку?",
+   "answer": "зовут",
+   "en": "What's your dog's name?",
+   "gloss": "(they) call (меня зовут: my name is)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "Это ____ рядом.",
+   "answer": "совсем",
+   "en": "It's very close by.",
+   "gloss": "completely, quite (не совсем: not quite)"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "____, подожди меня!",
+   "answer": "Стой",
+   "en": "Wait, hold on for me!",
+   "gloss": "stop! wait! (стоять: to stand)"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "____ уже два года.",
+   "answer": "Прошло",
+   "en": "Two years have already passed.",
+   "gloss": "passed (пройти: to pass, go through)"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "Расскажи ____ свой город.",
+   "answer": "про",
+   "en": "Tell me about your city.",
+   "gloss": "about (colloquial for о)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "____, пойдём есть!",
+   "answer": "Ребята",
+   "en": "Guys, let's go eat!",
+   "gloss": "guys, folks (plural)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "Жди меня ____ входом.",
+   "answer": "перед",
+   "en": "Wait for me in front of the entrance.",
+   "gloss": "in front of; before"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "Вам нужна ____?",
+   "answer": "помощь",
+   "en": "Do you need help?",
+   "gloss": "help"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "Как ____, что ты не придёшь.",
+   "answer": "жаль",
+   "en": "Too bad you're not coming.",
+   "gloss": "it's a pity (мне жаль: I'm sorry)"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Как ____ добраться?",
+   "answer": "туда",
+   "en": "How do I get there?",
+   "gloss": "there (to there)"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "Это ____ вкусно.",
+   "answer": "действительно",
+   "en": "This is really tasty.",
+   "gloss": "really, indeed"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "Я хочу ____.",
+   "answer": "спать",
+   "en": "I want to sleep.",
+   "gloss": "to sleep (сплю: I sleep)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "Это ____ ресторан?",
+   "answer": "дорогой",
+   "en": "Is it an expensive restaurant?",
+   "gloss": "dear; expensive"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "____ я работаю.",
+   "answer": "Завтра",
+   "en": "I'm working tomorrow.",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "____, это тебе.",
+   "answer": "Держи",
+   "en": "Here, this is for you.",
+   "gloss": "here, take it; hold (держать)"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "Где моё письмо? ____ на столе.",
+   "answer": "Оно",
+   "en": "Where's my letter? It's on the table.",
+   "gloss": "it (neuter)"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "Кто этот ____?",
+   "answer": "мужчина",
+   "en": "Who is that man?",
+   "gloss": "man"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "Нам ____ денег?",
+   "answer": "хватит",
+   "en": "Will we have enough money?",
+   "gloss": "that's enough; will be enough (хватить)"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "Ну что, ____?",
+   "answer": "поехали",
+   "en": "Well, shall we go?",
+   "gloss": "let's go (by vehicle) (поехать)"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "Это далеко ____?",
+   "answer": "отсюда",
+   "en": "Is it far from here?",
+   "gloss": "from here"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "Да, это ____.",
+   "answer": "верно",
+   "en": "Yes, that's right.",
+   "gloss": "right, correct"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "Это ____ русский чай.",
+   "answer": "настоящий",
+   "en": "This is real Russian tea.",
+   "gloss": "real, genuine"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "Какая интересная ____!",
+   "answer": "история",
+   "en": "What an interesting story!",
+   "gloss": "story; history"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "Как ____ кофе?",
+   "answer": "насчёт",
+   "en": "How about a coffee?",
+   "gloss": "about, regarding"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Какой ____ котёнок!",
+   "answer": "милый",
+   "en": "What a cute kitten!",
+   "gloss": "sweet, cute, dear"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "Он мой ____ брат.",
+   "answer": "единственный",
+   "en": "He's my only brother.",
+   "gloss": "only, sole"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "Я здесь уже ____.",
+   "answer": "месяц",
+   "en": "I've been here for a month already.",
+   "gloss": "month"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "Не так ____ и дорого.",
+   "answer": "уж",
+   "en": "It's not that expensive.",
+   "gloss": "(emphasis) really, that"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "Вы не ____, если я сяду?",
+   "answer": "против",
+   "en": "Do you mind if I sit down?",
+   "gloss": "against (не против: don't mind)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "Что ____ вчера вечером?",
+   "answer": "произошло",
+   "en": "What happened last night?",
+   "gloss": "happened (произойти, perf.)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "Я хочу тебе ____ сказать.",
+   "answer": "кое-что",
+   "en": "I want to tell you something.",
+   "gloss": "something (specific)"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "Это лучшая ____ фильма.",
+   "answer": "часть",
+   "en": "This is the best part of the movie.",
+   "gloss": "part"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Закрой ____, пожалуйста.",
+   "answer": "дверь",
+   "en": "Close the door, please.",
+   "gloss": "door"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Ты это ____?",
+   "answer": "серьёзно",
+   "en": "Are you serious?",
+   "gloss": "seriously"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "Я не помню его ____.",
+   "answer": "лицо",
+   "en": "I don't remember his face.",
+   "gloss": "face"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "Мне нужно что-то ____ простое.",
+   "answer": "более",
+   "en": "I need something simpler.",
+   "gloss": "more (formal; = больше)"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "____, с чего начнём?",
+   "answer": "Итак",
+   "en": "So, where do we start?",
+   "gloss": "so, well then"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "Не говори так ____ детях.",
+   "answer": "при",
+   "en": "Don't talk like that in front of the kids.",
+   "gloss": "in front of (people); at, with"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "Можно вас ____?",
+   "answer": "спросить",
+   "en": "Can I ask you something?",
+   "gloss": "to ask (perf.; спрашивать)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "Мы ____ из Калифорнии.",
+   "answer": "оба",
+   "en": "We're both from California.",
+   "gloss": "both (обе: feminine)"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "Я ____ не пью кофе.",
+   "answer": "вообще",
+   "en": "I don't drink coffee at all.",
+   "gloss": "in general; at all"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "Здесь ____ курить.",
+   "answer": "нельзя",
+   "en": "You can't smoke here.",
+   "gloss": "not allowed; can't"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "Он, ____, уже спит.",
+   "answer": "наверное",
+   "en": "He's probably asleep already.",
+   "gloss": "probably"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "Какая уютная ____!",
+   "answer": "комната",
+   "en": "What a cozy room!",
+   "gloss": "room"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "Они приехали ____ концерта.",
+   "answer": "ради",
+   "en": "They came for the concert.",
+   "gloss": "for the sake of"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "Здесь ____ говорит по-английски?",
+   "answer": "кто-нибудь",
+   "en": "Does anyone here speak English?",
+   "gloss": "anyone, somebody"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "Где можно ____ воду?",
+   "answer": "купить",
+   "en": "Where can I buy water?",
+   "gloss": "to buy (perf.; покупать)"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "Мы гуляем, ____ холодно.",
+   "answer": "хотя",
+   "en": "We're out walking, although it's cold.",
+   "gloss": "although"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "Какой у тебя ____ телефона?",
+   "answer": "номер",
+   "en": "What's your phone number?",
+   "gloss": "number; hotel room"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "____ ты это знаешь?",
+   "answer": "Откуда",
+   "en": "How do you know that?",
+   "gloss": "where from"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "Какая твоя любимая ____?",
+   "answer": "игра",
+   "en": "What's your favorite game?",
+   "gloss": "game"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "Надо ____ лекарство.",
+   "answer": "принять",
+   "en": "I need to take my medicine.",
+   "gloss": "to accept, take (perf.; принимать)"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "Всё ____, спасибо.",
+   "answer": "ясно",
+   "en": "It's all clear, thanks.",
+   "gloss": "clear; I see"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "Всё ____ болит после спортзала.",
+   "answer": "тело",
+   "en": "My whole body hurts after the gym.",
+   "gloss": "body"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "Это отличная ____!",
+   "answer": "идея",
+   "en": "That's a great idea!",
+   "gloss": "idea"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "Мой ____ сел.",
+   "answer": "телефон",
+   "en": "My phone died.",
+   "gloss": "phone"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "Доброе ____, как спалось?",
+   "answer": "утро",
+   "en": "Good morning, how did you sleep?",
+   "gloss": "morning (утром: in the morning)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "Один ____, пожалуйста.",
+   "answer": "момент",
+   "en": "One moment, please.",
+   "gloss": "moment"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "У них ____ и мальчик.",
+   "answer": "девочка",
+   "en": "They have a girl and a boy.",
+   "gloss": "girl (a child)"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "У тебя есть ____?",
+   "answer": "сестра",
+   "en": "Do you have a sister?",
+   "gloss": "sister"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "____ столом висит лампа.",
+   "answer": "Над",
+   "en": "A lamp hangs over the table.",
+   "gloss": "above, over"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "Мне всё ____.",
+   "answer": "равно",
+   "en": "I don't mind.",
+   "gloss": "всё равно: anyway, it doesn't matter"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "У неё доброе ____.",
+   "answer": "сердце",
+   "en": "She has a kind heart.",
+   "gloss": "heart (said serdtse with silent д)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "Я ____ буду дома.",
+   "answer": "скоро",
+   "en": "I'll be home soon.",
+   "gloss": "soon"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "Как ____ вчера было.",
+   "answer": "будто",
+   "en": "It feels like it was yesterday.",
+   "gloss": "as if (как будто)"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Её ____ хорошо готовит.",
+   "answer": "муж",
+   "en": "Her husband is a good cook.",
+   "gloss": "husband"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "Идите ____ по этой улице.",
+   "answer": "дальше",
+   "en": "Keep going down this street.",
+   "gloss": "further; next, then"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "Их ____ учится в университете.",
+   "answer": "дочь",
+   "en": "Their daughter studies at university.",
+   "gloss": "daughter"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "Банк ____ аптекой и кафе.",
+   "answer": "между",
+   "en": "The bank is between the pharmacy and the café.",
+   "gloss": "between"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "Это был самый ____ день.",
+   "answer": "счастливый",
+   "en": "It was the happiest day.",
+   "gloss": "happy, lucky (short form счастлив)"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "Уже ____ полночь.",
+   "answer": "почти",
+   "en": "It's almost midnight.",
+   "gloss": "almost"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "Это очень ____ дом.",
+   "answer": "старый",
+   "en": "This is a very old house.",
+   "gloss": "old"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "Какой ____ город!",
+   "answer": "живой",
+   "en": "What a lively city!",
+   "gloss": "alive, lively (short form жив)"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Как дела? ____.",
+   "answer": "Нормально",
+   "en": "How are you? Fine.",
+   "gloss": "fine, OK, normal"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "Не могу ____!",
+   "answer": "поверить",
+   "en": "I can't believe it!",
+   "gloss": "to believe (perf.; верить)"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "Скажи ____ слово!",
+   "answer": "хоть",
+   "en": "Say at least something!",
+   "gloss": "at least; even"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "Можно ____ окно?",
+   "answer": "открыть",
+   "en": "Can I open the window?",
+   "gloss": "to open (perf.; открой: open)"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "Какой умный ____!",
+   "answer": "мальчик",
+   "en": "What a smart boy!",
+   "gloss": "boy"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "У нас ____ времени.",
+   "answer": "достаточно",
+   "en": "We have enough time.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "У меня болит ____.",
+   "answer": "нога",
+   "en": "My leg hurts.",
+   "gloss": "leg, foot (ноги)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "Вы говорите слишком ____.",
+   "answer": "быстро",
+   "en": "You speak too fast.",
+   "gloss": "quickly, fast"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "____ начинается в десять.",
+   "answer": "Встреча",
+   "en": "The meeting starts at ten.",
+   "gloss": "meeting"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "Надо ____ почту.",
+   "answer": "проверить",
+   "en": "I need to check my email.",
+   "gloss": "to check (perf.; проверь: check)"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "У меня ____ рюкзак книг.",
+   "answer": "полный",
+   "en": "My backpack is full of books.",
+   "gloss": "full, complete"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "____ он мне позвонит.",
+   "answer": "Пусть",
+   "en": "Let him call me.",
+   "gloss": "let (him, her, them)"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "Дай мне ещё один ____.",
+   "answer": "шанс",
+   "en": "Give me one more chance.",
+   "gloss": "chance"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "Я ____ сплю в последнее время.",
+   "answer": "плохо",
+   "en": "I've been sleeping badly lately.",
+   "gloss": "badly; bad"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Спасибо за чудесный ____!",
+   "answer": "вечер",
+   "en": "Thanks for a wonderful evening!",
+   "gloss": "evening (вечером: in the evening)"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "Магазин закрывается в ____.",
+   "answer": "пять",
+   "en": "The store closes at five.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "Выключи ____, пожалуйста.",
+   "answer": "свет",
+   "en": "Turn off the light, please.",
+   "gloss": "light"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "____ мы ходим в кино.",
+   "answer": "Иногда",
+   "en": "Sometimes we go to the movies.",
+   "gloss": "sometimes"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "Он ____ уже приехал.",
+   "answer": "вроде",
+   "en": "He seems to have arrived already.",
+   "gloss": "sort of, seems; like"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "Наша ____ выиграла!",
+   "answer": "команда",
+   "en": "Our team won!",
+   "gloss": "team"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "____, я слушаю.",
+   "answer": "Продолжай",
+   "en": "Go on, I'm listening.",
+   "gloss": "go on (продолжать; продолжить)"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "Аптека ____ с домом.",
+   "answer": "рядом",
+   "en": "The pharmacy is next to the building.",
+   "gloss": "nearby, next to"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "Не ____, я скоро приду.",
+   "answer": "волнуйся",
+   "en": "Don't worry, I'll be there soon.",
+   "gloss": "worry (не волнуйся: don't worry)"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "____ мне мой телефон.",
+   "answer": "Отдай",
+   "en": "Give me back my phone.",
+   "gloss": "give back (отдать, perf.)"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "____, что хочешь.",
+   "answer": "Бери",
+   "en": "Take whatever you want.",
+   "gloss": "take (брать; взять)"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "____ занимает час.",
+   "answer": "Дорога",
+   "en": "The trip takes an hour.",
+   "gloss": "road, way; trip"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "Я ____ раз в Москве.",
+   "answer": "второй",
+   "en": "It's my second time in Moscow.",
+   "gloss": "second"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "____, я позвоню.",
+   "answer": "Обещаю",
+   "en": "I promise I'll call.",
+   "gloss": "I promise (обещать)"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "____ было очень жарко.",
+   "answer": "Вчера",
+   "en": "It was very hot yesterday.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "У меня ____ вопрос.",
+   "answer": "важный",
+   "en": "I have an important question.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "Как ____ на вокзал?",
+   "answer": "попасть",
+   "en": "How do I get to the train station?",
+   "gloss": "to get to; end up (perf.)"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "Я ____ говорю?",
+   "answer": "правильно",
+   "en": "Am I saying it right?",
+   "gloss": "correctly; that's right"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "У меня хорошая ____.",
+   "answer": "новость",
+   "en": "I have good news.",
+   "gloss": "news (новости)"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "Мы ____ ждали автобус.",
+   "answer": "долго",
+   "en": "We waited a long time for the bus.",
+   "gloss": "(for) a long time"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "Это очень ____ для меня.",
+   "answer": "важно",
+   "en": "This is very important to me.",
+   "gloss": "(it's) important"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "Все пришли, ____ него.",
+   "answer": "кроме",
+   "en": "Everyone came except him.",
+   "gloss": "except, besides"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "Как ____, что вы здесь!",
+   "answer": "здорово",
+   "en": "How great that you're here!",
+   "gloss": "great, awesome"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "Идите ____ до светофора.",
+   "answer": "вперёд",
+   "en": "Go ahead to the traffic light.",
+   "gloss": "forward, ahead"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "Это ____ ресторан.",
+   "answer": "отличный",
+   "en": "This is an excellent restaurant.",
+   "gloss": "excellent, great"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "У меня сегодня ____.",
+   "answer": "свидание",
+   "en": "I have a date tonight.",
+   "gloss": "date (до свидания: goodbye)"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "Сегодня ____ день.",
+   "answer": "прекрасный",
+   "en": "It's a wonderful day today.",
+   "gloss": "beautiful, wonderful"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "____ в семь часов.",
+   "answer": "Начало",
+   "en": "It starts at seven.",
+   "gloss": "beginning, start"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "Я ____ рано вставать.",
+   "answer": "ненавижу",
+   "en": "I hate getting up early.",
+   "gloss": "I hate (ненавидеть)"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "Вам ____ отдохнуть.",
+   "answer": "следует",
+   "en": "You should rest.",
+   "gloss": "should; follows (следовать)"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "Мы ____ не виделись!",
+   "answer": "давно",
+   "en": "Long time no see!",
+   "gloss": "long ago; for a long time"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "Спасибо за ____!",
+   "answer": "внимание",
+   "en": "Thank you for your attention!",
+   "gloss": "attention"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "Я ____ говорю по-испански.",
+   "answer": "также",
+   "en": "I also speak Spanish.",
+   "gloss": "also, as well"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "Какой ____ город!",
+   "answer": "красивый",
+   "en": "What a beautiful city!",
+   "gloss": "beautiful, pretty"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Что ты делаешь ____?",
+   "answer": "вечером",
+   "en": "What are you doing tonight?",
+   "gloss": "in the evening, tonight"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "Если ____, позвони.",
+   "answer": "захочешь",
+   "en": "If you feel like it, call.",
+   "gloss": "you'll want (захотеть, perf.; хотеть)"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "Он ____ опоздал.",
+   "answer": "опять",
+   "en": "He's late again.",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "____, это моё место.",
+   "answer": "Вообще-то",
+   "en": "Actually, this is my seat.",
+   "gloss": "actually"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "____, это не смешно.",
+   "answer": "Прекрати",
+   "en": "Stop it, it's not funny.",
+   "gloss": "stop it (прекратить, perf.)"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "____ здесь очень вкусная.",
+   "answer": "Еда",
+   "en": "The food here is very good.",
+   "gloss": "food"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "____ поедим, потом пойдём.",
+   "answer": "Сначала",
+   "en": "First let's eat, then we'll go.",
+   "gloss": "at first, first"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "У него хорошее ____ юмора.",
+   "answer": "чувство",
+   "en": "He has a good sense of humor.",
+   "gloss": "feeling, sense (first в silent)"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Давай ____, мы опаздываем!",
+   "answer": "быстрее",
+   "en": "Hurry up, we're late!",
+   "gloss": "faster, quicker"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "Где ____ музей?",
+   "answer": "находится",
+   "en": "Where is the museum?",
+   "gloss": "is located (находиться)"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "____ здесь очень тихо.",
+   "answer": "Ночью",
+   "en": "It's very quiet here at night.",
+   "gloss": "at night"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "Тебе здесь ____!",
+   "answer": "понравится",
+   "en": "You'll like it here!",
+   "gloss": "will like (понравиться; нравиться)"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "Я ____ тебе позвоню.",
+   "answer": "сразу",
+   "en": "I'll call you right away.",
+   "gloss": "right away, at once"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "____ я пью кофе.",
+   "answer": "Утром",
+   "en": "In the morning I drink coffee.",
+   "gloss": "in the morning"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "Можно ____ друга?",
+   "answer": "привести",
+   "en": "Can I bring a friend?",
+   "gloss": "to bring (someone) (perf.)"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "____ завтра утром!",
+   "answer": "Увидимся",
+   "en": "See you tomorrow morning!",
+   "gloss": "see you (увидеться: to see each other)"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "Мои ____ живут в Калифорнии.",
+   "answer": "родители",
+   "en": "My parents live in California.",
+   "gloss": "parents"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "Я ____ тебя понимаю.",
+   "answer": "прекрасно",
+   "en": "I understand you perfectly.",
+   "gloss": "wonderfully, perfectly"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "Хочешь ____ чаю?",
+   "answer": "выпить",
+   "en": "Do you want some tea?",
+   "gloss": "to drink, have a drink (perf.)"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "Какой ____ ты хочешь посмотреть?",
+   "answer": "фильм",
+   "en": "What movie do you want to watch?",
+   "gloss": "movie, film"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "У тебя всё ____!",
+   "answer": "получится",
+   "en": "You'll do great!",
+   "gloss": "will work out (получиться)"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "Какой ____ в матче?",
+   "answer": "счёт",
+   "en": "What's the score in the game?",
+   "gloss": "bill, check; account; score"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "____, меня зовут Джош.",
+   "answer": "Здравствуйте",
+   "en": "Hello, my name is Josh.",
+   "gloss": "hello (polite; first в silent)"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "Здесь плохая ____.",
+   "answer": "связь",
+   "en": "The signal is bad here.",
+   "gloss": "connection; phone signal"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____ всего, она опоздает.",
+   "answer": "Скорее",
+   "en": "Most likely she'll be late.",
+   "gloss": "rather; quickly (скорее всего: most likely)"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "Это лучший ____ учить язык.",
+   "answer": "способ",
+   "en": "It's the best way to learn a language.",
+   "gloss": "way, method"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "У меня ____ болит зуб.",
+   "answer": "сильно",
+   "en": "My tooth hurts a lot.",
+   "gloss": "strongly, a lot, badly"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "Какая твоя любимая ____?",
+   "answer": "группа",
+   "en": "What's your favorite band?",
+   "gloss": "group; band"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "Здесь ____ людей!",
+   "answer": "столько",
+   "en": "There are so many people here!",
+   "gloss": "so much, so many"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "Это хорошее ____.",
+   "answer": "решение",
+   "en": "That's a good decision.",
+   "gloss": "decision; solution"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "____, она мне позвонила!",
+   "answer": "Представляешь",
+   "en": "Can you imagine, she called me!",
+   "gloss": "can you imagine (представлять)"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "У неё ____ бизнес.",
+   "answer": "собственный",
+   "en": "She has her own business.",
+   "gloss": "own"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "Я хочу ____ твой голос.",
+   "answer": "услышать",
+   "en": "I want to hear your voice.",
+   "gloss": "to hear (perf.; слышать)"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "Она всегда мне ____.",
+   "answer": "помогает",
+   "en": "She always helps me.",
+   "gloss": "helps (помогать; помочь)"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "Это большая ____ для меня.",
+   "answer": "честь",
+   "en": "It's a great honor for me.",
+   "gloss": "honor"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "Извините, это ____.",
+   "answer": "ошибка",
+   "en": "Sorry, that's a mistake.",
+   "gloss": "mistake"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "Он ____ только вечером.",
+   "answer": "появился",
+   "en": "He only showed up in the evening.",
+   "gloss": "appeared, showed up (появиться)"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "Я ____, вы правы.",
+   "answer": "полагаю",
+   "en": "I suppose you're right.",
+   "gloss": "I suppose (полагать)"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "Теперь всё ____.",
+   "answer": "понятно",
+   "en": "Now it's all clear.",
+   "gloss": "clear, understood; I see"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "Это ____ дорого.",
+   "answer": "довольно",
+   "en": "That's rather expensive.",
+   "gloss": "rather, quite; enough"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "Дождь шёл ____ день.",
+   "answer": "целый",
+   "en": "It rained all day.",
+   "gloss": "whole, entire"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "Я люблю ____ перед сном.",
+   "answer": "читать",
+   "en": "I love reading before bed.",
+   "gloss": "to read (читаю: I read)"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "____, до встречи!",
+   "answer": "Окей",
+   "en": "OK, see you!",
+   "gloss": "OK (colloquial; also ок)"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "____ всего, спасибо.",
+   "answer": "Прежде",
+   "en": "First of all, thank you.",
+   "gloss": "before (прежде всего: first of all)"
+  }
+ ]
+}

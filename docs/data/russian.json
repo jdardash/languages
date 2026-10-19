@@ -1,0 +1,1230 @@
+{
+ "language": "russian",
+ "label": "Russian",
+ "bcp47": "ru-RU",
+ "resources": [
+  {
+   "label": "Russian with Max - comprehensible-input podcast",
+   "url": "https://russianwithmax.com",
+   "kind": "listening"
+  },
+  {
+   "label": "FSI Russian FAST - public domain, with audio",
+   "url": "https://www.livelingua.com",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "The New Penguin Russian Course - Brown",
+  "free": "FSI Russian FAST course"
+ },
+ "fsiHours": 1760,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello! (polite)",
+   "target": "Здравствуйте!",
+   "topic": "greetings",
+   "roman": "Zdrávstvuyte!",
+   "audio": "audio/russian/t-1.mp3",
+   "promptAudio": "audio/russian/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Hi!",
+   "target": "Привет!",
+   "topic": "greetings",
+   "roman": "Privét!",
+   "audio": "audio/russian/t-2.mp3",
+   "promptAudio": "audio/russian/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "Good morning!",
+   "target": "Доброе утро!",
+   "topic": "greetings",
+   "roman": "Dóbroye útro!",
+   "audio": "audio/russian/t-3.mp3",
+   "promptAudio": "audio/russian/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "How are you?",
+   "target": "Как у вас дела?",
+   "topic": "greetings",
+   "roman": "Kak u vas delá?",
+   "ask": true,
+   "audio": "audio/russian/t-4.mp3",
+   "promptAudio": "audio/russian/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Good, thanks. And you?",
+   "target": "Хорошо, спасибо. А у вас?",
+   "topic": "greetings",
+   "roman": "Khoroshó, spasíbo. A u vas?",
+   "audio": "audio/russian/t-5.mp3",
+   "promptAudio": "audio/russian/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "My name is Josh.",
+   "target": "Меня зовут Джош.",
+   "topic": "greetings",
+   "roman": "Menyá zovút Dzhosh.",
+   "audio": "audio/russian/t-6.mp3",
+   "promptAudio": "audio/russian/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "What's your name?",
+   "target": "Как вас зовут?",
+   "topic": "greetings",
+   "roman": "Kak vas zovút?",
+   "ask": true,
+   "audio": "audio/russian/t-7.mp3",
+   "promptAudio": "audio/russian/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Nice to meet you.",
+   "target": "Очень приятно.",
+   "topic": "greetings",
+   "roman": "Óchen' priyátno.",
+   "audio": "audio/russian/t-8.mp3",
+   "promptAudio": "audio/russian/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Goodbye!",
+   "target": "До свидания!",
+   "topic": "greetings",
+   "roman": "Do svidániya!",
+   "audio": "audio/russian/t-9.mp3",
+   "promptAudio": "audio/russian/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Bye, see you tomorrow!",
+   "target": "Пока, до завтра!",
+   "topic": "greetings",
+   "roman": "Poká, do závtra!",
+   "audio": "audio/russian/t-10.mp3",
+   "promptAudio": "audio/russian/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak more slowly.",
+   "target": "Говорите, пожалуйста, медленнее.",
+   "topic": "learning",
+   "roman": "Govoríte, pozháluysta, médlenneye.",
+   "audio": "audio/russian/t-11.mp3",
+   "promptAudio": "audio/russian/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Please say that again.",
+   "target": "Повторите, пожалуйста.",
+   "topic": "learning",
+   "roman": "Povtoríte, pozháluysta.",
+   "audio": "audio/russian/t-12.mp3",
+   "promptAudio": "audio/russian/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this word mean?",
+   "target": "Что значит это слово?",
+   "topic": "learning",
+   "roman": "Chto znáchit éto slóvo?",
+   "ask": true,
+   "audio": "audio/russian/t-13.mp3",
+   "promptAudio": "audio/russian/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say this in Russian?",
+   "target": "Как это сказать по-русски?",
+   "topic": "learning",
+   "roman": "Kak éto skazát' po-rússki?",
+   "ask": true,
+   "audio": "audio/russian/t-14.mp3",
+   "promptAudio": "audio/russian/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I don't understand.",
+   "target": "Я не понимаю.",
+   "topic": "learning",
+   "roman": "Ya ne ponimáyu.",
+   "audio": "audio/russian/t-15.mp3",
+   "promptAudio": "audio/russian/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I speak a little Russian.",
+   "target": "Я немного говорю по-русски.",
+   "topic": "learning",
+   "roman": "Ya nemnógo govoryú po-rússki.",
+   "audio": "audio/russian/t-16.mp3",
+   "promptAudio": "audio/russian/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "Please write it down.",
+   "target": "Напишите, пожалуйста.",
+   "topic": "learning",
+   "roman": "Napishíte, pozháluysta.",
+   "audio": "audio/russian/t-17.mp3",
+   "promptAudio": "audio/russian/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I'm learning Russian so I can talk with you.",
+   "target": "Я учу русский, чтобы говорить с вами.",
+   "topic": "learning",
+   "roman": "Ya uchú rússkiy, chtóby govorít' s vámi.",
+   "audio": "audio/russian/t-18.mp3",
+   "promptAudio": "audio/russian/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Correct me if I make a mistake.",
+   "target": "Поправляйте меня, если я ошибаюсь.",
+   "topic": "learning",
+   "roman": "Popravlyáyte menyá, yésli ya oshibáyus'.",
+   "audio": "audio/russian/t-19.mp3",
+   "promptAudio": "audio/russian/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "What is this called?",
+   "target": "Как это называется?",
+   "topic": "learning",
+   "roman": "Kak éto nazyváyetsya?",
+   "ask": true,
+   "audio": "audio/russian/t-20.mp3",
+   "promptAudio": "audio/russian/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from America, from California.",
+   "target": "Я из Америки, из Калифорнии.",
+   "topic": "about-me",
+   "roman": "Ya iz Amériki, iz Kalifórnii.",
+   "audio": "audio/russian/t-21.mp3",
+   "promptAudio": "audio/russian/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I'm a student.",
+   "target": "Я студент.",
+   "topic": "about-me",
+   "roman": "Ya studént.",
+   "audio": "audio/russian/t-22.mp3",
+   "promptAudio": "audio/russian/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I study computer science.",
+   "target": "Я изучаю информатику.",
+   "topic": "about-me",
+   "roman": "Ya izucháyu informátiku.",
+   "audio": "audio/russian/t-23.mp3",
+   "promptAudio": "audio/russian/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I'm interested in artificial intelligence.",
+   "target": "Меня интересует искусственный интеллект.",
+   "topic": "about-me",
+   "roman": "Menyá interesúyet iskússtvennyy intellékt.",
+   "audio": "audio/russian/t-24.mp3",
+   "promptAudio": "audio/russian/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I live near the ocean.",
+   "target": "Я живу недалеко от океана.",
+   "topic": "about-me",
+   "roman": "Ya zhivú nedalekó ot okeána.",
+   "audio": "audio/russian/t-25.mp3",
+   "promptAudio": "audio/russian/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "In my free time I read.",
+   "target": "В свободное время я читаю.",
+   "topic": "about-me",
+   "roman": "V svobódnoye vrémya ya chitáyu.",
+   "audio": "audio/russian/t-26.mp3",
+   "promptAudio": "audio/russian/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I like going for walks.",
+   "target": "Я люблю гулять.",
+   "topic": "about-me",
+   "roman": "Ya lyublyú gulyát'.",
+   "audio": "audio/russian/t-27.mp3",
+   "promptAudio": "audio/russian/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "And where are you from?",
+   "target": "А вы откуда?",
+   "topic": "about-me",
+   "roman": "A vy otkúda?",
+   "ask": true,
+   "audio": "audio/russian/t-28.mp3",
+   "promptAudio": "audio/russian/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "What do you do for a living?",
+   "target": "Чем вы занимаетесь?",
+   "topic": "about-me",
+   "roman": "Chem vy zanimáyetes'?",
+   "ask": true,
+   "audio": "audio/russian/t-29.mp3",
+   "promptAudio": "audio/russian/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "What do you like to do in your free time?",
+   "target": "Что вы любите делать в свободное время?",
+   "topic": "about-me",
+   "roman": "Chto vy lyúbite délat' v svobódnoye vrémya?",
+   "ask": true,
+   "audio": "audio/russian/t-30.mp3",
+   "promptAudio": "audio/russian/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm hungry.",
+   "target": "Я хочу есть.",
+   "topic": "food",
+   "roman": "Ya khochú yest'.",
+   "audio": "audio/russian/t-31.mp3",
+   "promptAudio": "audio/russian/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "What do you recommend?",
+   "target": "Что вы посоветуете?",
+   "topic": "food",
+   "roman": "Chto vy posovétuyete?",
+   "ask": true,
+   "audio": "audio/russian/t-32.mp3",
+   "promptAudio": "audio/russian/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "A coffee for me, please.",
+   "target": "Мне кофе, пожалуйста.",
+   "topic": "food",
+   "roman": "Mne kófe, pozháluysta.",
+   "audio": "audio/russian/t-33.mp3",
+   "promptAudio": "audio/russian/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Can I have the menu, please?",
+   "target": "Можно меню, пожалуйста?",
+   "topic": "food",
+   "roman": "Mózhno menyú, pozháluysta?",
+   "audio": "audio/russian/t-34.mp3",
+   "promptAudio": "audio/russian/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "Is this spicy?",
+   "target": "Это острое?",
+   "topic": "food",
+   "roman": "Éto óstroye?",
+   "audio": "audio/russian/t-35.mp3",
+   "promptAudio": "audio/russian/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "It's very tasty!",
+   "target": "Очень вкусно!",
+   "topic": "food",
+   "roman": "Óchen' vkúsno!",
+   "audio": "audio/russian/t-36.mp3",
+   "promptAudio": "audio/russian/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "The check, please.",
+   "target": "Счёт, пожалуйста.",
+   "topic": "food",
+   "roman": "Schot, pozháluysta.",
+   "audio": "audio/russian/t-37.mp3",
+   "promptAudio": "audio/russian/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "What is this dish?",
+   "target": "Что это за блюдо?",
+   "topic": "food",
+   "roman": "Chto éto za blyúdo?",
+   "ask": true,
+   "audio": "audio/russian/t-38.mp3",
+   "promptAudio": "audio/russian/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What's your favorite dish?",
+   "target": "Какое ваше любимое блюдо?",
+   "topic": "food",
+   "roman": "Kakóye váshe lyubímoye blyúdo?",
+   "ask": true,
+   "audio": "audio/russian/t-39.mp3",
+   "promptAudio": "audio/russian/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "What Russian food should I try?",
+   "target": "Что из русской кухни стоит попробовать?",
+   "topic": "food",
+   "roman": "Chto iz rússkoy kúkhni stóit popróbovat'?",
+   "ask": true,
+   "audio": "audio/russian/t-40.mp3",
+   "promptAudio": "audio/russian/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where is the metro?",
+   "target": "Извините, где метро?",
+   "topic": "directions",
+   "roman": "Izviníte, gde metró?",
+   "audio": "audio/russian/t-41.mp3",
+   "promptAudio": "audio/russian/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Where is the restroom here?",
+   "target": "Где здесь туалет?",
+   "topic": "directions",
+   "roman": "Gde zdes' tualét?",
+   "audio": "audio/russian/t-42.mp3",
+   "promptAudio": "audio/russian/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "How do I get to the center?",
+   "target": "Как добраться до центра?",
+   "topic": "directions",
+   "roman": "Kak dobrát'sya do tséntra?",
+   "ask": true,
+   "audio": "audio/russian/t-43.mp3",
+   "promptAudio": "audio/russian/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Is it far?",
+   "target": "Это далеко?",
+   "topic": "directions",
+   "roman": "Éto dalekó?",
+   "audio": "audio/russian/t-44.mp3",
+   "promptAudio": "audio/russian/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Go straight ahead.",
+   "target": "Идите прямо.",
+   "topic": "directions",
+   "roman": "Idíte pryámo.",
+   "audio": "audio/russian/t-45.mp3",
+   "promptAudio": "audio/russian/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Turn left.",
+   "target": "Поверните налево.",
+   "topic": "directions",
+   "roman": "Poverníte nalévo.",
+   "audio": "audio/russian/t-46.mp3",
+   "promptAudio": "audio/russian/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Then right at the corner.",
+   "target": "Потом на углу направо.",
+   "topic": "directions",
+   "roman": "Potóm na uglú naprávo.",
+   "audio": "audio/russian/t-47.mp3",
+   "promptAudio": "audio/russian/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "I'm lost.",
+   "target": "Я заблудился.",
+   "topic": "directions",
+   "roman": "Ya zabludílsya.",
+   "audio": "audio/russian/t-48.mp3",
+   "promptAudio": "audio/russian/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Can you show me on the map?",
+   "target": "Можете показать на карте?",
+   "topic": "directions",
+   "roman": "Mózhete pokazát' na kárte?",
+   "audio": "audio/russian/t-49.mp3",
+   "promptAudio": "audio/russian/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Where is the nearest pharmacy?",
+   "target": "Где ближайшая аптека?",
+   "topic": "directions",
+   "roman": "Gde blizháyshaya aptéka?",
+   "audio": "audio/russian/t-50.mp3",
+   "promptAudio": "audio/russian/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much does this cost?",
+   "target": "Сколько это стоит?",
+   "topic": "shopping",
+   "roman": "Skól'ko éto stóit?",
+   "audio": "audio/russian/t-51.mp3",
+   "promptAudio": "audio/russian/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "Do you have a smaller size?",
+   "target": "У вас есть размер поменьше?",
+   "topic": "shopping",
+   "roman": "U vas yest' razmér pomén'she?",
+   "audio": "audio/russian/t-52.mp3",
+   "promptAudio": "audio/russian/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Can I try it on?",
+   "target": "Можно примерить?",
+   "topic": "shopping",
+   "roman": "Mózhno primérit'?",
+   "audio": "audio/russian/t-53.mp3",
+   "promptAudio": "audio/russian/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "I'm just looking.",
+   "target": "Я просто смотрю.",
+   "topic": "shopping",
+   "roman": "Ya prósto smotryú.",
+   "audio": "audio/russian/t-54.mp3",
+   "promptAudio": "audio/russian/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "That's too expensive.",
+   "target": "Это слишком дорого.",
+   "topic": "shopping",
+   "roman": "Éto slíshkom dórogo.",
+   "audio": "audio/russian/t-55.mp3",
+   "promptAudio": "audio/russian/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "I'll take it.",
+   "target": "Я это возьму.",
+   "topic": "shopping",
+   "roman": "Ya éto voz'mú.",
+   "audio": "audio/russian/t-56.mp3",
+   "promptAudio": "audio/russian/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Can I pay by card?",
+   "target": "Можно оплатить картой?",
+   "topic": "shopping",
+   "roman": "Mózhno oplatít' kártoy?",
+   "audio": "audio/russian/t-57.mp3",
+   "promptAudio": "audio/russian/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "I don't need a bag, thanks.",
+   "target": "Пакет не нужен, спасибо.",
+   "topic": "shopping",
+   "roman": "Pakét ne núzhen, spasíbo.",
+   "audio": "audio/russian/t-58.mp3",
+   "promptAudio": "audio/russian/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "What would you suggest as a gift?",
+   "target": "Что посоветуете в подарок?",
+   "topic": "shopping",
+   "roman": "Chto posovétuyete v podárok?",
+   "ask": true,
+   "audio": "audio/russian/t-59.mp3",
+   "promptAudio": "audio/russian/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Which one is better, this one or that one?",
+   "target": "Какой лучше, этот или тот?",
+   "topic": "shopping",
+   "roman": "Kakóy lúchshe, étot íli tot?",
+   "ask": true,
+   "audio": "audio/russian/t-60.mp3",
+   "promptAudio": "audio/russian/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "Который час?",
+   "topic": "time",
+   "roman": "Kotóryy chas?",
+   "audio": "audio/russian/t-61.mp3",
+   "promptAudio": "audio/russian/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three o'clock.",
+   "target": "Сейчас три часа.",
+   "topic": "time",
+   "roman": "Seychás tri chasá.",
+   "audio": "audio/russian/t-62.mp3",
+   "promptAudio": "audio/russian/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time do you open?",
+   "target": "Во сколько вы открываетесь?",
+   "topic": "time",
+   "roman": "Vo skól'ko vy otkryváyetes'?",
+   "audio": "audio/russian/t-63.mp3",
+   "promptAudio": "audio/russian/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Today is Monday.",
+   "target": "Сегодня понедельник.",
+   "topic": "time",
+   "roman": "Segódnya ponedél'nik.",
+   "audio": "audio/russian/t-64.mp3",
+   "promptAudio": "audio/russian/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "Let's meet at seven.",
+   "target": "Давайте встретимся в семь.",
+   "topic": "time",
+   "roman": "Daváyte vstrétimsya v sem'.",
+   "audio": "audio/russian/t-65.mp3",
+   "promptAudio": "audio/russian/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Sorry, I'm running late.",
+   "target": "Извините, я опаздываю.",
+   "topic": "time",
+   "roman": "Izviníte, ya opázdyvayu.",
+   "audio": "audio/russian/t-66.mp3",
+   "promptAudio": "audio/russian/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "Do you have time tomorrow?",
+   "target": "У вас есть время завтра?",
+   "topic": "time",
+   "roman": "U vas yest' vrémya závtra?",
+   "audio": "audio/russian/t-67.mp3",
+   "promptAudio": "audio/russian/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "In five minutes.",
+   "target": "Через пять минут.",
+   "topic": "time",
+   "roman": "Chérez pyat' minút.",
+   "audio": "audio/russian/t-68.mp3",
+   "promptAudio": "audio/russian/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "When is your birthday?",
+   "target": "Когда у вас день рождения?",
+   "topic": "time",
+   "roman": "Kogdá u vas den' rozhdéniya?",
+   "ask": true,
+   "audio": "audio/russian/t-69.mp3",
+   "promptAudio": "audio/russian/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "How long have you lived here?",
+   "target": "Как давно вы здесь живёте?",
+   "topic": "time",
+   "roman": "Kak davnó vy zdes' zhivyóte?",
+   "ask": true,
+   "audio": "audio/russian/t-70.mp3",
+   "promptAudio": "audio/russian/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing tonight?",
+   "target": "Что вы делаете сегодня вечером?",
+   "topic": "plans",
+   "roman": "Chto vy délayete segódnya vécherom?",
+   "ask": true,
+   "audio": "audio/russian/t-71.mp3",
+   "promptAudio": "audio/russian/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "I want to go to the museum.",
+   "target": "Я хочу сходить в музей.",
+   "topic": "plans",
+   "roman": "Ya khochú skhodít' v muzéy.",
+   "audio": "audio/russian/t-72.mp3",
+   "promptAudio": "audio/russian/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Shall we go together?",
+   "target": "Пойдём вместе?",
+   "topic": "plans",
+   "roman": "Poydyóm vméste?",
+   "audio": "audio/russian/t-73.mp3",
+   "promptAudio": "audio/russian/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "I'm free on Saturday.",
+   "target": "В субботу я свободен.",
+   "topic": "plans",
+   "roman": "V subbótu ya svobóden.",
+   "audio": "audio/russian/t-74.mp3",
+   "promptAudio": "audio/russian/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Let's go to a café.",
+   "target": "Давайте сходим в кафе.",
+   "topic": "plans",
+   "roman": "Daváyte skhódim v kafé.",
+   "audio": "audio/russian/t-75.mp3",
+   "promptAudio": "audio/russian/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Sorry, I can't today.",
+   "target": "Извините, сегодня я не могу.",
+   "topic": "plans",
+   "roman": "Izviníte, segódnya ya ne mogú.",
+   "audio": "audio/russian/t-76.mp3",
+   "promptAudio": "audio/russian/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Maybe next week.",
+   "target": "Может быть, на следующей неделе.",
+   "topic": "plans",
+   "roman": "Mózhet byt', na sléduyushchey nedéle.",
+   "audio": "audio/russian/t-77.mp3",
+   "promptAudio": "audio/russian/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "What are your plans for the weekend?",
+   "target": "Какие у вас планы на выходные?",
+   "topic": "plans",
+   "roman": "Kakíye u vas plány na výkhodnyye?",
+   "ask": true,
+   "audio": "audio/russian/t-78.mp3",
+   "promptAudio": "audio/russian/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "I'll call you.",
+   "target": "Я вам позвоню.",
+   "topic": "plans",
+   "roman": "Ya vam pozvonyú.",
+   "audio": "audio/russian/t-79.mp3",
+   "promptAudio": "audio/russian/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Message me on Telegram.",
+   "target": "Напишите мне в Телеграм.",
+   "topic": "plans",
+   "roman": "Napishíte mne v Telegrám.",
+   "audio": "audio/russian/t-80.mp3",
+   "promptAudio": "audio/russian/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm tired.",
+   "target": "Я устал.",
+   "topic": "feelings",
+   "roman": "Ya ustál.",
+   "audio": "audio/russian/t-81.mp3",
+   "promptAudio": "audio/russian/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm very glad.",
+   "target": "Я очень рад.",
+   "topic": "feelings",
+   "roman": "Ya óchen' rad.",
+   "audio": "audio/russian/t-82.mp3",
+   "promptAudio": "audio/russian/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a little nervous.",
+   "target": "Я немного волнуюсь.",
+   "topic": "feelings",
+   "roman": "Ya nemnógo volnúyus'.",
+   "audio": "audio/russian/t-83.mp3",
+   "promptAudio": "audio/russian/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Everything's fine.",
+   "target": "Всё хорошо.",
+   "topic": "feelings",
+   "roman": "Vsyo khoroshó.",
+   "audio": "audio/russian/t-84.mp3",
+   "promptAudio": "audio/russian/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I'm bored.",
+   "target": "Мне скучно.",
+   "topic": "feelings",
+   "roman": "Mne skúchno.",
+   "audio": "audio/russian/t-85.mp3",
+   "promptAudio": "audio/russian/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I don't feel well.",
+   "target": "Я плохо себя чувствую.",
+   "topic": "feelings",
+   "roman": "Ya plókho sebyá chúvstvuyu.",
+   "audio": "audio/russian/t-86.mp3",
+   "promptAudio": "audio/russian/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "That's great!",
+   "target": "Это здорово!",
+   "topic": "feelings",
+   "roman": "Éto zdórovo!",
+   "audio": "audio/russian/t-87.mp3",
+   "promptAudio": "audio/russian/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "How are you feeling?",
+   "target": "Как вы себя чувствуете?",
+   "topic": "feelings",
+   "roman": "Kak vy sebyá chúvstvuyete?",
+   "ask": true,
+   "audio": "audio/russian/t-88.mp3",
+   "promptAudio": "audio/russian/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Don't worry.",
+   "target": "Не волнуйтесь.",
+   "topic": "feelings",
+   "roman": "Ne volnúytes'.",
+   "audio": "audio/russian/t-89.mp3",
+   "promptAudio": "audio/russian/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "What happened?",
+   "target": "Что случилось?",
+   "topic": "feelings",
+   "roman": "Chto sluchílos'?",
+   "ask": true,
+   "audio": "audio/russian/t-90.mp3",
+   "promptAudio": "audio/russian/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "Where do you work?",
+   "target": "Где вы работаете?",
+   "topic": "work",
+   "roman": "Gde vy rabótayete?",
+   "ask": true,
+   "audio": "audio/russian/t-91.mp3",
+   "promptAudio": "audio/russian/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I'm looking for a job.",
+   "target": "Я ищу работу.",
+   "topic": "work",
+   "roman": "Ya ishchú rabótu.",
+   "audio": "audio/russian/t-92.mp3",
+   "promptAudio": "audio/russian/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I want to work as a programmer.",
+   "target": "Я хочу работать программистом.",
+   "topic": "work",
+   "roman": "Ya khochú rabótat' programmístom.",
+   "audio": "audio/russian/t-93.mp3",
+   "promptAudio": "audio/russian/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I write code.",
+   "target": "Я пишу код.",
+   "topic": "work",
+   "roman": "Ya pishú kod.",
+   "audio": "audio/russian/t-94.mp3",
+   "promptAudio": "audio/russian/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I have a meeting today.",
+   "target": "У меня сегодня встреча.",
+   "topic": "work",
+   "roman": "U menyá segódnya vstrécha.",
+   "audio": "audio/russian/t-95.mp3",
+   "promptAudio": "audio/russian/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I work from home.",
+   "target": "Я работаю из дома.",
+   "topic": "work",
+   "roman": "Ya rabótayu iz dóma.",
+   "audio": "audio/russian/t-96.mp3",
+   "promptAudio": "audio/russian/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "Do you like your job?",
+   "target": "Вам нравится ваша работа?",
+   "topic": "work",
+   "roman": "Vam nrávitsya vásha rabóta?",
+   "ask": true,
+   "audio": "audio/russian/t-97.mp3",
+   "promptAudio": "audio/russian/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I'm busy right now.",
+   "target": "Я сейчас занят.",
+   "topic": "work",
+   "roman": "Ya seychás zányat.",
+   "audio": "audio/russian/t-98.mp3",
+   "promptAudio": "audio/russian/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "How did you get into that?",
+   "target": "Как вы к этому пришли?",
+   "topic": "work",
+   "roman": "Kak vy k étomu prishlí?",
+   "ask": true,
+   "audio": "audio/russian/t-99.mp3",
+   "promptAudio": "audio/russian/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I have a lot of work.",
+   "target": "У меня много работы.",
+   "topic": "work",
+   "roman": "U menyá mnógo rabóty.",
+   "audio": "audio/russian/t-100.mp3",
+   "promptAudio": "audio/russian/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'm here on vacation.",
+   "target": "Я здесь в отпуске.",
+   "topic": "travel",
+   "roman": "Ya zdes' v ótpuske.",
+   "audio": "audio/russian/t-101.mp3",
+   "promptAudio": "audio/russian/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "Where is the train station?",
+   "target": "Где вокзал?",
+   "topic": "travel",
+   "roman": "Gde vokzál?",
+   "audio": "audio/russian/t-102.mp3",
+   "promptAudio": "audio/russian/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "One ticket to Petersburg, please.",
+   "target": "Один билет до Петербурга, пожалуйста.",
+   "topic": "travel",
+   "roman": "Odín bilét do Peterbúrga, pozháluysta.",
+   "audio": "audio/russian/t-103.mp3",
+   "promptAudio": "audio/russian/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "I have a room booked.",
+   "target": "У меня забронирован номер.",
+   "topic": "travel",
+   "roman": "U menyá zabronírovan nómer.",
+   "audio": "audio/russian/t-104.mp3",
+   "promptAudio": "audio/russian/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Where can I buy a SIM card?",
+   "target": "Где можно купить сим-карту?",
+   "topic": "travel",
+   "roman": "Gde mózhno kupít' sim-kártu?",
+   "audio": "audio/russian/t-105.mp3",
+   "promptAudio": "audio/russian/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "What's worth seeing here?",
+   "target": "Что здесь стоит посмотреть?",
+   "topic": "travel",
+   "roman": "Chto zdes' stóit posmotrét'?",
+   "ask": true,
+   "audio": "audio/russian/t-106.mp3",
+   "promptAudio": "audio/russian/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "How do I get to the airport?",
+   "target": "Как доехать до аэропорта?",
+   "topic": "travel",
+   "roman": "Kak doyékhat' do aeropórta?",
+   "audio": "audio/russian/t-107.mp3",
+   "promptAudio": "audio/russian/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Is there Wi-Fi here?",
+   "target": "Здесь есть вайфай?",
+   "topic": "travel",
+   "roman": "Zdes' yest' vayfáy?",
+   "audio": "audio/russian/t-108.mp3",
+   "promptAudio": "audio/russian/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "This is my first time in Russia.",
+   "target": "Я впервые в России.",
+   "topic": "travel",
+   "roman": "Ya vpervýye v Rossíi.",
+   "audio": "audio/russian/t-109.mp3",
+   "promptAudio": "audio/russian/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Where would you suggest I go?",
+   "target": "Куда вы посоветуете поехать?",
+   "topic": "travel",
+   "roman": "Kudá vy posovétuyete poyékhat'?",
+   "ask": true,
+   "audio": "audio/russian/t-110.mp3",
+   "promptAudio": "audio/russian/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "How are you doing?",
+   "target": "Как ты?",
+   "topic": "small-talk",
+   "roman": "Kak ty?",
+   "ask": true,
+   "audio": "audio/russian/t-111.mp3",
+   "promptAudio": "audio/russian/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "What's new?",
+   "target": "Что нового?",
+   "topic": "small-talk",
+   "roman": "Chto nóvogo?",
+   "ask": true,
+   "audio": "audio/russian/t-112.mp3",
+   "promptAudio": "audio/russian/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "The weather is great today!",
+   "target": "Сегодня отличная погода!",
+   "topic": "small-talk",
+   "roman": "Segódnya otlíchnaya pogóda!",
+   "audio": "audio/russian/t-113.mp3",
+   "promptAudio": "audio/russian/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "What music do you like?",
+   "target": "Какую музыку ты любишь?",
+   "topic": "small-talk",
+   "roman": "Kakúyu múzyku ty lyúbish'?",
+   "ask": true,
+   "audio": "audio/russian/t-114.mp3",
+   "promptAudio": "audio/russian/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "I think so too.",
+   "target": "Я тоже так думаю.",
+   "topic": "small-talk",
+   "roman": "Ya tózhe tak dúmayu.",
+   "audio": "audio/russian/t-115.mp3",
+   "promptAudio": "audio/russian/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Really?",
+   "target": "Правда?",
+   "topic": "small-talk",
+   "roman": "Právda?",
+   "audio": "audio/russian/t-116.mp3",
+   "promptAudio": "audio/russian/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "What are you reading these days?",
+   "target": "Что ты сейчас читаешь?",
+   "topic": "small-talk",
+   "roman": "Chto ty seychás chitáyesh'?",
+   "ask": true,
+   "audio": "audio/russian/t-117.mp3",
+   "promptAudio": "audio/russian/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Let's grab a coffee.",
+   "target": "Давай выпьем кофе.",
+   "topic": "small-talk",
+   "roman": "Daváy výp'yem kófe.",
+   "audio": "audio/russian/t-118.mp3",
+   "promptAudio": "audio/russian/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "It was great to see you.",
+   "target": "Рад был тебя видеть.",
+   "topic": "small-talk",
+   "roman": "Rad byl tebyá vídet'.",
+   "audio": "audio/russian/t-119.mp3",
+   "promptAudio": "audio/russian/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Text me!",
+   "target": "Напиши мне!",
+   "topic": "small-talk",
+   "roman": "Napishí mne!",
+   "audio": "audio/russian/t-120.mp3",
+   "promptAudio": "audio/russian/e-120.mp3"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,я,ya,pron,"I (меня, мне: me)",Я из Калифорнии.,Ya iz Kalifórnii.,I'm from California.
+2,не,ne,part,not,Я не знаю.,Ya ne znáyu.,I don't know.
+3,ты,ty,pron,"you (informal; тебя, тебе)",Ты сейчас дома?,Ty seychás dóma?,Are you home now?
+4,что,chto,pron,what; that (said shto),Что ты делаешь?,Chto ty délayesh'?,What are you doing?
+5,это,éto,pron,"this, that, it",Это мой друг.,Éto moy drug.,This is my friend.
+6,в,v,prep,"in, at; to (also во)",Мы в кафе.,My v kafé.,We're at a café.
+7,и,i,conj,and,"Чай и кофе, пожалуйста.","Chay i kófe, pozháluysta.","Tea and coffee, please."
+8,он,on,pron,"he, it (его, ему: him)",Он мой брат.,On moy brat.,He's my brother.
+9,был,byl,verb,was (быть: to be; будет: will be),Вчера был хороший день.,Vcherá byl khoróshiy den'.,Yesterday was a good day.
+10,мы,my,pron,"we (нас, нам: us)",Мы идём в кино.,My idyóm v kinó.,We're going to the movies.
+11,вы,vy,pron,"you (polite or plural; вас, вам)",Вы говорите по-английски?,Vy govoríte po-anglíyski?,Do you speak English?
+12,с,s,prep,"with; from, off (also со)",Я живу с другом.,Ya zhivú s drúgom.,I live with a friend.
+13,на,na,prep,"on, at; to (an event)",Ключи на столе.,Klyuchí na stolé.,The keys are on the table.
+14,она,oná,pron,"she, it (её, ей: her)",Она работает врачом.,Oná rabótayet vrachóm.,She works as a doctor.
+15,как,kak,adv,"how; like, as",Как тебя зовут?,Kak tebyá zovút?,What's your name?
+16,они,oní,pron,"they (их, им: them)",Они живут в Москве.,Oní zhivút v Moskvé.,They live in Moscow.
+17,может,mózhet,verb,"can, may (мочь; могу: I can)",Она может прийти завтра.,Oná mózhet priytí závtra.,She can come tomorrow.
+18,да,da,part,yes,"Да, я из Калифорнии.","Da, ya iz Kalifórnii.","Yes, I am from California."
+19,у,u,prep,"at, by; у меня есть: I have",У меня есть кот.,U menyá yest' kot.,I have a cat.
+20,нет,net,part,no; there is no,"Нет, спасибо, не надо.","Net, spasíbo, ne nádo.","No, thanks, there is no need."
+21,знаю,znáyu,verb,I know (знать; знаешь: you know),"Я не знаю, где он.","Ya ne znáyu, gde on.",I don't know where he is.
+22,так,tak,adv,"so, like that, this way",Не говори так быстро.,Ne govorí tak býstro.,Don't talk so fast.
+23,но,no,conj,but,"Дорого, но вкусно.","Dórogo, no vkúsno.","Expensive, but tasty."
+24,а,a,conj,"and, but (contrast)","Я пью чай, а он кофе.","Ya p'yu chay, a on kófe.","I drink tea, and he drinks coffee."
+25,о,o,prep,"about (also об, обо)",Расскажи о себе.,Rasskazhí o sebé.,Tell me about yourself.
+26,мой,moy,pron,"my, mine (моя, моё, мои)",Это моя сестра.,Éto moyá sestrá.,This is my sister.
+27,хочу,khochú,verb,I want (хотеть; хочешь: you want),Я хочу чаю.,Ya khochú cháyu.,I want some tea.
+28,все,vse,pron,"everyone, all (plural)",Все уже здесь.,Vse uzhé zdes'.,Everyone is already here.
+29,этот,étot,pron,"this (эта, это, эти)",Этот автобус идёт в центр?,Étot avtóbus idyót v tsentr?,Does this bus go downtown?
+30,если,yésli,conj,if,"Если хочешь, пойдём.","Yésli khóchesh', poydyóm.","If you want, let's go."
+31,тот,tot,pron,"that, that one (та, то, те)",Мне нравится тот дом.,Mne nrávitsya tot dom.,I like that house.
+32,сказал,skazál,verb,said (сказать: to say; говорить),Что он сказал?,Chto on skazál?,What did he say?
+33,за,za,prep,behind; for (thanks for),Спасибо за помощь.,Spasíbo za pómoshch'.,Thanks for the help.
+34,бы,by,part,would (makes conditionals),Хорошо бы отдохнуть.,Khoroshó by otdokhnút'.,It would be nice to rest.
+35,думаю,dúmayu,verb,I think (думать; подумать),"Я думаю, это хорошая идея.","Ya dúmayu, éto khoróshaya idéya.",I think it's a good idea.
+36,чтобы,chtóby,conj,"so that, in order to (said shtoby)","Я звоню, чтобы спросить про завтра.","Ya zvonyú, chtóby sprosít' pro závtra.",I'm calling to ask about tomorrow.
+37,к,k,prep,"to, toward (a person; also ко)",Я иду к врачу.,Ya idú k vrachú.,I'm going to the doctor.
+38,есть,yest',verb,there is; have (у меня есть); to eat,Здесь есть банкомат?,Zdes' yest' bankomát?,Is there an ATM here?
+39,твой,tvoy,pron,"your (informal; твоя, твоё)",Где твоя сумка?,Gde tvoyá súmka?,Where's your bag?
+40,же,zhe,part,"(emphasis) really, after all",Это же так просто!,Éto zhe tak prósto!,But it's so simple!
+41,свой,svoy,pron,"one's own (своя, своё, свои)",Он любит свою работу.,On lyúbit svoyú rabótu.,He loves his job.
+42,просто,prósto,adv,"just, simply",Это просто шутка.,Éto prósto shútka.,It's just a joke.
+43,из,iz,prep,"from, out of",Он из Москвы.,On iz Moskvý.,He's from Moscow.
+44,ещё,yeshchó,adv,"still, more, yet",Можно ещё кофе?,Mózhno yeshchó kófe?,Can I have more coffee?
+45,говорил,govoríl,verb,"said, was saying (говорить: to speak)",Вы говорите по-русски?,Vy govoríte po-rússki?,Do you speak Russian?
+46,должен,dólzhen,adj,"must, have to (должна, должны)",Вы должны это попробовать!,Vy dolzhný éto popróbovat'!,You have to try this!
+47,весь,ves',pron,"all, the whole (вся, всё, все)",Она спала весь день.,Oná spalá ves' den'.,She slept all day.
+48,для,dlya,prep,for,Это подарок для тебя.,Éto podárok dlya tebyá.,This is a present for you.
+49,ну,nu,part,"well, so","Ну, как тебе фильм?","Nu, kak tebé fil'm?","So, how did you like the movie?"
+50,когда,kogdá,adv,when,Когда начинается фильм?,Kogdá nachináyetsya fil'm?,When does the movie start?
+51,хорошо,khoroshó,adv,"well, good, OK",Ты хорошо говоришь по-русски.,Ty khoroshó govorísh' po-rússki.,You speak Russian well.
+52,кто,kto,pron,"who (кого, кому)",Кто это на фото?,Kto éto na fóto?,Who's that in the photo?
+53,здесь,zdes',adv,here,Здесь можно сесть?,Zdes' mózhno sest'?,Can I sit here?
+54,такой,takóy,pron,"such, so (такая, такое)",Сегодня такая хорошая погода!,Segódnya takáya khoróshaya pogóda!,The weather is so nice today!
+55,по,po,prep,"along, by, on (по телефону)",Поговорим по телефону.,Pogovorím po telefónu.,Let's talk on the phone.
+56,который,kotóryy,pron,"which, who, that","Это друг, который живёт в Москве.","Éto drug, kotóryy zhivyót v Moskvé.",This is the friend who lives in Moscow.
+57,то,to,pron,that; then (если... то),"Если дождь, то сидим дома.","Yésli dozhd', to sidím dóma.","If it rains, we stay in."
+58,только,tól'ko,adv,"only, just",У меня только пять минут.,U menyá tól'ko pyat' minút.,I only have five minutes.
+59,сделать,sdélat',verb,"to do, make (perf.; делать)",Я сделаю это завтра.,Ya sdélayu éto závtra.,I'll do it tomorrow.
+60,всё,vsyo,pron,"everything, all",Всё будет хорошо.,Vsyo búdet khoroshó.,Everything will be fine.
+61,один,odín,num,"one; alone (одна, одно)","Один кофе, пожалуйста.","Odín kófe, pozháluysta.","One coffee, please."
+62,человек,chelovék,noun,person (plural люди: people),Он хороший человек.,On khoróshiy chelovék.,He's a good person.
+63,делать,délat',verb,"to do, make (сделать)",Что ты делаешь завтра?,Chto ty délayesh' závtra?,What are you doing tomorrow?
+64,вот,vot,part,"here is, there is (pointing)",Вот мой номер.,Vot moy nómer.,Here's my number.
+65,от,ot,prep,"from, away from",Это письмо от мамы.,Éto pis'mó ot mámy.,This letter is from Mom.
+66,ваш,vash,pron,your (polite or plural),Это ваша сумка?,Éto vásha súmka?,Is this your bag?
+67,себя,sebyá,pron,"oneself (себе, собой)",Купи себе что-нибудь вкусное.,Kupí sebé chto-nibúd' vkúsnoye.,Buy yourself something tasty.
+68,видел,vídel,verb,saw (видеть; вижу: I see),Я тебя не вижу.,Ya tebyá ne vízhu.,I can't see you.
+69,почему,pochemú,adv,why,Почему ты не спишь?,Pochemú ty ne spish'?,Why aren't you asleep?
+70,дело,délo,noun,"matter, business (в чём дело?)",В чём дело?,V chom délo?,What's the matter?
+71,очень,óchen',adv,"very, very much",Мне очень нравится Москва.,Mne óchen' nrávitsya Moskvá.,I really like Moscow.
+72,уже,uzhé,adv,already,Они уже приехали.,Oní uzhé priyékhali.,They've already arrived.
+73,наш,nash,pron,our,Наш дом совсем рядом.,Nash dom sovsém ryádom.,Our house is very close.
+74,время,vrémya,noun,time,У тебя есть время?,U tebyá yest' vrémya?,Do you have time?
+75,спасибо,spasíbo,interj,thank you,"Спасибо, всё было вкусно.","Spasíbo, vsyo býlo vkúsno.","Thanks, everything was delicious."
+76,или,íli,conj,or,Чай или кофе?,Chay íli kófe?,Tea or coffee?
+77,там,tam,adv,there,Там очень красиво.,Tam óchen' krasívo.,It's very beautiful there.
+78,сейчас,seychás,adv,"now, right away (spoken щас)",Я сейчас приду.,Ya seychás pridú.,I'll be right there.
+79,нужно,núzhno,adv,"need to, it's necessary",Мне нужно идти.,Mne núzhno idtí.,I need to go.
+80,иди,idí,verb,go! (идти: to go on foot),Куда ты идёшь?,Kudá ty idyósh'?,Where are you going?
+81,где,gde,adv,where,Где ты сейчас?,Gde ty seychás?,Where are you now?
+82,ничего,nichegó,pron,nothing; it's OK (said nichevo),"Спасибо, ничего не нужно.","Spasíbo, nichegó ne núzhno.","Thanks, I don't need anything."
+83,пошли,poshlí,verb,let's go; they went (пойти),"Пошли домой, уже поздно.","Poshlí domóy, uzhé pózdno.","Let's go home, it's late."
+84,ладно,ládno,interj,"OK, fine","Ладно, до завтра.","Ládno, do závtra.","OK, see you tomorrow."
+85,найти,naytí,verb,to find (perf.; нашёл: found),Я не могу найти ключи.,Ya ne mogú naytí klyuchí.,I can't find my keys.
+86,давай,daváy,part,let's (давайте: polite; давать),Давай встретимся завтра.,Daváy vstrétimsya závtra.,Let's meet tomorrow.
+87,до,do,prep,"until, up to, before",Магазин работает до десяти.,Magazín rabótayet do desyatí.,The store is open until ten.
+88,потому,potomú,adv,потому что: because,"Я не пойду, потому что идёт дождь.","Ya ne poydú, potomú chto idyót dozhd'.",I'm not going because it's raining.
+89,хороший,khoróshiy,adj,"good, nice",Сегодня хороший день.,Segódnya khoróshiy den'.,Today is a good day.
+90,сам,sam,pron,"oneself, by oneself (сама, сами)",Она всё делает сама.,Oná vsyo délayet samá.,She does everything herself.
+91,день,den',noun,"day (дня, дни)",Желаю вам хорошего дня!,Zheláyu vam khoróshego dnya!,Have a nice day!
+92,теперь,tepér',adv,now (as opposed to before),Теперь я живу в Москве.,Tepér' ya zhivú v Moskvé.,Now I live in Moscow.
+93,больше,ból'she,adv,more; bigger,Я больше не хочу.,Ya ból'she ne khochú.,I don't want any more.
+94,какой,kakóy,pron,"which, what kind (какая, какое)",Какой твой любимый цвет?,Kakóy tvoy lyubímyy tsvet?,What's your favorite color?
+95,друг,drug,noun,friend (plural друзья),Это мой лучший друг.,Éto moy lúchshiy drug.,This is my best friend.
+96,раз,raz,noun,"time, once (ещё раз: again)","Скажите ещё раз, пожалуйста.","Skazhíte yeshchó raz, pozháluysta.","Say it once more, please."
+97,год,god,noun,year (5 лет: 5 years),Я живу здесь три года.,Ya zhivú zdes' tri góda.,I've lived here for three years.
+98,надо,nádo,adv,"need to, must",Надо купить хлеб.,Nádo kupít' khleb.,We need to buy bread.
+99,жизнь,zhizn',noun,life,Жизнь в Москве дорогая.,Zhizn' v Moskvé dorogáya.,Life in Moscow is expensive.
+100,правда,právda,noun,truth; really?,Неужели это правда?,Neuzhéli éto právda?,Is that really true?
+101,что-то,chtó-to,pron,something,Здесь что-то не так.,Zdes' chtó-to ne tak.,Something's wrong here.
+102,дай,day,verb,give (me) (дать; давать),"Дай мне ручку, пожалуйста.","Day mne rúchku, pozháluysta.","Give me a pen, please."
+103,ли,li,part,whether (question particle),"Не знаю, придёт ли он.","Ne znáyu, pridyót li on.",I don't know if he's coming.
+104,пока,poká,adv,"bye (casual); for now, while",Пока всё хорошо.,Poká vsyo khoroshó.,So far so good.
+105,даже,dázhe,part,even,Он даже не позвонил.,On dázhe ne pozvoníl.,He didn't even call.
+106,привет,privét,interj,hi,"Привет, как дела?","Privét, kak delá?","Hi, how's it going?"
+107,другой,drugóy,adj,"other, different","Дайте другой размер, пожалуйста.","Dáyte drugóy razmér, pozháluysta.","Give me a different size, please."
+108,дом,dom,noun,"house, home (дома: at home)",Я сегодня дома.,Ya segódnya dóma.,I'm home today.
+109,тоже,tózhe,adv,"also, too",Я тоже люблю чай.,Ya tózhe lyublyú chay.,I love tea too.
+110,помочь,pomóch',verb,to help (perf.; помогать),Вы можете мне помочь?,Vy mózhete mne pomóch'?,Can you help me?
+111,понимаю,ponimáyu,verb,I understand (понимать; понять),"Я понимаю, но говорю плохо.","Ya ponimáyu, no govoryú plókho.","I understand, but I speak badly."
+112,никогда,nikogdá,adv,never,Она никогда не опаздывает.,Oná nikogdá ne opázdyvayet.,She's never late.
+113,эй,ey,interj,hey,"Эй, подожди меня!","Ey, podozhdí menyá!","Hey, wait for me!"
+114,ребёнок,rebyónok,noun,child (plural дети: children),У меня нет детей.,U menyá net detéy.,I don't have children.
+115,смогу,smogú,verb,I'll be able to (смочь; мочь),Я не смогу прийти.,Ya ne smogú priytí.,I won't be able to come.
+116,тогда,togdá,adv,"then, in that case",Тогда до завтра.,Togdá do závtra.,Then see you tomorrow.
+117,парень,páren',noun,guy; boyfriend,Он хороший парень.,On khoróshiy páren'.,He's a good guy.
+118,люблю,lyublyú,verb,"I love, like (любить; любишь)",Я люблю готовить.,Ya lyublyú gotóvit'.,I love to cook.
+119,ни,ni,part,not a single; ни... ни: neither... nor,Я не знаю ни слова.,Ya ne znáyu ni slóva.,I don't know a single word.
+120,тут,tut,adv,here (colloquial),Тут очень уютно.,Tut óchen' uyútno.,It's very cozy here.
+121,конечно,konéchno,adv,of course (said kaneshna),"Конечно, я помогу.","Konéchno, ya pomogú.",Of course I'll help.
+122,работа,rabóta,noun,"work, job",У меня новая работа.,U menyá nóvaya rabóta.,I have a new job.
+123,стать,stat',verb,to become (perf.; стал: became),Он хочет стать врачом.,On khóchet stat' vrachóm.,He wants to become a doctor.
+124,пришёл,prishól,verb,"came, arrived (прийти; приходить)",Он пришёл домой поздно.,On prishól domóy pózdno.,He came home late.
+125,место,mésto,noun,"place, seat",Это место свободно?,Éto mésto svobódno?,Is this seat free?
+126,отец,otéts,noun,father,Мой отец работает в школе.,Moy otéts rabótayet v shkóle.,My father works at a school.
+127,мама,máma,noun,mom,Мама готовит ужин.,Máma gotóvit úzhin.,Mom is making dinner.
+128,возьми,voz'mí,verb,take (it) (взять; брать),"Возьми зонтик, будет дождь.","Voz'mí zóntik, búdet dozhd'.","Take an umbrella, it's going to rain."
+129,пожалуйста,pozháluysta,part,please; you're welcome (said pazhalsta),"Стакан воды, пожалуйста.","Stakán vodý, pozháluysta.","A glass of water, please."
+130,нужен,núzhen,adj,"needed (нужна, нужны)",Мне нужен врач.,Mne núzhen vrach.,I need a doctor.
+131,имею,iméyu,verb,I have (иметь; formal),Что вы имеете в виду?,Chto vy iméyete v vídu?,What do you mean?
+132,вернуться,vernút'sya,verb,to come back (perf.; вернусь: I'll be back),Я вернусь через час.,Ya vernús' chérez chas.,I'll be back in an hour.
+133,сегодня,segódnya,adv,today (said sevodnya),Сегодня очень холодно.,Segódnya óchen' khólodno.,It's very cold today.
+134,прости,prostí,verb,"sorry, forgive me (простите: polite)","Простите, я не понимаю.","Prostíte, ya ne ponimáyu.","Sorry, I don't understand."
+135,два,dva,num,two (две with feminine nouns),"Два билета, пожалуйста.","Dva biléta, pozháluysta.","Two tickets, please."
+136,работать,rabótat',verb,to work (работаю: I work),Она работает в банке.,Oná rabótayet v bánke.,She works at a bank.
+137,лучше,lúchshe,adv,better,Так гораздо лучше.,Tak gorázdo lúchshe.,That's much better.
+138,порядок,poryádok,noun,order (всё в порядке: all's fine),Всё в порядке.,Vsyo v poryádke.,Everything's fine.
+139,сюда,syudá,adv,here (to here),"Иди сюда, посмотри!","Idí syudá, posmotrí!","Come here, look!"
+140,значит,znáchit,verb,means; so (значить),"Значит, до завтра?","Znáchit, do závtra?","So, see you tomorrow?"
+141,смотри,smotrí,verb,look! (смотреть; посмотреть),"Смотри, какой красивый закат!","Smotrí, kakóy krasívyy zakát!","Look, what a beautiful sunset!"
+142,всегда,vsegdá,adv,always,Она всегда пьёт чай.,Oná vsegdá p'yot chay.,She always drinks tea.
+143,понял,pónyal,verb,understood (понять; понимать),Вы всё поняли?,Vy vsyo pónyali?,Did you understand everything?
+144,никто,niktó,pron,"nobody (никого, никому)",Никто не знает.,Niktó ne znáyet.,Nobody knows.
+145,можно,mózhno,adv,"may I, can; it's possible",Можно мне войти?,Mózhno mne voytí?,May I come in?
+146,без,bez,prep,without,"Чай без сахара, пожалуйста.","Chay bez sákhara, pozháluysta.","Tea without sugar, please."
+147,посмотри,posmotrí,verb,"take a look (посмотреть, perf.)","Посмотри на карту, пожалуйста.","Posmotrí na kártu, pozháluysta.",Please look at the map.
+148,слышал,slýshal,verb,heard (слышать; слышу: I hear),Ты меня слышишь?,Ty menyá slýshish'?,Can you hear me?
+149,первый,pérvyy,num,first,Я здесь в первый раз.,Ya zdes' v pérvyy raz.,I'm here for the first time.
+150,кто-то,któ-to,pron,someone,Кто-то стучит в дверь.,Któ-to stuchít v dver'.,Someone's knocking at the door.
+151,деньги,dén'gi,noun,money (plural only; денег),У меня нет денег.,U menyá net déneg.,I don't have any money.
+152,собираюсь,sobiráyus',verb,"I'm going to, plan to (собираться)",Я собираюсь в Москву.,Ya sobiráyus' v Moskvú.,I'm planning a trip to Moscow.
+153,нравится,nrávitsya,verb,is pleasing (мне нравится: I like),Мне нравится этот город.,Mne nrávitsya étot górod.,I like this city.
+154,много,mnógo,adv,"a lot, many, much",Ты много работаешь.,Ty mnógo rabótayesh'.,You work a lot.
+155,после,pósle,prep,after,Позвоню после работы.,Pozvonyú pósle rabóty.,I'll call after work.
+156,новый,nóvyy,adj,new,У тебя новый телефон?,U tebyá nóvyy telefón?,Do you have a new phone?
+157,рука,ruká,noun,"hand, arm (руки)",Помой руки перед едой.,Pomóy rúki péred yedóy.,Wash your hands before eating.
+158,случилось,sluchílos',verb,happened (случиться),Что с тобой случилось?,Chto s tobóy sluchílos'?,What happened to you?
+159,самый,sámyy,adj,the most (makes superlatives),Это самый вкусный торт.,Éto sámyy vkúsnyy tort.,This is the tastiest cake.
+160,пытался,pytálsya,verb,tried (пытаться; пытаюсь: I'm trying),Я пытаюсь понять.,Ya pytáyus' ponyát'.,I'm trying to understand.
+161,каждый,kázhdyy,adj,"every, each",Я гуляю каждый день.,Ya gulyáyu kázhdyy den'.,I go for a walk every day.
+162,жить,zhit',verb,to live (живу: I live),Где вы живёте?,Gde vy zhivyóte?,Where do you live?
+163,поговорить,pogovorít',verb,to have a talk (perf.),Нам надо поговорить.,Nam nádo pogovorít'.,We need to talk.
+164,ведь,ved',part,"after all, you know",Ты ведь знаешь мою маму.,Ty ved' znáyesh' moyú mámu.,"You know my mom, right?"
+165,получить,poluchít',verb,"to get, receive (perf.; получать)",Когда я получу посылку?,Kogdá ya poluchú posýlku?,When will I get the package?
+166,прошу,proshú,verb,"I ask, request (просить; попросить)","Прошу вас, садитесь.","Proshú vas, sadítes'.","Please, have a seat."
+167,уверен,uvéren,adj,"sure (уверена, уверены)","Вы уверены, что это здесь?","Vy uvéreny, chto éto zdes'?",Are you sure it's here?
+168,потом,potóm,adv,"then, later","Сначала работа, потом отдых.","Snachála rabóta, potóm ótdykh.","First work, then rest."
+169,большой,bol'shóy,adj,"big, large",У них большой дом.,U nikh bol'shóy dom.,They have a big house.
+170,остаться,ostát'sya,verb,"to stay, remain (perf.; осталось: is left)",Осталось пять минут.,Ostálos' pyat' minút.,Five minutes left.
+171,через,chérez,prep,"in (time); through, across",Увидимся через час.,Uvídimsya chérez chas.,See you in an hour.
+172,машина,mashína,noun,car,У тебя есть машина?,U tebyá yest' mashína?,Do you have a car?
+173,возможно,vozmózhno,adv,"maybe, possibly","Возможно, завтра будет дождь.","Vozmózhno, závtra búdet dozhd'.",Maybe it will rain tomorrow.
+174,женщина,zhénshchina,noun,woman,Кто эта женщина?,Kto éta zhénshchina?,Who is that woman?
+175,немного,nemnógo,adv,a little,"Подождите немного, пожалуйста.","Podozhdíte nemnógo, pozháluysta.",Please wait a little.
+176,увидеть,uvídet',verb,to see (perf.; видеть),Хочу увидеть Красную площадь.,Khochú uvídet' Krásnuyu plóshchad'.,I want to see Red Square.
+177,проблема,probléma,noun,problem,"Никаких проблем, всё хорошо.","Nikakíkh problém, vsyo khoroshó.","No problem at all, everything's fine."
+178,узнать,uznát',verb,to find out; recognize (perf.),Я узнаю и позвоню.,Ya uznáyu i pozvonyú.,I'll find out and call.
+179,слишком,slíshkom,adv,too (much),Здесь слишком шумно.,Zdes' slíshkom shúmno.,It's too noisy here.
+180,слушай,slúshay,verb,listen! (слушать; послушать),"Слушай, у меня идея!","Slúshay, u menyá idéya!","Listen, I have an idea!"
+181,зачем,zachém,adv,"what for, why",Зачем ты это говоришь?,Zachém ty éto govorísh'?,Why are you saying that?
+182,последний,poslédniy,adj,"last, latest",Это последний автобус?,Éto poslédniy avtóbus?,Is this the last bus?
+183,папа,pápa,noun,dad,Папа на работе.,Pápa na rabóte.,Dad is at work.
+184,рассказать,rasskazát',verb,to tell (perf.; расскажи: tell me),Расскажи мне о своей семье.,Rasskazhí mne o svoyéy sem'yé.,Tell me about your family.
+185,уйти,uytí,verb,to leave (perf.; ушёл: left),Он уже ушёл.,On uzhé ushól.,He's already left.
+186,пора,porá,adv,it's time (мне пора: I must go),Мне пора идти.,Mne porá idtí.,It's time for me to go.
+187,доктор,dóktor,noun,doctor,Доктор сказал отдыхать.,Dóktor skazál otdykhát'.,The doctor said to rest.
+188,ждать,zhdat',verb,to wait (жду: I'm waiting; подождать),Я жду тебя на улице.,Ya zhdu tebyá na úlitse.,I'm waiting for you outside.
+189,кажется,kázhetsya,verb,it seems (казаться),"Мне кажется, она дома.","Mne kázhetsya, oná dóma.",I think she's home.
+190,готов,gotóv,adj,"ready (готова, готовы)",Ужин уже готов!,Úzhin uzhé gotóv!,Dinner's ready!
+191,точно,tóchno,adv,"exactly, for sure",Ты точно придёшь?,Ty tóchno pridyósh'?,Are you definitely coming?
+192,оставить,ostávit',verb,to leave (behind) (perf.),Можно оставить сумку здесь?,Mózhno ostávit' súmku zdes'?,Can I leave my bag here?
+193,под,pod,prep,under,Кот спит под столом.,Kot spit pod stolóm.,The cat is sleeping under the table.
+194,извините,izviníte,verb,"excuse me, sorry (polite; извини: informal)","Извините, вы не подскажете, который час?","Izviníte, vy ne podskázhete, kotóryy chas?","Excuse me, do you know what time it is?"
+195,назад,nazád,adv,ago; back,Они приехали неделю назад.,Oní priyékhali nedélyu nazád.,They arrived a week ago.
+196,из-за,iz-zá,prep,because of; from behind,Мы опоздали из-за дождя.,My opozdáli iz-zá dozhdyá.,We were late because of the rain.
+197,мир,mir,noun,world; peace,Я хочу увидеть мир.,Ya khochú uvídet' mir.,I want to see the world.
+198,вместе,vméste,adv,together,Давай пообедаем вместе.,Daváy poobédayem vméste.,Let's have lunch together.
+199,помнишь,pómnish',verb,you remember (помнить; помню: I remember),Ты помнишь его имя?,Ty pómnish' yegó ímya?,Do you remember his name?
+200,имя,ímya,noun,(first) name,Какое красивое имя!,Kakóye krasívoye ímya!,What a beautiful name!
+201,куда,kudá,adv,where (to),Куда вы идёте?,Kudá vy idyóte?,Where are you going?
+202,слово,slóvo,noun,word,Я не знаю этого слова.,Ya ne znáyu étogo slóva.,I don't know that word.
+203,поэтому,poétomu,adv,"that's why, so","Шёл дождь, поэтому мы остались дома.","Shol dozhd', poétomu my ostális' dóma.","It was raining, so we stayed home."
+204,стоит,stóit,verb,costs; is worth it (стоить),Сколько стоит билет?,Skól'ko stóit bilét?,How much is a ticket?
+205,вопрос,voprós,noun,question,У меня вопрос.,U menyá voprós.,I have a question.
+206,сколько,skól'ko,adv,"how much, how many",Сколько тебе лет?,Skól'ko tebé let?,How old are you?
+207,подумал,podúmal,verb,"thought (подумать, perf.; думать)",Дай мне подумать.,Day mne podúmat'.,Let me think.
+208,подожди,podozhdí,verb,"wait! (подождать, perf.; ждать)","Подождите минутку, пожалуйста.","Podozhdíte minútku, pozháluysta.","Wait a moment, please."
+209,снова,snóva,adv,again,Я хочу снова сюда приехать.,Ya khochú snóva syudá priyékhat'.,I want to come here again.
+210,чувствую,chúvstvuyu,verb,I feel (чувствовать; first в silent),Я чувствую себя лучше.,Ya chúvstvuyu sebyá lúchshe.,I feel better.
+211,ночь,noch',noun,night,Всем спокойной ночи!,Vsem spokóynoy nóchi!,"Good night, everyone!"
+212,мать,mat',noun,mother,Мать и дочь очень похожи.,Mat' i doch' óchen' pokhózhi.,The mother and daughter look very alike.
+213,семья,sem'yá,noun,family,У меня большая семья.,U menyá bol'sháya sem'yá.,I have a big family.
+214,сын,syn,noun,son,Его сын учится в школе.,Yegó syn úchitsya v shkóle.,His son is in school.
+215,час,chas,noun,"hour; o'clock (часа, часов)",Встретимся в два часа.,Vstrétimsya v dva chasá.,Let's meet at two o'clock.
+216,три,tri,num,three,У нас три кошки.,U nas tri kóshki.,We have three cats.
+217,вещь,veshch',noun,"thing (вещи: things, belongings)",Где мои вещи?,Gde moí véshchi?,Where are my things?
+218,минута,minúta,noun,minute,Я буду через пять минут.,Ya búdu chérez pyat' minút.,I'll be there in five minutes.
+219,что-нибудь,chto-nibúd',pron,"anything, something",Хочешь что-нибудь выпить?,Khóchesh' chto-nibúd' výpit'?,Do you want something to drink?
+220,начать,nachát',verb,"to begin, start (perf.; начинать)",Когда вы начали учить русский?,Kogdá vy náchali uchít' rússkiy?,When did you start learning Russian?
+221,отлично,otlíchno,adv,"excellent, great","Всё отлично, спасибо!","Vsyo otlíchno, spasíbo!","Everything's great, thanks!"
+222,похоже,pokhózhe,adv,"it looks like, seems","Похоже, будет дождь.","Pokhózhe, búdet dozhd'.",Looks like it's going to rain.
+223,позволить,pozvólit',verb,to allow (perf.; позвольте: allow me),"Позвольте представиться, меня зовут Джош.","Pozvól'te predstávit'sya, menyá zovút Dzhosh.","Allow me to introduce myself, I'm Josh."
+224,жена,zhená,noun,wife,Его жена готовит пельмени.,Yegó zhená gotóvit pel'méni.,His wife is making dumplings.
+225,домой,domóy,adv,home (direction),Я иду домой.,Ya idú domóy.,I'm going home.
+226,забыл,zabýl,verb,forgot (забыть; забудь: don't forget),Не забудь ключи!,Ne zabúd' klyuchí!,Don't forget your keys!
+227,девушка,dévushka,noun,young woman; girlfriend,У тебя есть девушка?,U tebyá yest' dévushka?,Do you have a girlfriend?
+228,выйти,výyti,verb,"to go out, get off (perf.; вышел)",Мне надо выйти здесь.,Mne nádo výyti zdes'.,I need to get off here.
+229,какой-то,kakóy-to,pron,some (kind of),Тебе звонил какой-то человек.,Tebé zvoníl kakóy-to chelovék.,Some guy called you.
+230,никакой,nikakóy,pron,"no, none at all",У меня нет никаких планов.,U menyá net nikakíkh plánov.,I have no plans at all.
+231,придётся,pridyótsya,verb,will have to (прийтись; пришлось: had to),Нам придётся подождать.,Nam pridyótsya podozhdát'.,We'll have to wait.
+232,вид,vid,noun,"view, look (иметь в виду: to mean)",Из окна красивый вид.,Iz okná krasívyy vid.,There's a beautiful view from the window.
+233,конец,konéts,noun,end,В конце улицы есть кафе.,V kontsé úlitsy yest' kafé.,There's a café at the end of the street.
+234,выглядит,výglyadit,verb,"looks (выглядеть: to look, appear)",Ты отлично выглядишь!,Ty otlíchno výglyadish'!,You look great!
+235,именно,ímenno,part,"exactly, precisely",Именно так и было.,Ímenno tak i býlo.,That's exactly how it was.
+236,брат,brat,noun,brother,Его брат живёт в Техасе.,Yegó brat zhivyót v Tékhase.,His brother lives in Texas.
+237,искать,iskát',verb,to look for (ищу: I'm looking for),Я ищу эту улицу.,Ya ishchú étu úlitsu.,I'm looking for this street.
+238,неделя,nedélya,noun,week,Увидимся на следующей неделе.,Uvídimsya na sléduyushchey nedéle.,See you next week.
+239,послушай,poslúshay,verb,"listen (послушать, perf.)",Послушай эту песню.,Poslúshay étu pésnyu.,Listen to this song.
+240,прямо,pryámo,adv,straight; right (there),"Идите прямо, потом налево.","Idíte pryámo, potóm nalévo.","Go straight, then left."
+241,надеюсь,nadéyus',verb,I hope (надеяться),"Надеюсь, всё хорошо.","Nadéyus', vsyo khoroshó.",I hope everything is OK.
+242,разве,rázve,part,really? (surprised question),Разве уже поздно?,Rázve uzhé pózdno?,Is it really late already?
+243,лишь,lish',part,"only, just (bookish; = только)",Осталось лишь одно место.,Ostálos' lish' odnó mésto.,Only one seat is left.
+244,рад,rad,adj,"glad (рада, рады)",Мы рады вас видеть.,My rády vas vídet'.,We're glad to see you.
+245,ага,agá,interj,"uh-huh, yeah","Ага, я тоже так думаю.","Agá, ya tózhe tak dúmayu.","Yeah, I think so too."
+246,несколько,néskol'ko,num,"several, a few",Подождите несколько минут.,Podozhdíte néskol'ko minút.,Wait a few minutes.
+247,боюсь,boyús',verb,I'm afraid (бояться),Я боюсь собак.,Ya boyús' sobák.,I'm afraid of dogs.
+248,позвонить,pozvonít',verb,to call (perf.; звонить),Я позвоню тебе вечером.,Ya pozvonyú tebé vécherom.,I'll call you tonight.
+249,голова,golová,noun,head,У меня болит голова.,U menyá bolít golová.,I have a headache.
+250,считаю,schitáyu,verb,"I think, consider; count (считать)","Я считаю, что он прав.","Ya schitáyu, chto on prav.",I believe he's right.
+251,решил,reshíl,verb,decided (решить; решать),Мы решили поехать на море.,My reshíli poyékhat' na móre.,We decided to go to the sea.
+252,случай,slúchay,noun,case (на всякий случай: just in case),Запишите мой номер на всякий случай.,Zapishíte moy nómer na vsyákiy slúchay.,Write down my number just in case.
+253,добрый,dóbryy,adj,"kind, good (доброе утро)",Он очень добрый человек.,On óchen' dóbryy chelovék.,He's a very kind person.
+254,происходит,proiskhódit,verb,is happening (происходить),Что здесь происходит?,Chto zdes' proiskhódit?,What's going on here?
+255,маленький,málen'kiy,adj,"small, little",У нас маленькая квартира.,U nas málen'kaya kvartíra.,We have a small apartment.
+256,верю,véryu,verb,I believe (верить; поверить),Я тебе верю.,Ya tebé véryu.,I believe you.
+257,пара,pára,noun,"pair, couple (пару: a couple of)",Подожди пару минут.,Podozhdí páru minút.,Wait a couple of minutes.
+258,зовут,zovút,verb,(they) call (меня зовут: my name is),Как зовут вашу собаку?,Kak zovút váshu sobáku?,What's your dog's name?
+259,совсем,sovsém,adv,"completely, quite (не совсем: not quite)",Это совсем рядом.,Éto sovsém ryádom.,It's very close by.
+260,глаз,glaz,noun,eye (plural глаза),У неё красивые глаза.,U neyó krasívyye glazá.,She has beautiful eyes.
+261,стой,stoy,verb,stop! wait! (стоять: to stand),"Стой, подожди меня!","Stoy, podozhdí menyá!","Wait, hold on for me!"
+262,играть,igrát',verb,to play,Ты играешь в шахматы?,Ty igráyesh' v shákhmaty?,Do you play chess?
+263,прошло,proshló,verb,"passed (пройти: to pass, go through)",Прошло уже два года.,Proshló uzhé dva góda.,Two years have already passed.
+264,про,pro,prep,about (colloquial for о),Расскажи про свой город.,Rasskazhí pro svoy górod.,Tell me about your city.
+265,ребята,rebyáta,noun,"guys, folks (plural)","Ребята, пойдём есть!","Rebyáta, poydyóm yest'!","Guys, let's go eat!"
+266,город,górod,noun,"city, town",В каком городе вы живёте?,V kakóm górode vy zhivyóte?,What city do you live in?
+267,ухожу,ukhozhú,verb,I'm leaving (уходить; уйти),Ты уже уходишь?,Ty uzhé ukhódish'?,Are you leaving already?
+268,перед,péred,prep,in front of; before,Жди меня перед входом.,Zhdi menyá péred vkhódom.,Wait for me in front of the entrance.
+269,помощь,pómoshch',noun,help,Вам нужна помощь?,Vam nuzhná pómoshch'?,Do you need help?
+270,жаль,zhal',adv,it's a pity (мне жаль: I'm sorry),"Как жаль, что ты не придёшь.","Kak zhal', chto ty ne pridyósh'.",Too bad you're not coming.
+271,туда,tudá,adv,there (to there),Как туда добраться?,Kak tudá dobrát'sya?,How do I get there?
+272,действительно,deystvítel'no,adv,"really, indeed",Это действительно вкусно.,Éto deystvítel'no vkúsno.,This is really tasty.
+273,спать,spat',verb,to sleep (сплю: I sleep),Я хочу спать.,Ya khochú spat'.,I want to sleep.
+274,дорогой,dorogóy,adj,dear; expensive,Это дорогой ресторан?,Éto dorogóy restorán?,Is it an expensive restaurant?
+275,завтра,závtra,adv,tomorrow,Завтра я работаю.,Závtra ya rabótayu.,I'm working tomorrow.
+276,держи,derzhí,verb,"here, take it; hold (держать)","Держи, это тебе.","Derzhí, éto tebé.","Here, this is for you."
+277,оно,onó,pron,it (neuter),Где моё письмо? Оно на столе.,Gde moyó pis'mó? Onó na stolé.,Where's my letter? It's on the table.
+278,любой,lyubóy,pron,any,Звони в любое время.,Zvoní v lyubóye vrémya.,Call any time.
+279,полиция,polítsiya,noun,police,Нужно позвонить в полицию.,Núzhno pozvonít' v polítsiyu.,We need to call the police.
+280,мужчина,muzhchína,noun,man,Кто этот мужчина?,Kto étot muzhchína?,Who is that man?
+281,хватит,khvátit,verb,that's enough; will be enough (хватить),Нам хватит денег?,Nam khvátit déneg?,Will we have enough money?
+282,следующий,sléduyushchiy,adj,next,Какая следующая остановка?,Kakáya sléduyushchaya ostanóvka?,What's the next stop?
+283,поехали,poyékhali,verb,let's go (by vehicle) (поехать),"Ну что, поехали?","Nu chto, poyékhali?","Well, shall we go?"
+284,отсюда,otsyúda,adv,from here,Это далеко отсюда?,Éto dalekó otsyúda?,Is it far from here?
+285,показать,pokazát',verb,to show (perf.; покажи: show me),Покажи мне фото.,Pokazhí mne fóto.,Show me the photo.
+286,использовать,ispól'zovat',verb,to use,Я использую это каждый день.,Ya ispól'zuyu éto kázhdyy den'.,I use this every day.
+287,школа,shkóla,noun,school,Дети в школе.,Déti v shkóle.,The kids are at school.
+288,верно,vérno,adv,"right, correct","Да, это верно.","Da, éto vérno.","Yes, that's right."
+289,настоящий,nastóyashchiy,adj,"real, genuine",Это настоящий русский чай.,Éto nastóyashchiy rússkiy chay.,This is real Russian tea.
+290,история,istóriya,noun,story; history,Какая интересная история!,Kakáya interésnaya istóriya!,What an interesting story!
+291,сторона,storoná,noun,side,Аптека на другой стороне улицы.,Aptéka na drugóy storoné úlitsy.,The pharmacy is on the other side of the street.
+292,раньше,rán'she,adv,"earlier; before, used to","Приходи пораньше, пожалуйста.","Prikhodí porán'she, pozháluysta.",Please come a bit earlier.
+293,насчёт,naschót,prep,"about, regarding",Как насчёт кофе?,Kak naschót kófe?,How about a coffee?
+294,милый,mílyy,adj,"sweet, cute, dear",Какой милый котёнок!,Kakóy mílyy kotyónok!,What a cute kitten!
+295,единственный,yedínstvennyy,adj,"only, sole",Он мой единственный брат.,On moy yedínstvennyy brat.,He's my only brother.
+296,месяц,mésyats,noun,month,Я здесь уже месяц.,Ya zdes' uzhé mésyats.,I've been here for a month already.
+297,уж,uzh,part,"(emphasis) really, that",Не так уж и дорого.,Ne tak uzh i dórogo.,It's not that expensive.
+298,против,prótiv,prep,against (не против: don't mind),"Вы не против, если я сяду?","Vy ne prótiv, yésli ya syádu?",Do you mind if I sit down?
+299,произошло,proizoshló,verb,"happened (произойти, perf.)",Что произошло вчера вечером?,Chto proizoshló vcherá vécherom?,What happened last night?
+300,кое-что,kóye-chto,pron,something (specific),Я хочу тебе кое-что сказать.,Ya khochú tebé kóye-chto skazát'.,I want to tell you something.
+301,часть,chast',noun,part,Это лучшая часть фильма.,Éto lúchshaya chast' fíl'ma.,This is the best part of the movie.
+302,любовь,lyubóv',noun,love,Это песня о любви.,Éto pésnya o lyubví.,This is a song about love.
+303,заниматься,zanimát'sya,verb,"to do, be busy with; study",Я занимаюсь спортом.,Ya zanimáyus' spórtom.,I play sports.
+304,дверь,dver',noun,door,"Закрой дверь, пожалуйста.","Zakróy dver', pozháluysta.","Close the door, please."
+305,серьёзно,ser'yózno,adv,seriously,Ты это серьёзно?,Ty éto ser'yózno?,Are you serious?
+306,лицо,litsó,noun,face,Я не помню его лицо.,Ya ne pómnyu yegó litsó.,I don't remember his face.
+307,более,bóleye,adv,more (formal; = больше),Мне нужно что-то более простое.,Mne núzhno chtó-to bóleye próstoye.,I need something simpler.
+308,итак,iták,conj,"so, well then","Итак, с чего начнём?","Iták, s chegó nachnyóm?","So, where do we start?"
+309,при,pri,prep,"in front of (people); at, with",Не говори так при детях.,Ne govorí tak pri détyakh.,Don't talk like that in front of the kids.
+310,спросить,sprosít',verb,to ask (perf.; спрашивать),Можно вас спросить?,Mózhno vas sprosít'?,Can I ask you something?
+311,оба,óba,num,both (обе: feminine),Мы оба из Калифорнии.,My óba iz Kalifórnii.,We're both from California.
+312,вообще,voobshché,adv,in general; at all,Я вообще не пью кофе.,Ya voobshché ne p'yu kófe.,I don't drink coffee at all.
+313,звонил,zvoníl,verb,"called, phoned (звонить; позвонить)",Тебе звонила мама.,Tebé zvoníla máma.,Your mom called you.
+314,нельзя,nel'zyá,adv,not allowed; can't,Здесь нельзя курить.,Zdes' nel'zyá kurít'.,You can't smoke here.
+315,наверное,navérnoye,adv,probably,"Он, наверное, уже спит.","On, navérnoye, uzhé spit.",He's probably asleep already.
+316,плохой,plokhóy,adj,bad,Сегодня плохая погода.,Segódnya plokháya pogóda.,The weather is bad today.
+317,право,právo,noun,right (права: rights; driver's license),У тебя есть права?,U tebyá yest' pravá?,Do you have a driver's license?
+318,комната,kómnata,noun,room,Какая уютная комната!,Kakáya uyútnaya kómnata!,What a cozy room!
+319,ради,rádi,prep,for the sake of,Они приехали ради концерта.,Oní priyékhali rádi kontsérta.,They came for the concert.
+320,кто-нибудь,kto-nibúd',pron,"anyone, somebody",Здесь кто-нибудь говорит по-английски?,Zdes' kto-nibúd' govorít po-anglíyski?,Does anyone here speak English?
+321,купить,kupít',verb,to buy (perf.; покупать),Где можно купить воду?,Gde mózhno kupít' vódu?,Where can I buy water?
+322,хотя,khotyá,conj,although,"Мы гуляем, хотя холодно.","My gulyáyem, khotyá khólodno.","We're out walking, although it's cold."
+323,смысл,smysl,noun,"sense, meaning (в смысле?: meaning what?)",В каком смысле?,V kakóm smýsle?,What do you mean?
+324,сила,síla,noun,"strength, force (силы: energy)",У меня нет сил.,U menyá net sil.,I have no energy left.
+325,номер,nómer,noun,number; hotel room,Какой у тебя номер телефона?,Kakóy u tebyá nómer telefóna?,What's your phone number?
+326,откуда,otkúda,adv,where from,Откуда ты это знаешь?,Otkúda ty éto znáyesh'?,How do you know that?
+327,вести,vestí,verb,"to lead, take; drive (ведёт)",Эта дорога ведёт в центр.,Éta doróga vedyót v tsentr.,This road leads downtown.
+328,игра,igrá,noun,game,Какая твоя любимая игра?,Kakáya tvoyá lyubímaya igrá?,What's your favorite game?
+329,план,plan,noun,plan (планы: plans),Какие у тебя планы на завтра?,Kakíye u tebyá plány na závtra?,What are your plans for tomorrow?
+330,принять,prinyát',verb,"to accept, take (perf.; принимать)",Надо принять лекарство.,Nádo prinyát' lekárstvo.,I need to take my medicine.
+331,ясно,yásno,adv,clear; I see,"Всё ясно, спасибо.","Vsyo yásno, spasíbo.","It's all clear, thanks."
+332,тело,télo,noun,body,Всё тело болит после спортзала.,Vsyo télo bolít pósle sportzála.,My whole body hurts after the gym.
+333,идея,idéya,noun,idea,Это отличная идея!,Éto otlíchnaya idéya!,That's a great idea!
+334,забрать,zabrát',verb,"to pick up, take away (perf.)",Я заберу тебя в шесть.,Ya zaberú tebyá v shest'.,I'll pick you up at six.
+335,приехал,priyékhal,verb,"arrived, came (приехать, by vehicle)",Когда вы приехали?,Kogdá vy priyékhali?,When did you arrive?
+336,телефон,telefón,noun,phone,Мой телефон сел.,Moy telefón sel.,My phone died.
+337,утро,útro,noun,morning (утром: in the morning),"Доброе утро, как спалось?","Dóbroye útro, kak spalós'?","Good morning, how did you sleep?"
+338,момент,momént,noun,moment,"Один момент, пожалуйста.","Odín momént, pozháluysta.","One moment, please."
+339,девочка,dévochka,noun,girl (a child),У них девочка и мальчик.,U nikh dévochka i mál'chik.,They have a girl and a boy.
+340,брось,bros',verb,drop it! (бросить: to throw; quit),Он бросил курить.,On brósil kurít'.,He quit smoking.
+341,потерял,poteryál,verb,lost (потерять; терять),Она потеряла паспорт.,Oná poteryála pásport.,She lost her passport.
+342,сестра,sestrá,noun,sister,У тебя есть сестра?,U tebyá yest' sestrá?,Do you have a sister?
+343,над,nad,prep,"above, over",Над столом висит лампа.,Nad stolóm vísit lámpa.,A lamp hangs over the table.
+344,принести,prinestí,verb,to bring (perf.; принеси: bring),"Принесите, пожалуйста, меню.","Prinesíte, pozháluysta, menyú.",Please bring the menu.
+345,равно,ravnó,adv,"всё равно: anyway, it doesn't matter",Мне всё равно.,Mne vsyo ravnó.,I don't mind.
+346,сердце,sérdtse,noun,heart (said serdtse with silent д),У неё доброе сердце.,U neyó dóbroye sérdtse.,She has a kind heart.
+347,скоро,skóro,adv,soon,Я скоро буду дома.,Ya skóro búdu dóma.,I'll be home soon.
+348,будто,búdto,conj,as if (как будто),Как будто вчера было.,Kak búdto vcherá býlo.,It feels like it was yesterday.
+349,муж,muzh,noun,husband,Её муж хорошо готовит.,Yeyó muzh khoroshó gotóvit.,Her husband is a good cook.
+350,дальше,dál'she,adv,"further; next, then",Идите дальше по этой улице.,Idíte dál'she po étoy úlitse.,Keep going down this street.
+351,закончить,zakónchit',verb,to finish (perf.; заканчивать),Я закончу в шесть.,Ya zakónchu v shest'.,I'll finish at six.
+352,путь,put',noun,"way, path, journey",Желаю вам счастливого пути!,Zheláyu vam schastlívogo putí!,Have a good trip!
+353,дочь,doch',noun,daughter,Их дочь учится в университете.,Ikh doch' úchitsya v universitéte.,Their daughter studies at university.
+354,между,mézhdu,prep,between,Банк между аптекой и кафе.,Bank mézhdu aptékoy i kafé.,The bank is between the pharmacy and the café.
+355,сидеть,sidét',verb,"to sit, be sitting",Он сидит в кафе.,On sidít v kafé.,He's sitting in a café.
+356,счастливый,schastlívyy,adj,"happy, lucky (short form счастлив)",Это был самый счастливый день.,Éto byl sámyy schastlívyy den'.,It was the happiest day.
+357,почти,pochtí,adv,almost,Уже почти полночь.,Uzhé pochtí pólnoch'.,It's almost midnight.
+358,ходить,khodít',verb,"to go, walk (regularly; идти)",Я хожу в спортзал.,Ya khozhú v sportzál.,I go to the gym.
+359,старый,stáryy,adj,old,Это очень старый дом.,Éto óchen' stáryy dom.,This is a very old house.
+360,живой,zhivóy,adj,"alive, lively (short form жив)",Какой живой город!,Kakóy zhivóy górod!,What a lively city!
+361,причина,prichína,noun,reason,По какой причине?,Po kakóy prichíne?,For what reason?
+362,нормально,normál'no,adv,"fine, OK, normal",Как дела? Нормально.,Kak delá? Normál'no.,How are you? Fine.
+363,земля,zemlyá,noun,"earth, ground, land",Не садись на землю.,Ne sadís' na zémlyu.,Don't sit on the ground.
+364,поверить,povérit',verb,to believe (perf.; верить),Не могу поверить!,Ne mogú povérit'!,I can't believe it!
+365,вода,vodá,noun,water,"Воду без газа, пожалуйста.","Vódu bez gáza, pozháluysta.","Still water, please."
+366,хоть,khot',part,at least; even,Скажи хоть слово!,Skazhí khot' slóvo!,Say at least something!
+367,открыть,otkrýt',verb,to open (perf.; открой: open),Можно открыть окно?,Mózhno otkrýt' oknó?,Can I open the window?
+368,мальчик,mál'chik,noun,boy,Какой умный мальчик!,Kakóy úmnyy mál'chik!,What a smart boy!
+369,достаточно,dostátochno,adv,enough,У нас достаточно времени.,U nas dostátochno vrémeni.,We have enough time.
+370,оставаться,ostavát'sya,verb,"to stay, remain (imperf.; остаться)",Оставайся на ужин!,Ostaváysya na úzhin!,Stay for dinner!
+371,нога,nogá,noun,"leg, foot (ноги)",У меня болит нога.,U menyá bolít nogá.,My leg hurts.
+372,прошлый,próshlyy,adj,"last, past",Мы виделись в прошлом году.,My vídelis' v próshlom godú.,We saw each other last year.
+373,быстро,býstro,adv,"quickly, fast",Вы говорите слишком быстро.,Vy govoríte slíshkom býstro.,You speak too fast.
+374,отношение,otnoshéniye,noun,attitude (отношения: relationship),У них хорошие отношения.,U nikh khoróshiye otnoshéniya.,They have a good relationship.
+375,встреча,vstrécha,noun,meeting,Встреча начинается в десять.,Vstrécha nachináyetsya v désyat'.,The meeting starts at ten.
+376,проверить,provérit',verb,to check (perf.; проверь: check),Надо проверить почту.,Nádo provérit' póchtu.,I need to check my email.
+377,полный,pólnyy,adj,"full, complete",У меня полный рюкзак книг.,U menyá pólnyy ryukzák knig.,My backpack is full of books.
+378,приходит,prikhódit,verb,comes (приходить; прийти),Приходи к нам в гости.,Prikhodí k nam v gósti.,Come visit us.
+379,пусть,pust',part,"let (him, her, them)",Пусть он мне позвонит.,Pust' on mne pozvonít.,Let him call me.
+380,шанс,shans,noun,chance,Дай мне ещё один шанс.,Day mne yeshchó odín shans.,Give me one more chance.
+381,плохо,plókho,adv,badly; bad,Я плохо сплю в последнее время.,Ya plókho splyu v poslédneye vrémya.,I've been sleeping badly lately.
+382,спасти,spastí,verb,"to save, rescue (perf.)","Спасибо, вы меня спасли!","Spasíbo, vy menyá spaslí!","Thanks, you saved me!"
+383,ехать,yékhat',verb,to go (by vehicle; едем: we're going),Мы едем в аэропорт.,My yédem v aeropórt.,We're going to the airport.
+384,некоторый,nékotoryy,pron,"some, certain (некоторые)",Некоторые слова очень трудные.,Nékotoryye slová óchen' trúdnyye.,Some words are very hard.
+385,вечер,vécher,noun,evening (вечером: in the evening),Спасибо за чудесный вечер!,Spasíbo za chudésnyy vécher!,Thanks for a wonderful evening!
+386,пять,pyat',num,five,Магазин закрывается в пять.,Magazín zakryváyetsya v pyat'.,The store closes at five.
+387,попробовать,popróbovat',verb,to try (perf.; попробуй: try),Попробуй этот суп!,Popróbuy étot sup!,Try this soup!
+388,свет,svet,noun,light,"Выключи свет, пожалуйста.","Výklyuchi svet, pozháluysta.","Turn off the light, please."
+389,начинает,nachináyet,verb,begins (начинать; начать),Я начинаю работу в девять.,Ya nachináyu rabótu v dévyat'.,I start work at nine.
+390,прав,prav,adj,"right, correct (права, правы)","Да, вы правы, извините.","Da, vy právy, izviníte.","Yes, you're right, sorry."
+391,написал,napisál,verb,wrote (написать; писать),"Напиши мне, когда приедешь.","Napishí mne, kogdá priyédesh'.",Text me when you get there.
+392,вернуть,vernút',verb,"to give back, return (perf.)",Я верну книгу завтра.,Ya vernú knígu závtra.,I'll return the book tomorrow.
+393,даю,dayú,verb,I give (давать; дать),Он всегда даёт хорошие советы.,On vsegdá dayót khoróshiye sovéty.,He always gives good advice.
+394,иногда,inogdá,adv,sometimes,Иногда мы ходим в кино.,Inogdá my khódim v kinó.,Sometimes we go to the movies.
+395,вроде,vróde,part,"sort of, seems; like",Он вроде уже приехал.,On vróde uzhé priyékhal.,He seems to have arrived already.
+396,команда,kománda,noun,team,Наша команда выиграла!,Násha kománda výigrala!,Our team won!
+397,продолжай,prodolzháy,verb,go on (продолжать; продолжить),"Продолжай, я слушаю.","Prodolzháy, ya slúshayu.","Go on, I'm listening."
+398,рядом,ryádom,adv,"nearby, next to",Аптека рядом с домом.,Aptéka ryádom s dómom.,The pharmacy is next to the building.
+399,волнуйся,volnúysya,verb,worry (не волнуйся: don't worry),"Не волнуйся, я скоро приду.","Ne volnúysya, ya skóro pridú.","Don't worry, I'll be there soon."
+400,попросил,poprosíl,verb,asked (попросить; просить),Можно попросить счёт?,Mózhno poprosít' schot?,Can I ask for the check?
+401,отдай,otdáy,verb,"give back (отдать, perf.)",Отдай мне мой телефон.,Otdáy mne moy telefón.,Give me back my phone.
+402,бери,berí,verb,take (брать; взять),"Бери, что хочешь.","Berí, chto khóchesh'.",Take whatever you want.
+403,встречаться,vstrechát'sya,verb,to meet (regularly); to date,Мы встречаемся по пятницам.,My vstrecháyemsya po pyátnitsam.,We meet on Fridays.
+404,дорога,doróga,noun,"road, way; trip",Дорога занимает час.,Doróga zanimáyet chas.,The trip takes an hour.
+405,второй,vtoróy,num,second,Я второй раз в Москве.,Ya vtoróy raz v Moskvé.,It's my second time in Moscow.
+406,обещаю,obeshcháyu,verb,I promise (обещать),"Обещаю, я позвоню.","Obeshcháyu, ya pozvonyú.",I promise I'll call.
+407,вчера,vcherá,adv,yesterday,Вчера было очень жарко.,Vcherá býlo óchen' zhárko.,It was very hot yesterday.
+408,важный,vázhnyy,adj,important,У меня важный вопрос.,U menyá vázhnyy voprós.,I have an important question.
+409,попасть,popást',verb,to get to; end up (perf.),Как попасть на вокзал?,Kak popást' na vokzál?,How do I get to the train station?
+410,встретиться,vstrétit'sya,verb,to meet up (perf.; встретимся),Давай встретимся у метро.,Daváy vstrétimsya u metró.,Let's meet by the metro.
+411,правильно,právil'no,adv,correctly; that's right,Я правильно говорю?,Ya právil'no govoryú?,Am I saying it right?
+412,новость,nóvost',noun,news (новости),У меня хорошая новость.,U menyá khoróshaya nóvost'.,I have good news.
+413,долго,dólgo,adv,(for) a long time,Мы долго ждали автобус.,My dólgo zhdáli avtóbus.,We waited a long time for the bus.
+414,важно,vázhno,adv,(it's) important,Это очень важно для меня.,Éto óchen' vázhno dlya menyá.,This is very important to me.
+415,перестань,perestán',verb,stop it (перестать: to stop doing),Дождь уже перестал.,Dozhd' uzhé perestál.,The rain has already stopped.
+416,кроме,króme,prep,"except, besides","Все пришли, кроме него.","Vse prishlí, króme negó.",Everyone came except him.
+417,здорово,zdórovo,adv,"great, awesome","Как здорово, что вы здесь!","Kak zdórovo, chto vy zdes'!",How great that you're here!
+418,вперёд,vperyód,adv,"forward, ahead",Идите вперёд до светофора.,Idíte vperyód do svetofóra.,Go ahead to the traffic light.
+419,отличный,otlíchnyy,adj,"excellent, great",Это отличный ресторан.,Éto otlíchnyy restorán.,This is an excellent restaurant.
+420,книга,kníga,noun,book,Я читаю интересную книгу.,Ya chitáyu interésnuyu knígu.,I'm reading an interesting book.
+421,провести,provestí,verb,to spend (time); carry out (perf.),Мы хорошо провели время.,My khoroshó provelí vrémya.,We had a good time.
+422,свидание,svidániye,noun,date (до свидания: goodbye),У меня сегодня свидание.,U menyá segódnya svidániye.,I have a date tonight.
+423,остальной,ostal'nóy,adj,"the rest, remaining",А где все остальные?,A gde vse ostal'nýye?,And where is everyone else?
+424,ум,um,noun,mind (без ума от: crazy about),Я без ума от этого города.,Ya bez umá ot étogo góroda.,I'm crazy about this city.
+425,заставить,zastávit',verb,"to make, force (perf.)",Нас заставили ждать час.,Nas zastávili zhdat' chas.,They made us wait an hour.
+426,прекрасный,prekrásnyy,adj,"beautiful, wonderful",Сегодня прекрасный день.,Segódnya prekrásnyy den'.,It's a wonderful day today.
+427,начало,nachálo,noun,"beginning, start",Начало в семь часов.,Nachálo v sem' chasóv.,It starts at seven.
+428,ненавижу,nenavízhu,verb,I hate (ненавидеть),Я ненавижу рано вставать.,Ya nenavízhu ráno vstavát'.,I hate getting up early.
+429,следует,sléduyet,verb,should; follows (следовать),Вам следует отдохнуть.,Vam sléduyet otdokhnút'.,You should rest.
+430,давно,davnó,adv,long ago; for a long time,Мы давно не виделись!,My davnó ne vídelis'!,Long time no see!
+431,выходит,vykhódit,verb,"goes out, gets off (выходить; выйти)",Вы выходите на следующей?,Vy vykhódite na sléduyushchey?,Are you getting off at the next stop?
+432,душа,dushá,noun,soul,Спасибо от всей души!,Spasíbo ot vsey dushí!,Thank you from the bottom of my heart!
+433,компания,kompániya,noun,company; group of friends,Она работает в большой компании.,Oná rabótayet v bol'shóy kompánii.,She works at a big company.
+434,внимание,vnimániye,noun,attention,Спасибо за внимание!,Spasíbo za vnimániye!,Thank you for your attention!
+435,также,tákzhe,adv,"also, as well",Я также говорю по-испански.,Ya tákzhe govoryú po-ispánski.,I also speak Spanish.
+436,красивый,krasívyy,adj,"beautiful, pretty",Какой красивый город!,Kakóy krasívyy górod!,What a beautiful city!
+437,вечером,vécherom,adv,"in the evening, tonight",Что ты делаешь вечером?,Chto ty délayesh' vécherom?,What are you doing tonight?
+438,захочешь,zakhóchesh',verb,"you'll want (захотеть, perf.; хотеть)","Если захочешь, позвони.","Yésli zakhóchesh', pozvoní.","If you feel like it, call."
+439,опять,opyát',adv,again,Он опять опоздал.,On opyát' opozdál.,He's late again.
+440,вообще-то,voobshché-to,adv,actually,"Вообще-то, это моё место.","Voobshché-to, éto moyó mésto.","Actually, this is my seat."
+441,прекрати,prekratí,verb,"stop it (прекратить, perf.)","Прекрати, это не смешно.","Prekratí, éto ne smeshnó.","Stop it, it's not funny."
+442,называть,nazyvát',verb,"to call, name (называется: is called)",Друзья называют меня просто Джош.,Druz'yá nazyváyut menyá prósto Dzhosh.,My friends just call me Josh.
+443,еда,yedá,noun,food,Еда здесь очень вкусная.,Yedá zdes' óchen' vkúsnaya.,The food here is very good.
+444,сначала,snachála,adv,"at first, first","Сначала поедим, потом пойдём.","Snachála poyedím, potóm poydyóm.","First let's eat, then we'll go."
+445,чувство,chúvstvo,noun,"feeling, sense (first в silent)",У него хорошее чувство юмора.,U negó khorósheye chúvstvo yúmora.,He has a good sense of humor.
+446,оказался,okazálsya,verb,turned out (оказаться; оказалось: it turned out),"Оказалось, всё не так плохо.","Okazálos', vsyo ne tak plókho.",It turned out it wasn't so bad.
+447,война,voyná,noun,war,Он читает книгу о войне.,On chitáyet knígu o voyné.,He's reading a book about the war.
+448,быстрее,bystréye,adv,"faster, quicker","Давай быстрее, мы опаздываем!","Daváy bystréye, my opázdyvayem!","Hurry up, we're late!"
+449,находится,nakhóditsya,verb,is located (находиться),Где находится музей?,Gde nakhóditsya muzéy?,Where is the museum?
+450,ночью,nóch'yu,adv,at night,Ночью здесь очень тихо.,Nóch'yu zdes' óchen' tíkho.,It's very quiet here at night.
+451,понравится,ponrávitsya,verb,will like (понравиться; нравиться),Тебе здесь понравится!,Tebé zdes' ponrávitsya!,You'll like it here!
+452,улица,úlitsa,noun,street (на улице: outside),На улице холодно.,Na úlitse khólodno.,It's cold outside.
+453,уехать,uyékhat',verb,to leave (by vehicle; perf.),Они уехали в отпуск.,Oní uyékhali v ótpusk.,They went on vacation.
+454,сразу,srázu,adv,"right away, at once",Я сразу тебе позвоню.,Ya srázu tebé pozvonyú.,I'll call you right away.
+455,утром,útrom,adv,in the morning,Утром я пью кофе.,Útrom ya p'yu kófe.,In the morning I drink coffee.
+456,привести,privestí,verb,to bring (someone) (perf.),Можно привести друга?,Mózhno privestí drúga?,Can I bring a friend?
+457,вечеринка,vecherínka,noun,party,Ты придёшь на вечеринку?,Ty pridyósh' na vecherínku?,Are you coming to the party?
+458,увидимся,uvídimsya,verb,see you (увидеться: to see each other),Увидимся завтра утром!,Uvídimsya závtra útrom!,See you tomorrow morning!
+459,родители,rodíteli,noun,parents,Мои родители живут в Калифорнии.,Moí rodíteli zhivút v Kalifórnii.,My parents live in California.
+460,секунда,sekúnda,noun,second,Подожди одну секунду.,Podozhdí odnú sekúndu.,Wait one second.
+461,прекрасно,prekrásno,adv,"wonderfully, perfectly",Я прекрасно тебя понимаю.,Ya prekrásno tebyá ponimáyu.,I understand you perfectly.
+462,спрашиваю,spráshivayu,verb,I ask (спрашивать; спросить),Почему ты спрашиваешь?,Pochemú ty spráshivayesh'?,Why do you ask?
+463,выпить,výpit',verb,"to drink, have a drink (perf.)",Хочешь выпить чаю?,Khóchesh' výpit' cháyu?,Do you want some tea?
+464,фильм,fil'm,noun,"movie, film",Какой фильм ты хочешь посмотреть?,Kakóy fil'm ty khóchesh' posmotrét'?,What movie do you want to watch?
+465,разговаривать,razgovárivat',verb,"to talk, converse",Мы часто разговариваем по телефону.,My chásto razgovárivayem po telefónu.,We often talk on the phone.
+466,получится,poluchítsya,verb,will work out (получиться),У тебя всё получится!,U tebyá vsyo poluchítsya!,You'll do great!
+467,страна,straná,noun,country,В каких странах вы были?,V kakíkh stránakh vy býli?,What countries have you been to?
+468,счёт,schot,noun,"bill, check; account; score",Какой счёт в матче?,Kakóy schot v mátche?,What's the score in the game?
+469,здравствуйте,zdrávstvuyte,interj,hello (polite; first в silent),"Здравствуйте, меня зовут Джош.","Zdrávstvuyte, menyá zovút Dzhosh.","Hello, my name is Josh."
+470,возвращаться,vozvrashchát'sya,verb,to come back (imperf.; вернуться),"Возвращайся скорее, мы ждём!","Vozvrashcháysya skoréye, my zhdyom!","Come back soon, we're waiting!"
+471,связь,svyaz',noun,connection; phone signal,Здесь плохая связь.,Zdes' plokháya svyaz'.,The signal is bad here.
+472,скорее,skoréye,adv,rather; quickly (скорее всего: most likely),"Скорее всего, она опоздает.","Skoréye vsegó, oná opozdáyet.",Most likely she'll be late.
+473,способ,spósob,noun,"way, method",Это лучший способ учить язык.,Éto lúchshiy spósob uchít' yazýk.,It's the best way to learn a language.
+474,тысяча,týsyacha,num,thousand,Это стоит тысячу рублей.,Éto stóit týsyachu rubléy.,It costs a thousand rubles.
+475,сильно,síl'no,adv,"strongly, a lot, badly",У меня сильно болит зуб.,U menyá síl'no bolít zub.,My tooth hurts a lot.
+476,группа,grúppa,noun,group; band,Какая твоя любимая группа?,Kakáya tvoyá lyubímaya grúppa?,What's your favorite band?
+477,столько,stól'ko,adv,"so much, so many",Здесь столько людей!,Zdes' stól'ko lyudéy!,There are so many people here!
+478,ответить,otvétit',verb,to answer (perf.; отвечать),Она не ответила на моё сообщение.,Oná ne otvétila na moyó soobshchéniye.,She didn't answer my message.
+479,решение,reshéniye,noun,decision; solution,Это хорошее решение.,Éto khorósheye reshéniye.,That's a good decision.
+480,справиться,správit'sya,verb,"to cope, manage (perf.; справлюсь)","Не волнуйся, я справлюсь.","Ne volnúysya, ya správlyus'.","Don't worry, I'll manage."
+481,представляешь,predstavlyáyesh',verb,can you imagine (представлять),"Представляешь, она мне позвонила!","Predstavlyáyesh', oná mne pozvoníla!","Can you imagine, she called me!"
+482,собственный,sóbstvennyy,adj,own,У неё собственный бизнес.,U neyó sóbstvennyy bíznes.,She has her own business.
+483,остановить,ostanovít',verb,to stop (something) (perf.),"Остановите здесь, пожалуйста.","Ostanovíte zdes', pozháluysta.","Stop here, please."
+484,услышать,uslýshat',verb,to hear (perf.; слышать),Я хочу услышать твой голос.,Ya khochú uslýshat' tvoy gólos.,I want to hear your voice.
+485,беги,begí,verb,run! (бежать: to run),"Мне надо бежать, пока!","Mne nádo bezhát', poká!","I have to run, bye!"
+486,помогает,pomogáyet,verb,helps (помогать; помочь),Она всегда мне помогает.,Oná vsegdá mne pomogáyet.,She always helps me.
+487,честь,chest',noun,honor,Это большая честь для меня.,Éto bol'sháya chest' dlya menyá.,It's a great honor for me.
+488,ошибка,oshíbka,noun,mistake,"Извините, это ошибка.","Izviníte, éto oshíbka.","Sorry, that's a mistake."
+489,появился,poyavílsya,verb,"appeared, showed up (появиться)",Он появился только вечером.,On poyavílsya tól'ko vécherom.,He only showed up in the evening.
+490,ответ,otvét,noun,answer,Я жду твоего ответа.,Ya zhdu tvoyégo otvéta.,I'm waiting for your answer.
+491,двое,dvóye,num,two (people; двоих),"Столик на двоих, пожалуйста.","Stólik na dvoíkh, pozháluysta.","A table for two, please."
+492,полагаю,polagáyu,verb,I suppose (полагать),"Я полагаю, вы правы.","Ya polagáyu, vy právy.",I suppose you're right.
+493,понятно,ponyátno,adv,"clear, understood; I see",Теперь всё понятно.,Tepér' vsyo ponyátno.,Now it's all clear.
+494,хотелось,khotélos',verb,felt like (мне хочется: I feel like),Мне хочется мороженого.,Mne khóchetsya morózhenogo.,I feel like having ice cream.
+495,довольно,dovól'no,adv,"rather, quite; enough",Это довольно дорого.,Éto dovól'no dórogo.,That's rather expensive.
+496,целый,tsélyy,adj,"whole, entire",Дождь шёл целый день.,Dozhd' shol tsélyy den'.,It rained all day.
+497,читать,chitát',verb,to read (читаю: I read),Я люблю читать перед сном.,Ya lyublyú chitát' péred snom.,I love reading before bed.
+498,окей,okéy,interj,OK (colloquial; also ок),"Окей, до встречи!","Okéy, do vstréchi!","OK, see you!"
+499,прежде,prézhde,adv,before (прежде всего: first of all),"Прежде всего, спасибо.","Prézhde vsegó, spasíbo.","First of all, thank you."
+500,писать,pisát',verb,to write (пишу: I write),Я пишу письмо другу.,Ya pishú pis'mó drúgu.,I'm writing a letter to a friend.
