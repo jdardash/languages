@@ -1,0 +1,3854 @@
+{
+ "language": "indonesian",
+ "bcp47": "id-ID",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "____ lapar sekali.",
+   "answer": "Aku",
+   "en": "I'm really hungry.",
+   "gloss": "I, me (casual; -ku = my)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____ tahu itu, kan?",
+   "answer": "Kau",
+   "en": "You know that, right?",
+   "gloss": "you (very casual; songs, films)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ merah itu punya saya.",
+   "answer": "Yang",
+   "en": "The red one is mine.",
+   "gloss": "that, which, who (links a description)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "Saya ____ makan daging.",
+   "answer": "tidak",
+   "en": "I don't eat meat.",
+   "gloss": "not, no (casual: nggak, gak)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "____ rumah saya.",
+   "answer": "Itu",
+   "en": "That's my house.",
+   "gloss": "that, those; the"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "____ teman saya, Rina.",
+   "answer": "Ini",
+   "en": "This is my friend Rina.",
+   "gloss": "this, these"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "Ini ____ namanya?",
+   "answer": "apa",
+   "en": "What's this called?",
+   "gloss": "what (tidak apa-apa = it's okay)"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "____ guru saya.",
+   "answer": "Dia",
+   "en": "She's my teacher.",
+   "gloss": "he, she (-nya = his, her)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "Saya mau kopi ____ roti.",
+   "answer": "dan",
+   "en": "I'd like coffee and bread.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "Saya ada ____ hotel.",
+   "answer": "di",
+   "en": "I'm at the hotel.",
+   "gloss": "in, at, on"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "Saya ____ datang besok.",
+   "answer": "akan",
+   "en": "I'll come tomorrow.",
+   "gloss": "will, going to"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "____ makan di mana?",
+   "answer": "Kita",
+   "en": "Where shall we eat?",
+   "gloss": "we, us (including the listener)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "Kamar ____ dua orang.",
+   "answer": "untuk",
+   "en": "A room for two people.",
+   "gloss": "for, to"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "Anda ____ bahasa Inggris?",
+   "answer": "bisa",
+   "en": "Can you speak English?",
+   "gloss": "can, be able to"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____ ada yang tahu.",
+   "answer": "Tak",
+   "en": "Nobody knows.",
+   "gloss": "not (short for tidak)"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "Saya datang ____ teman.",
+   "answer": "dengan",
+   "en": "I came with a friend.",
+   "gloss": "with"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "____ kamar kosong?",
+   "answer": "Ada",
+   "en": "Is there a free room?",
+   "gloss": "there is; to have; be (somewhere)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "Saya tidak ____.",
+   "answer": "tahu",
+   "en": "I don't know.",
+   "gloss": "to know (a fact) (casual: tau); also tofu"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ dari Bali.",
+   "answer": "Mereka",
+   "en": "They're from Bali.",
+   "gloss": "they, them"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "____ dari mana?",
+   "answer": "Anda",
+   "en": "Where are you from?",
+   "gloss": "you (polite, to strangers)"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "Dia baru pulang ____ kantor.",
+   "answer": "dari",
+   "en": "She just got home from the office.",
+   "gloss": "from, of"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "____ belajar bahasa Indonesia.",
+   "answer": "Saya",
+   "en": "I'm learning Indonesian.",
+   "gloss": "I, me (polite, everyday)"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "Saya sudah ____ yang terbaik.",
+   "answer": "melakukan",
+   "en": "I did my best.",
+   "gloss": "to do (lakukan)"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "____, saya mengerti.",
+   "answer": "Ya",
+   "en": "Yes, I understand.",
+   "gloss": "yes; right? okay? (at the end)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "Saya ____-baik saja.",
+   "answer": "baik",
+   "en": "I'm doing fine.",
+   "gloss": "good, kind; fine (baik-baik saja = fine)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "Enak, ____ pedas sekali.",
+   "answer": "tapi",
+   "en": "It's tasty, but very spicy.",
+   "gloss": "but (formal: tetapi)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____ dari Amerika.",
+   "answer": "Kami",
+   "en": "We're from America.",
+   "gloss": "we, us (not you); same in Tagalog"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "Saya ____ pergi sekarang.",
+   "answer": "harus",
+   "en": "I have to go now.",
+   "gloss": "must, have to"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "Rapatnya ____ hari Senin.",
+   "answer": "pada",
+   "en": "The meeting is on Monday.",
+   "gloss": "on, at, to (formal)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "Saya mau ____ pantai.",
+   "answer": "ke",
+   "en": "I want to go to the beach.",
+   "gloss": "to (a place)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "Ada berapa ____?",
+   "answer": "orang",
+   "en": "How many people?",
+   "gloss": "person, people"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "Saya ____ makan.",
+   "answer": "sudah",
+   "en": "I've already eaten.",
+   "gloss": "already (casual: udah)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "____ mau ke mana?",
+   "answer": "Kamu",
+   "en": "Where are you going?",
+   "gloss": "you (casual, friends and peers)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "Saya baru di ____.",
+   "answer": "sini",
+   "en": "I'm new here.",
+   "gloss": "here (di sini, ke sini)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "Saya mau ____-lihat dulu.",
+   "answer": "melihat",
+   "en": "I'd like to look around first.",
+   "gloss": "to see, look (lihat)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "____ orang suka nasi goreng.",
+   "answer": "Semua",
+   "en": "Everyone likes fried rice.",
+   "gloss": "all, everyone (semuanya = everything)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "Saya ____ belajar memasak.",
+   "answer": "ingin",
+   "en": "I want to learn to cook.",
+   "gloss": "to want, wish (more formal than mau)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "Air putih ____, terima kasih.",
+   "answer": "saja",
+   "en": "Just water, thanks.",
+   "gloss": "just, only (casual: aja)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "Ini ____ kota yang indah.",
+   "answer": "adalah",
+   "en": "This is a beautiful city.",
+   "gloss": "is, are (formal, before nouns)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "Rasanya ____ ayam.",
+   "answer": "seperti",
+   "en": "It tastes like chicken.",
+   "gloss": "like, as"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "Kami ____ ke pasar.",
+   "answer": "pergi",
+   "en": "We're going to the market.",
+   "gloss": "to go, leave"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "____ hujan, kami tinggal di rumah.",
+   "answer": "Jika",
+   "en": "If it rains, we stay home.",
+   "gloss": "if (formal; spoken: kalau)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "Saya ____ punya uang tunai.",
+   "answer": "hanya",
+   "en": "I only have cash.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "Kuncinya di ____ tas.",
+   "answer": "dalam",
+   "en": "The key is in the bag.",
+   "gloss": "in, inside (di dalam); deep"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "Itu ____ tas saya.",
+   "answer": "bukan",
+   "en": "That's not my bag.",
+   "gloss": "not (with nouns); isn't it?"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "Saya mau pulang ____.",
+   "answer": "sekarang",
+   "en": "I want to go home now.",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____, kita berangkat jam berapa?",
+   "answer": "Jadi",
+   "en": "So, what time do we leave?",
+   "gloss": "so; to become"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "Ya, itu ____.",
+   "answer": "benar",
+   "en": "Yes, that's right.",
+   "gloss": "true, right (benar-benar = really)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "____ kalau besok saja?",
+   "answer": "Bagaimana",
+   "en": "How about tomorrow instead?",
+   "gloss": "how (casual: gimana)"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "Saya ____ dua anak.",
+   "answer": "punya",
+   "en": "I have two kids.",
+   "gloss": "to have, own"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "Dokter ____ saya harus istirahat.",
+   "answer": "mengatakan",
+   "en": "The doctor said I have to rest.",
+   "gloss": "to say (kata; katakan = say it)"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "____ lupa bawa payung.",
+   "answer": "Jangan",
+   "en": "Don't forget to bring an umbrella.",
+   "gloss": "don't (telling someone not to)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "Satu ____, ya.",
+   "answer": "lagi",
+   "en": "One more, please.",
+   "gloss": "again, more (Tagalog lagi = always)"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "Yang ini ____ murah.",
+   "answer": "lebih",
+   "en": "This one is cheaper.",
+   "gloss": "more, -er (lebih besar = bigger)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "____ kita makan!",
+   "answer": "Ayo",
+   "en": "Let's eat!",
+   "gloss": "come on, let's"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "Kamu tinggal di ____?",
+   "answer": "mana",
+   "en": "Where do you live?",
+   "gloss": "where, which (di mana = where)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "Kopi susu ____, ya.",
+   "answer": "satu",
+   "en": "One coffee with milk, please.",
+   "gloss": "one"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____ besok hujan.",
+   "answer": "Mungkin",
+   "en": "Maybe it'll rain tomorrow.",
+   "gloss": "maybe, possibly"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "Saya ____ dia sudah pulang.",
+   "answer": "pikir",
+   "en": "I think she's gone home.",
+   "gloss": "to think (berpikir)"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ dari mana?",
+   "answer": "Kalian",
+   "en": "Where are you guys from?",
+   "gloss": "you all (casual plural)"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "Saya pulang ____ capek.",
+   "answer": "karena",
+   "en": "I'm going home because I'm tired.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "Kamarnya ____ bersih.",
+   "answer": "sangat",
+   "en": "The room is very clean.",
+   "gloss": "very (before the word)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "____ saya umurnya lima tahun.",
+   "answer": "Anak",
+   "en": "My kid is five years old.",
+   "gloss": "child, kid (same in Tagalog)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "____ orang itu?",
+   "answer": "Siapa",
+   "en": "Who is that person?",
+   "gloss": "who (also asks names)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____, tunggu saya!",
+   "answer": "Hei",
+   "en": "Hey, wait for me!",
+   "gloss": "hey"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "Saya ____ tidur sebentar.",
+   "answer": "mau",
+   "en": "I want to nap for a bit.",
+   "gloss": "to want, will (everyday)"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "Maaf, saya tidak ____.",
+   "answer": "dengar",
+   "en": "Sorry, I didn't hear.",
+   "gloss": "to hear, listen (mendengar)"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "Saya ____ suka kopi.",
+   "answer": "juga",
+   "en": "I like coffee too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "____ toko ini buka?",
+   "answer": "Apakah",
+   "en": "Is this shop open?",
+   "gloss": "question marker (formal yes or no)"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "Kamu ____ ke Bali?",
+   "answer": "pernah",
+   "en": "Have you ever been to Bali?",
+   "gloss": "ever, once (have done)"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "Itu ____ yang penting.",
+   "answer": "hal",
+   "en": "That's an important thing.",
+   "gloss": "thing, matter"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "____ kasih banyak, Pak.",
+   "answer": "Terima",
+   "en": "Thank you very much, sir.",
+   "gloss": "to receive (menerima); terima kasih = thanks"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "Ibu saya suka ____ kue.",
+   "answer": "membuat",
+   "en": "My mom likes making cakes.",
+   "gloss": "to make (buat)"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "Saya ____ jam lima.",
+   "answer": "kembali",
+   "en": "I'll be back at five.",
+   "gloss": "to come back; also: you're welcome"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "____ itu saya masih kecil.",
+   "answer": "Saat",
+   "en": "At that time I was still little.",
+   "gloss": "moment, time; when"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "Mereka ____ pulang.",
+   "answer": "telah",
+   "en": "They've gone home.",
+   "gloss": "already, have (formal of sudah)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "____, sampai besok!",
+   "answer": "Oke",
+   "en": "Okay, see you tomorrow!",
+   "gloss": "okay"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "____ saya suka memancing.",
+   "answer": "Ayah",
+   "en": "My father likes fishing.",
+   "gloss": "father, dad"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "Halte busnya di ____.",
+   "answer": "sana",
+   "en": "The bus stop is over there.",
+   "gloss": "there, over there (di sana)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "Saya kerja lima ____ seminggu.",
+   "answer": "hari",
+   "en": "I work five days a week.",
+   "gloss": "day (Tagalog hari = king)"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "Saya mau ____ ini untuk Ibu.",
+   "answer": "memberikan",
+   "en": "I'd like to give this to you, ma'am.",
+   "gloss": "to give (beri)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "Oh, ____. Terima kasih.",
+   "answer": "begitu",
+   "en": "Oh, I see. Thank you.",
+   "gloss": "like that, so (oh begitu = I see)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "Terima kasih sudah ____.",
+   "answer": "datang",
+   "en": "Thanks for coming.",
+   "gloss": "to come, arrive"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "____ kamu tertawa?",
+   "answer": "Kenapa",
+   "en": "Why are you laughing?",
+   "gloss": "why (everyday)"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "Teh ____ kopi?",
+   "answer": "atau",
+   "en": "Tea or coffee?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "Dia ____ bahasa Jawa.",
+   "answer": "bicara",
+   "en": "She speaks Javanese.",
+   "gloss": "to speak, talk (berbicara)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "Saya lupa ____ di kamar.",
+   "answer": "sesuatu",
+   "en": "I forgot something in the room.",
+   "gloss": "something"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "Di sini ____ orang.",
+   "answer": "banyak",
+   "en": "There are a lot of people here.",
+   "gloss": "many, a lot"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "Ini buku ____ Bali.",
+   "answer": "tentang",
+   "en": "This is a book about Bali.",
+   "gloss": "about"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "____ saya pintar memasak.",
+   "answer": "Ibu",
+   "en": "My mom is a great cook.",
+   "gloss": "mother; ma'am (Bu for short)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "____ saya dua, ya.",
+   "answer": "Kasih",
+   "en": "Give me two, please.",
+   "gloss": "to give (spoken); love; in terima kasih"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "____, saya tidak sengaja.",
+   "answer": "Maaf",
+   "en": "Sorry, I didn't mean to.",
+   "gloss": "sorry, excuse me"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "Dia ingin ____ dokter.",
+   "answer": "menjadi",
+   "en": "She wants to become a doctor.",
+   "gloss": "to become (jadi)"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "Apa yang ____?",
+   "answer": "terjadi",
+   "en": "What happened?",
+   "gloss": "to happen"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Dia ____ dia sudah makan.",
+   "answer": "bilang",
+   "en": "He said he already ate.",
+   "gloss": "to say, tell (everyday)"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "Saya mau yang ____.",
+   "answer": "lain",
+   "en": "I'd like a different one.",
+   "gloss": "other, different"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "Dia ____ dokter.",
+   "answer": "seorang",
+   "en": "She's a doctor.",
+   "gloss": "a, one (before a person)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "Jaga ____ baik-baik, ya.",
+   "answer": "diri",
+   "en": "Take good care of yourself.",
+   "gloss": "self (jaga diri = take care)"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "Saya tidak punya ____.",
+   "answer": "waktu",
+   "en": "I don't have time.",
+   "gloss": "time; when"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "____ hujan, kita naik taksi.",
+   "answer": "Kalau",
+   "en": "If it rains, we'll take a taxi.",
+   "gloss": "if, when (everyday)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "Saya tahu ____ ini sulit.",
+   "answer": "bahwa",
+   "en": "I know that this is hard.",
+   "gloss": "that (formal; often dropped in speech)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "Pintu ____ di mana?",
+   "answer": "keluar",
+   "en": "Where's the exit?",
+   "gloss": "to go out, exit (keluarkan = take out)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "Saya ____ di lobi.",
+   "answer": "tunggu",
+   "en": "I'll wait in the lobby.",
+   "gloss": "to wait (menunggu)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "Bajunya ____ sekali.",
+   "answer": "bagus",
+   "en": "That shirt is really nice.",
+   "gloss": "good, nice"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "Saya sudah ____ tiketnya.",
+   "answer": "mendapatkan",
+   "en": "I've got the tickets.",
+   "gloss": "to get, obtain (dapat)"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "____ di kota besar itu mahal.",
+   "answer": "Hidup",
+   "en": "Life in a big city is expensive.",
+   "gloss": "life; to live; alive"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "Kamu ____ di kantor?",
+   "answer": "masih",
+   "en": "Are you still at the office?",
+   "gloss": "still"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "____ ini ramai sekali.",
+   "answer": "Tempat",
+   "en": "This place is really busy.",
+   "gloss": "place"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "Dia ____ toko kecil.",
+   "answer": "memiliki",
+   "en": "She owns a small shop.",
+   "gloss": "to own, have (formal; milik)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "Saya ____ oleh-oleh dari Amerika.",
+   "answer": "membawa",
+   "en": "I brought souvenirs from America.",
+   "gloss": "to bring, carry (bawa)"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "Saya tidak bisa ____ hotelnya.",
+   "answer": "menemukan",
+   "en": "I can't find the hotel.",
+   "gloss": "to find (temu)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "Hujannya sudah ____.",
+   "answer": "berhenti",
+   "en": "The rain has stopped.",
+   "gloss": "to stop (hentikan = stop it)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "Saya sudah dua ____ di sini.",
+   "answer": "tahun",
+   "en": "I've been here two years.",
+   "gloss": "year (Tagalog: taon)"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "Kami sampai tadi ____.",
+   "answer": "malam",
+   "en": "We arrived last night.",
+   "gloss": "night, evening"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "Kami makan, ____ pulang.",
+   "answer": "lalu",
+   "en": "We ate, then went home.",
+   "gloss": "then; last (minggu lalu = last week)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "Saya mau ____ foto.",
+   "answer": "mengambil",
+   "en": "I want to take a photo.",
+   "gloss": "to take, pick up (ambil)"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "HP saya ____.",
+   "answer": "mati",
+   "en": "My phone died.",
+   "gloss": "to die; dead, off (phone, power)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Saya ____ kamar dekat pantai.",
+   "answer": "dapat",
+   "en": "I got a room near the beach.",
+   "gloss": "can (formal); to get (spoken)"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "Saya ____ belajar.",
+   "answer": "sedang",
+   "en": "I'm studying.",
+   "gloss": "in the middle of, -ing; medium"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "Kamarnya bagus ____.",
+   "answer": "sekali",
+   "en": "The room is really nice.",
+   "gloss": "very (after the word); once"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "Saya ____ sampai.",
+   "answer": "baru",
+   "en": "I just arrived.",
+   "gloss": "new; just now (Tagalog: bago)"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "Saya ____ makanan pedas.",
+   "answer": "suka",
+   "en": "I like spicy food.",
+   "gloss": "to like"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "Selamat datang di ____ kami.",
+   "answer": "rumah",
+   "en": "Welcome to our home.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "Saya kerja ____ jam lima.",
+   "answer": "sampai",
+   "en": "I work until five.",
+   "gloss": "until; to arrive (sampai jumpa = see you)"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "Saya di sini ____ hari.",
+   "answer": "beberapa",
+   "en": "I'm here for a few days.",
+   "gloss": "some, several"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "____ saya, besok pagi.",
+   "answer": "Maksud",
+   "en": "I mean tomorrow morning.",
+   "gloss": "meaning, intention (maksudnya = I mean)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "Maaf, saya ____.",
+   "answer": "salah",
+   "en": "Sorry, my mistake.",
+   "gloss": "wrong; mistake, fault"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "____ saja, tidak apa-apa.",
+   "answer": "Biarkan",
+   "en": "Leave it, it's fine.",
+   "gloss": "let, leave it (biar)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "Saya masak ____.",
+   "answer": "sendiri",
+   "en": "I cook for myself.",
+   "gloss": "alone; oneself, by oneself"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "Kita ____ di mana?",
+   "answer": "bertemu",
+   "en": "Where shall we meet?",
+   "gloss": "to meet (temu; casual: ketemu)"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "Dia ____ kerja saya.",
+   "answer": "teman",
+   "en": "She's my coworker.",
+   "gloss": "friend"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "Harganya ____ saja.",
+   "answer": "sama",
+   "en": "The price is the same.",
+   "gloss": "same; with (spoken); sama-sama = you're welcome"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "____ kamu belajar bahasa Indonesia?",
+   "answer": "Mengapa",
+   "en": "Why are you learning Indonesian?",
+   "gloss": "why (formal; spoken: kenapa)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "Saya punya ____ ide.",
+   "answer": "sebuah",
+   "en": "I have an idea.",
+   "gloss": "a, one (for things)"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "Tidak ____, Pak.",
+   "answer": "masalah",
+   "en": "No problem, sir.",
+   "gloss": "problem (tidak masalah = no problem)"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "Saya ____ ke ATM.",
+   "answer": "perlu",
+   "en": "I need to go to an ATM.",
+   "gloss": "to need"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "Saya ____ apotek.",
+   "answer": "mencari",
+   "en": "I'm looking for a pharmacy.",
+   "gloss": "to look for (cari)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "Saya ____ bantuan.",
+   "answer": "butuh",
+   "en": "I need help.",
+   "gloss": "to need (membutuhkan)"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "Saya mau ____ durian.",
+   "answer": "mencoba",
+   "en": "I want to try durian.",
+   "gloss": "to try (coba)"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "Ayo makan ____.",
+   "answer": "bersama",
+   "en": "Let's eat together.",
+   "gloss": "together, with"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "Silakan ____, Bu.",
+   "answer": "masuk",
+   "en": "Please come in, ma'am.",
+   "gloss": "to enter, come in"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "Kamu orang Bali, ____?",
+   "answer": "kan",
+   "en": "You're from Bali, right?",
+   "gloss": "right? isn't it? (casual tag)"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "Ayah saya ____ di bank.",
+   "answer": "bekerja",
+   "en": "My father works at a bank.",
+   "gloss": "to work (kerja)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "Dia bicara terlalu ____.",
+   "answer": "cepat",
+   "en": "She talks too fast.",
+   "gloss": "fast, quick"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "Saya tidak ____!",
+   "answer": "percaya",
+   "en": "I can't believe it!",
+   "gloss": "to believe, trust"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "____ sudah lama tinggal di sini.",
+   "answer": "Ia",
+   "en": "He's lived here a long time.",
+   "gloss": "he, she (formal, written)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "Kamu ____ capek.",
+   "answer": "pasti",
+   "en": "You must be tired.",
+   "gloss": "surely, must be"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "Rumahnya ____ sekali.",
+   "answer": "besar",
+   "en": "Their house is really big.",
+   "gloss": "big, large"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ saya sampai, tokonya tutup.",
+   "answer": "Ketika",
+   "en": "When I arrived, the shop was closed.",
+   "gloss": "when (formal)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "Bisa ____ saya?",
+   "answer": "membantu",
+   "en": "Can you help me?",
+   "gloss": "to help (bantu)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "Filmnya ____ jam tujuh.",
+   "answer": "mulai",
+   "en": "The movie starts at seven.",
+   "gloss": "to start, begin"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "____ bantu saya.",
+   "answer": "Tolong",
+   "en": "Please help me.",
+   "gloss": "please (asking a favor); help! (Tagalog: tulong)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "____ saya Sam.",
+   "answer": "Nama",
+   "en": "My name is Sam.",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "Aku ____ kamu.",
+   "answer": "cinta",
+   "en": "I love you.",
+   "gloss": "love (mencintai = to love)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "Terima kasih, ____.",
+   "answer": "Pak",
+   "en": "Thank you, sir.",
+   "gloss": "sir, Mr. (short for Bapak)"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "Saya ____ makan.",
+   "answer": "belum",
+   "en": "I haven't eaten yet.",
+   "gloss": "not yet"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "____ saja boleh.",
+   "answer": "Tentu",
+   "en": "Of course you can.",
+   "gloss": "certainly (tentu saja = of course)"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "Saya ____ kurang sehat.",
+   "answer": "merasa",
+   "en": "I'm not feeling well.",
+   "gloss": "to feel (rasa)"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "____ tiket, ya.",
+   "answer": "Dua",
+   "en": "Two tickets, please.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "Bagaimana ____ bayarnya?",
+   "answer": "cara",
+   "en": "How do I pay?",
+   "gloss": "way, method"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "____ struknya, ya.",
+   "answer": "Minta",
+   "en": "Can I have the receipt?",
+   "gloss": "to ask for, request (meminta)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ ulang tahun, ya!",
+   "answer": "Selamat",
+   "en": "Happy birthday!",
+   "gloss": "safe; congrats; good (greetings); Tagalog salamat = thanks"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Sudah ____, terima kasih.",
+   "answer": "cukup",
+   "en": "That's enough, thanks.",
+   "gloss": "enough; fairly"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "Saya akan ____ Anda.",
+   "answer": "memberi tahu",
+   "en": "I'll let you know.",
+   "gloss": "to tell, let know (beri tahu)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "Dia ____ terlambat.",
+   "answer": "selalu",
+   "en": "He's always late.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "Anda ____ maksud saya?",
+   "answer": "mengerti",
+   "en": "Do you understand what I mean?",
+   "gloss": "to understand (casual: ngerti)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "Ada ____ di luar.",
+   "answer": "seseorang",
+   "en": "Someone's outside.",
+   "gloss": "someone"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "Tasnya di ____ meja.",
+   "answer": "atas",
+   "en": "The bag is on the table.",
+   "gloss": "above, on top (di atas); Tagalog: taas"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "____ makan, kita jalan-jalan.",
+   "answer": "Setelah",
+   "en": "After eating, we'll go for a walk.",
+   "gloss": "after"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "Saya sudah dua ____ ke sini.",
+   "answer": "kali",
+   "en": "I've been here twice.",
+   "gloss": "time, times (dua kali = twice)"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "Toilet ____ di sebelah kiri.",
+   "answer": "pria",
+   "en": "The men's room is on the left.",
+   "gloss": "man (formal; laki-laki is everyday)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "Saya bisa ____ bahasa Indonesia.",
+   "answer": "sedikit",
+   "en": "I speak a little Indonesian.",
+   "gloss": "a little, few"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "____ anak kecil tahu itu.",
+   "answer": "Bahkan",
+   "en": "Even little kids know that.",
+   "gloss": "even"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Buku ini ditulis ____ ayah saya.",
+   "answer": "oleh",
+   "en": "This book was written by my father.",
+   "gloss": "by (oleh-oleh = souvenirs)"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Dia ____ tenang.",
+   "answer": "tetap",
+   "en": "She stayed calm.",
+   "gloss": "still, remain, stay"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "Hotelnya ____ di pusat kota.",
+   "answer": "berada",
+   "en": "The hotel is in the city center.",
+   "gloss": "to be (located)"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "Sudah ____ tidak bertemu!",
+   "answer": "lama",
+   "en": "Long time no see!",
+   "gloss": "long (time); old (not new)"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Kami ____ jam tujuh.",
+   "answer": "makan",
+   "en": "We eat at seven.",
+   "gloss": "to eat"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "Saya tidak bawa ____ tunai.",
+   "answer": "uang",
+   "en": "I didn't bring cash.",
+   "gloss": "money (casual: duit)"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "Kita duduk di ____ saja.",
+   "answer": "luar",
+   "en": "Let's just sit outside.",
+   "gloss": "outside (di luar)"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "____ sekali, saya tidak bisa datang.",
+   "answer": "Sayang",
+   "en": "What a pity, I can't come.",
+   "gloss": "dear, darling; what a pity (sayang sekali)"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "Saya ____ di Texas.",
+   "answer": "tinggal",
+   "en": "I live in Texas.",
+   "gloss": "to live, stay; be left"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "____ ini macet sekali.",
+   "answer": "Jalan",
+   "en": "This road is really jammed.",
+   "gloss": "street, road; to walk (spoken)"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "Saya bekerja ____ perawat.",
+   "answer": "sebagai",
+   "en": "I work as a nurse.",
+   "gloss": "as"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "Toilet ____ di atas.",
+   "answer": "wanita",
+   "en": "The women's room is upstairs.",
+   "gloss": "woman (polite)"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "Kamarnya ____ tapi bersih.",
+   "answer": "kecil",
+   "en": "The room is small but clean.",
+   "gloss": "small, little"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "Berikan ini ____ Ibu Ani.",
+   "answer": "kepada",
+   "en": "Give this to Mrs. Ani.",
+   "gloss": "to (a person, formal)"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "Ini ____ mahal.",
+   "answer": "terlalu",
+   "en": "This is too expensive.",
+   "gloss": "too (too much)"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "Boleh saya ____?",
+   "answer": "ikut",
+   "en": "Can I come along?",
+   "gloss": "to come along, join (mengikuti = follow)"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "Siapa yang datang ____?",
+   "answer": "pertama",
+   "en": "Who came first?",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "Saya ____ belajar bahasa.",
+   "answer": "senang",
+   "en": "I enjoy learning languages.",
+   "gloss": "happy, glad; to enjoy"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "Kamu ____ tidak mau?",
+   "answer": "yakin",
+   "en": "Are you sure you don't want any?",
+   "gloss": "sure, certain"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "____ ini kecil, ya.",
+   "answer": "Dunia",
+   "en": "Small world, isn't it?",
+   "gloss": "world"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "____ saya duduk di sini?",
+   "answer": "Boleh",
+   "en": "May I sit here?",
+   "gloss": "may, be allowed"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "____ kita mulai.",
+   "answer": "Mari",
+   "en": "Let's begin.",
+   "gloss": "let's (polite); also a polite goodbye"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "Saya minum kopi ____ pagi.",
+   "answer": "setiap",
+   "en": "I drink coffee every morning.",
+   "gloss": "every, each"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "Saya ____ tas di taksi.",
+   "answer": "meninggalkan",
+   "en": "I left my bag in the taxi.",
+   "gloss": "to leave (behind) (tinggal)"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "Saya ____ Anda!",
+   "answer": "ingat",
+   "en": "I remember you!",
+   "gloss": "to remember"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "Saya di sini ____ seminggu.",
+   "answer": "selama",
+   "en": "I'm here for a week.",
+   "gloss": "during, for (a time)"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "____ saya, ini terlalu pedas.",
+   "answer": "Bagi",
+   "en": "For me, this is too spicy.",
+   "gloss": "for, to (formal); to divide"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "Cuci ____ dulu, ya.",
+   "answer": "tangan",
+   "en": "Wash your hands first.",
+   "gloss": "hand, arm"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "Telepon saya ____ datang.",
+   "answer": "sebelum",
+   "en": "Call me before you come.",
+   "gloss": "before"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "____ itu adik saya.",
+   "answer": "Gadis",
+   "en": "That girl is my little sister.",
+   "gloss": "girl, young woman"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "____ saya warna putih.",
+   "answer": "Mobil",
+   "en": "My car is white.",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "Saya jarang ____ uang tunai.",
+   "answer": "menggunakan",
+   "en": "I rarely use cash.",
+   "gloss": "to use (guna; casual: pakai)"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "Saya mandi ____, ya.",
+   "answer": "dulu",
+   "en": "I'll shower first.",
+   "gloss": "first (before something else); in the past"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "Kopi ____ gula, ya.",
+   "answer": "tanpa",
+   "en": "Coffee without sugar, please.",
+   "gloss": "without"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "Saya ____ anjing.",
+   "answer": "takut",
+   "en": "I'm afraid of dogs.",
+   "gloss": "afraid, scared"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "____ saya di Amerika.",
+   "answer": "Keluarga",
+   "en": "My family is in America.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "____ saya belum siap.",
+   "answer": "Sebenarnya",
+   "en": "Actually, I'm not ready yet.",
+   "gloss": "actually, in fact"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "Saya sudah ____.",
+   "answer": "selesai",
+   "en": "I'm done.",
+   "gloss": "finished, done (menyelesaikan = to finish)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "Sinyal di sini ____.",
+   "answer": "buruk",
+   "en": "The signal here is bad.",
+   "gloss": "bad"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "Saya sudah menunggu satu ____.",
+   "answer": "jam",
+   "en": "I've waited an hour.",
+   "gloss": "hour; o'clock; watch, clock"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "Saya ____ Anda suka.",
+   "answer": "harap",
+   "en": "I hope you like it.",
+   "gloss": "to hope (berharap)"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "Saya ____ jam sepuluh.",
+   "answer": "tidur",
+   "en": "I go to bed at ten.",
+   "gloss": "to sleep"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ enak, kan?",
+   "answer": "Memang",
+   "en": "It really is good, isn't it?",
+   "gloss": "indeed, really (casual: emang)"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "____ tamu sudah datang.",
+   "answer": "Para",
+   "en": "The guests have arrived.",
+   "gloss": "plural marker for people (para tamu)"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "Saya ____ jam enam.",
+   "answer": "pulang",
+   "en": "I go home at six.",
+   "gloss": "to go home"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "Kantor ____ di mana?",
+   "answer": "polisi",
+   "en": "Where's the police station?",
+   "gloss": "police, police officer"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "____, hujan lagi.",
+   "answer": "Yah",
+   "en": "Oh no, it's raining again.",
+   "gloss": "oh well, oh no (disappointment)"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "Harganya ____, Pak?",
+   "answer": "berapa",
+   "en": "How much is it, sir?",
+   "gloss": "how much, how many"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "Jalan ____ saja.",
+   "answer": "terus",
+   "en": "Just keep going straight.",
+   "gloss": "straight on; keep (doing); then"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "____ kami makan malam.",
+   "answer": "Kemudian",
+   "en": "Then we had dinner.",
+   "gloss": "then, afterwards"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "____ ini sulit diucapkan.",
+   "answer": "Kata",
+   "en": "This word is hard to say.",
+   "gloss": "word"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "Kepala saya ____.",
+   "answer": "sakit",
+   "en": "My head hurts.",
+   "gloss": "sick, painful (same in Tagalog)"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "Kamu sudah ____?",
+   "answer": "siap",
+   "en": "Are you ready?",
+   "gloss": "ready"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "Saya tidak ____ pedas.",
+   "answer": "tahan",
+   "en": "I can't handle spicy food.",
+   "gloss": "to hold, bear (bertahan = hold out)"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "Ini bus ____?",
+   "answer": "terakhir",
+   "en": "Is this the last bus?",
+   "gloss": "last, final"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "Macetnya ____ hari ini!",
+   "answer": "gila",
+   "en": "The traffic is crazy today!",
+   "gloss": "crazy; wow (casual)"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "Saya ____ tidak tahu.",
+   "answer": "pun",
+   "en": "I don't know either.",
+   "gloss": "also, even (attaches to a word)"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "Dia ____ sekolah di sini.",
+   "answer": "kepala",
+   "en": "She's the principal here.",
+   "gloss": "head; chief"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "Mobilnya parkir di ____.",
+   "answer": "depan",
+   "en": "The car is parked in front.",
+   "gloss": "front (di depan = in front)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "Saya ____ kembali.",
+   "answer": "segera",
+   "en": "I'll be right back.",
+   "gloss": "soon, right away"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "____ saya cukup santai.",
+   "answer": "Pekerjaan",
+   "en": "My job is fairly relaxed.",
+   "gloss": "job, work (kerja)"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "____ saya datang lebih awal.",
+   "answer": "Seharusnya",
+   "en": "I should have come earlier.",
+   "gloss": "should have, supposed to"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "Maaf, saya ____ nama Anda.",
+   "answer": "lupa",
+   "en": "Sorry, I forgot your name.",
+   "gloss": "to forget"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "____ saya, ini lebih enak.",
+   "answer": "Menurut",
+   "en": "In my opinion, this is tastier.",
+   "gloss": "according to (menurut saya = I think)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "____, ini dengan siapa?",
+   "answer": "Halo",
+   "en": "Hello, who's speaking?",
+   "gloss": "hello (also on the phone)"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "Boleh saya ____ sesuatu?",
+   "answer": "tanya",
+   "en": "May I ask something?",
+   "gloss": "to ask (bertanya)"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "Kamu ____ capek.",
+   "answer": "terlihat",
+   "en": "You look tired.",
+   "gloss": "to look, seem; be visible"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "Kucingnya di ____ meja.",
+   "answer": "bawah",
+   "en": "The cat is under the table.",
+   "gloss": "bottom, below (di bawah = under)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "Dia baik ____.",
+   "answer": "hati",
+   "en": "He's kind-hearted.",
+   "gloss": "heart (feelings); liver"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "Saya suka ____ ini.",
+   "answer": "kota",
+   "en": "I like this city.",
+   "gloss": "city, town"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "Busnya datang ____ waktu.",
+   "answer": "tepat",
+   "en": "The bus came on time.",
+   "gloss": "exact, right; on time (tepat waktu)"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "Rasanya ____ saja.",
+   "answer": "biasa",
+   "en": "It tastes just okay.",
+   "gloss": "usual, ordinary (biasa saja = so-so)"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "____ saya merah.",
+   "answer": "Mata",
+   "en": "My eyes are red.",
+   "gloss": "eye (same in Tagalog)"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "____ tunggu sebentar.",
+   "answer": "Mohon",
+   "en": "Please wait a moment.",
+   "gloss": "please, request (formal)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "____ ini paling enak.",
+   "answer": "Bagian",
+   "en": "This part is the tastiest.",
+   "gloss": "part, section"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____ mau hujan.",
+   "answer": "Sepertinya",
+   "en": "Looks like it's going to rain.",
+   "gloss": "it seems, looks like"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "____ saja, semua aman.",
+   "answer": "Tenang",
+   "en": "Relax, everything's fine.",
+   "gloss": "calm, quiet"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "Maaf kalau pertanyaan saya ____.",
+   "answer": "bodoh",
+   "en": "Sorry if my question is silly.",
+   "gloss": "stupid, silly"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "____, saya cari dulu.",
+   "answer": "Sebentar",
+   "en": "One moment, let me look.",
+   "gloss": "a moment, briefly"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "Orang ____ saya tinggal di Ohio.",
+   "answer": "tua",
+   "en": "My parents live in Ohio.",
+   "gloss": "old (people, things); orang tua = parents"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "Ayo, ____ sebentar.",
+   "answer": "kemari",
+   "en": "Come here a sec.",
+   "gloss": "here, this way (toward the speaker)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "Semua ____ butuh tidur.",
+   "answer": "manusia",
+   "en": "Every human needs sleep.",
+   "gloss": "human, human being"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "____ hari lagi saya pulang.",
+   "answer": "Tiga",
+   "en": "I go home in three days.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____-kira berapa lama?",
+   "answer": "Kira",
+   "en": "About how long?",
+   "gloss": "to guess, think (kira-kira = about)"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "Saya ____ memesan tiket.",
+   "answer": "berhasil",
+   "en": "I managed to book the tickets.",
+   "gloss": "to succeed, manage"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "Pemandangannya ____ indah.",
+   "answer": "sungguh",
+   "en": "The view is truly beautiful.",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "Saya ____ dompet.",
+   "answer": "kehilangan",
+   "en": "I lost my wallet.",
+   "gloss": "to lose (hilang)"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "Terima kasih, kamu ____ saya.",
+   "answer": "menyelamatkan",
+   "en": "Thanks, you saved me.",
+   "gloss": "to save, rescue (selamat)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "Silakan ____ di sini.",
+   "answer": "duduk",
+   "en": "Please sit here.",
+   "gloss": "to sit"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "____ saya telepon.",
+   "answer": "Nanti",
+   "en": "I'll call later.",
+   "gloss": "later (sampai nanti = see you later)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "Silakan ____ sepatu di sini.",
+   "answer": "lepaskan",
+   "en": "Please take your shoes off here.",
+   "gloss": "let go, take off (lepas = off, loose)"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "Kunci saya ____.",
+   "answer": "hilang",
+   "en": "My key is lost.",
+   "gloss": "lost, missing, gone"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "____ dicoba, Bu.",
+   "answer": "Silakan",
+   "en": "Please try it, ma'am.",
+   "gloss": "please, go ahead (offering)"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Besok ____ kita berangkat.",
+   "answer": "pagi",
+   "en": "We leave tomorrow morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "____, apa kabar?",
+   "answer": "Hai",
+   "en": "Hi, how are you?",
+   "gloss": "hi"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "Anak-anak ____ di taman.",
+   "answer": "bermain",
+   "en": "The kids are playing in the park.",
+   "gloss": "to play (main)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "____ pagi hujan.",
+   "answer": "Tadi",
+   "en": "It rained this morning.",
+   "gloss": "earlier (today), just now"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "Bahasa Indonesia kamu ____!",
+   "answer": "hebat",
+   "en": "Your Indonesian is great!",
+   "gloss": "great, amazing"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "Rumah saya ____ dari kantor.",
+   "answer": "jauh",
+   "en": "My house is far from the office.",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "Ini sate ____ di kota.",
+   "answer": "terbaik",
+   "en": "This is the best satay in town.",
+   "gloss": "best (baik)"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "Ini sangat ____.",
+   "answer": "penting",
+   "en": "This is very important.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "Saya akan ____ fotonya.",
+   "answer": "mengirim",
+   "en": "I'll send the photo.",
+   "gloss": "to send (kirim)"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "Ini ____ kamu.",
+   "answer": "buat",
+   "en": "This is for you.",
+   "gloss": "for (spoken); to make"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "____ kecil saya di desa.",
+   "answer": "Masa",
+   "en": "I spent my childhood in a village.",
+   "gloss": "period, time; masa? = no way?"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "Rasanya agak ____.",
+   "answer": "aneh",
+   "en": "It tastes a bit strange.",
+   "gloss": "strange, weird"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "____ keluarga datang.",
+   "answer": "Seluruh",
+   "en": "The whole family came.",
+   "gloss": "whole, entire"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "Dia ____ baju merah.",
+   "answer": "memakai",
+   "en": "She's wearing a red shirt.",
+   "gloss": "to wear, use (pakai)"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "Tolong ____ jendelanya.",
+   "answer": "buka",
+   "en": "Please open the window.",
+   "gloss": "to open; open (shops)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "Kami ____ dari Amerika.",
+   "answer": "berdua",
+   "en": "The two of us are from America.",
+   "gloss": "the two of (us, them), as a pair"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "Mana yang ____ enak?",
+   "answer": "paling",
+   "en": "Which one is the tastiest?",
+   "gloss": "most, -est"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "Ada ____ untuk Anda.",
+   "answer": "telepon",
+   "en": "There's a call for you.",
+   "gloss": "phone, phone call (also spelled telpon)"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "Saya ____ dia.",
+   "answer": "kenal",
+   "en": "I know him.",
+   "gloss": "to know (a person)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "Terima kasih sudah ____.",
+   "answer": "peduli",
+   "en": "Thanks for caring.",
+   "gloss": "to care"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "____ Budi sudah datang.",
+   "answer": "Si",
+   "en": "Budi's here.",
+   "gloss": "before a name or nickname (casual)"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "____ lima ribu.",
+   "answer": "Cuma",
+   "en": "Only five thousand.",
+   "gloss": "only, just (casual)"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Dia ____ saja.",
+   "answer": "diam",
+   "en": "She just stayed quiet.",
+   "gloss": "quiet, still, silent"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "____ hari saya mau tinggal di sini.",
+   "answer": "Suatu",
+   "en": "Someday I want to live here.",
+   "gloss": "a, some (suatu hari = one day)"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "____ saya Sam saja.",
+   "answer": "Panggil",
+   "en": "Just call me Sam.",
+   "gloss": "to call (a name) (memanggil)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "Mau ____ apa?",
+   "answer": "minum",
+   "en": "What would you like to drink?",
+   "gloss": "to drink"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "Ada ____ dari dia?",
+   "answer": "kabar",
+   "en": "Any news from her?",
+   "gloss": "news (apa kabar = how are you)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "Ibu saya selalu ____.",
+   "answer": "khawatir",
+   "en": "My mom always worries.",
+   "gloss": "worried"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "Anak saya masih ____.",
+   "answer": "sekolah",
+   "en": "My kid is still in school.",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "Ini ____ saya.",
+   "answer": "istri",
+   "en": "This is my wife.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "Hotelnya sepuluh ____ dari sini.",
+   "answer": "menit",
+   "en": "The hotel is ten minutes from here.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "Saya punya ____ bagus.",
+   "answer": "alasan",
+   "en": "I have a good reason.",
+   "gloss": "reason, excuse"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Saya ada ____ jam dua.",
+   "answer": "janji",
+   "en": "I have an appointment at two.",
+   "gloss": "promise; appointment"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Dia ____ senang.",
+   "answer": "tampak",
+   "en": "He looks happy.",
+   "gloss": "to appear, look"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "Tas ini ____ siapa?",
+   "answer": "milik",
+   "en": "Whose bag is this?",
+   "gloss": "belongs to, property"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "Dia ____ anak saya.",
+   "answer": "menjaga",
+   "en": "She looks after my kid.",
+   "gloss": "to look after, guard (jaga)"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "Saya belum pernah ke sini ____.",
+   "answer": "sebelumnya",
+   "en": "I've never been here before.",
+   "gloss": "before, previously"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "Bayar ____ tunai atau kartu?",
+   "answer": "secara",
+   "en": "Paying in cash or by card?",
+   "gloss": "in a way, -ly (secara pribadi = personally)"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "Toko ini menjual ____ macam barang.",
+   "answer": "segala",
+   "en": "This shop sells all kinds of things.",
+   "gloss": "all kinds, every"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "____ saya kerja.",
+   "answer": "Besok",
+   "en": "I work tomorrow.",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "____ sini, Pak.",
+   "answer": "Lewat",
+   "en": "This way, sir.",
+   "gloss": "via, through; past"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "Itu ____ kita terlambat.",
+   "answer": "berarti",
+   "en": "That means we're late.",
+   "gloss": "to mean"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "Saya mau ____ sekarang.",
+   "answer": "membayar",
+   "en": "I'd like to pay now.",
+   "gloss": "to pay (bayar)"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "____ saya sakit.",
+   "answer": "Kaki",
+   "en": "My feet hurt.",
+   "gloss": "foot, leg"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "Tolong ____ jalannya.",
+   "answer": "tunjukkan",
+   "en": "Please show me the way.",
+   "gloss": "show (menunjukkan)"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "Jangan ____, saya foto dulu.",
+   "answer": "bergerak",
+   "en": "Don't move, let me take the photo.",
+   "gloss": "to move"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "Layar HP saya ____.",
+   "answer": "hancur",
+   "en": "My phone screen is smashed.",
+   "gloss": "smashed, ruined"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "Ayo ____, busnya datang!",
+   "answer": "lari",
+   "en": "Run, the bus is coming!",
+   "gloss": "to run (berlari)"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "Saya belajar ____ Januari.",
+   "answer": "sejak",
+   "en": "I've been studying since January.",
+   "gloss": "since"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "Kita ____ sampai.",
+   "answer": "hampir",
+   "en": "We're almost there.",
+   "gloss": "almost"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "____ kamu pulang?",
+   "answer": "Kapan",
+   "en": "When are you going home?",
+   "gloss": "when (question)"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "____, saya lupa!",
+   "answer": "Astaga",
+   "en": "Oh my gosh, I forgot!",
+   "gloss": "oh my gosh"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "Ujiannya ____ sekali.",
+   "answer": "sulit",
+   "en": "The exam was really hard.",
+   "gloss": "hard, difficult"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "Saya mau, ____ tidak bisa.",
+   "answer": "tetapi",
+   "en": "I'd like to, but I can't.",
+   "gloss": "but (formal of tapi)"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "____ saya di lantai dua.",
+   "answer": "Kamar",
+   "en": "My room is on the second floor.",
+   "gloss": "room (kamar mandi = bathroom)"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "____ harga, nanti kita bicarakan.",
+   "answer": "Soal",
+   "en": "We'll talk about the price later.",
+   "gloss": "matter; about; question (on a test)"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____ saya kuliah di Boston.",
+   "answer": "Putri",
+   "en": "My daughter is in college in Boston.",
+   "gloss": "daughter (formal); princess"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "____ jam tiga.",
+   "answer": "Sekitar",
+   "en": "Around three o'clock.",
+   "gloss": "around, about"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "Barang Anda ____ di sini.",
+   "answer": "aman",
+   "en": "Your things are safe here.",
+   "gloss": "safe"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "Kita bisa ____ ke sana.",
+   "answer": "berjalan",
+   "en": "We can walk there.",
+   "gloss": "to walk; to go, run (things)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "Saya mau cek tekanan ____.",
+   "answer": "darah",
+   "en": "I want to check my blood pressure.",
+   "gloss": "blood"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "____ mana yang kamu suka?",
+   "answer": "Tim",
+   "en": "Which team do you like?",
+   "gloss": "team"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "Ini ____ bagus untuk belajar.",
+   "answer": "kesempatan",
+   "en": "This is a good chance to learn.",
+   "gloss": "chance, opportunity"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "____, sebentar lagi.",
+   "answer": "Iya",
+   "en": "Yes, in a moment.",
+   "gloss": "yes (warm, everyday)"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "Hotelnya ____ pantai.",
+   "answer": "dekat",
+   "en": "The hotel is near the beach.",
+   "gloss": "near, close"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "Toiletnya di ____.",
+   "answer": "belakang",
+   "en": "The toilet is in the back.",
+   "gloss": "back, behind (di belakang)"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "Ini anak ____ saya.",
+   "answer": "kedua",
+   "en": "This is my second child.",
+   "gloss": "second; both"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "Dia belum ____ pesan saya.",
+   "answer": "jawab",
+   "en": "She hasn't answered my message.",
+   "gloss": "to answer (menjawab)"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "____, itu dia!",
+   "answer": "Nah",
+   "en": "There it is!",
+   "gloss": "there, see; well then"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "____ tim ini luar biasa.",
+   "answer": "Kekuatan",
+   "en": "This team's strength is amazing.",
+   "gloss": "strength, power (kuat)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "Kotanya ____ sekali.",
+   "answer": "menarik",
+   "en": "The city is really interesting.",
+   "gloss": "interesting; to pull (tarik)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "Saya sudah ____.",
+   "answer": "menikah",
+   "en": "I'm married.",
+   "gloss": "to get married (nikah)"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "____ di sini santai.",
+   "answer": "Kehidupan",
+   "en": "Life here is relaxed.",
+   "gloss": "life, way of living (hidup)"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Sudah ____, terima kasih.",
+   "answer": "jelas",
+   "en": "It's clear, thanks.",
+   "gloss": "clear"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "Ini ____ sekali.",
+   "answer": "mudah",
+   "en": "This is really easy.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____ kita sampai!",
+   "answer": "Akhirnya",
+   "en": "We finally made it!",
+   "gloss": "finally, in the end"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "Saya ____ dari sepeda.",
+   "answer": "jatuh",
+   "en": "I fell off my bike.",
+   "gloss": "to fall, drop"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "Bawa jaket ____ tidak dingin.",
+   "answer": "agar",
+   "en": "Bring a jacket so you don't get cold.",
+   "gloss": "so that"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "Pantainya ____ sekali.",
+   "answer": "cantik",
+   "en": "The beach is so pretty.",
+   "gloss": "pretty, beautiful"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "Dia ____ lama saya.",
+   "answer": "kawan",
+   "en": "He's an old friend of mine.",
+   "gloss": "friend, buddy"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "Acaranya ____ jam sembilan.",
+   "answer": "berakhir",
+   "en": "The event ends at nine.",
+   "gloss": "to end (akhir)"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "Saya ____ pagi sekali.",
+   "answer": "bangun",
+   "en": "I wake up really early.",
+   "gloss": "to wake up, get up; to build"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "Saya akan ____ Anda besok.",
+   "answer": "menelepon",
+   "en": "I'll call you tomorrow.",
+   "gloss": "to phone, call (telepon)"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "Saya perlu ke ____.",
+   "answer": "dokter",
+   "en": "I need to see a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "Saya punya satu ____.",
+   "answer": "pertanyaan",
+   "en": "I have one question.",
+   "gloss": "question (tanya)"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "Siapa yang ____?",
+   "answer": "menang",
+   "en": "Who won?",
+   "gloss": "to win"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Saya baru tahu ____-dasarnya.",
+   "answer": "dasar",
+   "en": "I only know the basics.",
+   "gloss": "base, basics (dasar-dasar = the basics)"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "Saya punya tiga ____.",
+   "answer": "saudara",
+   "en": "I have three siblings.",
+   "gloss": "sibling, relative; you (formal)"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "Kota ini sudah ____.",
+   "answer": "berubah",
+   "en": "This city has changed.",
+   "gloss": "to change (ubah)"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "Saya tidak ____ sudah malam.",
+   "answer": "sadar",
+   "en": "I didn't realize it was night.",
+   "gloss": "aware, conscious; to realize"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "Musiknya terlalu ____.",
+   "answer": "keras",
+   "en": "The music is too loud.",
+   "gloss": "hard; loud"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "Susah ____, semua enak.",
+   "answer": "memilih",
+   "en": "Hard to choose, it's all good.",
+   "gloss": "to choose (pilih)"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "Olahraga baik untuk ____.",
+   "answer": "tubuh",
+   "en": "Exercise is good for the body.",
+   "gloss": "body (everyday: badan)"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "Hotelnya di ____ bank dan pasar.",
+   "answer": "antara",
+   "en": "The hotel is between the bank and the market.",
+   "gloss": "between (di antara)"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "Tolong ____ lagi.",
+   "answer": "periksa",
+   "en": "Please check again.",
+   "gloss": "to check, examine (memeriksa)"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "____ saya kapan saja.",
+   "answer": "Hubungi",
+   "en": "Contact me anytime.",
+   "gloss": "contact, get in touch (menghubungi)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "____? Murah sekali!",
+   "answer": "Serius",
+   "en": "Seriously? That's so cheap!",
+   "gloss": "serious; seriously? really?"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "Kopinya ____ sekali.",
+   "answer": "kuat",
+   "en": "The coffee is really strong.",
+   "gloss": "strong"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "____ Indonesia enak sekali.",
+   "answer": "Makanan",
+   "en": "Indonesian food is delicious.",
+   "gloss": "food (makan)"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "Tokonya ____ hari Minggu.",
+   "answer": "tutup",
+   "en": "The shop is closed on Sundays.",
+   "gloss": "to close; closed"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "____ ini bagus sekali.",
+   "answer": "Buku",
+   "en": "This book is really good.",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "____ depan saya libur.",
+   "answer": "Minggu",
+   "en": "Next week I'm off.",
+   "gloss": "week; Minggu = Sunday (Tagalog: linggo)"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "Lagunya ____ sekali.",
+   "answer": "indah",
+   "en": "The song is beautiful.",
+   "gloss": "beautiful (views, music)"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "Saya mau ____ tiket kereta.",
+   "answer": "membeli",
+   "en": "I'd like to buy a train ticket.",
+   "gloss": "to buy (beli)"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "Rasanya ____ dari di Amerika.",
+   "answer": "berbeda",
+   "en": "It tastes different from in America.",
+   "gloss": "different (beda)"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "Kita naik ____ ke Lombok.",
+   "answer": "kapal",
+   "en": "We're taking a boat to Lombok.",
+   "gloss": "ship, boat"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "____ kami baik.",
+   "answer": "Hubungan",
+   "en": "We have a good relationship.",
+   "gloss": "relationship, connection"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "Saya tidak ____, sungguh.",
+   "answer": "bohong",
+   "en": "I'm not lying, honestly.",
+   "gloss": "to lie; a lie (berbohong)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Saya berubah ____.",
+   "answer": "pikiran",
+   "en": "I changed my mind.",
+   "gloss": "mind, thought (pikir)"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "Liburannya sangat ____.",
+   "answer": "menyenangkan",
+   "en": "The vacation was a lot of fun.",
+   "gloss": "fun, pleasant (senang)"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "Kursi ini ____?",
+   "answer": "kosong",
+   "en": "Is this seat free?",
+   "gloss": "empty, free (seat); zero"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "____, kamu di sini juga?",
+   "answer": "Eh",
+   "en": "Oh, you're here too?",
+   "gloss": "hey, oh (getting attention)"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "____ kenapa, saya suka sekali.",
+   "answer": "Entah",
+   "en": "For some reason, I really love it.",
+   "gloss": "who knows (entahlah = I don't know)"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "____ saya tinggal di Jakarta.",
+   "answer": "Kakak",
+   "en": "My older sister lives in Jakarta.",
+   "gloss": "older sibling; Kak (polite address)"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "Itu ____ yang bagus.",
+   "answer": "ide",
+   "en": "That's a good idea.",
+   "gloss": "idea"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "Saya punya dua ____.",
+   "answer": "anjing",
+   "en": "I have two dogs.",
+   "gloss": "dog (also a very rude insult)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "Kakek saya sudah ____.",
+   "answer": "meninggal",
+   "en": "My grandfather has passed away.",
+   "gloss": "to pass away"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "Kita duduk di ____ tamu.",
+   "answer": "ruang",
+   "en": "Let's sit in the living room.",
+   "gloss": "room, space (ruang tamu = living room)"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "Saya bekerja keras ____ anak-anak.",
+   "answer": "demi",
+   "en": "I work hard for my kids.",
+   "gloss": "for the sake of"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "Saya belum bisa ____ menu ini.",
+   "answer": "membaca",
+   "en": "I can't read this menu yet.",
+   "gloss": "to read (baca)"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "Ini ____, ya.",
+   "answer": "rahasia",
+   "en": "This is a secret, okay?",
+   "gloss": "secret"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "Jangan ____, ya.",
+   "answer": "marah",
+   "en": "Please don't be mad.",
+   "gloss": "angry"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "____ saya di mobil.",
+   "answer": "Barang",
+   "en": "My stuff is in the car.",
+   "gloss": "thing, item; luggage"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "Kita ____ bus saja.",
+   "answer": "naik",
+   "en": "Let's just take the bus.",
+   "gloss": "to go up; to ride, take (transport)"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "Apa ____ kata ini?",
+   "answer": "arti",
+   "en": "What does this word mean?",
+   "gloss": "meaning (artinya = it means)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "Lebih baik jalan ____ naik taksi.",
+   "answer": "daripada",
+   "en": "Better to walk than take a taxi.",
+   "gloss": "than, rather than"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "Saya ____ bicara bahasa Indonesia.",
+   "answer": "berusaha",
+   "en": "I'm trying to speak Indonesian.",
+   "gloss": "to try hard, make an effort (usaha)"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "Anak saya ____.",
+   "answer": "laki-laki",
+   "en": "My kid is a boy.",
+   "gloss": "man, boy, male"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "Maaf, itu ____ saya.",
+   "answer": "kesalahan",
+   "en": "Sorry, that was my mistake.",
+   "gloss": "mistake (salah)"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "Indonesia ____ yang besar.",
+   "answer": "negara",
+   "en": "Indonesia is a big country.",
+   "gloss": "country"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "Saya ____ di sini.",
+   "answer": "turun",
+   "en": "I'll get off here.",
+   "gloss": "to go down; to get off"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "Saya ____ setiap hari.",
+   "answer": "belajar",
+   "en": "I study every day.",
+   "gloss": "to learn, study (ajar)"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "Ada ____ lain?",
+   "answer": "pilihan",
+   "en": "Are there other options?",
+   "gloss": "choice, option (pilih)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "Saya orang ____.",
+   "answer": "Amerika",
+   "en": "I'm American.",
+   "gloss": "America (Amerika Serikat = the US)"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "Topi ini ____ kepala dari matahari.",
+   "answer": "melindungi",
+   "en": "This hat protects your head from the sun.",
+   "gloss": "to protect (lindung)"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "Gunungnya ____ sekali.",
+   "answer": "tinggi",
+   "en": "The mountain is really high.",
+   "gloss": "tall, high"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "Kamu masih ____!",
+   "answer": "muda",
+   "en": "You're still young!",
+   "gloss": "young; light (colors)"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "Kita ____ di sini saja.",
+   "answer": "berdiri",
+   "en": "Let's just stand here.",
+   "gloss": "to stand"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "Saya datang ____ bulan.",
+   "answer": "awal",
+   "en": "I'm coming at the start of the month.",
+   "gloss": "beginning, start; early"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "Bus ini ____ bandara?",
+   "answer": "menuju",
+   "en": "Does this bus go to the airport?",
+   "gloss": "to head toward"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "____, boleh lewat?",
+   "answer": "Permisi",
+   "en": "Excuse me, may I get by?",
+   "gloss": "excuse me (to pass or ask)"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "Saya ____ ke hotel.",
+   "answer": "langsung",
+   "en": "I'm going straight to the hotel.",
+   "gloss": "directly, straight away"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "Saya belum ____, maaf.",
+   "answer": "paham",
+   "en": "Sorry, I don't get it yet.",
+   "gloss": "to understand"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "____ saya dekat sini.",
+   "answer": "Kantor",
+   "en": "My office is near here.",
+   "gloss": "office"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "____ saya belum selesai.",
+   "answer": "Tugas",
+   "en": "My work isn't done yet.",
+   "gloss": "task, duty; homework"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "Ada ____ di rumah Rina.",
+   "answer": "pesta",
+   "en": "There's a party at Rina's place.",
+   "gloss": "party (Tagalog: pista)"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "Maaf, kamarnya sudah ____.",
+   "answer": "penuh",
+   "en": "Sorry, the rooms are all full.",
+   "gloss": "full"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "Kamu datang ____?",
+   "answer": "sendirian",
+   "en": "Did you come alone?",
+   "gloss": "alone, by oneself"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "Tunggu ____ menit, ya.",
+   "answer": "lima",
+   "en": "Wait five minutes, okay?",
+   "gloss": "five (same in Tagalog)"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "____ di sini subur.",
+   "answer": "Tanah",
+   "en": "The soil here is fertile.",
+   "gloss": "land, ground, soil"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "____ saya orang Bali.",
+   "answer": "Suami",
+   "en": "My husband is Balinese.",
+   "gloss": "husband"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "____ saya masih kuliah.",
+   "answer": "Adik",
+   "en": "My younger brother is still in college.",
+   "gloss": "younger sibling"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "Semua enak, ____ yang ini.",
+   "answer": "kecuali",
+   "en": "Everything's good except this one.",
+   "gloss": "except"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "Saya pesan ____ aplikasi.",
+   "answer": "melalui",
+   "en": "I ordered through an app.",
+   "gloss": "through, via"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "____ saya tidak enak.",
+   "answer": "Perasaan",
+   "en": "I have a bad feeling.",
+   "gloss": "feeling (rasa)"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "Saya pulang, ____ sudah malam.",
+   "answer": "sebab",
+   "en": "I'm going home, since it's late.",
+   "gloss": "because; cause"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "Anjingnya ____ sekali.",
+   "answer": "lucu",
+   "en": "The dog is so cute.",
+   "gloss": "funny; cute"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "Boleh minta ____ HP-nya?",
+   "answer": "nomor",
+   "en": "Can I have your phone number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Saya suka ____ cerita.",
+   "answer": "menulis",
+   "en": "I like writing stories.",
+   "gloss": "to write (tulis)"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "____ saya sabar sekali.",
+   "answer": "Guru",
+   "en": "My teacher is very patient.",
+   "gloss": "teacher (Tagalog: guro)"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "____ saya orang Medan.",
+   "answer": "Pacar",
+   "en": "My girlfriend is from Medan.",
+   "gloss": "boyfriend, girlfriend"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "Kami jalan ____ pantai.",
+   "answer": "sepanjang",
+   "en": "We walked along the beach.",
+   "gloss": "along, throughout"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "____ pekan ini kamu sibuk?",
+   "answer": "Akhir",
+   "en": "Are you busy this weekend?",
+   "gloss": "end (akhir pekan = weekend)"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "Rencana itu ____ bagus.",
+   "answer": "terdengar",
+   "en": "That plan sounds good.",
+   "gloss": "to sound, be heard (kedengarannya = sounds like)"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "Mau menonton ____ malam ini?",
+   "answer": "film",
+   "en": "Want to watch a movie tonight?",
+   "gloss": "movie, film"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "Keretanya ____ lagi.",
+   "answer": "terlambat",
+   "en": "The train is late again.",
+   "gloss": "late (casual: telat)"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Bahasa Indonesia saya ____ bagus.",
+   "answer": "semakin",
+   "en": "My Indonesian keeps getting better.",
+   "gloss": "more and more, increasingly"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "Itu ____ bos.",
+   "answer": "perintah",
+   "en": "That's the boss's order.",
+   "gloss": "order, command"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "Saya sudah kirim ____.",
+   "answer": "pesan",
+   "en": "I already sent a message.",
+   "gloss": "message; to order (food)"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "Ini hanya ____.",
+   "answer": "sementara",
+   "en": "This is only temporary.",
+   "gloss": "temporary; meanwhile, while"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "Semoga kalian ____.",
+   "answer": "bahagia",
+   "en": "I hope you'll be happy together.",
+   "gloss": "happy (deep, lasting)"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "Saya tidak ____.",
+   "answer": "berani",
+   "en": "I don't dare.",
+   "gloss": "brave; to dare"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "Ini ____ sup.",
+   "answer": "semacam",
+   "en": "It's a kind of soup.",
+   "gloss": "a kind of, sort of"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "Kami ____ jam delapan.",
+   "answer": "tiba",
+   "en": "We arrived at eight.",
+   "gloss": "to arrive"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "Hati-hati, piringnya ____.",
+   "answer": "panas",
+   "en": "Careful, the plate is hot.",
+   "gloss": "hot"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "Jaga ____ kita.",
+   "answer": "bumi",
+   "en": "Take care of our earth.",
+   "gloss": "earth, the Earth"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "____ saya lupa.",
+   "answer": "Kadang-kadang",
+   "en": "Sometimes I forget.",
+   "gloss": "sometimes (also kadang, terkadang)"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "Bagaimana ____ Anda?",
+   "answer": "keadaan",
+   "en": "How are you doing?",
+   "gloss": "situation, condition"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "____ kita sudah coba.",
+   "answer": "Setidaknya",
+   "en": "At least we tried.",
+   "gloss": "at least"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "Kamera kamu ____.",
+   "answer": "keren",
+   "en": "Your camera is cool.",
+   "gloss": "cool (casual)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "Ini ____, bukan mimpi.",
+   "answer": "nyata",
+   "en": "This is real, not a dream.",
+   "gloss": "real"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "Jangan ____, ya.",
+   "answer": "sentuh",
+   "en": "Don't touch, okay?",
+   "gloss": "touch (menyentuh)"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "Bisa ____ lagi?",
+   "answer": "jelaskan",
+   "en": "Can you explain again?",
+   "gloss": "explain (menjelaskan)"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "____ Indonesia tidak terlalu sulit.",
+   "answer": "Bahasa",
+   "en": "Indonesian isn't too hard.",
+   "gloss": "language"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "____ indah, ya.",
+   "answer": "Mimpi",
+   "en": "Sweet dreams.",
+   "gloss": "dream"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "Meja untuk ____ orang.",
+   "answer": "empat",
+   "en": "A table for four.",
+   "gloss": "four (Tagalog: apat)"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "____ ini seru sekali.",
+   "answer": "Permainan",
+   "en": "This game is really fun.",
+   "gloss": "game (main)"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "Kamu ____ sekali!",
+   "answer": "beruntung",
+   "en": "You're so lucky!",
+   "gloss": "lucky (untung)"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "Busnya belum ____.",
+   "answer": "muncul",
+   "en": "The bus hasn't shown up.",
+   "gloss": "to appear, show up"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "____-omong, kamu kerja di mana?",
+   "answer": "Omong",
+   "en": "By the way, where do you work?",
+   "gloss": "to talk (omong-omong = by the way)"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "Saya bekerja di ____ kecil.",
+   "answer": "perusahaan",
+   "en": "I work at a small company.",
+   "gloss": "company"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "Dia ____ tangan saya.",
+   "answer": "memegang",
+   "en": "He held my hand.",
+   "gloss": "to hold (pegang)"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "Saya ____ dengan Anda.",
+   "answer": "setuju",
+   "en": "I agree with you.",
+   "gloss": "to agree"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "Cuacanya ____ hari ini.",
+   "answer": "sempurna",
+   "en": "The weather is perfect today.",
+   "gloss": "perfect"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "____ cepat sembuh!",
+   "answer": "Semoga",
+   "en": "Get well soon!",
+   "gloss": "hopefully, I hope"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "____ saya tinggal di Bandung.",
+   "answer": "Paman",
+   "en": "My uncle lives in Bandung.",
+   "gloss": "uncle"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "Saya cuma ____.",
+   "answer": "bercanda",
+   "en": "I'm just kidding.",
+   "gloss": "to joke"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "Boleh saya ____ tas di sini?",
+   "answer": "menyimpan",
+   "en": "Can I leave my bag here?",
+   "gloss": "to keep, store (simpan)"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____ cucinya rusak.",
+   "answer": "Mesin",
+   "en": "The washing machine is broken.",
+   "gloss": "machine, engine"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "Sampai ____ lagi!",
+   "answer": "jumpa",
+   "en": "See you again!",
+   "gloss": "to meet (sampai jumpa = see you)"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "____ kita pergi sekarang.",
+   "answer": "Sebaiknya",
+   "en": "We'd better go now.",
+   "gloss": "it's best to, had better"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "Harganya mahal, ____ enak.",
+   "answer": "namun",
+   "en": "It's pricey, but good.",
+   "gloss": "however (formal)"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "Saya mau ____ pesanan.",
+   "answer": "mengubah",
+   "en": "I'd like to change my order.",
+   "gloss": "to change (something) (ubah)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "____, lantainya licin.",
+   "answer": "Hati-hati",
+   "en": "Careful, the floor is slippery.",
+   "gloss": "careful (hati-hati di jalan = safe travels)"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "Saya ke sini untuk ____.",
+   "answer": "bisnis",
+   "en": "I'm here on business.",
+   "gloss": "business"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "Makanannya ____ enak.",
+   "answer": "kelihatan",
+   "en": "The food looks tasty.",
+   "gloss": "to look, seem; be visible"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "____ ada pertanyaan, hubungi saya.",
+   "answer": "Bila",
+   "en": "If you have questions, contact me.",
+   "gloss": "if, when (formal)"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "Tolong ____ sedikit.",
+   "answer": "mundur",
+   "en": "Please move back a bit.",
+   "gloss": "to move back, back up"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "Saya perlu ____ sakit kepala.",
+   "answer": "obat",
+   "en": "I need headache medicine.",
+   "gloss": "medicine"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "Saya ____ ke sini.",
+   "answer": "sering",
+   "en": "I come here often.",
+   "gloss": "often"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "Dia ____ juara tahun ini.",
+   "answer": "sang",
+   "en": "She's this year's champion.",
+   "gloss": "the (respectful, before a title)"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "Ini ____ garam.",
+   "answer": "kurang",
+   "en": "This needs more salt.",
+   "gloss": "less, not quite; lacking"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "Coba ____ saja.",
+   "answer": "begini",
+   "en": "Try it like this.",
+   "gloss": "like this (casual: gini)"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "____ tangan di sini, ya.",
+   "answer": "Tanda",
+   "en": "Sign here, please.",
+   "gloss": "sign, mark (tanda tangan = signature)"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "Jangan bicara dengan ____ penuh.",
+   "answer": "mulut",
+   "en": "Don't talk with your mouth full.",
+   "gloss": "mouth"
+  }
+ ]
+}

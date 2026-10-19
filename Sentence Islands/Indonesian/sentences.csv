@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Good morning, sir.","Selamat pagi, Pak.",,0,,0,SEED
+2,greetings,"Good evening, ma'am.","Selamat malam, Bu.",,0,,0,SEED
+3,greetings,"How are you, ma'am?","Apa kabar, Bu?",,0,,0,ASK
+4,greetings,"I'm well, thanks. And you, sir?","Baik, terima kasih. Bapak sendiri?",,0,,0,SEED
+5,greetings,Nice to meet you.,Senang bertemu dengan Anda.,,0,,0,SEED
+6,greetings,"Excuse me, what's your name, sir?","Maaf, nama Bapak siapa?",,0,,0,ASK
+7,greetings,"Welcome, please come in.","Selamat datang, silakan masuk.",,0,,0,SEED
+8,greetings,"How is your family, ma'am?","Bagaimana kabar keluarga, Bu?",,0,,0,ASK
+9,greetings,See you tomorrow.,"Sampai besok, ya.",,0,,0,SEED
+10,greetings,"Goodbye, get home safely.","Sampai jumpa, hati-hati di jalan.",,0,,0,SEED
+11,learning,"Sorry, could you speak more slowly?","Maaf, bisa bicara lebih pelan?",,0,,0,SEED
+12,learning,"Sorry, could you say that again?","Maaf, bisa diulang lagi?",,0,,0,SEED
+13,learning,"What does ""macet"" mean?","Kata ""macet"" artinya apa?",,0,,0,ASK
+14,learning,"How do you say ""spoon"" in Indonesian?","Apa bahasa Indonesianya ""spoon""?",,0,,0,ASK
+15,learning,I'm still learning Indonesian.,Saya masih belajar bahasa Indonesia.,,0,,0,SEED
+16,learning,I'm learning so I can talk with you.,Saya belajar supaya bisa bicara dengan Anda.,,0,,0,SEED
+17,learning,Please correct me if I'm wrong.,Tolong koreksi kalau saya salah.,,0,,0,SEED
+18,learning,I only understand a little.,Saya cuma mengerti sedikit.,,0,,0,SEED
+19,learning,"Sorry, I don't understand.","Maaf, saya tidak mengerti.",,0,,0,SEED
+20,learning,How do you write that?,Bagaimana cara menulisnya?,,0,,0,ASK
+21,about-me,I'm from the United States.,Saya dari Amerika Serikat.,,0,,0,SEED
+22,about-me,I live with my family.,Saya tinggal bersama keluarga.,,0,,0,SEED
+23,about-me,I'm the oldest child.,Saya anak pertama.,,0,,0,SEED
+24,about-me,This is my first time in Indonesia.,Ini pertama kali saya ke Indonesia.,,0,,0,SEED
+25,about-me,I like walking and cooking.,Saya suka jalan kaki dan memasak.,,0,,0,SEED
+26,about-me,I'm not very good at languages.,Saya tidak terlalu pintar bahasa.,,0,,0,SEED
+27,about-me,"And you, sir, do you have children?","Kalau Bapak, sudah punya anak?",,0,,0,ASK
+28,about-me,I have one older sister.,Saya punya satu kakak perempuan.,,0,,0,SEED
+29,about-me,"Where are you originally from, ma'am?",Ibu asli dari mana?,,0,,0,ASK
+30,about-me,What are your hobbies?,Hobi Anda apa?,,0,,0,ASK
+31,food,"I'll have one fried rice, please.","Saya pesan nasi goreng satu, ya.",,0,,0,SEED
+32,food,"Not too spicy, please.","Jangan terlalu pedas, ya.",,0,,0,SEED
+33,food,What's good here?,Apa yang enak di sini?,,0,,0,ASK
+34,food,"Wow, this is delicious!","Wah, enak sekali!",,0,,0,SEED
+35,food,I don't eat pork.,Saya tidak makan daging babi.,,0,,0,SEED
+36,food,"Can I have the bill, sir?","Boleh minta bonnya, Pak?",,0,,0,SEED
+37,food,What's this dish called?,Ini nama makanannya apa?,,0,,0,ASK
+38,food,How do you make it?,Bagaimana cara membuatnya?,,0,,0,ASK
+39,food,"I'm full, thank you.","Saya sudah kenyang, terima kasih.",,0,,0,SEED
+40,food,What's your favorite food?,Makanan kesukaan Anda apa?,,0,,0,ASK
+41,directions,"Excuse me, where's the train station?","Permisi, stasiun kereta di mana?",,0,,0,SEED
+42,directions,Is it far from here?,Apakah jauh dari sini?,,0,,0,SEED
+43,directions,"Go straight, then turn right.","Jalan lurus, lalu belok kanan.",,0,,0,SEED
+44,directions,"Excuse me, where's the toilet?","Maaf, toiletnya di mana?",,0,,0,SEED
+45,directions,Can I walk there?,Bisa jalan kaki ke sana?,,0,,0,SEED
+46,directions,Which way to the beach?,"Ke pantai lewat mana, ya?",,0,,0,ASK
+47,directions,"Please stop up ahead, sir.","Tolong berhenti di depan, Pak.",,0,,0,SEED
+48,directions,"Sorry, I'm lost.","Maaf, saya tersesat.",,0,,0,SEED
+49,directions,Can you show me on the map?,Bisa tunjukkan di peta?,,0,,0,SEED
+50,directions,Which way is fastest?,Lewat mana yang paling cepat?,,0,,0,ASK
+51,shopping,"How much is this one, ma'am?","Yang ini berapa, Bu?",,0,,0,SEED
+52,shopping,"Can you go a little lower, ma'am?","Bisa kurang sedikit, Bu?",,0,,0,SEED
+53,shopping,"Wow, that's really expensive.","Wah, mahal sekali.",,0,,0,SEED
+54,shopping,I'm just looking for now.,Saya cuma lihat-lihat dulu.,,0,,0,SEED
+55,shopping,Do you have a bigger size?,Ada ukuran yang lebih besar?,,0,,0,SEED
+56,shopping,Can I pay by card?,Bisa bayar pakai kartu?,,0,,0,SEED
+57,shopping,I'll take this one.,Saya ambil yang ini.,,0,,0,SEED
+58,shopping,Which one sells best?,Yang paling laris yang mana?,,0,,0,ASK
+59,shopping,Where can I buy a SIM card?,Di mana saya bisa beli kartu SIM?,,0,,0,SEED
+60,shopping,"Which one would you pick, ma'am?","Kalau Ibu, pilih yang mana?",,0,,0,ASK
+61,time,What time is it now?,Sekarang jam berapa?,,0,,0,SEED
+62,time,It's three o'clock.,Sekarang jam tiga.,,0,,0,SEED
+63,time,What day is it today?,Hari ini hari apa?,,0,,0,SEED
+64,time,"Where do you usually go on Sundays, sir?",Hari Minggu biasanya Bapak ke mana?,,0,,0,ASK
+65,time,What time does it open?,Bukanya jam berapa?,,0,,0,SEED
+66,time,"Sorry, I'm a little late.","Maaf, saya agak terlambat.",,0,,0,SEED
+67,time,See you at seven tonight.,Sampai jumpa jam tujuh malam.,,0,,0,SEED
+68,time,How long does it take to get there?,Berapa lama ke sana?,,0,,0,SEED
+69,time,I'm free on Saturday.,Saya ada waktu hari Sabtu.,,0,,0,SEED
+70,time,When is the best time to come here?,Kapan waktu terbaik untuk datang ke sini?,,0,,0,ASK
+71,plans,Do you have plans tomorrow?,Besok Anda ada acara?,,0,,0,ASK
+72,plans,Let's go to the market together.,Ayo kita ke pasar bersama.,,0,,0,SEED
+73,plans,I want to go to Bali next month.,Bulan depan saya mau ke Bali.,,0,,0,SEED
+74,plans,Do you want to come along?,Anda mau ikut?,,0,,0,SEED
+75,plans,Maybe next time.,Mungkin lain kali.,,0,,0,SEED
+76,plans,I have to work on Saturday.,Saya harus kerja hari Sabtu.,,0,,0,SEED
+77,plans,Where should we go this weekend?,Akhir pekan ini kita ke mana?,,0,,0,ASK
+78,plans,Let's meet in front of the hotel.,"Kita bertemu di depan hotel, ya.",,0,,0,SEED
+79,plans,I'm planning to stay one week.,Rencananya saya tinggal satu minggu.,,0,,0,SEED
+80,plans,Where do you think we should go?,"Menurut Anda, kami sebaiknya ke mana?",,0,,0,ASK
+81,feelings,I'm really happy to be here.,Saya senang sekali bisa di sini.,,0,,0,SEED
+82,feelings,I'm a little tired.,Saya agak capek.,,0,,0,SEED
+83,feelings,I get nervous when I speak.,Saya gugup kalau bicara.,,0,,0,SEED
+84,feelings,"Don't worry, it's okay.","Jangan khawatir, tidak apa-apa.",,0,,0,SEED
+85,feelings,What makes you happy?,Apa yang membuat Anda bahagia?,,0,,0,ASK
+86,feelings,I miss my family.,Saya rindu keluarga saya.,,0,,0,SEED
+87,feelings,I'm so sorry to hear that.,Saya ikut sedih mendengarnya.,,0,,0,SEED
+88,feelings,That's good news!,Itu kabar baik!,,0,,0,SEED
+89,feelings,Are you okay?,Anda baik-baik saja?,,0,,0,SEED
+90,feelings,What do you do when you feel sad?,Apa yang Anda lakukan kalau sedang sedih?,,0,,0,ASK
+91,work,"Where do you work, sir?",Bapak kerja di mana?,,0,,0,ASK
+92,work,I work in tech.,Saya bekerja di bidang teknologi.,,0,,0,SEED
+93,work,I work from home.,Saya kerja dari rumah.,,0,,0,SEED
+94,work,I have a meeting at ten.,Saya ada rapat jam sepuluh.,,0,,0,SEED
+95,work,How long have you worked here?,Sudah berapa lama kerja di sini?,,0,,0,ASK
+96,work,I'm busy today.,Hari ini saya sibuk.,,0,,0,SEED
+97,work,"Do you like your job, ma'am?",Ibu suka pekerjaannya?,,0,,0,ASK
+98,work,My boss is really nice.,Bos saya baik sekali.,,0,,0,SEED
+99,work,I'm on leave this week.,Minggu ini saya cuti.,,0,,0,SEED
+100,work,What time do you get off work?,Pulang kerja jam berapa?,,0,,0,SEED
+101,travel,I'd like a room for two nights.,Saya mau kamar untuk dua malam.,,0,,0,SEED
+102,travel,"One ticket to Yogyakarta, please.","Satu tiket ke Yogyakarta, ya.",,0,,0,SEED
+103,travel,Is breakfast included?,Sudah termasuk sarapan?,,0,,0,SEED
+104,travel,I'm here on vacation.,Saya di sini untuk liburan.,,0,,0,SEED
+105,travel,Could you take our photo?,Bisa tolong foto kami?,,0,,0,SEED
+106,travel,What places are worth seeing here?,Tempat wisata apa yang bagus di sini?,,0,,0,ASK
+107,travel,My flight leaves at eight.,Pesawat saya berangkat jam delapan.,,0,,0,SEED
+108,travel,Is it safe to swim here?,Apakah aman berenang di sini?,,0,,0,SEED
+109,travel,Which island do you like best?,Pulau mana yang paling Anda suka?,,0,,0,ASK
+110,travel,"Have you ever been to America, sir?",Bapak pernah ke Amerika?,,0,,0,ASK
+111,small-talk,"Hey, how've you been?","Hei, gimana kabarmu?",,0,,0,ASK
+112,small-talk,"It's really hot today, huh?","Hari ini panas banget, ya.",,0,,0,SEED
+113,small-talk,What did you get up to last weekend?,Akhir pekan kemarin kamu ngapain?,,0,,0,ASK
+114,small-talk,I haven't eaten yet. Want to eat together?,"Aku belum makan. Makan bareng, yuk?",,0,,0,SEED
+115,small-talk,Really? No way!,Masa sih? Nggak mungkin!,,0,,0,SEED
+116,small-talk,I already told you yesterday.,Aku udah bilang kemarin.,,0,,0,SEED
+117,small-talk,What kind of music do you like?,Kamu suka musik apa?,,0,,0,ASK
+118,small-talk,"Seriously, it's so good!","Serius, enak banget!",,0,,0,SEED
+119,small-talk,I don't know either.,Aku juga nggak tahu.,,0,,0,SEED
+120,small-talk,Let's hang out again sometime.,"Kapan-kapan kita jalan lagi, ya.",,0,,0,SEED

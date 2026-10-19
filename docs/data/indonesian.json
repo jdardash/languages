@@ -1,0 +1,1113 @@
+{
+ "language": "indonesian",
+ "label": "Indonesian",
+ "bcp47": "id-ID",
+ "resources": [
+  {
+   "label": "DLI Indonesian - six modules with audio",
+   "url": "https://www.livelingua.com/project/dli/indonesian/bahasa",
+   "kind": "listening"
+  },
+  {
+   "label": "Colloquial Jakartan Indonesian - Sneddon, open access",
+   "url": "https://openresearch-repository.anu.edu.au/handle/1885/146284",
+   "kind": "reading"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Complete Indonesian - Byrnes and Nyimas",
+  "free": "DLI Indonesian Basic Course"
+ },
+ "fsiHours": 1440,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Good morning, sir.",
+   "target": "Selamat pagi, Pak.",
+   "topic": "greetings",
+   "audio": "audio/indonesian/t-1.mp3",
+   "promptAudio": "audio/indonesian/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Good evening, ma'am.",
+   "target": "Selamat malam, Bu.",
+   "topic": "greetings",
+   "audio": "audio/indonesian/t-2.mp3",
+   "promptAudio": "audio/indonesian/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "How are you, ma'am?",
+   "target": "Apa kabar, Bu?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/indonesian/t-3.mp3",
+   "promptAudio": "audio/indonesian/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "I'm well, thanks. And you, sir?",
+   "target": "Baik, terima kasih. Bapak sendiri?",
+   "topic": "greetings",
+   "audio": "audio/indonesian/t-4.mp3",
+   "promptAudio": "audio/indonesian/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Nice to meet you.",
+   "target": "Senang bertemu dengan Anda.",
+   "topic": "greetings",
+   "audio": "audio/indonesian/t-5.mp3",
+   "promptAudio": "audio/indonesian/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "Excuse me, what's your name, sir?",
+   "target": "Maaf, nama Bapak siapa?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/indonesian/t-6.mp3",
+   "promptAudio": "audio/indonesian/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Welcome, please come in.",
+   "target": "Selamat datang, silakan masuk.",
+   "topic": "greetings",
+   "audio": "audio/indonesian/t-7.mp3",
+   "promptAudio": "audio/indonesian/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "How is your family, ma'am?",
+   "target": "Bagaimana kabar keluarga, Bu?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/indonesian/t-8.mp3",
+   "promptAudio": "audio/indonesian/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "See you tomorrow.",
+   "target": "Sampai besok, ya.",
+   "topic": "greetings",
+   "audio": "audio/indonesian/t-9.mp3",
+   "promptAudio": "audio/indonesian/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Goodbye, get home safely.",
+   "target": "Sampai jumpa, hati-hati di jalan.",
+   "topic": "greetings",
+   "audio": "audio/indonesian/t-10.mp3",
+   "promptAudio": "audio/indonesian/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Sorry, could you speak more slowly?",
+   "target": "Maaf, bisa bicara lebih pelan?",
+   "topic": "learning",
+   "audio": "audio/indonesian/t-11.mp3",
+   "promptAudio": "audio/indonesian/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Sorry, could you say that again?",
+   "target": "Maaf, bisa diulang lagi?",
+   "topic": "learning",
+   "audio": "audio/indonesian/t-12.mp3",
+   "promptAudio": "audio/indonesian/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does \"macet\" mean?",
+   "target": "Kata \"macet\" artinya apa?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/indonesian/t-13.mp3",
+   "promptAudio": "audio/indonesian/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say \"spoon\" in Indonesian?",
+   "target": "Apa bahasa Indonesianya \"spoon\"?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/indonesian/t-14.mp3",
+   "promptAudio": "audio/indonesian/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm still learning Indonesian.",
+   "target": "Saya masih belajar bahasa Indonesia.",
+   "topic": "learning",
+   "audio": "audio/indonesian/t-15.mp3",
+   "promptAudio": "audio/indonesian/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I'm learning so I can talk with you.",
+   "target": "Saya belajar supaya bisa bicara dengan Anda.",
+   "topic": "learning",
+   "audio": "audio/indonesian/t-16.mp3",
+   "promptAudio": "audio/indonesian/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "Please correct me if I'm wrong.",
+   "target": "Tolong koreksi kalau saya salah.",
+   "topic": "learning",
+   "audio": "audio/indonesian/t-17.mp3",
+   "promptAudio": "audio/indonesian/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I only understand a little.",
+   "target": "Saya cuma mengerti sedikit.",
+   "topic": "learning",
+   "audio": "audio/indonesian/t-18.mp3",
+   "promptAudio": "audio/indonesian/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Sorry, I don't understand.",
+   "target": "Maaf, saya tidak mengerti.",
+   "topic": "learning",
+   "audio": "audio/indonesian/t-19.mp3",
+   "promptAudio": "audio/indonesian/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "How do you write that?",
+   "target": "Bagaimana cara menulisnya?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/indonesian/t-20.mp3",
+   "promptAudio": "audio/indonesian/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from the United States.",
+   "target": "Saya dari Amerika Serikat.",
+   "topic": "about-me",
+   "audio": "audio/indonesian/t-21.mp3",
+   "promptAudio": "audio/indonesian/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I live with my family.",
+   "target": "Saya tinggal bersama keluarga.",
+   "topic": "about-me",
+   "audio": "audio/indonesian/t-22.mp3",
+   "promptAudio": "audio/indonesian/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I'm the oldest child.",
+   "target": "Saya anak pertama.",
+   "topic": "about-me",
+   "audio": "audio/indonesian/t-23.mp3",
+   "promptAudio": "audio/indonesian/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "This is my first time in Indonesia.",
+   "target": "Ini pertama kali saya ke Indonesia.",
+   "topic": "about-me",
+   "audio": "audio/indonesian/t-24.mp3",
+   "promptAudio": "audio/indonesian/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I like walking and cooking.",
+   "target": "Saya suka jalan kaki dan memasak.",
+   "topic": "about-me",
+   "audio": "audio/indonesian/t-25.mp3",
+   "promptAudio": "audio/indonesian/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I'm not very good at languages.",
+   "target": "Saya tidak terlalu pintar bahasa.",
+   "topic": "about-me",
+   "audio": "audio/indonesian/t-26.mp3",
+   "promptAudio": "audio/indonesian/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "And you, sir, do you have children?",
+   "target": "Kalau Bapak, sudah punya anak?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/indonesian/t-27.mp3",
+   "promptAudio": "audio/indonesian/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "I have one older sister.",
+   "target": "Saya punya satu kakak perempuan.",
+   "topic": "about-me",
+   "audio": "audio/indonesian/t-28.mp3",
+   "promptAudio": "audio/indonesian/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "Where are you originally from, ma'am?",
+   "target": "Ibu asli dari mana?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/indonesian/t-29.mp3",
+   "promptAudio": "audio/indonesian/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "What are your hobbies?",
+   "target": "Hobi Anda apa?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/indonesian/t-30.mp3",
+   "promptAudio": "audio/indonesian/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'll have one fried rice, please.",
+   "target": "Saya pesan nasi goreng satu, ya.",
+   "topic": "food",
+   "audio": "audio/indonesian/t-31.mp3",
+   "promptAudio": "audio/indonesian/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "Not too spicy, please.",
+   "target": "Jangan terlalu pedas, ya.",
+   "topic": "food",
+   "audio": "audio/indonesian/t-32.mp3",
+   "promptAudio": "audio/indonesian/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "What's good here?",
+   "target": "Apa yang enak di sini?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/indonesian/t-33.mp3",
+   "promptAudio": "audio/indonesian/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Wow, this is delicious!",
+   "target": "Wah, enak sekali!",
+   "topic": "food",
+   "audio": "audio/indonesian/t-34.mp3",
+   "promptAudio": "audio/indonesian/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "I don't eat pork.",
+   "target": "Saya tidak makan daging babi.",
+   "topic": "food",
+   "audio": "audio/indonesian/t-35.mp3",
+   "promptAudio": "audio/indonesian/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "Can I have the bill, sir?",
+   "target": "Boleh minta bonnya, Pak?",
+   "topic": "food",
+   "audio": "audio/indonesian/t-36.mp3",
+   "promptAudio": "audio/indonesian/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "What's this dish called?",
+   "target": "Ini nama makanannya apa?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/indonesian/t-37.mp3",
+   "promptAudio": "audio/indonesian/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "How do you make it?",
+   "target": "Bagaimana cara membuatnya?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/indonesian/t-38.mp3",
+   "promptAudio": "audio/indonesian/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "I'm full, thank you.",
+   "target": "Saya sudah kenyang, terima kasih.",
+   "topic": "food",
+   "audio": "audio/indonesian/t-39.mp3",
+   "promptAudio": "audio/indonesian/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "What's your favorite food?",
+   "target": "Makanan kesukaan Anda apa?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/indonesian/t-40.mp3",
+   "promptAudio": "audio/indonesian/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where's the train station?",
+   "target": "Permisi, stasiun kereta di mana?",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-41.mp3",
+   "promptAudio": "audio/indonesian/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Is it far from here?",
+   "target": "Apakah jauh dari sini?",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-42.mp3",
+   "promptAudio": "audio/indonesian/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Go straight, then turn right.",
+   "target": "Jalan lurus, lalu belok kanan.",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-43.mp3",
+   "promptAudio": "audio/indonesian/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Excuse me, where's the toilet?",
+   "target": "Maaf, toiletnya di mana?",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-44.mp3",
+   "promptAudio": "audio/indonesian/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Can I walk there?",
+   "target": "Bisa jalan kaki ke sana?",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-45.mp3",
+   "promptAudio": "audio/indonesian/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Which way to the beach?",
+   "target": "Ke pantai lewat mana, ya?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/indonesian/t-46.mp3",
+   "promptAudio": "audio/indonesian/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Please stop up ahead, sir.",
+   "target": "Tolong berhenti di depan, Pak.",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-47.mp3",
+   "promptAudio": "audio/indonesian/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Sorry, I'm lost.",
+   "target": "Maaf, saya tersesat.",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-48.mp3",
+   "promptAudio": "audio/indonesian/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Can you show me on the map?",
+   "target": "Bisa tunjukkan di peta?",
+   "topic": "directions",
+   "audio": "audio/indonesian/t-49.mp3",
+   "promptAudio": "audio/indonesian/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Which way is fastest?",
+   "target": "Lewat mana yang paling cepat?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/indonesian/t-50.mp3",
+   "promptAudio": "audio/indonesian/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this one, ma'am?",
+   "target": "Yang ini berapa, Bu?",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-51.mp3",
+   "promptAudio": "audio/indonesian/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "Can you go a little lower, ma'am?",
+   "target": "Bisa kurang sedikit, Bu?",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-52.mp3",
+   "promptAudio": "audio/indonesian/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Wow, that's really expensive.",
+   "target": "Wah, mahal sekali.",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-53.mp3",
+   "promptAudio": "audio/indonesian/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "I'm just looking for now.",
+   "target": "Saya cuma lihat-lihat dulu.",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-54.mp3",
+   "promptAudio": "audio/indonesian/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Do you have a bigger size?",
+   "target": "Ada ukuran yang lebih besar?",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-55.mp3",
+   "promptAudio": "audio/indonesian/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Can I pay by card?",
+   "target": "Bisa bayar pakai kartu?",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-56.mp3",
+   "promptAudio": "audio/indonesian/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "I'll take this one.",
+   "target": "Saya ambil yang ini.",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-57.mp3",
+   "promptAudio": "audio/indonesian/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Which one sells best?",
+   "target": "Yang paling laris yang mana?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/indonesian/t-58.mp3",
+   "promptAudio": "audio/indonesian/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where can I buy a SIM card?",
+   "target": "Di mana saya bisa beli kartu SIM?",
+   "topic": "shopping",
+   "audio": "audio/indonesian/t-59.mp3",
+   "promptAudio": "audio/indonesian/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Which one would you pick, ma'am?",
+   "target": "Kalau Ibu, pilih yang mana?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/indonesian/t-60.mp3",
+   "promptAudio": "audio/indonesian/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it now?",
+   "target": "Sekarang jam berapa?",
+   "topic": "time",
+   "audio": "audio/indonesian/t-61.mp3",
+   "promptAudio": "audio/indonesian/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three o'clock.",
+   "target": "Sekarang jam tiga.",
+   "topic": "time",
+   "audio": "audio/indonesian/t-62.mp3",
+   "promptAudio": "audio/indonesian/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What day is it today?",
+   "target": "Hari ini hari apa?",
+   "topic": "time",
+   "audio": "audio/indonesian/t-63.mp3",
+   "promptAudio": "audio/indonesian/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Where do you usually go on Sundays, sir?",
+   "target": "Hari Minggu biasanya Bapak ke mana?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/indonesian/t-64.mp3",
+   "promptAudio": "audio/indonesian/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "What time does it open?",
+   "target": "Bukanya jam berapa?",
+   "topic": "time",
+   "audio": "audio/indonesian/t-65.mp3",
+   "promptAudio": "audio/indonesian/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Sorry, I'm a little late.",
+   "target": "Maaf, saya agak terlambat.",
+   "topic": "time",
+   "audio": "audio/indonesian/t-66.mp3",
+   "promptAudio": "audio/indonesian/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "See you at seven tonight.",
+   "target": "Sampai jumpa jam tujuh malam.",
+   "topic": "time",
+   "audio": "audio/indonesian/t-67.mp3",
+   "promptAudio": "audio/indonesian/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "How long does it take to get there?",
+   "target": "Berapa lama ke sana?",
+   "topic": "time",
+   "audio": "audio/indonesian/t-68.mp3",
+   "promptAudio": "audio/indonesian/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "I'm free on Saturday.",
+   "target": "Saya ada waktu hari Sabtu.",
+   "topic": "time",
+   "audio": "audio/indonesian/t-69.mp3",
+   "promptAudio": "audio/indonesian/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "When is the best time to come here?",
+   "target": "Kapan waktu terbaik untuk datang ke sini?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/indonesian/t-70.mp3",
+   "promptAudio": "audio/indonesian/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "Do you have plans tomorrow?",
+   "target": "Besok Anda ada acara?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/indonesian/t-71.mp3",
+   "promptAudio": "audio/indonesian/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Let's go to the market together.",
+   "target": "Ayo kita ke pasar bersama.",
+   "topic": "plans",
+   "audio": "audio/indonesian/t-72.mp3",
+   "promptAudio": "audio/indonesian/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "I want to go to Bali next month.",
+   "target": "Bulan depan saya mau ke Bali.",
+   "topic": "plans",
+   "audio": "audio/indonesian/t-73.mp3",
+   "promptAudio": "audio/indonesian/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Do you want to come along?",
+   "target": "Anda mau ikut?",
+   "topic": "plans",
+   "audio": "audio/indonesian/t-74.mp3",
+   "promptAudio": "audio/indonesian/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Maybe next time.",
+   "target": "Mungkin lain kali.",
+   "topic": "plans",
+   "audio": "audio/indonesian/t-75.mp3",
+   "promptAudio": "audio/indonesian/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I have to work on Saturday.",
+   "target": "Saya harus kerja hari Sabtu.",
+   "topic": "plans",
+   "audio": "audio/indonesian/t-76.mp3",
+   "promptAudio": "audio/indonesian/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Where should we go this weekend?",
+   "target": "Akhir pekan ini kita ke mana?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/indonesian/t-77.mp3",
+   "promptAudio": "audio/indonesian/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Let's meet in front of the hotel.",
+   "target": "Kita bertemu di depan hotel, ya.",
+   "topic": "plans",
+   "audio": "audio/indonesian/t-78.mp3",
+   "promptAudio": "audio/indonesian/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "I'm planning to stay one week.",
+   "target": "Rencananya saya tinggal satu minggu.",
+   "topic": "plans",
+   "audio": "audio/indonesian/t-79.mp3",
+   "promptAudio": "audio/indonesian/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Where do you think we should go?",
+   "target": "Menurut Anda, kami sebaiknya ke mana?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/indonesian/t-80.mp3",
+   "promptAudio": "audio/indonesian/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm really happy to be here.",
+   "target": "Saya senang sekali bisa di sini.",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-81.mp3",
+   "promptAudio": "audio/indonesian/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm a little tired.",
+   "target": "Saya agak capek.",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-82.mp3",
+   "promptAudio": "audio/indonesian/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I get nervous when I speak.",
+   "target": "Saya gugup kalau bicara.",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-83.mp3",
+   "promptAudio": "audio/indonesian/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Don't worry, it's okay.",
+   "target": "Jangan khawatir, tidak apa-apa.",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-84.mp3",
+   "promptAudio": "audio/indonesian/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "What makes you happy?",
+   "target": "Apa yang membuat Anda bahagia?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/indonesian/t-85.mp3",
+   "promptAudio": "audio/indonesian/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I miss my family.",
+   "target": "Saya rindu keluarga saya.",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-86.mp3",
+   "promptAudio": "audio/indonesian/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I'm so sorry to hear that.",
+   "target": "Saya ikut sedih mendengarnya.",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-87.mp3",
+   "promptAudio": "audio/indonesian/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "That's good news!",
+   "target": "Itu kabar baik!",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-88.mp3",
+   "promptAudio": "audio/indonesian/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Are you okay?",
+   "target": "Anda baik-baik saja?",
+   "topic": "feelings",
+   "audio": "audio/indonesian/t-89.mp3",
+   "promptAudio": "audio/indonesian/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "What do you do when you feel sad?",
+   "target": "Apa yang Anda lakukan kalau sedang sedih?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/indonesian/t-90.mp3",
+   "promptAudio": "audio/indonesian/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "Where do you work, sir?",
+   "target": "Bapak kerja di mana?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/indonesian/t-91.mp3",
+   "promptAudio": "audio/indonesian/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work in tech.",
+   "target": "Saya bekerja di bidang teknologi.",
+   "topic": "work",
+   "audio": "audio/indonesian/t-92.mp3",
+   "promptAudio": "audio/indonesian/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I work from home.",
+   "target": "Saya kerja dari rumah.",
+   "topic": "work",
+   "audio": "audio/indonesian/t-93.mp3",
+   "promptAudio": "audio/indonesian/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I have a meeting at ten.",
+   "target": "Saya ada rapat jam sepuluh.",
+   "topic": "work",
+   "audio": "audio/indonesian/t-94.mp3",
+   "promptAudio": "audio/indonesian/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "How long have you worked here?",
+   "target": "Sudah berapa lama kerja di sini?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/indonesian/t-95.mp3",
+   "promptAudio": "audio/indonesian/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I'm busy today.",
+   "target": "Hari ini saya sibuk.",
+   "topic": "work",
+   "audio": "audio/indonesian/t-96.mp3",
+   "promptAudio": "audio/indonesian/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "Do you like your job, ma'am?",
+   "target": "Ibu suka pekerjaannya?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/indonesian/t-97.mp3",
+   "promptAudio": "audio/indonesian/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "My boss is really nice.",
+   "target": "Bos saya baik sekali.",
+   "topic": "work",
+   "audio": "audio/indonesian/t-98.mp3",
+   "promptAudio": "audio/indonesian/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I'm on leave this week.",
+   "target": "Minggu ini saya cuti.",
+   "topic": "work",
+   "audio": "audio/indonesian/t-99.mp3",
+   "promptAudio": "audio/indonesian/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "What time do you get off work?",
+   "target": "Pulang kerja jam berapa?",
+   "topic": "work",
+   "audio": "audio/indonesian/t-100.mp3",
+   "promptAudio": "audio/indonesian/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'd like a room for two nights.",
+   "target": "Saya mau kamar untuk dua malam.",
+   "topic": "travel",
+   "audio": "audio/indonesian/t-101.mp3",
+   "promptAudio": "audio/indonesian/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "One ticket to Yogyakarta, please.",
+   "target": "Satu tiket ke Yogyakarta, ya.",
+   "topic": "travel",
+   "audio": "audio/indonesian/t-102.mp3",
+   "promptAudio": "audio/indonesian/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Is breakfast included?",
+   "target": "Sudah termasuk sarapan?",
+   "topic": "travel",
+   "audio": "audio/indonesian/t-103.mp3",
+   "promptAudio": "audio/indonesian/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "I'm here on vacation.",
+   "target": "Saya di sini untuk liburan.",
+   "topic": "travel",
+   "audio": "audio/indonesian/t-104.mp3",
+   "promptAudio": "audio/indonesian/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Could you take our photo?",
+   "target": "Bisa tolong foto kami?",
+   "topic": "travel",
+   "audio": "audio/indonesian/t-105.mp3",
+   "promptAudio": "audio/indonesian/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "What places are worth seeing here?",
+   "target": "Tempat wisata apa yang bagus di sini?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/indonesian/t-106.mp3",
+   "promptAudio": "audio/indonesian/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "My flight leaves at eight.",
+   "target": "Pesawat saya berangkat jam delapan.",
+   "topic": "travel",
+   "audio": "audio/indonesian/t-107.mp3",
+   "promptAudio": "audio/indonesian/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Is it safe to swim here?",
+   "target": "Apakah aman berenang di sini?",
+   "topic": "travel",
+   "audio": "audio/indonesian/t-108.mp3",
+   "promptAudio": "audio/indonesian/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Which island do you like best?",
+   "target": "Pulau mana yang paling Anda suka?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/indonesian/t-109.mp3",
+   "promptAudio": "audio/indonesian/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Have you ever been to America, sir?",
+   "target": "Bapak pernah ke Amerika?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/indonesian/t-110.mp3",
+   "promptAudio": "audio/indonesian/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "Hey, how've you been?",
+   "target": "Hei, gimana kabarmu?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/indonesian/t-111.mp3",
+   "promptAudio": "audio/indonesian/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "It's really hot today, huh?",
+   "target": "Hari ini panas banget, ya.",
+   "topic": "small-talk",
+   "audio": "audio/indonesian/t-112.mp3",
+   "promptAudio": "audio/indonesian/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "What did you get up to last weekend?",
+   "target": "Akhir pekan kemarin kamu ngapain?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/indonesian/t-113.mp3",
+   "promptAudio": "audio/indonesian/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "I haven't eaten yet. Want to eat together?",
+   "target": "Aku belum makan. Makan bareng, yuk?",
+   "topic": "small-talk",
+   "audio": "audio/indonesian/t-114.mp3",
+   "promptAudio": "audio/indonesian/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Really? No way!",
+   "target": "Masa sih? Nggak mungkin!",
+   "topic": "small-talk",
+   "audio": "audio/indonesian/t-115.mp3",
+   "promptAudio": "audio/indonesian/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "I already told you yesterday.",
+   "target": "Aku udah bilang kemarin.",
+   "topic": "small-talk",
+   "audio": "audio/indonesian/t-116.mp3",
+   "promptAudio": "audio/indonesian/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "What kind of music do you like?",
+   "target": "Kamu suka musik apa?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/indonesian/t-117.mp3",
+   "promptAudio": "audio/indonesian/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Seriously, it's so good!",
+   "target": "Serius, enak banget!",
+   "topic": "small-talk",
+   "audio": "audio/indonesian/t-118.mp3",
+   "promptAudio": "audio/indonesian/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "I don't know either.",
+   "target": "Aku juga nggak tahu.",
+   "topic": "small-talk",
+   "audio": "audio/indonesian/t-119.mp3",
+   "promptAudio": "audio/indonesian/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Let's hang out again sometime.",
+   "target": "Kapan-kapan kita jalan lagi, ya.",
+   "topic": "small-talk",
+   "audio": "audio/indonesian/t-120.mp3",
+   "promptAudio": "audio/indonesian/e-120.mp3"
+  }
+ ]
+}

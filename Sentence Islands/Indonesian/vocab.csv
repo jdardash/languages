@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,aku,,pron,"I, me (casual; -ku = my)",Aku lapar sekali.,,I'm really hungry.
+2,kau,,pron,"you (very casual; songs, films)","Kau tahu itu, kan?",,"You know that, right?"
+3,yang,,part,"that, which, who (links a description)",Yang merah itu punya saya.,,The red one is mine.
+4,tidak,,adv,"not, no (casual: nggak, gak)",Saya tidak makan daging.,,I don't eat meat.
+5,itu,,pron,"that, those; the",Itu rumah saya.,,That's my house.
+6,ini,,pron,"this, these","Ini teman saya, Rina.",,This is my friend Rina.
+7,apa,,pron,what (tidak apa-apa = it's okay),Ini apa namanya?,,What's this called?
+8,dia,,pron,"he, she (-nya = his, her)",Dia guru saya.,,She's my teacher.
+9,dan,,conj,and,Saya mau kopi dan roti.,,I'd like coffee and bread.
+10,di,,prep,"in, at, on",Saya ada di hotel.,,I'm at the hotel.
+11,akan,,adv,"will, going to",Saya akan datang besok.,,I'll come tomorrow.
+12,kita,,pron,"we, us (including the listener)",Kita makan di mana?,,Where shall we eat?
+13,untuk,,prep,"for, to",Kamar untuk dua orang.,,A room for two people.
+14,bisa,,verb,"can, be able to",Anda bisa bahasa Inggris?,,Can you speak English?
+15,tak,,adv,not (short for tidak),Tak ada yang tahu.,,Nobody knows.
+16,dengan,,prep,with,Saya datang dengan teman.,,I came with a friend.
+17,ada,,verb,there is; to have; be (somewhere),Ada kamar kosong?,,Is there a free room?
+18,tahu,,verb,to know (a fact) (casual: tau); also tofu,Saya tidak tahu.,,I don't know.
+19,mereka,,pron,"they, them",Mereka dari Bali.,,They're from Bali.
+20,Anda,,pron,"you (polite, to strangers)",Anda dari mana?,,Where are you from?
+21,dari,,prep,"from, of",Dia baru pulang dari kantor.,,She just got home from the office.
+22,saya,,pron,"I, me (polite, everyday)",Saya belajar bahasa Indonesia.,,I'm learning Indonesian.
+23,melakukan,,verb,to do (lakukan),Saya sudah melakukan yang terbaik.,,I did my best.
+24,ya,,interj,yes; right? okay? (at the end),"Ya, saya mengerti.",,"Yes, I understand."
+25,baik,,adj,"good, kind; fine (baik-baik saja = fine)",Saya baik-baik saja.,,I'm doing fine.
+26,tapi,,conj,but (formal: tetapi),"Enak, tapi pedas sekali.",,"It's tasty, but very spicy."
+27,kami,,pron,"we, us (not you); same in Tagalog",Kami dari Amerika.,,We're from America.
+28,harus,,verb,"must, have to",Saya harus pergi sekarang.,,I have to go now.
+29,pada,,prep,"on, at, to (formal)",Rapatnya pada hari Senin.,,The meeting is on Monday.
+30,ke,,prep,to (a place),Saya mau ke pantai.,,I want to go to the beach.
+31,orang,,noun,"person, people",Ada berapa orang?,,How many people?
+32,sudah,,adv,already (casual: udah),Saya sudah makan.,,I've already eaten.
+33,kamu,,pron,"you (casual, friends and peers)",Kamu mau ke mana?,,Where are you going?
+34,sini,,adv,"here (di sini, ke sini)",Saya baru di sini.,,I'm new here.
+35,melihat,,verb,"to see, look (lihat)",Saya mau melihat-lihat dulu.,,I'd like to look around first.
+36,semua,,pron,"all, everyone (semuanya = everything)",Semua orang suka nasi goreng.,,Everyone likes fried rice.
+37,ingin,,verb,"to want, wish (more formal than mau)",Saya ingin belajar memasak.,,I want to learn to cook.
+38,saja,,adv,"just, only (casual: aja)","Air putih saja, terima kasih.",,"Just water, thanks."
+39,adalah,,verb,"is, are (formal, before nouns)",Ini adalah kota yang indah.,,This is a beautiful city.
+40,seperti,,prep,"like, as",Rasanya seperti ayam.,,It tastes like chicken.
+41,pergi,,verb,"to go, leave",Kami pergi ke pasar.,,We're going to the market.
+42,jika,,conj,if (formal; spoken: kalau),"Jika hujan, kami tinggal di rumah.",,"If it rains, we stay home."
+43,hanya,,adv,"only, just",Saya hanya punya uang tunai.,,I only have cash.
+44,dalam,,prep,"in, inside (di dalam); deep",Kuncinya di dalam tas.,,The key is in the bag.
+45,bukan,,adv,not (with nouns); isn't it?,Itu bukan tas saya.,,That's not my bag.
+46,sekarang,,adv,now,Saya mau pulang sekarang.,,I want to go home now.
+47,jadi,,conj,so; to become,"Jadi, kita berangkat jam berapa?",,"So, what time do we leave?"
+48,benar,,adj,"true, right (benar-benar = really)","Ya, itu benar.",,"Yes, that's right."
+49,bagaimana,,adv,how (casual: gimana),Bagaimana kalau besok saja?,,How about tomorrow instead?
+50,punya,,verb,"to have, own",Saya punya dua anak.,,I have two kids.
+51,mengatakan,,verb,to say (kata; katakan = say it),Dokter mengatakan saya harus istirahat.,,The doctor said I have to rest.
+52,jangan,,adv,don't (telling someone not to),Jangan lupa bawa payung.,,Don't forget to bring an umbrella.
+53,lagi,,adv,"again, more (Tagalog lagi = always)","Satu lagi, ya.",,"One more, please."
+54,lebih,,adv,"more, -er (lebih besar = bigger)",Yang ini lebih murah.,,This one is cheaper.
+55,ayo,,interj,"come on, let's",Ayo kita makan!,,Let's eat!
+56,mana,,pron,"where, which (di mana = where)",Kamu tinggal di mana?,,Where do you live?
+57,satu,,num,one,"Kopi susu satu, ya.",,"One coffee with milk, please."
+58,mungkin,,adv,"maybe, possibly",Mungkin besok hujan.,,Maybe it'll rain tomorrow.
+59,pikir,,verb,to think (berpikir),Saya pikir dia sudah pulang.,,I think she's gone home.
+60,kalian,,pron,you all (casual plural),Kalian dari mana?,,Where are you guys from?
+61,karena,,conj,because,Saya pulang karena capek.,,I'm going home because I'm tired.
+62,sangat,,adv,very (before the word),Kamarnya sangat bersih.,,The room is very clean.
+63,anak,,noun,"child, kid (same in Tagalog)",Anak saya umurnya lima tahun.,,My kid is five years old.
+64,siapa,,pron,who (also asks names),Siapa orang itu?,,Who is that person?
+65,hei,,interj,hey,"Hei, tunggu saya!",,"Hey, wait for me!"
+66,mau,,verb,"to want, will (everyday)",Saya mau tidur sebentar.,,I want to nap for a bit.
+67,dengar,,verb,"to hear, listen (mendengar)","Maaf, saya tidak dengar.",,"Sorry, I didn't hear."
+68,juga,,adv,"also, too",Saya juga suka kopi.,,I like coffee too.
+69,apakah,,part,question marker (formal yes or no),Apakah toko ini buka?,,Is this shop open?
+70,pernah,,adv,"ever, once (have done)",Kamu pernah ke Bali?,,Have you ever been to Bali?
+71,hal,,noun,"thing, matter",Itu hal yang penting.,,That's an important thing.
+72,terima,,verb,to receive (menerima); terima kasih = thanks,"Terima kasih banyak, Pak.",,"Thank you very much, sir."
+73,membuat,,verb,to make (buat),Ibu saya suka membuat kue.,,My mom likes making cakes.
+74,kembali,,verb,to come back; also: you're welcome,Saya kembali jam lima.,,I'll be back at five.
+75,saat,,noun,"moment, time; when",Saat itu saya masih kecil.,,At that time I was still little.
+76,telah,,adv,"already, have (formal of sudah)",Mereka telah pulang.,,They've gone home.
+77,oke,,interj,okay,"Oke, sampai besok!",,"Okay, see you tomorrow!"
+78,ayah,,noun,"father, dad",Ayah saya suka memancing.,,My father likes fishing.
+79,sana,,adv,"there, over there (di sana)",Halte busnya di sana.,,The bus stop is over there.
+80,hari,,noun,day (Tagalog hari = king),Saya kerja lima hari seminggu.,,I work five days a week.
+81,memberikan,,verb,to give (beri),Saya mau memberikan ini untuk Ibu.,,"I'd like to give this to you, ma'am."
+82,begitu,,adv,"like that, so (oh begitu = I see)","Oh, begitu. Terima kasih.",,"Oh, I see. Thank you."
+83,datang,,verb,"to come, arrive",Terima kasih sudah datang.,,Thanks for coming.
+84,kenapa,,adv,why (everyday),Kenapa kamu tertawa?,,Why are you laughing?
+85,atau,,conj,or,Teh atau kopi?,,Tea or coffee?
+86,bicara,,verb,"to speak, talk (berbicara)",Dia bicara bahasa Jawa.,,She speaks Javanese.
+87,sesuatu,,pron,something,Saya lupa sesuatu di kamar.,,I forgot something in the room.
+88,banyak,,adj,"many, a lot",Di sini banyak orang.,,There are a lot of people here.
+89,tentang,,prep,about,Ini buku tentang Bali.,,This is a book about Bali.
+90,ibu,,noun,mother; ma'am (Bu for short),Ibu saya pintar memasak.,,My mom is a great cook.
+91,kasih,,verb,to give (spoken); love; in terima kasih,"Kasih saya dua, ya.",,"Give me two, please."
+92,maaf,,interj,"sorry, excuse me","Maaf, saya tidak sengaja.",,"Sorry, I didn't mean to."
+93,menjadi,,verb,to become (jadi),Dia ingin menjadi dokter.,,She wants to become a doctor.
+94,terjadi,,verb,to happen,Apa yang terjadi?,,What happened?
+95,bilang,,verb,"to say, tell (everyday)",Dia bilang dia sudah makan.,,He said he already ate.
+96,lain,,adj,"other, different",Saya mau yang lain.,,I'd like a different one.
+97,seorang,,num,"a, one (before a person)",Dia seorang dokter.,,She's a doctor.
+98,diri,,noun,self (jaga diri = take care),"Jaga diri baik-baik, ya.",,Take good care of yourself.
+99,waktu,,noun,time; when,Saya tidak punya waktu.,,I don't have time.
+100,kalau,,conj,"if, when (everyday)","Kalau hujan, kita naik taksi.",,"If it rains, we'll take a taxi."
+101,bahwa,,conj,that (formal; often dropped in speech),Saya tahu bahwa ini sulit.,,I know that this is hard.
+102,keluar,,verb,"to go out, exit (keluarkan = take out)",Pintu keluar di mana?,,Where's the exit?
+103,tunggu,,verb,to wait (menunggu),Saya tunggu di lobi.,,I'll wait in the lobby.
+104,bagus,,adj,"good, nice",Bajunya bagus sekali.,,That shirt is really nice.
+105,mendapatkan,,verb,"to get, obtain (dapat)",Saya sudah mendapatkan tiketnya.,,I've got the tickets.
+106,hidup,,noun,life; to live; alive,Hidup di kota besar itu mahal.,,Life in a big city is expensive.
+107,masih,,adv,still,Kamu masih di kantor?,,Are you still at the office?
+108,tempat,,noun,place,Tempat ini ramai sekali.,,This place is really busy.
+109,memiliki,,verb,"to own, have (formal; milik)",Dia memiliki toko kecil.,,She owns a small shop.
+110,membawa,,verb,"to bring, carry (bawa)",Saya membawa oleh-oleh dari Amerika.,,I brought souvenirs from America.
+111,menemukan,,verb,to find (temu),Saya tidak bisa menemukan hotelnya.,,I can't find the hotel.
+112,berhenti,,verb,to stop (hentikan = stop it),Hujannya sudah berhenti.,,The rain has stopped.
+113,tahun,,noun,year (Tagalog: taon),Saya sudah dua tahun di sini.,,I've been here two years.
+114,malam,,noun,"night, evening",Kami sampai tadi malam.,,We arrived last night.
+115,lalu,,conj,then; last (minggu lalu = last week),"Kami makan, lalu pulang.",,"We ate, then went home."
+116,mengambil,,verb,"to take, pick up (ambil)",Saya mau mengambil foto.,,I want to take a photo.
+117,mati,,verb,"to die; dead, off (phone, power)",HP saya mati.,,My phone died.
+118,rasa,,noun,"taste, flavor; feeling",Rasanya enak sekali.,,It tastes really good.
+119,dapat,,verb,can (formal); to get (spoken),Saya dapat kamar dekat pantai.,,I got a room near the beach.
+120,sedang,,adv,"in the middle of, -ing; medium",Saya sedang belajar.,,I'm studying.
+121,sekali,,adv,very (after the word); once,Kamarnya bagus sekali.,,The room is really nice.
+122,baru,,adj,new; just now (Tagalog: bago),Saya baru sampai.,,I just arrived.
+123,suka,,verb,to like,Saya suka makanan pedas.,,I like spicy food.
+124,rumah,,noun,"house, home",Selamat datang di rumah kami.,,Welcome to our home.
+125,sampai,,prep,until; to arrive (sampai jumpa = see you),Saya kerja sampai jam lima.,,I work until five.
+126,beberapa,,num,"some, several",Saya di sini beberapa hari.,,I'm here for a few days.
+127,maksud,,noun,"meaning, intention (maksudnya = I mean)","Maksud saya, besok pagi.",,I mean tomorrow morning.
+128,salah,,adj,"wrong; mistake, fault","Maaf, saya salah.",,"Sorry, my mistake."
+129,biarkan,,verb,"let, leave it (biar)","Biarkan saja, tidak apa-apa.",,"Leave it, it's fine."
+130,sendiri,,adv,"alone; oneself, by oneself",Saya masak sendiri.,,I cook for myself.
+131,bertemu,,verb,to meet (temu; casual: ketemu),Kita bertemu di mana?,,Where shall we meet?
+132,teman,,noun,friend,Dia teman kerja saya.,,She's my coworker.
+133,sama,,adj,same; with (spoken); sama-sama = you're welcome,Harganya sama saja.,,The price is the same.
+134,mengapa,,adv,why (formal; spoken: kenapa),Mengapa kamu belajar bahasa Indonesia?,,Why are you learning Indonesian?
+135,sebuah,,num,"a, one (for things)",Saya punya sebuah ide.,,I have an idea.
+136,masalah,,noun,problem (tidak masalah = no problem),"Tidak masalah, Pak.",,"No problem, sir."
+137,perlu,,verb,to need,Saya perlu ke ATM.,,I need to go to an ATM.
+138,mencari,,verb,to look for (cari),Saya mencari apotek.,,I'm looking for a pharmacy.
+139,butuh,,verb,to need (membutuhkan),Saya butuh bantuan.,,I need help.
+140,mencoba,,verb,to try (coba),Saya mau mencoba durian.,,I want to try durian.
+141,bersama,,adv,"together, with",Ayo makan bersama.,,Let's eat together.
+142,masuk,,verb,"to enter, come in","Silakan masuk, Bu.",,"Please come in, ma'am."
+143,kan,,part,right? isn't it? (casual tag),"Kamu orang Bali, kan?",,"You're from Bali, right?"
+144,bekerja,,verb,to work (kerja),Ayah saya bekerja di bank.,,My father works at a bank.
+145,cepat,,adj,"fast, quick",Dia bicara terlalu cepat.,,She talks too fast.
+146,percaya,,verb,"to believe, trust",Saya tidak percaya!,,I can't believe it!
+147,ia,,pron,"he, she (formal, written)",Ia sudah lama tinggal di sini.,,He's lived here a long time.
+148,pasti,,adv,"surely, must be",Kamu pasti capek.,,You must be tired.
+149,besar,,adj,"big, large",Rumahnya besar sekali.,,Their house is really big.
+150,ketika,,conj,when (formal),"Ketika saya sampai, tokonya tutup.",,"When I arrived, the shop was closed."
+151,membantu,,verb,to help (bantu),Bisa membantu saya?,,Can you help me?
+152,mulai,,verb,"to start, begin",Filmnya mulai jam tujuh.,,The movie starts at seven.
+153,tolong,,interj,please (asking a favor); help! (Tagalog: tulong),Tolong bantu saya.,,Please help me.
+154,nama,,noun,name,Nama saya Sam.,,My name is Sam.
+155,cinta,,noun,love (mencintai = to love),Aku cinta kamu.,,I love you.
+156,pak,,noun,"sir, Mr. (short for Bapak)","Terima kasih, Pak.",,"Thank you, sir."
+157,belum,,adv,not yet,Saya belum makan.,,I haven't eaten yet.
+158,tentu,,adv,certainly (tentu saja = of course),Tentu saja boleh.,,Of course you can.
+159,merasa,,verb,to feel (rasa),Saya merasa kurang sehat.,,I'm not feeling well.
+160,dua,,num,two,"Dua tiket, ya.",,"Two tickets, please."
+161,cara,,noun,"way, method",Bagaimana cara bayarnya?,,How do I pay?
+162,minta,,verb,"to ask for, request (meminta)","Minta struknya, ya.",,Can I have the receipt?
+163,selamat,,interj,safe; congrats; good (greetings); Tagalog salamat = thanks,"Selamat ulang tahun, ya!",,Happy birthday!
+164,cukup,,adj,enough; fairly,"Sudah cukup, terima kasih.",,"That's enough, thanks."
+165,memberi tahu,,verb,"to tell, let know (beri tahu)",Saya akan memberi tahu Anda.,,I'll let you know.
+166,selalu,,adv,always,Dia selalu terlambat.,,He's always late.
+167,mengerti,,verb,to understand (casual: ngerti),Anda mengerti maksud saya?,,Do you understand what I mean?
+168,seseorang,,pron,someone,Ada seseorang di luar.,,Someone's outside.
+169,atas,,prep,"above, on top (di atas); Tagalog: taas",Tasnya di atas meja.,,The bag is on the table.
+170,setelah,,conj,after,"Setelah makan, kita jalan-jalan.",,"After eating, we'll go for a walk."
+171,kali,,noun,"time, times (dua kali = twice)",Saya sudah dua kali ke sini.,,I've been here twice.
+172,pria,,noun,man (formal; laki-laki is everyday),Toilet pria di sebelah kiri.,,The men's room is on the left.
+173,sedikit,,adj,"a little, few",Saya bisa sedikit bahasa Indonesia.,,I speak a little Indonesian.
+174,bahkan,,adv,even,Bahkan anak kecil tahu itu.,,Even little kids know that.
+175,oleh,,prep,by (oleh-oleh = souvenirs),Buku ini ditulis oleh ayah saya.,,This book was written by my father.
+176,tetap,,adv,"still, remain, stay",Dia tetap tenang.,,She stayed calm.
+177,berada,,verb,to be (located),Hotelnya berada di pusat kota.,,The hotel is in the city center.
+178,lama,,adj,long (time); old (not new),Sudah lama tidak bertemu!,,Long time no see!
+179,makan,,verb,to eat,Kami makan jam tujuh.,,We eat at seven.
+180,uang,,noun,money (casual: duit),Saya tidak bawa uang tunai.,,I didn't bring cash.
+181,luar,,noun,outside (di luar),Kita duduk di luar saja.,,Let's just sit outside.
+182,sayang,,noun,"dear, darling; what a pity (sayang sekali)","Sayang sekali, saya tidak bisa datang.",,"What a pity, I can't come."
+183,tinggal,,verb,"to live, stay; be left",Saya tinggal di Texas.,,I live in Texas.
+184,jalan,,noun,"street, road; to walk (spoken)",Jalan ini macet sekali.,,This road is really jammed.
+185,sebagai,,prep,as,Saya bekerja sebagai perawat.,,I work as a nurse.
+186,wanita,,noun,woman (polite),Toilet wanita di atas.,,The women's room is upstairs.
+187,kecil,,adj,"small, little",Kamarnya kecil tapi bersih.,,The room is small but clean.
+188,kepada,,prep,"to (a person, formal)",Berikan ini kepada Ibu Ani.,,Give this to Mrs. Ani.
+189,terlalu,,adv,too (too much),Ini terlalu mahal.,,This is too expensive.
+190,ikut,,verb,"to come along, join (mengikuti = follow)",Boleh saya ikut?,,Can I come along?
+191,pertama,,num,first,Siapa yang datang pertama?,,Who came first?
+192,senang,,adj,"happy, glad; to enjoy",Saya senang belajar bahasa.,,I enjoy learning languages.
+193,yakin,,adj,"sure, certain",Kamu yakin tidak mau?,,Are you sure you don't want any?
+194,dunia,,noun,world,"Dunia ini kecil, ya.",,"Small world, isn't it?"
+195,boleh,,verb,"may, be allowed",Boleh saya duduk di sini?,,May I sit here?
+196,mari,,interj,let's (polite); also a polite goodbye,Mari kita mulai.,,Let's begin.
+197,setiap,,adj,"every, each",Saya minum kopi setiap pagi.,,I drink coffee every morning.
+198,meninggalkan,,verb,to leave (behind) (tinggal),Saya meninggalkan tas di taksi.,,I left my bag in the taxi.
+199,ingat,,verb,to remember,Saya ingat Anda!,,I remember you!
+200,selama,,prep,"during, for (a time)",Saya di sini selama seminggu.,,I'm here for a week.
+201,bagi,,prep,"for, to (formal); to divide","Bagi saya, ini terlalu pedas.",,"For me, this is too spicy."
+202,tangan,,noun,"hand, arm","Cuci tangan dulu, ya.",,Wash your hands first.
+203,sebelum,,conj,before,Telepon saya sebelum datang.,,Call me before you come.
+204,gadis,,noun,"girl, young woman",Gadis itu adik saya.,,That girl is my little sister.
+205,mobil,,noun,car,Mobil saya warna putih.,,My car is white.
+206,menggunakan,,verb,to use (guna; casual: pakai),Saya jarang menggunakan uang tunai.,,I rarely use cash.
+207,dulu,,adv,first (before something else); in the past,"Saya mandi dulu, ya.",,I'll shower first.
+208,tanpa,,prep,without,"Kopi tanpa gula, ya.",,"Coffee without sugar, please."
+209,takut,,adj,"afraid, scared",Saya takut anjing.,,I'm afraid of dogs.
+210,keluarga,,noun,family,Keluarga saya di Amerika.,,My family is in America.
+211,sebenarnya,,adv,"actually, in fact",Sebenarnya saya belum siap.,,"Actually, I'm not ready yet."
+212,selesai,,verb,"finished, done (menyelesaikan = to finish)",Saya sudah selesai.,,I'm done.
+213,buruk,,adj,bad,Sinyal di sini buruk.,,The signal here is bad.
+214,jam,,noun,"hour; o'clock; watch, clock",Saya sudah menunggu satu jam.,,I've waited an hour.
+215,harap,,verb,to hope (berharap),Saya harap Anda suka.,,I hope you like it.
+216,tidur,,verb,to sleep,Saya tidur jam sepuluh.,,I go to bed at ten.
+217,memang,,adv,"indeed, really (casual: emang)","Memang enak, kan?",,"It really is good, isn't it?"
+218,para,,part,plural marker for people (para tamu),Para tamu sudah datang.,,The guests have arrived.
+219,pulang,,verb,to go home,Saya pulang jam enam.,,I go home at six.
+220,polisi,,noun,"police, police officer",Kantor polisi di mana?,,Where's the police station?
+221,yah,,interj,"oh well, oh no (disappointment)","Yah, hujan lagi.",,"Oh no, it's raining again."
+222,berapa,,pron,"how much, how many","Harganya berapa, Pak?",,"How much is it, sir?"
+223,terus,,adv,straight on; keep (doing); then,Jalan terus saja.,,Just keep going straight.
+224,kemudian,,adv,"then, afterwards",Kemudian kami makan malam.,,Then we had dinner.
+225,kata,,noun,word,Kata ini sulit diucapkan.,,This word is hard to say.
+226,sakit,,adj,"sick, painful (same in Tagalog)",Kepala saya sakit.,,My head hurts.
+227,siap,,adj,ready,Kamu sudah siap?,,Are you ready?
+228,tahan,,verb,"to hold, bear (bertahan = hold out)",Saya tidak tahan pedas.,,I can't handle spicy food.
+229,terakhir,,adj,"last, final",Ini bus terakhir?,,Is this the last bus?
+230,gila,,adj,crazy; wow (casual),Macetnya gila hari ini!,,The traffic is crazy today!
+231,pun,,part,"also, even (attaches to a word)",Saya pun tidak tahu.,,I don't know either.
+232,kepala,,noun,head; chief,Dia kepala sekolah di sini.,,She's the principal here.
+233,depan,,noun,front (di depan = in front),Mobilnya parkir di depan.,,The car is parked in front.
+234,segera,,adv,"soon, right away",Saya segera kembali.,,I'll be right back.
+235,pekerjaan,,noun,"job, work (kerja)",Pekerjaan saya cukup santai.,,My job is fairly relaxed.
+236,seharusnya,,adv,"should have, supposed to",Seharusnya saya datang lebih awal.,,I should have come earlier.
+237,lupa,,verb,to forget,"Maaf, saya lupa nama Anda.",,"Sorry, I forgot your name."
+238,menurut,,prep,according to (menurut saya = I think),"Menurut saya, ini lebih enak.",,"In my opinion, this is tastier."
+239,halo,,interj,hello (also on the phone),"Halo, ini dengan siapa?",,"Hello, who's speaking?"
+240,tanya,,verb,to ask (bertanya),Boleh saya tanya sesuatu?,,May I ask something?
+241,terlihat,,verb,"to look, seem; be visible",Kamu terlihat capek.,,You look tired.
+242,bawah,,noun,"bottom, below (di bawah = under)",Kucingnya di bawah meja.,,The cat is under the table.
+243,hati,,noun,heart (feelings); liver,Dia baik hati.,,He's kind-hearted.
+244,kota,,noun,"city, town",Saya suka kota ini.,,I like this city.
+245,tepat,,adj,"exact, right; on time (tepat waktu)",Busnya datang tepat waktu.,,The bus came on time.
+246,biasa,,adj,"usual, ordinary (biasa saja = so-so)",Rasanya biasa saja.,,It tastes just okay.
+247,mata,,noun,eye (same in Tagalog),Mata saya merah.,,My eyes are red.
+248,mohon,,verb,"please, request (formal)",Mohon tunggu sebentar.,,Please wait a moment.
+249,bagian,,noun,"part, section",Bagian ini paling enak.,,This part is the tastiest.
+250,cerita,,noun,story (ceritakan = tell about),Ceritanya lucu sekali.,,The story is really funny.
+251,sepertinya,,adv,"it seems, looks like",Sepertinya mau hujan.,,Looks like it's going to rain.
+252,tenang,,adj,"calm, quiet","Tenang saja, semua aman.",,"Relax, everything's fine."
+253,bodoh,,adj,"stupid, silly",Maaf kalau pertanyaan saya bodoh.,,Sorry if my question is silly.
+254,sebentar,,adv,"a moment, briefly","Sebentar, saya cari dulu.",,"One moment, let me look."
+255,tua,,adj,"old (people, things); orang tua = parents",Orang tua saya tinggal di Ohio.,,My parents live in Ohio.
+256,kemari,,adv,"here, this way (toward the speaker)","Ayo, kemari sebentar.",,Come here a sec.
+257,manusia,,noun,"human, human being",Semua manusia butuh tidur.,,Every human needs sleep.
+258,tiga,,num,three,Tiga hari lagi saya pulang.,,I go home in three days.
+259,kira,,verb,"to guess, think (kira-kira = about)",Kira-kira berapa lama?,,About how long?
+260,berhasil,,verb,"to succeed, manage",Saya berhasil memesan tiket.,,I managed to book the tickets.
+261,sungguh,,adv,"really, truly",Pemandangannya sungguh indah.,,The view is truly beautiful.
+262,air,,noun,water,Airnya dingin sekali.,,The water is really cold.
+263,kehilangan,,verb,to lose (hilang),Saya kehilangan dompet.,,I lost my wallet.
+264,menyelamatkan,,verb,"to save, rescue (selamat)","Terima kasih, kamu menyelamatkan saya.",,"Thanks, you saved me."
+265,duduk,,verb,to sit,Silakan duduk di sini.,,Please sit here.
+266,nanti,,adv,later (sampai nanti = see you later),Nanti saya telepon.,,I'll call later.
+267,pintu,,noun,door (Tagalog: pinto),Tolong tutup pintunya.,,Please close the door.
+268,lepaskan,,verb,"let go, take off (lepas = off, loose)",Silakan lepaskan sepatu di sini.,,Please take your shoes off here.
+269,hilang,,verb,"lost, missing, gone",Kunci saya hilang.,,My key is lost.
+270,silakan,,interj,"please, go ahead (offering)","Silakan dicoba, Bu.",,"Please try it, ma'am."
+271,pagi,,noun,morning,Besok pagi kita berangkat.,,We leave tomorrow morning.
+272,hai,,interj,hi,"Hai, apa kabar?",,"Hi, how are you?"
+273,bermain,,verb,to play (main),Anak-anak bermain di taman.,,The kids are playing in the park.
+274,tadi,,adv,"earlier (today), just now",Tadi pagi hujan.,,It rained this morning.
+275,hebat,,adj,"great, amazing",Bahasa Indonesia kamu hebat!,,Your Indonesian is great!
+276,jauh,,adj,far,Rumah saya jauh dari kantor.,,My house is far from the office.
+277,terbaik,,adj,best (baik),Ini sate terbaik di kota.,,This is the best satay in town.
+278,penting,,adj,important,Ini sangat penting.,,This is very important.
+279,mengirim,,verb,to send (kirim),Saya akan mengirim fotonya.,,I'll send the photo.
+280,buat,,prep,for (spoken); to make,Ini buat kamu.,,This is for you.
+281,masa,,noun,"period, time; masa? = no way?",Masa kecil saya di desa.,,I spent my childhood in a village.
+282,aneh,,adj,"strange, weird",Rasanya agak aneh.,,It tastes a bit strange.
+283,seluruh,,adj,"whole, entire",Seluruh keluarga datang.,,The whole family came.
+284,memakai,,verb,"to wear, use (pakai)",Dia memakai baju merah.,,She's wearing a red shirt.
+285,buka,,verb,to open; open (shops),Tolong buka jendelanya.,,Please open the window.
+286,berdua,,adv,"the two of (us, them), as a pair",Kami berdua dari Amerika.,,The two of us are from America.
+287,paling,,adv,"most, -est",Mana yang paling enak?,,Which one is the tastiest?
+288,telepon,,noun,"phone, phone call (also spelled telpon)",Ada telepon untuk Anda.,,There's a call for you.
+289,kenal,,verb,to know (a person),Saya kenal dia.,,I know him.
+290,peduli,,verb,to care,Terima kasih sudah peduli.,,Thanks for caring.
+291,si,,part,before a name or nickname (casual),Si Budi sudah datang.,,Budi's here.
+292,cuma,,adv,"only, just (casual)",Cuma lima ribu.,,Only five thousand.
+293,maka,,conj,"so, therefore (makanya = that's why)",Makanya saya belajar bahasa Indonesia.,,That's why I'm studying Indonesian.
+294,diam,,adj,"quiet, still, silent",Dia diam saja.,,She just stayed quiet.
+295,suatu,,num,"a, some (suatu hari = one day)",Suatu hari saya mau tinggal di sini.,,Someday I want to live here.
+296,panggil,,verb,to call (a name) (memanggil),Panggil saya Sam saja.,,Just call me Sam.
+297,minum,,verb,to drink,Mau minum apa?,,What would you like to drink?
+298,kabar,,noun,news (apa kabar = how are you),Ada kabar dari dia?,,Any news from her?
+299,khawatir,,adj,worried,Ibu saya selalu khawatir.,,My mom always worries.
+300,sekolah,,noun,school,Anak saya masih sekolah.,,My kid is still in school.
+301,istri,,noun,wife,Ini istri saya.,,This is my wife.
+302,menit,,noun,minute,Hotelnya sepuluh menit dari sini.,,The hotel is ten minutes from here.
+303,alasan,,noun,"reason, excuse",Saya punya alasan bagus.,,I have a good reason.
+304,janji,,noun,promise; appointment,Saya ada janji jam dua.,,I have an appointment at two.
+305,tampak,,verb,"to appear, look",Dia tampak senang.,,He looks happy.
+306,milik,,noun,"belongs to, property",Tas ini milik siapa?,,Whose bag is this?
+307,menjaga,,verb,"to look after, guard (jaga)",Dia menjaga anak saya.,,She looks after my kid.
+308,sebelumnya,,adv,"before, previously",Saya belum pernah ke sini sebelumnya.,,I've never been here before.
+309,secara,,prep,"in a way, -ly (secara pribadi = personally)",Bayar secara tunai atau kartu?,,Paying in cash or by card?
+310,segala,,adj,"all kinds, every",Toko ini menjual segala macam barang.,,This shop sells all kinds of things.
+311,besok,,adv,tomorrow,Besok saya kerja.,,I work tomorrow.
+312,lewat,,prep,"via, through; past","Lewat sini, Pak.",,"This way, sir."
+313,berarti,,verb,to mean,Itu berarti kita terlambat.,,That means we're late.
+314,membayar,,verb,to pay (bayar),Saya mau membayar sekarang.,,I'd like to pay now.
+315,kaki,,noun,"foot, leg",Kaki saya sakit.,,My feet hurt.
+316,tunjukkan,,verb,show (menunjukkan),Tolong tunjukkan jalannya.,,Please show me the way.
+317,bulan,,noun,month; moon (Tagalog: buwan),Bulannya terang malam ini.,,The moon is bright tonight.
+318,bergerak,,verb,to move,"Jangan bergerak, saya foto dulu.",,"Don't move, let me take the photo."
+319,hancur,,adj,"smashed, ruined",Layar HP saya hancur.,,My phone screen is smashed.
+320,lari,,verb,to run (berlari),"Ayo lari, busnya datang!",,"Run, the bus is coming!"
+321,sejak,,prep,since,Saya belajar sejak Januari.,,I've been studying since January.
+322,hampir,,adv,almost,Kita hampir sampai.,,We're almost there.
+323,bantuan,,noun,"help, assistance (bantu)",Terima kasih atas bantuannya.,,Thanks for your help.
+324,kapan,,adv,when (question),Kapan kamu pulang?,,When are you going home?
+325,astaga,,interj,oh my gosh,"Astaga, saya lupa!",,"Oh my gosh, I forgot!"
+326,sulit,,adj,"hard, difficult",Ujiannya sulit sekali.,,The exam was really hard.
+327,tetapi,,conj,but (formal of tapi),"Saya mau, tetapi tidak bisa.",,"I'd like to, but I can't."
+328,kamar,,noun,room (kamar mandi = bathroom),Kamar saya di lantai dua.,,My room is on the second floor.
+329,soal,,noun,matter; about; question (on a test),"Soal harga, nanti kita bicarakan.",,We'll talk about the price later.
+330,putri,,noun,daughter (formal); princess,Putri saya kuliah di Boston.,,My daughter is in college in Boston.
+331,sekitar,,prep,"around, about",Sekitar jam tiga.,,Around three o'clock.
+332,rencana,,noun,plan,Apa rencanamu besok?,,What's your plan for tomorrow?
+333,aman,,adj,safe,Barang Anda aman di sini.,,Your things are safe here.
+334,berjalan,,verb,"to walk; to go, run (things)",Kita bisa berjalan ke sana.,,We can walk there.
+335,darah,,noun,blood,Saya mau cek tekanan darah.,,I want to check my blood pressure.
+336,tim,,noun,team,Tim mana yang kamu suka?,,Which team do you like?
+337,kesempatan,,noun,"chance, opportunity",Ini kesempatan bagus untuk belajar.,,This is a good chance to learn.
+338,iya,,interj,"yes (warm, everyday)","Iya, sebentar lagi.",,"Yes, in a moment."
+339,dekat,,adj,"near, close",Hotelnya dekat pantai.,,The hotel is near the beach.
+340,belakang,,noun,"back, behind (di belakang)",Toiletnya di belakang.,,The toilet is in the back.
+341,kedua,,num,second; both,Ini anak kedua saya.,,This is my second child.
+342,jawab,,verb,to answer (menjawab),Dia belum jawab pesan saya.,,She hasn't answered my message.
+343,nah,,interj,"there, see; well then","Nah, itu dia!",,There it is!
+344,kekuatan,,noun,"strength, power (kuat)",Kekuatan tim ini luar biasa.,,This team's strength is amazing.
+345,suara,,noun,"voice, sound",Suaranya bagus sekali.,,Her voice is beautiful.
+346,menarik,,adj,interesting; to pull (tarik),Kotanya menarik sekali.,,The city is really interesting.
+347,menikah,,verb,to get married (nikah),Saya sudah menikah.,,I'm married.
+348,kehidupan,,noun,"life, way of living (hidup)",Kehidupan di sini santai.,,Life here is relaxed.
+349,jelas,,adj,clear,"Sudah jelas, terima kasih.",,"It's clear, thanks."
+350,mudah,,adj,easy,Ini mudah sekali.,,This is really easy.
+351,akhirnya,,adv,"finally, in the end",Akhirnya kita sampai!,,We finally made it!
+352,jatuh,,verb,"to fall, drop",Saya jatuh dari sepeda.,,I fell off my bike.
+353,agar,,conj,so that,Bawa jaket agar tidak dingin.,,Bring a jacket so you don't get cold.
+354,cantik,,adj,"pretty, beautiful",Pantainya cantik sekali.,,The beach is so pretty.
+355,kawan,,noun,"friend, buddy",Dia kawan lama saya.,,He's an old friend of mine.
+356,berakhir,,verb,to end (akhir),Acaranya berakhir jam sembilan.,,The event ends at nine.
+357,bangun,,verb,"to wake up, get up; to build",Saya bangun pagi sekali.,,I wake up really early.
+358,menelepon,,verb,"to phone, call (telepon)",Saya akan menelepon Anda besok.,,I'll call you tomorrow.
+359,dokter,,noun,doctor,Saya perlu ke dokter.,,I need to see a doctor.
+360,pertanyaan,,noun,question (tanya),Saya punya satu pertanyaan.,,I have one question.
+361,menang,,verb,to win,Siapa yang menang?,,Who won?
+362,dasar,,noun,"base, basics (dasar-dasar = the basics)",Saya baru tahu dasar-dasarnya.,,I only know the basics.
+363,saudara,,noun,"sibling, relative; you (formal)",Saya punya tiga saudara.,,I have three siblings.
+364,berubah,,verb,to change (ubah),Kota ini sudah berubah.,,This city has changed.
+365,sadar,,adj,"aware, conscious; to realize",Saya tidak sadar sudah malam.,,I didn't realize it was night.
+366,wajah,,noun,face,Wajahnya mirip ibunya.,,She looks like her mother.
+367,keras,,adj,hard; loud,Musiknya terlalu keras.,,The music is too loud.
+368,memilih,,verb,to choose (pilih),"Susah memilih, semua enak.",,"Hard to choose, it's all good."
+369,tubuh,,noun,body (everyday: badan),Olahraga baik untuk tubuh.,,Exercise is good for the body.
+370,antara,,prep,between (di antara),Hotelnya di antara bank dan pasar.,,The hotel is between the bank and the market.
+371,periksa,,verb,"to check, examine (memeriksa)",Tolong periksa lagi.,,Please check again.
+372,hubungi,,verb,"contact, get in touch (menghubungi)",Hubungi saya kapan saja.,,Contact me anytime.
+373,serius,,adj,serious; seriously? really?,Serius? Murah sekali!,,Seriously? That's so cheap!
+374,kuat,,adj,strong,Kopinya kuat sekali.,,The coffee is really strong.
+375,makanan,,noun,food (makan),Makanan Indonesia enak sekali.,,Indonesian food is delicious.
+376,tutup,,verb,to close; closed,Tokonya tutup hari Minggu.,,The shop is closed on Sundays.
+377,buku,,noun,book,Buku ini bagus sekali.,,This book is really good.
+378,minggu,,noun,week; Minggu = Sunday (Tagalog: linggo),Minggu depan saya libur.,,Next week I'm off.
+379,indah,,adj,"beautiful (views, music)",Lagunya indah sekali.,,The song is beautiful.
+380,membeli,,verb,to buy (beli),Saya mau membeli tiket kereta.,,I'd like to buy a train ticket.
+381,berbeda,,adj,different (beda),Rasanya berbeda dari di Amerika.,,It tastes different from in America.
+382,kapal,,noun,"ship, boat",Kita naik kapal ke Lombok.,,We're taking a boat to Lombok.
+383,hubungan,,noun,"relationship, connection",Hubungan kami baik.,,We have a good relationship.
+384,bohong,,verb,to lie; a lie (berbohong),"Saya tidak bohong, sungguh.",,"I'm not lying, honestly."
+385,pikiran,,noun,"mind, thought (pikir)",Saya berubah pikiran.,,I changed my mind.
+386,menyenangkan,,adj,"fun, pleasant (senang)",Liburannya sangat menyenangkan.,,The vacation was a lot of fun.
+387,kosong,,adj,"empty, free (seat); zero",Kursi ini kosong?,,Is this seat free?
+388,eh,,interj,"hey, oh (getting attention)","Eh, kamu di sini juga?",,"Oh, you're here too?"
+389,entah,,adv,who knows (entahlah = I don't know),"Entah kenapa, saya suka sekali.",,"For some reason, I really love it."
+390,kakak,,noun,older sibling; Kak (polite address),Kakak saya tinggal di Jakarta.,,My older sister lives in Jakarta.
+391,ide,,noun,idea,Itu ide yang bagus.,,That's a good idea.
+392,anjing,,noun,dog (also a very rude insult),Saya punya dua anjing.,,I have two dogs.
+393,meninggal,,verb,to pass away,Kakek saya sudah meninggal.,,My grandfather has passed away.
+394,ruang,,noun,"room, space (ruang tamu = living room)",Kita duduk di ruang tamu.,,Let's sit in the living room.
+395,demi,,prep,for the sake of,Saya bekerja keras demi anak-anak.,,I work hard for my kids.
+396,perjalanan,,noun,"trip, journey (jalan)","Perjalanannya lancar, terima kasih.",,"The trip went smoothly, thanks."
+397,membaca,,verb,to read (baca),Saya belum bisa membaca menu ini.,,I can't read this menu yet.
+398,rahasia,,noun,secret,"Ini rahasia, ya.",,"This is a secret, okay?"
+399,marah,,adj,angry,"Jangan marah, ya.",,Please don't be mad.
+400,barang,,noun,"thing, item; luggage",Barang saya di mobil.,,My stuff is in the car.
+401,naik,,verb,"to go up; to ride, take (transport)",Kita naik bus saja.,,Let's just take the bus.
+402,arti,,noun,meaning (artinya = it means),Apa arti kata ini?,,What does this word mean?
+403,daripada,,prep,"than, rather than",Lebih baik jalan daripada naik taksi.,,Better to walk than take a taxi.
+404,berusaha,,verb,"to try hard, make an effort (usaha)",Saya berusaha bicara bahasa Indonesia.,,I'm trying to speak Indonesian.
+405,laki-laki,,noun,"man, boy, male",Anak saya laki-laki.,,My kid is a boy.
+406,kesalahan,,noun,mistake (salah),"Maaf, itu kesalahan saya.",,"Sorry, that was my mistake."
+407,bayi,,noun,baby,Bayinya sedang tidur.,,The baby is sleeping.
+408,negara,,noun,country,Indonesia negara yang besar.,,Indonesia is a big country.
+409,turun,,verb,to go down; to get off,Saya turun di sini.,,I'll get off here.
+410,belajar,,verb,"to learn, study (ajar)",Saya belajar setiap hari.,,I study every day.
+411,pilihan,,noun,"choice, option (pilih)",Ada pilihan lain?,,Are there other options?
+412,Amerika,,noun,America (Amerika Serikat = the US),Saya orang Amerika.,,I'm American.
+413,melindungi,,verb,to protect (lindung),Topi ini melindungi kepala dari matahari.,,This hat protects your head from the sun.
+414,tinggi,,adj,"tall, high",Gunungnya tinggi sekali.,,The mountain is really high.
+415,muda,,adj,young; light (colors),Kamu masih muda!,,You're still young!
+416,berdiri,,verb,to stand,Kita berdiri di sini saja.,,Let's just stand here.
+417,awal,,noun,"beginning, start; early",Saya datang awal bulan.,,I'm coming at the start of the month.
+418,menuju,,verb,to head toward,Bus ini menuju bandara?,,Does this bus go to the airport?
+419,permisi,,interj,excuse me (to pass or ask),"Permisi, boleh lewat?",,"Excuse me, may I get by?"
+420,langsung,,adv,"directly, straight away",Saya langsung ke hotel.,,I'm going straight to the hotel.
+421,paham,,verb,to understand,"Saya belum paham, maaf.",,"Sorry, I don't get it yet."
+422,kantor,,noun,office,Kantor saya dekat sini.,,My office is near here.
+423,tugas,,noun,"task, duty; homework",Tugas saya belum selesai.,,My work isn't done yet.
+424,pesta,,noun,party (Tagalog: pista),Ada pesta di rumah Rina.,,There's a party at Rina's place.
+425,penuh,,adj,full,"Maaf, kamarnya sudah penuh.",,"Sorry, the rooms are all full."
+426,sendirian,,adv,"alone, by oneself",Kamu datang sendirian?,,Did you come alone?
+427,lima,,num,five (same in Tagalog),"Tunggu lima menit, ya.",,"Wait five minutes, okay?"
+428,tanah,,noun,"land, ground, soil",Tanah di sini subur.,,The soil here is fertile.
+429,suami,,noun,husband,Suami saya orang Bali.,,My husband is Balinese.
+430,adik,,noun,younger sibling,Adik saya masih kuliah.,,My younger brother is still in college.
+431,kecuali,,prep,except,"Semua enak, kecuali yang ini.",,Everything's good except this one.
+432,melalui,,prep,"through, via",Saya pesan melalui aplikasi.,,I ordered through an app.
+433,perasaan,,noun,feeling (rasa),Perasaan saya tidak enak.,,I have a bad feeling.
+434,sebab,,conj,because; cause,"Saya pulang, sebab sudah malam.",,"I'm going home, since it's late."
+435,lucu,,adj,funny; cute,Anjingnya lucu sekali.,,The dog is so cute.
+436,nomor,,noun,number,Boleh minta nomor HP-nya?,,Can I have your phone number?
+437,menulis,,verb,to write (tulis),Saya suka menulis cerita.,,I like writing stories.
+438,guru,,noun,teacher (Tagalog: guro),Guru saya sabar sekali.,,My teacher is very patient.
+439,pesawat,,noun,airplane; phone extension,Pesawatnya sudah mendarat.,,The plane has landed.
+440,api,,noun,fire (Tagalog: apoy),Apinya terlalu besar.,,The flame is too high.
+441,ulang,,verb,to repeat (ulangi; ulang tahun = birthday),Tolong ulangi sekali lagi.,,Please say it again.
+442,pacar,,noun,"boyfriend, girlfriend",Pacar saya orang Medan.,,My girlfriend is from Medan.
+443,sepanjang,,prep,"along, throughout",Kami jalan sepanjang pantai.,,We walked along the beach.
+444,akhir,,noun,end (akhir pekan = weekend),Akhir pekan ini kamu sibuk?,,Are you busy this weekend?
+445,terdengar,,verb,"to sound, be heard (kedengarannya = sounds like)",Rencana itu terdengar bagus.,,That plan sounds good.
+446,film,,noun,"movie, film",Mau menonton film malam ini?,,Want to watch a movie tonight?
+447,terlambat,,adj,late (casual: telat),Keretanya terlambat lagi.,,The train is late again.
+448,semakin,,adv,"more and more, increasingly",Bahasa Indonesia saya semakin bagus.,,My Indonesian keeps getting better.
+449,perintah,,noun,"order, command",Itu perintah bos.,,That's the boss's order.
+450,pesan,,noun,message; to order (food),Saya sudah kirim pesan.,,I already sent a message.
+451,kunci,,noun,key; lock,Kuncinya di mana?,,Where's the key?
+452,sementara,,adv,"temporary; meanwhile, while",Ini hanya sementara.,,This is only temporary.
+453,bahagia,,adj,"happy (deep, lasting)",Semoga kalian bahagia.,,I hope you'll be happy together.
+454,berani,,adj,brave; to dare,Saya tidak berani.,,I don't dare.
+455,semacam,,adj,"a kind of, sort of",Ini semacam sup.,,It's a kind of soup.
+456,tiba,,verb,to arrive,Kami tiba jam delapan.,,We arrived at eight.
+457,panas,,adj,hot,"Hati-hati, piringnya panas.",,"Careful, the plate is hot."
+458,bumi,,noun,"earth, the Earth",Jaga bumi kita.,,Take care of our earth.
+459,kadang-kadang,,adv,"sometimes (also kadang, terkadang)",Kadang-kadang saya lupa.,,Sometimes I forget.
+460,keadaan,,noun,"situation, condition",Bagaimana keadaan Anda?,,How are you doing?
+461,setidaknya,,adv,at least,Setidaknya kita sudah coba.,,At least we tried.
+462,keren,,adj,cool (casual),Kamera kamu keren.,,Your camera is cool.
+463,nyata,,adj,real,"Ini nyata, bukan mimpi.",,"This is real, not a dream."
+464,sentuh,,verb,touch (menyentuh),"Jangan sentuh, ya.",,"Don't touch, okay?"
+465,jelaskan,,verb,explain (menjelaskan),Bisa jelaskan lagi?,,Can you explain again?
+466,bahasa,,noun,language,Bahasa Indonesia tidak terlalu sulit.,,Indonesian isn't too hard.
+467,surat,,noun,letter (Tagalog: sulat),Suratnya sudah sampai.,,The letter has arrived.
+468,mimpi,,noun,dream,"Mimpi indah, ya.",,Sweet dreams.
+469,empat,,num,four (Tagalog: apat),Meja untuk empat orang.,,A table for four.
+470,permainan,,noun,game (main),Permainan ini seru sekali.,,This game is really fun.
+471,beruntung,,adj,lucky (untung),Kamu beruntung sekali!,,You're so lucky!
+472,muncul,,verb,"to appear, show up",Busnya belum muncul.,,The bus hasn't shown up.
+473,omong,,verb,to talk (omong-omong = by the way),"Omong-omong, kamu kerja di mana?",,"By the way, where do you work?"
+474,perusahaan,,noun,company,Saya bekerja di perusahaan kecil.,,I work at a small company.
+475,memegang,,verb,to hold (pegang),Dia memegang tangan saya.,,He held my hand.
+476,setuju,,verb,to agree,Saya setuju dengan Anda.,,I agree with you.
+477,sempurna,,adj,perfect,Cuacanya sempurna hari ini.,,The weather is perfect today.
+478,semoga,,adv,"hopefully, I hope",Semoga cepat sembuh!,,Get well soon!
+479,paman,,noun,uncle,Paman saya tinggal di Bandung.,,My uncle lives in Bandung.
+480,bercanda,,verb,to joke,Saya cuma bercanda.,,I'm just kidding.
+481,pernikahan,,noun,"wedding, marriage (nikah)",Pernikahannya bulan depan.,,The wedding is next month.
+482,menyimpan,,verb,"to keep, store (simpan)",Boleh saya menyimpan tas di sini?,,Can I leave my bag here?
+483,kelas,,noun,class,Kelasnya mulai jam sembilan.,,Class starts at nine.
+484,mesin,,noun,"machine, engine",Mesin cucinya rusak.,,The washing machine is broken.
+485,jumpa,,verb,to meet (sampai jumpa = see you),Sampai jumpa lagi!,,See you again!
+486,sebaiknya,,adv,"it's best to, had better",Sebaiknya kita pergi sekarang.,,We'd better go now.
+487,namun,,conj,however (formal),"Harganya mahal, namun enak.",,"It's pricey, but good."
+488,mengubah,,verb,to change (something) (ubah),Saya mau mengubah pesanan.,,I'd like to change my order.
+489,hati-hati,,adj,careful (hati-hati di jalan = safe travels),"Hati-hati, lantainya licin.",,"Careful, the floor is slippery."
+490,bisnis,,noun,business,Saya ke sini untuk bisnis.,,I'm here on business.
+491,kelihatan,,verb,"to look, seem; be visible",Makanannya kelihatan enak.,,The food looks tasty.
+492,bila,,conj,"if, when (formal)","Bila ada pertanyaan, hubungi saya.",,"If you have questions, contact me."
+493,mundur,,verb,"to move back, back up",Tolong mundur sedikit.,,Please move back a bit.
+494,obat,,noun,medicine,Saya perlu obat sakit kepala.,,I need headache medicine.
+495,sering,,adv,often,Saya sering ke sini.,,I come here often.
+496,sang,,part,"the (respectful, before a title)",Dia sang juara tahun ini.,,She's this year's champion.
+497,kurang,,adv,"less, not quite; lacking",Ini kurang garam.,,This needs more salt.
+498,begini,,adv,like this (casual: gini),Coba begini saja.,,Try it like this.
+499,tanda,,noun,"sign, mark (tanda tangan = signature)","Tanda tangan di sini, ya.",,"Sign here, please."
+500,mulut,,noun,mouth,Jangan bicara dengan mulut penuh.,,Don't talk with your mouth full.
