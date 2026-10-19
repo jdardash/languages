@@ -1,0 +1,4006 @@
+{
+ "language": "chinese",
+ "bcp47": "zh-CN",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "这是我____手机。",
+   "answer": "的",
+   "en": "This is my phone.",
+   "gloss": "possessive and linking particle ('s, of)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____是美国人。",
+   "answer": "我",
+   "en": "I'm American.",
+   "gloss": "I, me"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____饿吗？",
+   "answer": "你",
+   "en": "Are you hungry?",
+   "gloss": "you"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "我到____。",
+   "answer": "了",
+   "en": "I'm here.",
+   "gloss": "marks a change or a finished action"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "我____学生。",
+   "answer": "是",
+   "en": "I'm a student.",
+   "gloss": "to be (am, is, are); yes"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "我____家。",
+   "answer": "在",
+   "en": "I'm at home.",
+   "gloss": "at, in; to be at; -ing"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "____走吧。",
+   "answer": "我们",
+   "en": "Let's go.",
+   "gloss": "we, us"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "____是我朋友。",
+   "answer": "他",
+   "en": "He's my friend.",
+   "gloss": "he, him"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "你忙____？",
+   "answer": "吗",
+   "en": "Are you busy?",
+   "gloss": "turns a statement into a yes/no question"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "我____知道。",
+   "answer": "不",
+   "en": "I don't know.",
+   "gloss": "not, no (bú before a 4th tone)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "这是____？",
+   "answer": "什么",
+   "en": "What is this?",
+   "gloss": "what"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "____，没问题。",
+   "answer": "好",
+   "en": "OK, no problem.",
+   "gloss": "good, well; OK"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "你____时间吗？",
+   "answer": "有",
+   "en": "Do you have time?",
+   "gloss": "to have; there is"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "我马上____来。",
+   "answer": "就",
+   "en": "I'll be right there.",
+   "gloss": "just, right away; then"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "我们吃饭____。",
+   "answer": "吧",
+   "en": "Let's eat.",
+   "gloss": "softens a suggestion (let's, right?)"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "____是我姐姐。",
+   "answer": "她",
+   "en": "She's my older sister.",
+   "gloss": "she, her"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "你____什么？",
+   "answer": "说",
+   "en": "What did you say?",
+   "gloss": "to say, speak"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____是我家。",
+   "answer": "这",
+   "en": "This is my home.",
+   "gloss": "this (also said zhèi)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "我____了。",
+   "answer": "知道",
+   "en": "Got it.",
+   "gloss": "to know (a fact)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "我们____很好。",
+   "answer": "都",
+   "en": "We're all well.",
+   "gloss": "all, both; already"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "你____哪里？",
+   "answer": "去",
+   "en": "Where are you going?",
+   "gloss": "to go"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "今天____冷。",
+   "answer": "很",
+   "en": "It's cold today.",
+   "gloss": "very (often just links an adjective)"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "____是我的同事。",
+   "answer": "他们",
+   "en": "They're my coworkers.",
+   "gloss": "they, them"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "好____！",
+   "answer": "啊",
+   "en": "Sure, sounds good!",
+   "gloss": "adds warmth or surprise (oh, ah)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "我____一杯咖啡。",
+   "answer": "要",
+   "en": "I'd like a coffee.",
+   "gloss": "to want; will; need to"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "你____说英语吗？",
+   "answer": "会",
+   "en": "Can you speak English?",
+   "gloss": "can (a learned skill); will"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "我____是。",
+   "answer": "也",
+   "en": "Me too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "你什么时候____？",
+   "answer": "来",
+   "en": "When are you coming?",
+   "gloss": "to come"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "我____朋友去吃饭。",
+   "answer": "和",
+   "en": "I'm going to eat with a friend.",
+   "gloss": "and, with (joins nouns)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "____是谁？",
+   "answer": "那",
+   "en": "Who is that?",
+   "gloss": "that; then, in that case"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "我____回家。",
+   "answer": "想",
+   "en": "I want to go home.",
+   "gloss": "to want to; to think; to miss"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "这里____很多。",
+   "answer": "人",
+   "en": "It's crowded here.",
+   "gloss": "person, people"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "____，你说得对。",
+   "answer": "对",
+   "en": "Yes, you're right.",
+   "gloss": "right, correct; toward"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "我____时间。",
+   "answer": "没有",
+   "en": "I don't have time.",
+   "gloss": "to not have; there isn't; didn't"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "____我看看。",
+   "answer": "让",
+   "en": "Let me see.",
+   "gloss": "to let; to make (someone do)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "请____门关上。",
+   "answer": "把",
+   "en": "Please close the door.",
+   "gloss": "moves the object before the verb"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "你____什么工作？",
+   "answer": "做",
+   "en": "What do you do for work?",
+   "gloss": "to do, make"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "我____你打电话。",
+   "answer": "给",
+   "en": "I'll call you.",
+   "gloss": "to give; for, to"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____好！",
+   "answer": "你们",
+   "en": "Hi, everyone!",
+   "gloss": "you (more than one)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "我____坐这里吗？",
+   "answer": "可以",
+   "en": "May I sit here?",
+   "gloss": "can, may (allowed)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "____多少钱？",
+   "answer": "这个",
+   "en": "How much is this?",
+   "gloss": "this one (also said zhèige)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "____几点？",
+   "answer": "现在",
+   "en": "What time is it?",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "我____去。",
+   "answer": "没",
+   "en": "I didn't go.",
+   "gloss": "not (with have, and for the past)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "我很好，你____？",
+   "answer": "呢",
+   "en": "I'm good, and you?",
+   "gloss": "and you?; marks an ongoing action"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "我想去，____没时间。",
+   "answer": "但",
+   "en": "I want to go, but I have no time.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "这个____说？",
+   "answer": "怎么",
+   "en": "How do you say this?",
+   "gloss": "how; how come"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "我____家了。",
+   "answer": "到",
+   "en": "I'm home.",
+   "gloss": "to arrive; to, until"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "我____没吃饭。",
+   "answer": "还",
+   "en": "I haven't eaten yet.",
+   "gloss": "still, yet; also (huán: give back)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "你____帮我吗？",
+   "answer": "能",
+   "en": "Can you help me?",
+   "gloss": "can, be able to"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "我____有点累。",
+   "answer": "就是",
+   "en": "I'm just a bit tired.",
+   "gloss": "exactly; it's just that"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____可以吗？",
+   "answer": "这样",
+   "en": "Is this OK?",
+   "gloss": "like this, this way"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "你____我来。",
+   "answer": "跟",
+   "en": "Come with me.",
+   "gloss": "with; and; to follow"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "____下雨，我们就不去。",
+   "answer": "如果",
+   "en": "If it rains, we won't go.",
+   "gloss": "if"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "____很可爱。",
+   "answer": "它",
+   "en": "It's so cute.",
+   "gloss": "it"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "我先____了。",
+   "answer": "走",
+   "en": "I'm heading out.",
+   "gloss": "to walk; to leave"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "我有两____孩子。",
+   "answer": "个",
+   "en": "I have two kids.",
+   "gloss": "general measure word (said ge in phrases)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "____很安静。",
+   "answer": "这里",
+   "en": "It's quiet here.",
+   "gloss": "here (northern speech also 这儿)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "我____个星期去了北京。",
+   "answer": "上",
+   "en": "I went to Beijing last week.",
+   "gloss": "on, above; up; last (week)"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "你说____很好。",
+   "answer": "得",
+   "en": "You speak well.",
+   "gloss": "links a verb to how well (děi: must)"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "我在____电视。",
+   "answer": "看",
+   "en": "I'm watching TV.",
+   "gloss": "to look, watch, read; to visit"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "他是____？",
+   "answer": "谁",
+   "en": "Who is he?",
+   "gloss": "who (also read shuí)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "你有什么____？",
+   "answer": "事",
+   "en": "What do you need?",
+   "gloss": "matter, thing to deal with"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "我____来。",
+   "answer": "自己",
+   "en": "I'll do it myself.",
+   "gloss": "oneself"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "门开____。",
+   "answer": "着",
+   "en": "The door is open.",
+   "gloss": "marks an ongoing state"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "请____我怎么走。",
+   "answer": "告诉",
+   "en": "Please tell me how to get there.",
+   "gloss": "to tell"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "你去____中国吗？",
+   "answer": "过",
+   "en": "Have you been to China?",
+   "gloss": "have done before (guò: to pass)"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "我____到了。",
+   "answer": "已经",
+   "en": "I'm already here.",
+   "gloss": "already"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "你____学中文？",
+   "answer": "为什么",
+   "en": "Why are you learning Chinese?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "____吗？太好了！",
+   "answer": "真的",
+   "en": "Really? That's great!",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "我没去，____我病了。",
+   "answer": "因为",
+   "en": "I didn't go because I was sick.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "王____在吗？",
+   "answer": "先生",
+   "en": "Is Mr. Wang in?",
+   "gloss": "Mr., sir; husband"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "____你的帮助。",
+   "answer": "谢谢",
+   "en": "Thanks for your help.",
+   "gloss": "thank you"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____客气。",
+   "answer": "不要",
+   "en": "Make yourself at home.",
+   "gloss": "don't; to not want"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "今天____热！",
+   "answer": "这么",
+   "en": "It's so hot today!",
+   "gloss": "so, this (much)"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "____人是谁？",
+   "answer": "那个",
+   "en": "Who's that person?",
+   "gloss": "that one; um (filler; also nèige)"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "请____说一遍。",
+   "answer": "再",
+   "en": "Please say it again.",
+   "gloss": "again (in future); then"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "钱在包____。",
+   "answer": "里",
+   "en": "The money is in the bag.",
+   "gloss": "in, inside"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "____，我明白了。",
+   "answer": "哦",
+   "en": "Oh, I see.",
+   "gloss": "oh (I see)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "你____帮忙吗？",
+   "answer": "需要",
+   "en": "Do you need help?",
+   "gloss": "to need"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "我很____中国菜。",
+   "answer": "喜欢",
+   "en": "I really like Chinese food.",
+   "gloss": "to like"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "你很____你妈妈。",
+   "answer": "像",
+   "en": "You look like your mom.",
+   "gloss": "to look like, be like"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "我喜欢____音乐。",
+   "answer": "听",
+   "en": "I like listening to music.",
+   "gloss": "to listen, hear"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "____走，再坐一会儿。",
+   "answer": "别",
+   "en": "Don't go, stay a bit longer.",
+   "gloss": "don't (a command)"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "他____不来了。",
+   "answer": "可能",
+   "en": "He might not come after all.",
+   "gloss": "maybe, possibly; possible"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "很好吃，____太贵了。",
+   "answer": "但是",
+   "en": "It's tasty, but too expensive.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "你什么____有空？",
+   "answer": "时候",
+   "en": "When are you free?",
+   "gloss": "time, moment (when)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "我____美国来。",
+   "answer": "从",
+   "en": "I'm from the US.",
+   "gloss": "from"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "你____怎么样？",
+   "answer": "觉得",
+   "en": "What do you think?",
+   "gloss": "to feel, think"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____别的吗？",
+   "answer": "还有",
+   "en": "Anything else?",
+   "gloss": "and also; there's still"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "我病了，____没来。",
+   "answer": "所以",
+   "en": "I was sick, so I didn't come.",
+   "gloss": "so, therefore"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "我去买点____。",
+   "answer": "东西",
+   "en": "I'm going to buy a few things.",
+   "gloss": "thing, stuff"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "他____迟到了。",
+   "answer": "又",
+   "en": "He's late again.",
+   "gloss": "again (already happened)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "你____什么名字？",
+   "answer": "叫",
+   "en": "What's your name?",
+   "gloss": "to be called; to call"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "____到了。",
+   "answer": "快",
+   "en": "We're almost there.",
+   "gloss": "fast; soon, almost"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "____是我的。",
+   "answer": "这些",
+   "en": "These are mine.",
+   "gloss": "these"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "我在____我的钥匙。",
+   "answer": "找",
+   "en": "I'm looking for my keys.",
+   "gloss": "to look for; to find"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "你____休息一下。",
+   "answer": "应该",
+   "en": "You should rest a bit.",
+   "gloss": "should, ought to"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "今天我____你吃饭。",
+   "answer": "请",
+   "en": "Dinner's on me today.",
+   "gloss": "please; to invite, treat"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "请____一下。",
+   "answer": "等",
+   "en": "Please wait a moment.",
+   "gloss": "to wait"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "没____难。",
+   "answer": "那么",
+   "en": "It's not that hard.",
+   "gloss": "so, that (much); well then"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "人太____了。",
+   "answer": "多",
+   "en": "There are too many people.",
+   "gloss": "many, much; more"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "我们____去吧。",
+   "answer": "一起",
+   "en": "Let's go together.",
+   "gloss": "together"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "你喝茶____咖啡？",
+   "answer": "还是",
+   "en": "Do you want tea or coffee?",
+   "gloss": "or (in questions); still; had better"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "你有____吗？",
+   "answer": "孩子",
+   "en": "Do you have kids?",
+   "gloss": "child, kid"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "我有一个____。",
+   "answer": "问题",
+   "en": "I have a question.",
+   "gloss": "question; problem"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "你看____。",
+   "answer": "一下",
+   "en": "Take a look.",
+   "gloss": "a moment, a bit (softens a verb)"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "我们____大。",
+   "answer": "一样",
+   "en": "We're the same age.",
+   "gloss": "the same"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "我们____吧。",
+   "answer": "开始",
+   "en": "Let's get started.",
+   "gloss": "to begin, start"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "____贵姓？",
+   "answer": "您",
+   "en": "May I ask your family name?",
+   "gloss": "you (polite)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "他十点____起床。",
+   "answer": "才",
+   "en": "He didn't get up until ten.",
+   "gloss": "only then, not until; just"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "你会____筷子吗？",
+   "answer": "用",
+   "en": "Can you use chopsticks?",
+   "gloss": "to use"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "____，我知道。",
+   "answer": "嗯",
+   "en": "Mm-hm, I know.",
+   "gloss": "mm, yeah (agreeing)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "你在哪里____？",
+   "answer": "工作",
+   "en": "Where do you work?",
+   "gloss": "work, job; to work"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "你想____什么？",
+   "answer": "吃",
+   "en": "What do you want to eat?",
+   "gloss": "to eat"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "你几点____？",
+   "answer": "回来",
+   "en": "What time will you be back?",
+   "gloss": "to come back"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "你____好。",
+   "answer": "真",
+   "en": "You're so kind.",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "____可以！",
+   "answer": "当然",
+   "en": "Of course!",
+   "gloss": "of course"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "我来____你吧。",
+   "answer": "帮",
+   "en": "Let me help you.",
+   "gloss": "to help"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "先吃饭，____去看电影。",
+   "answer": "然后",
+   "en": "First we eat, then we see a movie.",
+   "gloss": "then, after that"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "这个____很漂亮。",
+   "answer": "地方",
+   "en": "This place is beautiful.",
+   "gloss": "place"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "____，别担心。",
+   "answer": "没事",
+   "en": "It's fine, don't worry.",
+   "gloss": "it's fine; no problem; free (not busy)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "我____来。",
+   "answer": "一定",
+   "en": "I'll definitely come.",
+   "gloss": "definitely, surely"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "____你喜欢。",
+   "answer": "希望",
+   "en": "I hope you like it.",
+   "gloss": "to hope"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "这是我的____。",
+   "answer": "朋友",
+   "en": "This is my friend.",
+   "gloss": "friend"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "____不早了。",
+   "answer": "时间",
+   "en": "It's getting late.",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "我没带____。",
+   "answer": "钱",
+   "en": "I didn't bring any money.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "____星期几？",
+   "answer": "今天",
+   "en": "What day is it today?",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "我帮你____。",
+   "answer": "拿",
+   "en": "Let me carry that for you.",
+   "gloss": "to take, carry, hold"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "我有____个哥哥。",
+   "answer": "一",
+   "en": "I have an older brother.",
+   "gloss": "one (yí before a 4th tone, else yì)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "这件____很重要。",
+   "answer": "事情",
+   "en": "This matter is important.",
+   "gloss": "matter, affair, thing"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "____往前走。",
+   "answer": "一直",
+   "en": "Go straight ahead.",
+   "gloss": "straight; all along, continuously"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "我____做饭很好吃。",
+   "answer": "妈妈",
+   "en": "My mom is a great cook.",
+   "gloss": "mom"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "你是____国人？",
+   "answer": "哪",
+   "en": "What country are you from?",
+   "gloss": "which (also said něi)"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "你什么时候____北京？",
+   "answer": "离开",
+   "en": "When are you leaving Beijing?",
+   "gloss": "to leave (a place)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "我____吃辣的。",
+   "answer": "爱",
+   "en": "I love spicy food.",
+   "gloss": "to love; to love to"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "我____有一百块。",
+   "answer": "只",
+   "en": "I only have a hundred yuan.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "____了什么事？",
+   "answer": "发生",
+   "en": "What happened?",
+   "gloss": "to happen"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "这个____好。",
+   "answer": "更",
+   "en": "This one is even better.",
+   "gloss": "even more, -er"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "我____喜欢饺子。",
+   "answer": "最",
+   "en": "I like dumplings best.",
+   "gloss": "most, -est"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "我____走了。",
+   "answer": "必须",
+   "en": "I really have to go.",
+   "gloss": "must, have to"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "我会说____中文。",
+   "answer": "一点",
+   "en": "I speak a little Chinese.",
+   "gloss": "a little, a bit (also 一点儿 yìdiǎnr)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "____是谁的？",
+   "answer": "那些",
+   "en": "Whose are those?",
+   "gloss": "those"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "你____我的意思吗？",
+   "answer": "明白",
+   "en": "Do you see what I mean?",
+   "gloss": "to understand; clear"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "有时间____，一起吃饭吧。",
+   "answer": "的话",
+   "en": "If you have time, let's eat together.",
+   "gloss": "if (placed after the condition)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "我____是老师。",
+   "answer": "爸爸",
+   "en": "My dad is a teacher.",
+   "gloss": "dad"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "我们____个月见。",
+   "answer": "下",
+   "en": "See you next month.",
+   "gloss": "below, down; next (week); to get off"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "我们几____见？",
+   "answer": "点",
+   "en": "What time shall we meet?",
+   "gloss": "o'clock; a bit; to order (food)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "____贵了！",
+   "answer": "太",
+   "en": "That's too expensive!",
+   "gloss": "too; so (very)"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "我____你。",
+   "answer": "相信",
+   "en": "I believe you.",
+   "gloss": "to believe, trust"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "我们____车去吧。",
+   "answer": "打",
+   "en": "Let's take a taxi.",
+   "gloss": "to hit; to play; to make (a call)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "你在____等我。",
+   "answer": "那里",
+   "en": "Wait for me there.",
+   "gloss": "there (northern speech also 那儿)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "____明天会下雨。",
+   "answer": "也许",
+   "en": "Maybe it'll rain tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "这个房间很____。",
+   "answer": "大",
+   "en": "This room is big.",
+   "gloss": "big; old (in age)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "洗手间在____？",
+   "answer": "哪里",
+   "en": "Where is the restroom?",
+   "gloss": "where (northern speech also 哪儿)"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "____，我想点菜。",
+   "answer": "你好",
+   "en": "Hi, I'd like to order.",
+   "gloss": "hello; also how you call a waiter"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "你____好了吗？",
+   "answer": "准备",
+   "en": "Are you ready?",
+   "gloss": "to prepare; to plan to"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "很____，我来晚了。",
+   "answer": "抱歉",
+   "en": "I'm so sorry I'm late.",
+   "gloss": "sorry (more formal than 对不起)"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "____好吃！",
+   "answer": "非常",
+   "en": "Really delicious!",
+   "gloss": "very, extremely"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "你____伞了吗？",
+   "answer": "带",
+   "en": "Did you bring an umbrella?",
+   "gloss": "to bring, take along"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "好吃，____有点辣。",
+   "answer": "不过",
+   "en": "It's good, but a bit spicy.",
+   "gloss": "but, however"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "____，我听不懂。",
+   "answer": "对不起",
+   "en": "Sorry, I don't understand.",
+   "gloss": "sorry, excuse me"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "我在这里住三____。",
+   "answer": "天",
+   "en": "I'm staying here three days.",
+   "gloss": "day; sky"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____都来了吗？",
+   "answer": "大家",
+   "en": "Is everyone here?",
+   "gloss": "everyone"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "这是什么____？",
+   "answer": "意思",
+   "en": "What does this mean?",
+   "gloss": "meaning; idea"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "你____一下。",
+   "answer": "过来",
+   "en": "Come here a second.",
+   "gloss": "to come over (here)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "明天____？",
+   "answer": "怎么样",
+   "en": "How about tomorrow?",
+   "gloss": "how about; how is it"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "我买了____水果。",
+   "answer": "一些",
+   "en": "I bought some fruit.",
+   "gloss": "some, a few"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "明天____！",
+   "answer": "见",
+   "en": "See you tomorrow!",
+   "gloss": "to see, meet"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "我学中文是____工作。",
+   "answer": "为了",
+   "en": "I'm learning Chinese for work.",
+   "gloss": "for, in order to"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "我____好多了。",
+   "answer": "感觉",
+   "en": "I feel much better.",
+   "gloss": "to feel; feeling"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "____，我们要迟到了。",
+   "answer": "快点",
+   "en": "Hurry, we're going to be late.",
+   "gloss": "hurry up; a bit faster"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "今天____昨天冷。",
+   "answer": "比",
+   "en": "Today is colder than yesterday.",
+   "gloss": "than (compares two things)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "他有____朋友。",
+   "answer": "很多",
+   "en": "He has lots of friends.",
+   "gloss": "a lot of, many"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "我的房间很____。",
+   "answer": "小",
+   "en": "My room is small.",
+   "gloss": "small; young"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "____，就是这里。",
+   "answer": "没错",
+   "en": "That's right, this is the place.",
+   "gloss": "that's right, exactly"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "我____你不来了。",
+   "answer": "以为",
+   "en": "I thought you weren't coming.",
+   "gloss": "to think (wrongly), assume"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "我在这里住了两____。",
+   "answer": "年",
+   "en": "I've lived here two years.",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "这家店便宜，____好吃。",
+   "answer": "而且",
+   "en": "This place is cheap and good too.",
+   "gloss": "and also, moreover"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "____，你在哪里？",
+   "answer": "喂",
+   "en": "Hello? Where are you?",
+   "gloss": "hello (on the phone); hey (wèi)"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "这里的____怎么样？",
+   "answer": "生活",
+   "en": "What's life like here?",
+   "gloss": "life, daily life; to live"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "你去____他吧。",
+   "answer": "问",
+   "en": "Go ask him.",
+   "gloss": "to ask"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "我想去，____太远了。",
+   "answer": "可是",
+   "en": "I'd like to go, but it's too far.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "你的中文很____。",
+   "answer": "不错",
+   "en": "Your Chinese is pretty good.",
+   "gloss": "pretty good, not bad"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "你还____我吗？",
+   "answer": "记得",
+   "en": "Do you still remember me?",
+   "gloss": "to remember"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "____了，谢谢。",
+   "answer": "不用",
+   "en": "No need, thanks.",
+   "gloss": "no need to"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "你的____很好听。",
+   "answer": "名字",
+   "en": "Your name sounds lovely.",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "别____，我没事。",
+   "answer": "担心",
+   "en": "Don't worry, I'm fine.",
+   "gloss": "to worry"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "我____累。",
+   "answer": "有点",
+   "en": "I'm a bit tired.",
+   "gloss": "a bit, rather (also 有点儿 yǒudiǎnr)"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "很高兴____你。",
+   "answer": "认识",
+   "en": "Nice to meet you.",
+   "gloss": "to know (a person), meet"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "你在____什么？",
+   "answer": "干",
+   "en": "What are you up to?",
+   "gloss": "to do (casual); gān means dry"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "你____在哪里？",
+   "answer": "住",
+   "en": "Where do you live?",
+   "gloss": "to live, stay"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "这是我的____手机。",
+   "answer": "新",
+   "en": "This is my new phone.",
+   "gloss": "new"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "他____知道。",
+   "answer": "肯定",
+   "en": "He definitely knows.",
+   "gloss": "surely, definitely"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "你____早点去。",
+   "answer": "最好",
+   "en": "You'd better go early.",
+   "gloss": "had better; best"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "____，太晚了。",
+   "answer": "不行",
+   "en": "No, it's too late.",
+   "gloss": "no way, won't work; not good"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "我们____吃吧。",
+   "answer": "出去",
+   "en": "Let's eat out.",
+   "gloss": "to go out"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "你____吃吧。",
+   "answer": "先",
+   "en": "You go ahead and eat.",
+   "gloss": "first, before"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "你应该去看____。",
+   "answer": "医生",
+   "en": "You should see a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "我今天很____。",
+   "answer": "高兴",
+   "en": "I'm really happy today.",
+   "gloss": "happy, glad"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "请____说。",
+   "answer": "继续",
+   "en": "Please go on.",
+   "gloss": "to continue, go on"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "____，路上小心！",
+   "answer": "再见",
+   "en": "Bye, get home safe!",
+   "gloss": "goodbye"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "你的____号码是多少？",
+   "answer": "电话",
+   "en": "What's your phone number?",
+   "gloss": "phone call; telephone"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "____一个问题。",
+   "answer": "最后",
+   "en": "One last question.",
+   "gloss": "last, final; finally"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "我____开会。",
+   "answer": "正在",
+   "en": "I'm in a meeting right now.",
+   "gloss": "in the middle of (doing)"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "我想跟你说句____。",
+   "answer": "话",
+   "en": "Can I have a word with you?",
+   "gloss": "words, speech"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "____你有空吗？",
+   "answer": "明天",
+   "en": "Are you free tomorrow?",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "这个很____。",
+   "answer": "重要",
+   "en": "This is important.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "别____，慢慢走。",
+   "answer": "跑",
+   "en": "Don't run, take it slow.",
+   "gloss": "to run"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "我想____这个。",
+   "answer": "买",
+   "en": "I'd like to buy this.",
+   "gloss": "to buy"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "____要下雨了。",
+   "answer": "好像",
+   "en": "Looks like it's going to rain.",
+   "gloss": "seems, looks like"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "我们走____吧。",
+   "answer": "过去",
+   "en": "Let's walk over there.",
+   "gloss": "to go over (there); the past (guòqù)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "我下个____去中国。",
+   "answer": "月",
+   "en": "I'm going to China next month.",
+   "gloss": "month; moon"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "____一起吃饭吧？",
+   "answer": "今晚",
+   "en": "Dinner together tonight?",
+   "gloss": "tonight"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "我____今年五岁。",
+   "answer": "儿子",
+   "en": "My son is five this year.",
+   "gloss": "son"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "我该____了。",
+   "answer": "回家",
+   "en": "I should head home.",
+   "gloss": "to go home"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "一共____钱？",
+   "answer": "多少",
+   "en": "How much is it altogether?",
+   "gloss": "how many, how much"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "我是从____来的。",
+   "answer": "美国",
+   "en": "I'm from the US.",
+   "gloss": "the United States"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "我____到。",
+   "answer": "马上",
+   "en": "I'll be there soon.",
+   "gloss": "right away, soon"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "我____没来过这里。",
+   "answer": "以前",
+   "en": "I've never been here before.",
+   "gloss": "before, in the past"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "这个字怎么____？",
+   "answer": "写",
+   "en": "How do you write this character?",
+   "gloss": "to write"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "你____太快了。",
+   "answer": "说话",
+   "en": "You talk too fast.",
+   "gloss": "to talk, speak"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "你____我的手机了吗？",
+   "answer": "看见",
+   "en": "Have you seen my phone?",
+   "gloss": "to see"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "欢迎来我____！",
+   "answer": "家",
+   "en": "Welcome to my home!",
+   "gloss": "home, family; measure for shops"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "现在____怎么样？",
+   "answer": "情况",
+   "en": "How are things now?",
+   "gloss": "situation"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "我明天____。",
+   "answer": "回去",
+   "en": "I'm going back tomorrow.",
+   "gloss": "to go back"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "____都走了。",
+   "answer": "别人",
+   "en": "Everyone else has left.",
+   "gloss": "other people, others"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "还有____问题吗？",
+   "answer": "其他",
+   "en": "Any other questions?",
+   "gloss": "other, else"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "会议几点____？",
+   "answer": "结束",
+   "en": "What time does the meeting end?",
+   "gloss": "to end, finish"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "星期六____星期天都可以。",
+   "answer": "或者",
+   "en": "Saturday or Sunday both work.",
+   "gloss": "or (in statements)"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "这是个好____。",
+   "answer": "机会",
+   "en": "This is a good chance.",
+   "gloss": "chance, opportunity"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "对不起，我____了。",
+   "answer": "错",
+   "en": "Sorry, my mistake.",
+   "gloss": "wrong; mistake"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "你____了吗？",
+   "answer": "决定",
+   "en": "Have you decided?",
+   "gloss": "to decide; decision"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "我想多____中国文化。",
+   "answer": "了解",
+   "en": "I want to learn more about Chinese culture.",
+   "gloss": "to understand, get to know"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "____，地很滑。",
+   "answer": "小心",
+   "en": "Careful, the floor is slippery.",
+   "gloss": "be careful"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "他____迟到。",
+   "answer": "总是",
+   "en": "He's always late.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "____，没问题。",
+   "answer": "行",
+   "en": "Sure, no problem.",
+   "gloss": "OK, will do (háng: row, trade)"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "今天几____？",
+   "answer": "号",
+   "en": "What's the date today?",
+   "gloss": "day of the month; number"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "我____你回家。",
+   "answer": "送",
+   "en": "I'll take you home.",
+   "gloss": "to give (a gift); to see off, take"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "他____了我很多。",
+   "answer": "帮助",
+   "en": "He helped me a lot.",
+   "gloss": "to help; help"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "你有什么好____？",
+   "answer": "办法",
+   "en": "Do you have a good idea?",
+   "gloss": "way, method, solution"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "周末我们去____吧。",
+   "answer": "玩",
+   "en": "Let's go have fun this weekend.",
+   "gloss": "to play, have fun, hang out"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "我等了一个____。",
+   "answer": "小时",
+   "en": "I waited an hour.",
+   "gloss": "hour"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "____在这里吧。",
+   "answer": "放",
+   "en": "Put it here.",
+   "gloss": "to put, place; to let go"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "____你有空吗？",
+   "answer": "晚上",
+   "en": "Are you free this evening?",
+   "gloss": "evening, night"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "你想____点什么？",
+   "answer": "喝",
+   "en": "What would you like to drink?",
+   "gloss": "to drink"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "我晚点给你____。",
+   "answer": "打电话",
+   "en": "I'll call you later.",
+   "gloss": "to make a phone call"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "请____一下门。",
+   "answer": "开",
+   "en": "Could you open the door?",
+   "gloss": "to open; to drive; to turn on"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "我们____地铁去吧。",
+   "answer": "坐",
+   "en": "Let's take the subway.",
+   "gloss": "to sit; to take (bus, train)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "我____在上大学。",
+   "answer": "女儿",
+   "en": "My daughter is in college.",
+   "gloss": "daughter"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "你周末有什么____？",
+   "answer": "计划",
+   "en": "Any plans for the weekend?",
+   "gloss": "plan; to plan"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____我不太会做饭。",
+   "answer": "其实",
+   "en": "Actually, I can't really cook.",
+   "gloss": "actually, in fact"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "今天____多一点。",
+   "answer": "穿",
+   "en": "Dress warmly today.",
+   "gloss": "to wear, put on"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "____？我迷路了。",
+   "answer": "怎么办",
+   "en": "What do I do? I'm lost.",
+   "gloss": "what to do?"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "下一____是哪里？",
+   "answer": "站",
+   "en": "What's the next stop?",
+   "gloss": "station, stop; to stand"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "我没听____。",
+   "answer": "清楚",
+   "en": "I didn't catch that.",
+   "gloss": "clear"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "洗手间在____。",
+   "answer": "那边",
+   "en": "The restroom is over there.",
+   "gloss": "over there"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "我在一家小____工作。",
+   "answer": "公司",
+   "en": "I work at a small company.",
+   "gloss": "company, office"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "我不太____。",
+   "answer": "懂",
+   "en": "I don't quite understand.",
+   "gloss": "to understand"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "我们的____来了。",
+   "answer": "车",
+   "en": "Our ride is here.",
+   "gloss": "car, vehicle"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "____你了。",
+   "answer": "麻烦",
+   "en": "Thanks for going to the trouble.",
+   "gloss": "to trouble (polite request); trouble"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "你的衣服很____。",
+   "answer": "漂亮",
+   "en": "Your outfit is lovely.",
+   "gloss": "pretty, beautiful"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "我的____在三楼。",
+   "answer": "房间",
+   "en": "My room is on the third floor.",
+   "gloss": "room"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "你____帮我吗？",
+   "answer": "愿意",
+   "en": "Would you be willing to help me?",
+   "gloss": "to be willing to"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "我下午____公司。",
+   "answer": "回",
+   "en": "I'll go back to the office this afternoon.",
+   "gloss": "to return, go back; time (occurrence)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "你孩子几____了？",
+   "answer": "岁",
+   "en": "How old is your child?",
+   "gloss": "years old"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "你____去哪里玩？",
+   "answer": "打算",
+   "en": "Where are you planning to go?",
+   "gloss": "to plan to; plan"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "我吃____了。",
+   "answer": "完",
+   "en": "I'm done eating.",
+   "gloss": "to finish; done (after a verb)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "给我讲个____吧。",
+   "answer": "故事",
+   "en": "Tell me a story.",
+   "gloss": "story"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "我有点____。",
+   "answer": "害怕",
+   "en": "I'm a little scared.",
+   "gloss": "to be afraid"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "你____说什么？",
+   "answer": "刚才",
+   "en": "What did you just say?",
+   "gloss": "just now"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "你____了吗？",
+   "answer": "结婚",
+   "en": "Are you married?",
+   "gloss": "to get married"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "我先去洗____。",
+   "answer": "手",
+   "en": "I'll wash my hands first.",
+   "gloss": "hand"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "这件____多少钱？",
+   "answer": "衣服",
+   "en": "How much is this top?",
+   "gloss": "clothes"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "____那家店很好吃。",
+   "answer": "听说",
+   "en": "I hear that place is really good.",
+   "gloss": "to hear (that), be told"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "____，慢慢来。",
+   "answer": "没关系",
+   "en": "It's OK, take your time.",
+   "gloss": "it's OK, never mind"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "我们是____朋友了。",
+   "answer": "老",
+   "en": "We're old friends.",
+   "gloss": "old; long-standing"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "这个菜____好吃。",
+   "answer": "特别",
+   "en": "This dish is really good.",
+   "gloss": "especially, really; special"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "____再说吧。",
+   "answer": "以后",
+   "en": "Let's talk about it later.",
+   "gloss": "later, in the future; after"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "最近工作很____。",
+   "answer": "忙",
+   "en": "Work has been busy lately.",
+   "gloss": "busy"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "今天玩得很____。",
+   "answer": "开心",
+   "en": "I had a great time today.",
+   "gloss": "happy, having fun"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "我们____很好。",
+   "answer": "关系",
+   "en": "We get along well.",
+   "gloss": "relationship; connection"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "____离这里很近。",
+   "answer": "学校",
+   "en": "The school is close to here.",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "我们去看____吧。",
+   "answer": "电影",
+   "en": "Let's go see a movie.",
+   "gloss": "movie"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "你____什么？",
+   "answer": "笑",
+   "en": "What are you laughing at?",
+   "gloss": "to laugh, smile"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "____你来中国！",
+   "answer": "欢迎",
+   "en": "Welcome to China!",
+   "gloss": "to welcome; welcome!"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "你能____慢一点吗？",
+   "answer": "讲",
+   "en": "Could you speak a bit slower?",
+   "gloss": "to speak, tell, explain"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "这个地方____不错的。",
+   "answer": "挺",
+   "en": "This place is pretty nice.",
+   "gloss": "quite, pretty (casual)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "这个味道有点____。",
+   "answer": "奇怪",
+   "en": "This tastes a bit odd.",
+   "gloss": "strange, odd"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "请往____走。",
+   "answer": "这边",
+   "en": "This way, please.",
+   "gloss": "this side, over here"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "____很冷。",
+   "answer": "外面",
+   "en": "It's cold outside.",
+   "gloss": "outside"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "____了，谢谢。",
+   "answer": "够",
+   "en": "That's enough, thanks.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "你还想吃____吗？",
+   "answer": "别的",
+   "en": "Would you like anything else to eat?",
+   "gloss": "other, something else"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "谢谢你____。",
+   "answer": "帮忙",
+   "en": "Thanks for helping.",
+   "gloss": "to help, give a hand"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "我可以看看____吗？",
+   "answer": "照片",
+   "en": "Can I see the photos?",
+   "gloss": "photo"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "你____明天的会吗？",
+   "answer": "参加",
+   "en": "Are you going to tomorrow's meeting?",
+   "gloss": "to take part in, attend"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "你____怎么样？",
+   "answer": "最近",
+   "en": "How have you been lately?",
+   "gloss": "lately, recently"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "我____下雨天。",
+   "answer": "讨厌",
+   "en": "I hate rainy days.",
+   "gloss": "to dislike, hate; annoying"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "____好自己。",
+   "answer": "照顾",
+   "en": "Take good care of yourself.",
+   "gloss": "to look after, take care of"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "这条路很____。",
+   "answer": "长",
+   "en": "This road is long.",
+   "gloss": "long (zhǎng: to grow)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "请____，随便坐。",
+   "answer": "进",
+   "en": "Come in, sit anywhere.",
+   "gloss": "to enter, come in"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "____，借过一下。",
+   "answer": "不好意思",
+   "en": "Excuse me, coming through.",
+   "gloss": "excuse me, sorry (light, everyday)"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "____，这个字怎么读？",
+   "answer": "老师",
+   "en": "Teacher, how do you read this character?",
+   "gloss": "teacher"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "你家有____吗？",
+   "answer": "狗",
+   "en": "Do you have a dog?",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "中文不____。",
+   "answer": "容易",
+   "en": "Chinese isn't easy.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "____走吧。",
+   "answer": "咱们",
+   "en": "Let's go.",
+   "gloss": "we, us (including you; northern)"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "你____怎么样？",
+   "answer": "身体",
+   "en": "How's your health?",
+   "gloss": "body; health"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "这个很____。",
+   "answer": "简单",
+   "en": "This is simple.",
+   "gloss": "simple, easy"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "____在哪里？",
+   "answer": "医院",
+   "en": "Where is the hospital?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "我会____的。",
+   "answer": "努力",
+   "en": "I'll do my best.",
+   "gloss": "hardworking; to try hard"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "我____你的看法。",
+   "answer": "同意",
+   "en": "I agree with you.",
+   "gloss": "to agree"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "我____个星期去两次。",
+   "answer": "每",
+   "en": "I go twice a week.",
+   "gloss": "every, each"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "这是个好____！",
+   "answer": "消息",
+   "en": "That's good news!",
+   "gloss": "news; message (texting)"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "这是个好____。",
+   "answer": "主意",
+   "en": "That's a good idea.",
+   "gloss": "idea, plan"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "他比我____。",
+   "answer": "高",
+   "en": "He's taller than me.",
+   "gloss": "tall, high"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "____，明天见。",
+   "answer": "晚安",
+   "en": "Good night, see you tomorrow.",
+   "gloss": "good night"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "我坐____去上海。",
+   "answer": "飞机",
+   "en": "I'm flying to Shanghai.",
+   "gloss": "airplane"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "要等____？",
+   "answer": "多久",
+   "en": "How long is the wait?",
+   "gloss": "how long"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "你能帮我____一下吗？",
+   "answer": "翻译",
+   "en": "Could you translate this for me?",
+   "gloss": "to translate; translator"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "我____住在加州。",
+   "answer": "父母",
+   "en": "My parents live in California.",
+   "gloss": "parents"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "这里____水吗？",
+   "answer": "卖",
+   "en": "Do you sell water here?",
+   "gloss": "to sell"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "我不知道怎么____。",
+   "answer": "回答",
+   "en": "I don't know how to answer.",
+   "gloss": "to answer; answer"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "你来得真____。",
+   "answer": "早",
+   "en": "You're here early.",
+   "gloss": "early; morning! (greeting)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "你的孩子真____！",
+   "answer": "可爱",
+   "en": "Your kid is so cute!",
+   "gloss": "cute, lovely"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "____我，大家都去了。",
+   "answer": "除了",
+   "en": "Everyone went except me.",
+   "gloss": "except; besides"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "我不认识____。",
+   "answer": "路",
+   "en": "I don't know the way.",
+   "gloss": "road; the way"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "我____七点起床。",
+   "answer": "早上",
+   "en": "I get up at seven in the morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "我____在纽约工作。",
+   "answer": "哥哥",
+   "en": "My older brother works in New York.",
+   "gloss": "older brother"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "我们____一下吧。",
+   "answer": "休息",
+   "en": "Let's take a break.",
+   "gloss": "to rest, take a break"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "我们____到了！",
+   "answer": "终于",
+   "en": "We're finally here!",
+   "gloss": "finally, at last"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "我____学一点中文。",
+   "answer": "每天",
+   "en": "I study a little Chinese every day.",
+   "gloss": "every day"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "____要二十分钟。",
+   "answer": "大概",
+   "en": "It takes about twenty minutes.",
+   "gloss": "probably, about"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "我要去____了。",
+   "answer": "睡觉",
+   "en": "I'm off to bed.",
+   "gloss": "to sleep, go to bed"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "这次旅行____了很多钱。",
+   "answer": "花",
+   "en": "This trip cost a lot.",
+   "gloss": "to spend (money, time); flower"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "我五____就到。",
+   "answer": "分钟",
+   "en": "I'll be there in five minutes.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "你喜欢什么____？",
+   "answer": "音乐",
+   "en": "What music do you like?",
+   "gloss": "music"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "我很想我的____。",
+   "answer": "家人",
+   "en": "I really miss my family.",
+   "gloss": "family members"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "他不在____。",
+   "answer": "办公室",
+   "en": "He's not in the office.",
+   "gloss": "office"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "请在这里____一下。",
+   "answer": "停",
+   "en": "Please stop here.",
+   "gloss": "to stop; to park"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "我们都还____。",
+   "answer": "年轻",
+   "en": "We're all still young.",
+   "gloss": "young"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "____，这个怎么卖？",
+   "answer": "老板",
+   "en": "Excuse me, how much is this?",
+   "gloss": "boss, shop owner; how you address one"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "请给我一杯____。",
+   "answer": "水",
+   "en": "A glass of water, please.",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "祝你生日____！",
+   "answer": "快乐",
+   "en": "Happy birthday!",
+   "gloss": "happy (in wishes)"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "我____带钥匙了。",
+   "answer": "忘记",
+   "en": "I forgot to bring my keys.",
+   "gloss": "to forget"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "别____了。",
+   "answer": "哭",
+   "en": "Don't cry.",
+   "gloss": "to cry"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "我们保持____吧。",
+   "answer": "联系",
+   "en": "Let's keep in touch.",
+   "gloss": "to contact, keep in touch"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "你会____吗？",
+   "answer": "开车",
+   "en": "Can you drive?",
+   "gloss": "to drive (a car)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "这个____很大。",
+   "answer": "城市",
+   "en": "This city is big.",
+   "gloss": "city"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "我们____个人。",
+   "answer": "三",
+   "en": "There are three of us.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "我____比我大两岁。",
+   "answer": "姐姐",
+   "en": "My sister is two years older than me.",
+   "gloss": "older sister"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "你家____这里远吗？",
+   "answer": "离",
+   "en": "Is your place far from here?",
+   "gloss": "from (distance), away from"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____你去哪里了？",
+   "answer": "昨天",
+   "en": "Where did you go yesterday?",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "____有超市吗？",
+   "answer": "附近",
+   "en": "Is there a supermarket nearby?",
+   "gloss": "nearby"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "我的手机____了。",
+   "answer": "坏",
+   "en": "My phone is broken.",
+   "gloss": "bad; broken"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "今天____忙。",
+   "answer": "比较",
+   "en": "Today is fairly busy.",
+   "gloss": "fairly, relatively; to compare"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "____在左边。",
+   "answer": "门",
+   "en": "The door is on the left.",
+   "gloss": "door, gate"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "请____一点。",
+   "answer": "安静",
+   "en": "Please keep it down a little.",
+   "gloss": "quiet"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "我们去喝杯____吧。",
+   "answer": "咖啡",
+   "en": "Let's go get a coffee.",
+   "gloss": "coffee"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "你在看什么____？",
+   "answer": "书",
+   "en": "What book are you reading?",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "不好意思，____一下。",
+   "answer": "打扰",
+   "en": "Sorry to bother you.",
+   "gloss": "to disturb, bother"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "明天的事我来____。",
+   "answer": "安排",
+   "en": "I'll sort out tomorrow's plans.",
+   "gloss": "to arrange, plan; arrangement"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "你别____。",
+   "answer": "生气",
+   "en": "Please don't be upset.",
+   "gloss": "angry, upset"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "我的____没电了。",
+   "answer": "手机",
+   "en": "My phone is dead.",
+   "gloss": "cell phone"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "____在桌子上。",
+   "answer": "钥匙",
+   "en": "The keys are on the table.",
+   "gloss": "key"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "我____还在上学。",
+   "answer": "妹妹",
+   "en": "My little sister is still in school.",
+   "gloss": "younger sister"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "你可以____我吗？",
+   "answer": "教",
+   "en": "Can you teach me?",
+   "gloss": "to teach (jiào in some words)"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "我____来这里。",
+   "answer": "经常",
+   "en": "I come here often.",
+   "gloss": "often"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "这是给你的____。",
+   "answer": "礼物",
+   "en": "This is a gift for you.",
+   "gloss": "gift, present"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "我有点不____。",
+   "answer": "舒服",
+   "en": "I'm not feeling well.",
+   "gloss": "comfortable; feeling well"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "不____，走路十分钟。",
+   "answer": "远",
+   "en": "Not far, a ten-minute walk.",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "我很想去____。",
+   "answer": "中国",
+   "en": "I'd really like to go to China.",
+   "gloss": "China"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "下个____我很忙。",
+   "answer": "星期",
+   "en": "I'm busy next week.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "我住在____楼。",
+   "answer": "二",
+   "en": "I live on the second floor.",
+   "gloss": "two (in counting; 两 before measure words)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "你在哪里上的____？",
+   "answer": "大学",
+   "en": "Where did you go to college?",
+   "gloss": "university, college"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "他是我的____。",
+   "answer": "学生",
+   "en": "He's my student.",
+   "gloss": "student"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "饭____好了。",
+   "answer": "差不多",
+   "en": "The food is almost ready.",
+   "gloss": "almost; about the same"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "我____很高。",
+   "answer": "弟弟",
+   "en": "My little brother is tall.",
+   "gloss": "younger brother"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "我向你____。",
+   "answer": "道歉",
+   "en": "I apologize to you.",
+   "gloss": "to apologize"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "我____就回来。",
+   "answer": "一会儿",
+   "en": "I'll be back in a minute.",
+   "gloss": "a moment, a little while"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "中文语法不____。",
+   "answer": "难",
+   "en": "Chinese grammar isn't hard.",
+   "gloss": "difficult, hard"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "我在____中文。",
+   "answer": "学习",
+   "en": "I'm studying Chinese.",
+   "gloss": "to study, learn"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "我来____一下。",
+   "answer": "介绍",
+   "en": "Let me introduce everyone.",
+   "gloss": "to introduce"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "晚上我喜欢看____。",
+   "answer": "电视",
+   "en": "I like watching TV in the evening.",
+   "gloss": "television"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "我____死了！",
+   "answer": "饿",
+   "en": "I'm starving!",
+   "gloss": "hungry"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "你太____了。",
+   "answer": "客气",
+   "en": "You're too kind.",
+   "gloss": "polite, standing on ceremony"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "我想____一个房间。",
+   "answer": "换",
+   "en": "I'd like to change rooms.",
+   "gloss": "to change, exchange"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "这个真____！",
+   "answer": "好吃",
+   "en": "This is delicious!",
+   "gloss": "tasty, delicious"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "____怎么样？",
+   "answer": "味道",
+   "en": "How does it taste?",
+   "gloss": "taste, flavor; smell"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "对不起，我____了。",
+   "answer": "迟到",
+   "en": "Sorry I'm late.",
+   "gloss": "to be late"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "银行就在____。",
+   "answer": "前面",
+   "en": "The bank is just up ahead.",
+   "gloss": "in front, ahead"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "我再看____。",
+   "answer": "一遍",
+   "en": "I'll read it once more.",
+   "gloss": "once through, one time"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "____三点见。",
+   "answer": "下午",
+   "en": "See you at three this afternoon.",
+   "gloss": "afternoon"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "我____给你。",
+   "answer": "发",
+   "en": "I'll send it to you.",
+   "gloss": "to send (a message); fà: hair"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "____放点辣。",
+   "answer": "少",
+   "en": "Go easy on the chili.",
+   "gloss": "few, little; less"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "____吧，我会小心的。",
+   "answer": "放心",
+   "en": "Don't worry, I'll be careful.",
+   "gloss": "to relax, not worry"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "你今天____了。",
+   "answer": "辛苦",
+   "en": "Thanks for all your hard work today.",
+   "gloss": "hard, tiring; thanks for your effort"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "你吃____了吗？",
+   "answer": "药",
+   "en": "Did you take your medicine?",
+   "gloss": "medicine"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "这个十____钱。",
+   "answer": "块",
+   "en": "This one is ten yuan.",
+   "gloss": "yuan (spoken); piece, chunk"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "你的____是几月几号？",
+   "answer": "生日",
+   "en": "When is your birthday?",
+   "gloss": "birthday"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "房间很____。",
+   "answer": "干净",
+   "en": "The room is clean.",
+   "gloss": "clean"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "太____了，我们回家吧。",
+   "answer": "晚",
+   "en": "It's late, let's go home.",
+   "gloss": "late"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "我的____太慢了。",
+   "answer": "电脑",
+   "en": "My computer is so slow.",
+   "gloss": "computer"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "我去过两____。",
+   "answer": "次",
+   "en": "I've been there twice.",
+   "gloss": "time, occurrence (measure word)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____离机场远吗？",
+   "answer": "酒店",
+   "en": "Is the hotel far from the airport?",
+   "gloss": "hotel"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "____杯咖啡，谢谢。",
+   "answer": "两",
+   "en": "Two coffees, please.",
+   "gloss": "two (before a measure word)"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "你几点____？",
+   "answer": "上班",
+   "en": "What time do you start work?",
+   "gloss": "to go to work, be at work"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "今天好____啊！",
+   "answer": "冷",
+   "en": "It's so cold today!",
+   "gloss": "cold"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "这个____是什么意思？",
+   "answer": "字",
+   "en": "What does this character mean?",
+   "gloss": "character, written word"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "我家有一只____。",
+   "answer": "猫",
+   "en": "We have a cat.",
+   "gloss": "cat"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "你____这里的生活吗？",
+   "answer": "习惯",
+   "en": "Are you used to life here?",
+   "gloss": "to be used to; habit"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "来两瓶____。",
+   "answer": "啤酒",
+   "en": "Two beers, please.",
+   "gloss": "beer"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "这部电影很____。",
+   "answer": "好看",
+   "en": "This movie is really good.",
+   "gloss": "good-looking; good (to watch)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "你能____给我听吗？",
+   "answer": "读",
+   "en": "Could you read it to me?",
+   "gloss": "to read (aloud); to study"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "我把____发给你。",
+   "answer": "号码",
+   "en": "I'll send you the number.",
+   "gloss": "number (phone, room)"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "我喜欢一个人____。",
+   "answer": "旅行",
+   "en": "I like traveling alone.",
+   "gloss": "to travel; trip"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "来，大家____！",
+   "answer": "干杯",
+   "en": "Come on, cheers everyone!",
+   "gloss": "cheers! (bottoms up)"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "超市就在银行____。",
+   "answer": "旁边",
+   "en": "The supermarket is right next to the bank.",
+   "gloss": "next to, beside"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "你喜欢哪____茶？",
+   "answer": "种",
+   "en": "What kind of tea do you like?",
+   "gloss": "kind, type (zhòng: to plant)"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "我不吃____。",
+   "answer": "鱼",
+   "en": "I don't eat fish.",
+   "gloss": "fish"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "这本书很____。",
+   "answer": "有意思",
+   "en": "This book is really interesting.",
+   "gloss": "interesting, fun"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "外面太____了。",
+   "answer": "热",
+   "en": "It's too hot outside.",
+   "gloss": "hot"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "周末在家有点____。",
+   "answer": "无聊",
+   "en": "Staying home on weekends is a bit boring.",
+   "gloss": "bored, boring"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "他是我的大学____。",
+   "answer": "同学",
+   "en": "He was my college classmate.",
+   "gloss": "classmate"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "你来得____。",
+   "answer": "正好",
+   "en": "Perfect timing.",
+   "gloss": "just right, just in time"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "____愉快！",
+   "answer": "周末",
+   "en": "Have a good weekend!",
+   "gloss": "weekend"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "我头很____。",
+   "answer": "疼",
+   "en": "My head really hurts.",
+   "gloss": "sore, hurting"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "____改到明天了。",
+   "answer": "会议",
+   "en": "The meeting moved to tomorrow.",
+   "gloss": "meeting"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "请给我一____地图。",
+   "answer": "张",
+   "en": "Could I have a map, please?",
+   "gloss": "measure word for flat things (tickets, maps)"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "这件衣服很____。",
+   "answer": "合适",
+   "en": "This fits really well.",
+   "gloss": "suitable; fits well"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "你喜欢什么____？",
+   "answer": "运动",
+   "en": "What sports do you like?",
+   "gloss": "sport, exercise; to work out"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "我们家有____口人。",
+   "answer": "四",
+   "en": "There are four of us in my family.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "你____中文多久了？",
+   "answer": "学",
+   "en": "How long have you studied Chinese?",
+   "gloss": "to learn, study"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "这____事我知道。",
+   "answer": "件",
+   "en": "I know about this.",
+   "gloss": "measure word for clothes and matters"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "去____要多长时间？",
+   "answer": "机场",
+   "en": "How long does it take to get to the airport?",
+   "gloss": "airport"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "____我想去中国。",
+   "answer": "今年",
+   "en": "I want to go to China this year.",
+   "gloss": "this year"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "你喜欢什么____？",
+   "answer": "颜色",
+   "en": "What color do you like?",
+   "gloss": "color"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "我不太吃____。",
+   "answer": "肉",
+   "en": "I don't eat much meat.",
+   "gloss": "meat"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "我去____个澡。",
+   "answer": "洗",
+   "en": "I'm going to take a shower.",
+   "gloss": "to wash"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "____好了，来吃吧！",
+   "answer": "饭",
+   "en": "Food's ready, come eat!",
+   "gloss": "cooked rice; meal"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "我____去了上海。",
+   "answer": "去年",
+   "en": "I went to Shanghai last year.",
+   "gloss": "last year"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "今天太____了。",
+   "answer": "累",
+   "en": "Today was exhausting.",
+   "gloss": "tired"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "你要喝____吗？",
+   "answer": "茶",
+   "en": "Would you like some tea?",
+   "gloss": "tea"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "我们去____吧！",
+   "answer": "唱歌",
+   "en": "Let's go to karaoke!",
+   "gloss": "to sing"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "我____点下班。",
+   "answer": "五",
+   "en": "I get off work at five.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "今天____真好。",
+   "answer": "天气",
+   "en": "The weather is lovely today.",
+   "gloss": "weather"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "我和____去吃午饭。",
+   "answer": "同事",
+   "en": "I'm going to lunch with a coworker.",
+   "gloss": "coworker"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "你还在____吗？",
+   "answer": "上学",
+   "en": "Are you still in school?",
+   "gloss": "to go to school, be in school"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "____，请问您找谁？",
+   "answer": "您好",
+   "en": "Hello, who are you looking for?",
+   "gloss": "hello (polite)"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "我____了，今天不去上班。",
+   "answer": "生病",
+   "en": "I'm sick, so I'm not going to work today.",
+   "gloss": "to get sick"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "____在等我们。",
+   "answer": "司机",
+   "en": "The driver is waiting for us.",
+   "gloss": "driver"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "我看一下____。",
+   "answer": "地图",
+   "en": "Let me check the map.",
+   "gloss": "map"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "请问几____？",
+   "answer": "位",
+   "en": "How many in your party?",
+   "gloss": "polite measure word for people"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "____，明天见！",
+   "answer": "拜拜",
+   "en": "Bye, see you tomorrow!",
+   "gloss": "bye-bye (casual)"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "一共五十____。",
+   "answer": "元",
+   "en": "That's fifty yuan in total.",
+   "gloss": "yuan (written; spoken 块)"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "你的____说得很好。",
+   "answer": "英语",
+   "en": "Your English is very good.",
+   "gloss": "English (language)"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "这家的____很好吃。",
+   "answer": "菜",
+   "en": "The food here is great.",
+   "gloss": "dish (of food); vegetable"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "我家离这里很____。",
+   "answer": "近",
+   "en": "My place is close to here.",
+   "gloss": "near, close"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "能____一点吗？",
+   "answer": "便宜",
+   "en": "Could you make it a bit cheaper?",
+   "gloss": "cheap"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "我的____太重了。",
+   "answer": "行李",
+   "en": "My luggage is too heavy.",
+   "gloss": "luggage"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "你几点____？",
+   "answer": "起床",
+   "en": "What time do you get up?",
+   "gloss": "to get up (out of bed)"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "现在三点____。",
+   "answer": "半",
+   "en": "It's half past three.",
+   "gloss": "half"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "我买了两张____。",
+   "answer": "票",
+   "en": "I bought two tickets.",
+   "gloss": "ticket"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "你住几____？",
+   "answer": "楼",
+   "en": "What floor do you live on?",
+   "gloss": "floor; building"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "在前面____转。",
+   "answer": "右",
+   "en": "Turn right up ahead.",
+   "gloss": "right (side)"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "我喜欢跟你____。",
+   "answer": "聊天",
+   "en": "I like chatting with you.",
+   "gloss": "to chat"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "你周末____吗？",
+   "answer": "有空",
+   "en": "Are you free this weekend?",
+   "gloss": "to be free, have time"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "到路口往____走。",
+   "answer": "左",
+   "en": "Go left at the intersection.",
+   "gloss": "left (side)"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "我们____点见吧。",
+   "answer": "六",
+   "en": "Let's meet at six.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "我在____等你。",
+   "answer": "楼下",
+   "en": "I'm waiting for you downstairs.",
+   "gloss": "downstairs"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "____在哪里？",
+   "answer": "电梯",
+   "en": "Where is the elevator?",
+   "gloss": "elevator"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "我____点到。",
+   "answer": "七",
+   "en": "I'll get there at seven.",
+   "gloss": "seven"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____几点关门？",
+   "answer": "商店",
+   "en": "What time does the store close?",
+   "gloss": "store, shop"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____有人找你。",
+   "answer": "门口",
+   "en": "Someone at the door is asking for you.",
+   "gloss": "doorway, entrance"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "你几点____？",
+   "answer": "下班",
+   "en": "What time do you get off work?",
+   "gloss": "to get off work"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "____吃什么？",
+   "answer": "午饭",
+   "en": "What's for lunch?",
+   "gloss": "lunch"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "____我来做。",
+   "answer": "晚饭",
+   "en": "I'll make dinner.",
+   "gloss": "dinner"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "我的____不见了！",
+   "answer": "护照",
+   "en": "My passport is missing!",
+   "gloss": "passport"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "我们叫辆____吧。",
+   "answer": "出租车",
+   "en": "Let's get a taxi.",
+   "gloss": "taxi"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "请说____一点。",
+   "answer": "慢",
+   "en": "Please speak a little slower.",
+   "gloss": "slow"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "银行在超市____。",
+   "answer": "对面",
+   "en": "The bank is across from the supermarket.",
+   "gloss": "across, opposite"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "这里可以____吗？",
+   "answer": "拍照",
+   "en": "Can I take photos here?",
+   "gloss": "to take a photo"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "我____点上班。",
+   "answer": "八",
+   "en": "I start work at eight.",
+   "gloss": "eight"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "我去一下____。",
+   "answer": "洗手间",
+   "en": "I'm just going to the restroom.",
+   "gloss": "restroom"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "现在____下五度。",
+   "answer": "零",
+   "en": "It's five below zero.",
+   "gloss": "zero"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____一起吃饭吧。",
+   "answer": "中午",
+   "en": "Let's have lunch together.",
+   "gloss": "noon, midday"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "商店____点开门。",
+   "answer": "九",
+   "en": "The store opens at nine.",
+   "gloss": "nine"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "北京的房子很____。",
+   "answer": "贵",
+   "en": "Housing in Beijing is expensive.",
+   "gloss": "expensive"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "我____有课。",
+   "answer": "上午",
+   "en": "I have class this morning.",
+   "gloss": "morning (before noon)"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "我们____五个人。",
+   "answer": "一共",
+   "en": "There are five of us in total.",
+   "gloss": "altogether, in total"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "我等了____分钟。",
+   "answer": "十",
+   "en": "I waited ten minutes.",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "你有____个孩子？",
+   "answer": "几",
+   "en": "How many kids do you have?",
+   "gloss": "how many (small numbers); a few"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "你喜欢吃什么____？",
+   "answer": "水果",
+   "en": "What fruit do you like?",
+   "gloss": "fruit"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "这个手机三____块。",
+   "answer": "千",
+   "en": "This phone is three thousand yuan.",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "我想去____。",
+   "answer": "超市",
+   "en": "I want to go to the supermarket.",
+   "gloss": "supermarket"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "____，买单！",
+   "answer": "服务员",
+   "en": "Excuse me, the check please!",
+   "gloss": "waiter, server"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "坐____很方便。",
+   "answer": "地铁",
+   "en": "Taking the subway is convenient.",
+   "gloss": "subway"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "这里____很多。",
+   "answer": "外国人",
+   "en": "There are lots of foreigners here.",
+   "gloss": "foreigner"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "你吃____了吗？",
+   "answer": "早饭",
+   "en": "Have you had breakfast?",
+   "gloss": "breakfast"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "可以给我看一下____吗？",
+   "answer": "菜单",
+   "en": "Could I see the menu?",
+   "gloss": "menu"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "这个菜____不辣？",
+   "answer": "辣",
+   "en": "Is this dish spicy?",
+   "gloss": "spicy, hot"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "我在学____。",
+   "answer": "中文",
+   "en": "I'm learning Chinese.",
+   "gloss": "Chinese (language)"
+  }
+ ]
+}

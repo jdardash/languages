@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hi!,你好！,nǐ hǎo!,0,,0,SEED
+2,greetings,Good morning!,早上好！,zǎoshang hǎo!,0,,0,SEED
+3,greetings,How have you been lately?,最近怎么样？,zuìjìn zěnmeyàng?,0,,0,ASK
+4,greetings,"I'm good, thanks. And you?",我很好，谢谢。你呢？,"wǒ hěn hǎo, xièxie. nǐ ne?",0,,0,SEED
+5,greetings,Nice to meet you.,很高兴认识你。,hěn gāoxìng rènshi nǐ.,0,,0,SEED
+6,greetings,"Excuse me, what should I call you?",请问，您怎么称呼？,"qǐngwèn, nín zěnme chēnghu?",0,,0,ASK
+7,greetings,Long time no see!,好久不见！,hǎojiǔ bú jiàn!,0,,0,SEED
+8,greetings,Have you eaten? (a casual hello),吃了吗？,chī le ma?,0,,0,SEED
+9,greetings,Sorry I'm late.,不好意思，我来晚了。,"bù hǎoyìsi, wǒ lái wǎn le.",0,,0,SEED
+10,greetings,"I'm heading out, see you tomorrow.",我先走了，明天见。,"wǒ xiān zǒu le, míngtiān jiàn.",0,,0,SEED
+11,learning,Could you speak a little slower?,你能说慢一点吗？,nǐ néng shuō màn yìdiǎn ma?,0,,0,SEED
+12,learning,"Sorry, could you say that again?",不好意思，你能再说一遍吗？,"bù hǎoyìsi, nǐ néng zài shuō yí biàn ma?",0,,0,SEED
+13,learning,What does this word mean?,这个词是什么意思？,zhège cí shì shénme yìsi?,0,,0,ASK
+14,learning,How do you say this in Chinese?,这个用中文怎么说？,zhège yòng Zhōngwén zěnme shuō?,0,,0,ASK
+15,learning,I'm learning Chinese so I can talk with you.,我学中文是为了跟你聊天。,wǒ xué Zhōngwén shì wèile gēn nǐ liáotiān.,0,,0,SEED
+16,learning,"If I say something wrong, please tell me.",如果我说错了，请告诉我。,"rúguǒ wǒ shuōcuò le, qǐng gàosu wǒ.",0,,0,SEED
+17,learning,I only speak a little Chinese.,我只会说一点中文。,wǒ zhǐ huì shuō yìdiǎn Zhōngwén.,0,,0,SEED
+18,learning,"Sorry, I didn't understand.",对不起，我没听懂。,"duìbuqǐ, wǒ méi tīngdǒng.",0,,0,SEED
+19,learning,How do you write this character?,这个字怎么写？,zhège zì zěnme xiě?,0,,0,ASK
+20,learning,Is it right to say it like this?,这样说对吗？,zhèyàng shuō duì ma?,0,,0,SEED
+21,about-me,I'm American.,我是美国人。,wǒ shì Měiguórén.,0,,0,SEED
+22,about-me,I grew up in the US.,我在美国长大。,wǒ zài Měiguó zhǎngdà.,0,,0,SEED
+23,about-me,Where are you from?,你是哪里人？,nǐ shì nǎlǐ rén?,0,,0,ASK
+24,about-me,I work in software.,我是做软件的。,wǒ shì zuò ruǎnjiàn de.,0,,0,SEED
+25,about-me,I like hiking and cooking.,我喜欢爬山和做饭。,wǒ xǐhuan páshān hé zuòfàn.,0,,0,SEED
+26,about-me,What do you like to do in your free time?,你平时喜欢做什么？,nǐ píngshí xǐhuan zuò shénme?,0,,0,ASK
+27,about-me,I have an older sister and a younger brother.,我有一个姐姐，一个弟弟。,"wǒ yǒu yí ge jiějie, yí ge dìdi.",0,,0,SEED
+28,about-me,I'm not married yet.,我还没结婚。,wǒ hái méi jiéhūn.,0,,0,SEED
+29,about-me,This is my first time in China.,这是我第一次来中国。,zhè shì wǒ dì yī cì lái Zhōngguó.,0,,0,SEED
+30,about-me,What about you? Tell me about yourself.,你呢？说说你自己吧。,nǐ ne? shuōshuo nǐ zìjǐ ba.,0,,0,ASK
+31,food,I'm hungry. Let's go eat.,我饿了，我们去吃饭吧。,"wǒ è le, wǒmen qù chīfàn ba.",0,,0,SEED
+32,food,What's the best dish here?,你们这里什么菜最好吃？,nǐmen zhèlǐ shénme cài zuì hǎochī?,0,,0,ASK
+33,food,"Not too spicy, please.",不要太辣。,búyào tài là.,0,,0,SEED
+34,food,I don't eat pork.,我不吃猪肉。,wǒ bù chī zhūròu.,0,,0,SEED
+35,food,This is so good!,这个太好吃了！,zhège tài hǎochī le!,0,,0,SEED
+36,food,What's this dish called?,这个菜叫什么？,zhège cài jiào shénme?,0,,0,ASK
+37,food,How do you make this?,这个是怎么做的？,zhège shì zěnme zuò de?,0,,0,ASK
+38,food,What's your favorite dish?,你最喜欢吃什么菜？,nǐ zuì xǐhuan chī shénme cài?,0,,0,ASK
+39,food,"Excuse me, the check please.",服务员，买单。,"fúwùyuán, mǎidān.",0,,0,SEED
+40,food,"I'm full, thank you.",我吃饱了，谢谢。,"wǒ chībǎo le, xièxie.",0,,0,SEED
+41,directions,"Excuse me, where is the subway station?",请问，地铁站在哪里？,"qǐngwèn, dìtiězhàn zài nǎlǐ?",0,,0,ASK
+42,directions,How do I get to this place?,这个地方怎么走？,zhège dìfang zěnme zǒu?,0,,0,ASK
+43,directions,Is it far from here?,离这里远吗？,lí zhèlǐ yuǎn ma?,0,,0,SEED
+44,directions,"Go straight, then turn left.",一直往前走，然后左转。,"yìzhí wǎng qián zǒu, ránhòu zuǒ zhuǎn.",0,,0,SEED
+45,directions,It's on the right.,在右边。,zài yòubian.,0,,0,SEED
+46,directions,Is there a restroom nearby?,附近有洗手间吗？,fùjìn yǒu xǐshǒujiān ma?,0,,0,SEED
+47,directions,Can I walk there?,走路能到吗？,zǒulù néng dào ma?,0,,0,SEED
+48,directions,I'm lost.,我迷路了。,wǒ mílù le.,0,,0,SEED
+49,directions,Could you look at the map for me?,你能帮我看一下地图吗？,nǐ néng bāng wǒ kàn yíxià dìtú ma?,0,,0,SEED
+50,directions,"Driver, please stop here.",师傅，在这里停一下。,"shīfu, zài zhèlǐ tíng yíxià.",0,,0,SEED
+51,shopping,How much is this?,这个多少钱？,zhège duōshao qián?,0,,0,SEED
+52,shopping,That's too expensive. Could you go lower?,太贵了，能便宜一点吗？,"tài guì le, néng piányi yìdiǎn ma?",0,,0,SEED
+53,shopping,"I'm just looking, thanks.",我随便看看，谢谢。,"wǒ suíbiàn kànkan, xièxie.",0,,0,SEED
+54,shopping,Do you have a bigger one?,有大一点的吗？,yǒu dà yìdiǎn de ma?,0,,0,SEED
+55,shopping,Can I try it on?,我可以试一下吗？,wǒ kěyǐ shì yíxià ma?,0,,0,SEED
+56,shopping,Can I pay with WeChat?,可以用微信支付吗？,kěyǐ yòng Wēixìn zhīfù ma?,0,,0,SEED
+57,shopping,Which one do you think is better?,你觉得哪个更好？,nǐ juéde nǎge gèng hǎo?,0,,0,ASK
+58,shopping,I'll take this one.,我要这个。,wǒ yào zhège.,0,,0,SEED
+59,shopping,Where do you usually buy groceries?,你平时在哪里买菜？,nǐ píngshí zài nǎlǐ mǎi cài?,0,,0,ASK
+60,shopping,Do you have other colors?,有别的颜色吗？,yǒu biéde yánsè ma?,0,,0,SEED
+61,time,What time is it now?,现在几点了？,xiànzài jǐ diǎn le?,0,,0,SEED
+62,time,It's already half past three.,已经三点半了。,yǐjīng sān diǎn bàn le.,0,,0,SEED
+63,time,What day is it today?,今天星期几？,jīntiān xīngqī jǐ?,0,,0,SEED
+64,time,When is your birthday?,你的生日是什么时候？,nǐ de shēngrì shì shénme shíhou?,0,,0,ASK
+65,time,I'll be there in ten minutes.,我十分钟后到。,wǒ shí fēnzhōng hòu dào.,0,,0,SEED
+66,time,What time shall we meet?,我们几点见面？,wǒmen jǐ diǎn jiànmiàn?,0,,0,SEED
+67,time,I'm free on Saturday afternoon.,我星期六下午有空。,wǒ xīngqīliù xiàwǔ yǒukòng.,0,,0,SEED
+68,time,"Sorry, I don't have time today.",不好意思，我今天没时间。,"bù hǎoyìsi, wǒ jīntiān méi shíjiān.",0,,0,SEED
+69,time,How long have you lived here?,你在这里住了多久？,nǐ zài zhèlǐ zhù le duōjiǔ?,0,,0,ASK
+70,time,What do you usually do on weekends?,你周末一般做什么？,nǐ zhōumò yìbān zuò shénme?,0,,0,ASK
+71,plans,What are your plans this weekend?,这个周末你有什么打算？,zhège zhōumò nǐ yǒu shénme dǎsuan?,0,,0,ASK
+72,plans,Want to have dinner together tonight?,今晚一起吃饭吗？,jīnwǎn yìqǐ chīfàn ma?,0,,0,SEED
+73,plans,"Sure, no problem!",好啊，没问题！,"hǎo a, méi wèntí!",0,,0,SEED
+74,plans,I'm going to Shanghai next month.,我下个月去上海。,wǒ xià ge yuè qù Shànghǎi.,0,,0,SEED
+75,plans,Let's go together next time.,下次我们一起去吧。,xià cì wǒmen yìqǐ qù ba.,0,,0,SEED
+76,plans,I'll call you tomorrow.,我明天给你打电话。,wǒ míngtiān gěi nǐ dǎ diànhuà.,0,,0,SEED
+77,plans,Where would you like to go?,你想去哪里？,nǐ xiǎng qù nǎlǐ?,0,,0,ASK
+78,plans,Today doesn't work. How about tomorrow?,今天不行，明天怎么样？,"jīntiān bùxíng, míngtiān zěnmeyàng?",0,,0,SEED
+79,plans,Let me check and get back to you.,我看一下再跟你说。,wǒ kàn yíxià zài gēn nǐ shuō.,0,,0,SEED
+80,plans,Let's add each other on WeChat.,加个微信吧。,jiā ge Wēixìn ba.,0,,0,SEED
+81,feelings,I'm a little tired today.,我今天有点累。,wǒ jīntiān yǒudiǎn lèi.,0,,0,SEED
+82,feelings,I'm really happy today.,我今天特别开心。,wǒ jīntiān tèbié kāixīn.,0,,0,SEED
+83,feelings,What's wrong?,你怎么了？,nǐ zěnme le?,0,,0,ASK
+84,feelings,"Don't worry, it's fine.",别担心，没事的。,"bié dānxīn, méishì de.",0,,0,SEED
+85,feelings,I'm a bit nervous.,我有点紧张。,wǒ yǒudiǎn jǐnzhāng.,0,,0,SEED
+86,feelings,I'm homesick.,我想家了。,wǒ xiǎng jiā le.,0,,0,SEED
+87,feelings,I'm so happy for you!,真为你高兴！,zhēn wèi nǐ gāoxìng!,0,,0,SEED
+88,feelings,How are you feeling today?,你今天感觉怎么样？,nǐ jīntiān gǎnjué zěnmeyàng?,0,,0,ASK
+89,feelings,I'm not feeling very well.,我不太舒服。,wǒ bú tài shūfu.,0,,0,SEED
+90,feelings,What do you enjoy doing most?,你平时做什么最开心？,nǐ píngshí zuò shénme zuì kāixīn?,0,,0,ASK
+91,work,What do you do for work?,你做什么工作？,nǐ zuò shénme gōngzuò?,0,,0,ASK
+92,work,I work from home.,我在家工作。,wǒ zài jiā gōngzuò.,0,,0,SEED
+93,work,Work has been busy lately.,最近工作很忙。,zuìjìn gōngzuò hěn máng.,0,,0,SEED
+94,work,I have a meeting at ten.,我十点有个会。,wǒ shí diǎn yǒu ge huì.,0,,0,SEED
+95,work,Do you like your job?,你喜欢你的工作吗？,nǐ xǐhuan nǐ de gōngzuò ma?,0,,0,ASK
+96,work,I get off work at six.,我六点下班。,wǒ liù diǎn xiàbān.,0,,0,SEED
+97,work,How do you get to work?,你怎么去上班？,nǐ zěnme qù shàngbān?,0,,0,ASK
+98,work,I'm off tomorrow.,我明天休息。,wǒ míngtiān xiūxi.,0,,0,SEED
+99,work,"Thanks for all your hard work, everyone.",大家辛苦了！,dàjiā xīnkǔ le!,0,,0,SEED
+100,work,I'm working on a new project.,我在做一个新项目。,wǒ zài zuò yí ge xīn xiàngmù.,0,,0,SEED
+101,travel,"Hi, I'd like to check in.",你好，我要办理入住。,"nǐ hǎo, wǒ yào bànlǐ rùzhù.",0,,0,SEED
+102,travel,I booked a room online.,我在网上订了房间。,wǒ zài wǎngshàng dìng le fángjiān.,0,,0,SEED
+103,travel,What time is checkout?,几点退房？,jǐ diǎn tuìfáng?,0,,0,SEED
+104,travel,"One ticket to Beijing, please.",我要一张去北京的票。,wǒ yào yì zhāng qù Běijīng de piào.,0,,0,SEED
+105,travel,What are some fun places around here?,这里有什么好玩的地方？,zhèlǐ yǒu shénme hǎowán de dìfang?,0,,0,ASK
+106,travel,Could you take a photo of us?,能帮我们拍张照吗？,néng bāng wǒmen pāi zhāng zhào ma?,0,,0,SEED
+107,travel,I lost my passport.,我的护照丢了。,wǒ de hùzhào diū le.,0,,0,SEED
+108,travel,Have you ever been to the US?,你去过美国吗？,nǐ qù guo Měiguó ma?,0,,0,ASK
+109,travel,Which city do you like best?,你最喜欢哪个城市？,nǐ zuì xǐhuan nǎge chéngshì?,0,,0,ASK
+110,travel,How long does the high-speed train take?,坐高铁要多长时间？,zuò gāotiě yào duō cháng shíjiān?,0,,0,SEED
+111,small-talk,The weather is lovely today.,今天天气真好。,jīntiān tiānqì zhēn hǎo.,0,,0,SEED
+112,small-talk,It's so hot today!,今天好热啊！,jīntiān hǎo rè a!,0,,0,SEED
+113,small-talk,Your English is really good.,你英语说得真好。,nǐ Yīngyǔ shuō de zhēn hǎo.,0,,0,SEED
+114,small-talk,How many people are in your family?,你家有几口人？,nǐ jiā yǒu jǐ kǒu rén?,0,,0,ASK
+115,small-talk,"Oh no, I still have a long way to go.",哪里哪里，还差得远呢。,"nǎlǐ nǎlǐ, hái chà de yuǎn ne.",0,,0,SEED
+116,small-talk,Seen any good movies lately?,最近有什么好看的电影吗？,zuìjìn yǒu shénme hǎokàn de diànyǐng ma?,0,,0,ASK
+117,small-talk,What's good to eat in your hometown?,你老家有什么好吃的？,nǐ lǎojiā yǒu shénme hǎochī de?,0,,0,ASK
+118,small-talk,Do you have any pets?,你养宠物吗？,nǐ yǎng chǒngwù ma?,0,,0,SEED
+119,small-talk,Really? That's so interesting!,真的吗？太有意思了！,zhēnde ma? tài yǒu yìsi le!,0,,0,SEED
+120,small-talk,It was great chatting with you.,跟你聊天很开心。,gēn nǐ liáotiān hěn kāixīn.,0,,0,SEED

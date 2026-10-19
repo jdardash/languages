@@ -1,0 +1,1233 @@
+{
+ "language": "chinese",
+ "label": "Mandarin",
+ "bcp47": "zh-CN",
+ "resources": [
+  {
+   "label": "FSI Standard Chinese - public domain, superb audio drilling",
+   "url": "https://www.livelingua.com",
+   "kind": "listening"
+  },
+  {
+   "label": "Pleco - the dictionary every learner uses",
+   "url": "https://www.pleco.com",
+   "kind": "reading"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Integrated Chinese, Volume 1 (4th ed.)",
+  "free": "FSI Standard Chinese: A Modular Approach"
+ },
+ "fsiHours": 3520,
+ "target": "B2",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hi!",
+   "target": "你好！",
+   "topic": "greetings",
+   "roman": "nǐ hǎo!",
+   "audio": "audio/chinese/t-1.mp3",
+   "promptAudio": "audio/chinese/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Good morning!",
+   "target": "早上好！",
+   "topic": "greetings",
+   "roman": "zǎoshang hǎo!",
+   "audio": "audio/chinese/t-2.mp3",
+   "promptAudio": "audio/chinese/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "How have you been lately?",
+   "target": "最近怎么样？",
+   "topic": "greetings",
+   "roman": "zuìjìn zěnmeyàng?",
+   "ask": true,
+   "audio": "audio/chinese/t-3.mp3",
+   "promptAudio": "audio/chinese/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "I'm good, thanks. And you?",
+   "target": "我很好，谢谢。你呢？",
+   "topic": "greetings",
+   "roman": "wǒ hěn hǎo, xièxie. nǐ ne?",
+   "audio": "audio/chinese/t-4.mp3",
+   "promptAudio": "audio/chinese/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Nice to meet you.",
+   "target": "很高兴认识你。",
+   "topic": "greetings",
+   "roman": "hěn gāoxìng rènshi nǐ.",
+   "audio": "audio/chinese/t-5.mp3",
+   "promptAudio": "audio/chinese/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "Excuse me, what should I call you?",
+   "target": "请问，您怎么称呼？",
+   "topic": "greetings",
+   "roman": "qǐngwèn, nín zěnme chēnghu?",
+   "ask": true,
+   "audio": "audio/chinese/t-6.mp3",
+   "promptAudio": "audio/chinese/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Long time no see!",
+   "target": "好久不见！",
+   "topic": "greetings",
+   "roman": "hǎojiǔ bú jiàn!",
+   "audio": "audio/chinese/t-7.mp3",
+   "promptAudio": "audio/chinese/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Have you eaten? (a casual hello)",
+   "target": "吃了吗？",
+   "topic": "greetings",
+   "roman": "chī le ma?",
+   "audio": "audio/chinese/t-8.mp3",
+   "promptAudio": "audio/chinese/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Sorry I'm late.",
+   "target": "不好意思，我来晚了。",
+   "topic": "greetings",
+   "roman": "bù hǎoyìsi, wǒ lái wǎn le.",
+   "audio": "audio/chinese/t-9.mp3",
+   "promptAudio": "audio/chinese/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "I'm heading out, see you tomorrow.",
+   "target": "我先走了，明天见。",
+   "topic": "greetings",
+   "roman": "wǒ xiān zǒu le, míngtiān jiàn.",
+   "audio": "audio/chinese/t-10.mp3",
+   "promptAudio": "audio/chinese/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Could you speak a little slower?",
+   "target": "你能说慢一点吗？",
+   "topic": "learning",
+   "roman": "nǐ néng shuō màn yìdiǎn ma?",
+   "audio": "audio/chinese/t-11.mp3",
+   "promptAudio": "audio/chinese/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Sorry, could you say that again?",
+   "target": "不好意思，你能再说一遍吗？",
+   "topic": "learning",
+   "roman": "bù hǎoyìsi, nǐ néng zài shuō yí biàn ma?",
+   "audio": "audio/chinese/t-12.mp3",
+   "promptAudio": "audio/chinese/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this word mean?",
+   "target": "这个词是什么意思？",
+   "topic": "learning",
+   "roman": "zhège cí shì shénme yìsi?",
+   "ask": true,
+   "audio": "audio/chinese/t-13.mp3",
+   "promptAudio": "audio/chinese/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say this in Chinese?",
+   "target": "这个用中文怎么说？",
+   "topic": "learning",
+   "roman": "zhège yòng Zhōngwén zěnme shuō?",
+   "ask": true,
+   "audio": "audio/chinese/t-14.mp3",
+   "promptAudio": "audio/chinese/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Chinese so I can talk with you.",
+   "target": "我学中文是为了跟你聊天。",
+   "topic": "learning",
+   "roman": "wǒ xué Zhōngwén shì wèile gēn nǐ liáotiān.",
+   "audio": "audio/chinese/t-15.mp3",
+   "promptAudio": "audio/chinese/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "If I say something wrong, please tell me.",
+   "target": "如果我说错了，请告诉我。",
+   "topic": "learning",
+   "roman": "rúguǒ wǒ shuōcuò le, qǐng gàosu wǒ.",
+   "audio": "audio/chinese/t-16.mp3",
+   "promptAudio": "audio/chinese/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I only speak a little Chinese.",
+   "target": "我只会说一点中文。",
+   "topic": "learning",
+   "roman": "wǒ zhǐ huì shuō yìdiǎn Zhōngwén.",
+   "audio": "audio/chinese/t-17.mp3",
+   "promptAudio": "audio/chinese/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Sorry, I didn't understand.",
+   "target": "对不起，我没听懂。",
+   "topic": "learning",
+   "roman": "duìbuqǐ, wǒ méi tīngdǒng.",
+   "audio": "audio/chinese/t-18.mp3",
+   "promptAudio": "audio/chinese/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "How do you write this character?",
+   "target": "这个字怎么写？",
+   "topic": "learning",
+   "roman": "zhège zì zěnme xiě?",
+   "ask": true,
+   "audio": "audio/chinese/t-19.mp3",
+   "promptAudio": "audio/chinese/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "Is it right to say it like this?",
+   "target": "这样说对吗？",
+   "topic": "learning",
+   "roman": "zhèyàng shuō duì ma?",
+   "audio": "audio/chinese/t-20.mp3",
+   "promptAudio": "audio/chinese/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm American.",
+   "target": "我是美国人。",
+   "topic": "about-me",
+   "roman": "wǒ shì Měiguórén.",
+   "audio": "audio/chinese/t-21.mp3",
+   "promptAudio": "audio/chinese/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I grew up in the US.",
+   "target": "我在美国长大。",
+   "topic": "about-me",
+   "roman": "wǒ zài Měiguó zhǎngdà.",
+   "audio": "audio/chinese/t-22.mp3",
+   "promptAudio": "audio/chinese/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "Where are you from?",
+   "target": "你是哪里人？",
+   "topic": "about-me",
+   "roman": "nǐ shì nǎlǐ rén?",
+   "ask": true,
+   "audio": "audio/chinese/t-23.mp3",
+   "promptAudio": "audio/chinese/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I work in software.",
+   "target": "我是做软件的。",
+   "topic": "about-me",
+   "roman": "wǒ shì zuò ruǎnjiàn de.",
+   "audio": "audio/chinese/t-24.mp3",
+   "promptAudio": "audio/chinese/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I like hiking and cooking.",
+   "target": "我喜欢爬山和做饭。",
+   "topic": "about-me",
+   "roman": "wǒ xǐhuan páshān hé zuòfàn.",
+   "audio": "audio/chinese/t-25.mp3",
+   "promptAudio": "audio/chinese/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "What do you like to do in your free time?",
+   "target": "你平时喜欢做什么？",
+   "topic": "about-me",
+   "roman": "nǐ píngshí xǐhuan zuò shénme?",
+   "ask": true,
+   "audio": "audio/chinese/t-26.mp3",
+   "promptAudio": "audio/chinese/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I have an older sister and a younger brother.",
+   "target": "我有一个姐姐，一个弟弟。",
+   "topic": "about-me",
+   "roman": "wǒ yǒu yí ge jiějie, yí ge dìdi.",
+   "audio": "audio/chinese/t-27.mp3",
+   "promptAudio": "audio/chinese/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "I'm not married yet.",
+   "target": "我还没结婚。",
+   "topic": "about-me",
+   "roman": "wǒ hái méi jiéhūn.",
+   "audio": "audio/chinese/t-28.mp3",
+   "promptAudio": "audio/chinese/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "This is my first time in China.",
+   "target": "这是我第一次来中国。",
+   "topic": "about-me",
+   "roman": "zhè shì wǒ dì yī cì lái Zhōngguó.",
+   "audio": "audio/chinese/t-29.mp3",
+   "promptAudio": "audio/chinese/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "What about you? Tell me about yourself.",
+   "target": "你呢？说说你自己吧。",
+   "topic": "about-me",
+   "roman": "nǐ ne? shuōshuo nǐ zìjǐ ba.",
+   "ask": true,
+   "audio": "audio/chinese/t-30.mp3",
+   "promptAudio": "audio/chinese/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm hungry. Let's go eat.",
+   "target": "我饿了，我们去吃饭吧。",
+   "topic": "food",
+   "roman": "wǒ è le, wǒmen qù chīfàn ba.",
+   "audio": "audio/chinese/t-31.mp3",
+   "promptAudio": "audio/chinese/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "What's the best dish here?",
+   "target": "你们这里什么菜最好吃？",
+   "topic": "food",
+   "roman": "nǐmen zhèlǐ shénme cài zuì hǎochī?",
+   "ask": true,
+   "audio": "audio/chinese/t-32.mp3",
+   "promptAudio": "audio/chinese/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "Not too spicy, please.",
+   "target": "不要太辣。",
+   "topic": "food",
+   "roman": "búyào tài là.",
+   "audio": "audio/chinese/t-33.mp3",
+   "promptAudio": "audio/chinese/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "I don't eat pork.",
+   "target": "我不吃猪肉。",
+   "topic": "food",
+   "roman": "wǒ bù chī zhūròu.",
+   "audio": "audio/chinese/t-34.mp3",
+   "promptAudio": "audio/chinese/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "This is so good!",
+   "target": "这个太好吃了！",
+   "topic": "food",
+   "roman": "zhège tài hǎochī le!",
+   "audio": "audio/chinese/t-35.mp3",
+   "promptAudio": "audio/chinese/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "What's this dish called?",
+   "target": "这个菜叫什么？",
+   "topic": "food",
+   "roman": "zhège cài jiào shénme?",
+   "ask": true,
+   "audio": "audio/chinese/t-36.mp3",
+   "promptAudio": "audio/chinese/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "How do you make this?",
+   "target": "这个是怎么做的？",
+   "topic": "food",
+   "roman": "zhège shì zěnme zuò de?",
+   "ask": true,
+   "audio": "audio/chinese/t-37.mp3",
+   "promptAudio": "audio/chinese/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "What's your favorite dish?",
+   "target": "你最喜欢吃什么菜？",
+   "topic": "food",
+   "roman": "nǐ zuì xǐhuan chī shénme cài?",
+   "ask": true,
+   "audio": "audio/chinese/t-38.mp3",
+   "promptAudio": "audio/chinese/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "Excuse me, the check please.",
+   "target": "服务员，买单。",
+   "topic": "food",
+   "roman": "fúwùyuán, mǎidān.",
+   "audio": "audio/chinese/t-39.mp3",
+   "promptAudio": "audio/chinese/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "I'm full, thank you.",
+   "target": "我吃饱了，谢谢。",
+   "topic": "food",
+   "roman": "wǒ chībǎo le, xièxie.",
+   "audio": "audio/chinese/t-40.mp3",
+   "promptAudio": "audio/chinese/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where is the subway station?",
+   "target": "请问，地铁站在哪里？",
+   "topic": "directions",
+   "roman": "qǐngwèn, dìtiězhàn zài nǎlǐ?",
+   "ask": true,
+   "audio": "audio/chinese/t-41.mp3",
+   "promptAudio": "audio/chinese/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How do I get to this place?",
+   "target": "这个地方怎么走？",
+   "topic": "directions",
+   "roman": "zhège dìfang zěnme zǒu?",
+   "ask": true,
+   "audio": "audio/chinese/t-42.mp3",
+   "promptAudio": "audio/chinese/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "离这里远吗？",
+   "topic": "directions",
+   "roman": "lí zhèlǐ yuǎn ma?",
+   "audio": "audio/chinese/t-43.mp3",
+   "promptAudio": "audio/chinese/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Go straight, then turn left.",
+   "target": "一直往前走，然后左转。",
+   "topic": "directions",
+   "roman": "yìzhí wǎng qián zǒu, ránhòu zuǒ zhuǎn.",
+   "audio": "audio/chinese/t-44.mp3",
+   "promptAudio": "audio/chinese/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "It's on the right.",
+   "target": "在右边。",
+   "topic": "directions",
+   "roman": "zài yòubian.",
+   "audio": "audio/chinese/t-45.mp3",
+   "promptAudio": "audio/chinese/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Is there a restroom nearby?",
+   "target": "附近有洗手间吗？",
+   "topic": "directions",
+   "roman": "fùjìn yǒu xǐshǒujiān ma?",
+   "audio": "audio/chinese/t-46.mp3",
+   "promptAudio": "audio/chinese/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Can I walk there?",
+   "target": "走路能到吗？",
+   "topic": "directions",
+   "roman": "zǒulù néng dào ma?",
+   "audio": "audio/chinese/t-47.mp3",
+   "promptAudio": "audio/chinese/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "I'm lost.",
+   "target": "我迷路了。",
+   "topic": "directions",
+   "roman": "wǒ mílù le.",
+   "audio": "audio/chinese/t-48.mp3",
+   "promptAudio": "audio/chinese/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Could you look at the map for me?",
+   "target": "你能帮我看一下地图吗？",
+   "topic": "directions",
+   "roman": "nǐ néng bāng wǒ kàn yíxià dìtú ma?",
+   "audio": "audio/chinese/t-49.mp3",
+   "promptAudio": "audio/chinese/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Driver, please stop here.",
+   "target": "师傅，在这里停一下。",
+   "topic": "directions",
+   "roman": "shīfu, zài zhèlǐ tíng yíxià.",
+   "audio": "audio/chinese/t-50.mp3",
+   "promptAudio": "audio/chinese/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "这个多少钱？",
+   "topic": "shopping",
+   "roman": "zhège duōshao qián?",
+   "audio": "audio/chinese/t-51.mp3",
+   "promptAudio": "audio/chinese/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive. Could you go lower?",
+   "target": "太贵了，能便宜一点吗？",
+   "topic": "shopping",
+   "roman": "tài guì le, néng piányi yìdiǎn ma?",
+   "audio": "audio/chinese/t-52.mp3",
+   "promptAudio": "audio/chinese/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "I'm just looking, thanks.",
+   "target": "我随便看看，谢谢。",
+   "topic": "shopping",
+   "roman": "wǒ suíbiàn kànkan, xièxie.",
+   "audio": "audio/chinese/t-53.mp3",
+   "promptAudio": "audio/chinese/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Do you have a bigger one?",
+   "target": "有大一点的吗？",
+   "topic": "shopping",
+   "roman": "yǒu dà yìdiǎn de ma?",
+   "audio": "audio/chinese/t-54.mp3",
+   "promptAudio": "audio/chinese/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Can I try it on?",
+   "target": "我可以试一下吗？",
+   "topic": "shopping",
+   "roman": "wǒ kěyǐ shì yíxià ma?",
+   "audio": "audio/chinese/t-55.mp3",
+   "promptAudio": "audio/chinese/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Can I pay with WeChat?",
+   "target": "可以用微信支付吗？",
+   "topic": "shopping",
+   "roman": "kěyǐ yòng Wēixìn zhīfù ma?",
+   "audio": "audio/chinese/t-56.mp3",
+   "promptAudio": "audio/chinese/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Which one do you think is better?",
+   "target": "你觉得哪个更好？",
+   "topic": "shopping",
+   "roman": "nǐ juéde nǎge gèng hǎo?",
+   "ask": true,
+   "audio": "audio/chinese/t-57.mp3",
+   "promptAudio": "audio/chinese/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "I'll take this one.",
+   "target": "我要这个。",
+   "topic": "shopping",
+   "roman": "wǒ yào zhège.",
+   "audio": "audio/chinese/t-58.mp3",
+   "promptAudio": "audio/chinese/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where do you usually buy groceries?",
+   "target": "你平时在哪里买菜？",
+   "topic": "shopping",
+   "roman": "nǐ píngshí zài nǎlǐ mǎi cài?",
+   "ask": true,
+   "audio": "audio/chinese/t-59.mp3",
+   "promptAudio": "audio/chinese/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Do you have other colors?",
+   "target": "有别的颜色吗？",
+   "topic": "shopping",
+   "roman": "yǒu biéde yánsè ma?",
+   "audio": "audio/chinese/t-60.mp3",
+   "promptAudio": "audio/chinese/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it now?",
+   "target": "现在几点了？",
+   "topic": "time",
+   "roman": "xiànzài jǐ diǎn le?",
+   "audio": "audio/chinese/t-61.mp3",
+   "promptAudio": "audio/chinese/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's already half past three.",
+   "target": "已经三点半了。",
+   "topic": "time",
+   "roman": "yǐjīng sān diǎn bàn le.",
+   "audio": "audio/chinese/t-62.mp3",
+   "promptAudio": "audio/chinese/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What day is it today?",
+   "target": "今天星期几？",
+   "topic": "time",
+   "roman": "jīntiān xīngqī jǐ?",
+   "audio": "audio/chinese/t-63.mp3",
+   "promptAudio": "audio/chinese/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "When is your birthday?",
+   "target": "你的生日是什么时候？",
+   "topic": "time",
+   "roman": "nǐ de shēngrì shì shénme shíhou?",
+   "ask": true,
+   "audio": "audio/chinese/t-64.mp3",
+   "promptAudio": "audio/chinese/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "I'll be there in ten minutes.",
+   "target": "我十分钟后到。",
+   "topic": "time",
+   "roman": "wǒ shí fēnzhōng hòu dào.",
+   "audio": "audio/chinese/t-65.mp3",
+   "promptAudio": "audio/chinese/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "What time shall we meet?",
+   "target": "我们几点见面？",
+   "topic": "time",
+   "roman": "wǒmen jǐ diǎn jiànmiàn?",
+   "audio": "audio/chinese/t-66.mp3",
+   "promptAudio": "audio/chinese/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "I'm free on Saturday afternoon.",
+   "target": "我星期六下午有空。",
+   "topic": "time",
+   "roman": "wǒ xīngqīliù xiàwǔ yǒukòng.",
+   "audio": "audio/chinese/t-67.mp3",
+   "promptAudio": "audio/chinese/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "Sorry, I don't have time today.",
+   "target": "不好意思，我今天没时间。",
+   "topic": "time",
+   "roman": "bù hǎoyìsi, wǒ jīntiān méi shíjiān.",
+   "audio": "audio/chinese/t-68.mp3",
+   "promptAudio": "audio/chinese/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "How long have you lived here?",
+   "target": "你在这里住了多久？",
+   "topic": "time",
+   "roman": "nǐ zài zhèlǐ zhù le duōjiǔ?",
+   "ask": true,
+   "audio": "audio/chinese/t-69.mp3",
+   "promptAudio": "audio/chinese/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "What do you usually do on weekends?",
+   "target": "你周末一般做什么？",
+   "topic": "time",
+   "roman": "nǐ zhōumò yìbān zuò shénme?",
+   "ask": true,
+   "audio": "audio/chinese/t-70.mp3",
+   "promptAudio": "audio/chinese/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are your plans this weekend?",
+   "target": "这个周末你有什么打算？",
+   "topic": "plans",
+   "roman": "zhège zhōumò nǐ yǒu shénme dǎsuan?",
+   "ask": true,
+   "audio": "audio/chinese/t-71.mp3",
+   "promptAudio": "audio/chinese/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Want to have dinner together tonight?",
+   "target": "今晚一起吃饭吗？",
+   "topic": "plans",
+   "roman": "jīnwǎn yìqǐ chīfàn ma?",
+   "audio": "audio/chinese/t-72.mp3",
+   "promptAudio": "audio/chinese/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Sure, no problem!",
+   "target": "好啊，没问题！",
+   "topic": "plans",
+   "roman": "hǎo a, méi wèntí!",
+   "audio": "audio/chinese/t-73.mp3",
+   "promptAudio": "audio/chinese/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "I'm going to Shanghai next month.",
+   "target": "我下个月去上海。",
+   "topic": "plans",
+   "roman": "wǒ xià ge yuè qù Shànghǎi.",
+   "audio": "audio/chinese/t-74.mp3",
+   "promptAudio": "audio/chinese/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Let's go together next time.",
+   "target": "下次我们一起去吧。",
+   "topic": "plans",
+   "roman": "xià cì wǒmen yìqǐ qù ba.",
+   "audio": "audio/chinese/t-75.mp3",
+   "promptAudio": "audio/chinese/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I'll call you tomorrow.",
+   "target": "我明天给你打电话。",
+   "topic": "plans",
+   "roman": "wǒ míngtiān gěi nǐ dǎ diànhuà.",
+   "audio": "audio/chinese/t-76.mp3",
+   "promptAudio": "audio/chinese/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Where would you like to go?",
+   "target": "你想去哪里？",
+   "topic": "plans",
+   "roman": "nǐ xiǎng qù nǎlǐ?",
+   "ask": true,
+   "audio": "audio/chinese/t-77.mp3",
+   "promptAudio": "audio/chinese/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Today doesn't work. How about tomorrow?",
+   "target": "今天不行，明天怎么样？",
+   "topic": "plans",
+   "roman": "jīntiān bùxíng, míngtiān zěnmeyàng?",
+   "audio": "audio/chinese/t-78.mp3",
+   "promptAudio": "audio/chinese/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Let me check and get back to you.",
+   "target": "我看一下再跟你说。",
+   "topic": "plans",
+   "roman": "wǒ kàn yíxià zài gēn nǐ shuō.",
+   "audio": "audio/chinese/t-79.mp3",
+   "promptAudio": "audio/chinese/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Let's add each other on WeChat.",
+   "target": "加个微信吧。",
+   "topic": "plans",
+   "roman": "jiā ge Wēixìn ba.",
+   "audio": "audio/chinese/t-80.mp3",
+   "promptAudio": "audio/chinese/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm a little tired today.",
+   "target": "我今天有点累。",
+   "topic": "feelings",
+   "roman": "wǒ jīntiān yǒudiǎn lèi.",
+   "audio": "audio/chinese/t-81.mp3",
+   "promptAudio": "audio/chinese/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm really happy today.",
+   "target": "我今天特别开心。",
+   "topic": "feelings",
+   "roman": "wǒ jīntiān tèbié kāixīn.",
+   "audio": "audio/chinese/t-82.mp3",
+   "promptAudio": "audio/chinese/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "What's wrong?",
+   "target": "你怎么了？",
+   "topic": "feelings",
+   "roman": "nǐ zěnme le?",
+   "ask": true,
+   "audio": "audio/chinese/t-83.mp3",
+   "promptAudio": "audio/chinese/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Don't worry, it's fine.",
+   "target": "别担心，没事的。",
+   "topic": "feelings",
+   "roman": "bié dānxīn, méishì de.",
+   "audio": "audio/chinese/t-84.mp3",
+   "promptAudio": "audio/chinese/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I'm a bit nervous.",
+   "target": "我有点紧张。",
+   "topic": "feelings",
+   "roman": "wǒ yǒudiǎn jǐnzhāng.",
+   "audio": "audio/chinese/t-85.mp3",
+   "promptAudio": "audio/chinese/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I'm homesick.",
+   "target": "我想家了。",
+   "topic": "feelings",
+   "roman": "wǒ xiǎng jiā le.",
+   "audio": "audio/chinese/t-86.mp3",
+   "promptAudio": "audio/chinese/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I'm so happy for you!",
+   "target": "真为你高兴！",
+   "topic": "feelings",
+   "roman": "zhēn wèi nǐ gāoxìng!",
+   "audio": "audio/chinese/t-87.mp3",
+   "promptAudio": "audio/chinese/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "How are you feeling today?",
+   "target": "你今天感觉怎么样？",
+   "topic": "feelings",
+   "roman": "nǐ jīntiān gǎnjué zěnmeyàng?",
+   "ask": true,
+   "audio": "audio/chinese/t-88.mp3",
+   "promptAudio": "audio/chinese/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "I'm not feeling very well.",
+   "target": "我不太舒服。",
+   "topic": "feelings",
+   "roman": "wǒ bú tài shūfu.",
+   "audio": "audio/chinese/t-89.mp3",
+   "promptAudio": "audio/chinese/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "What do you enjoy doing most?",
+   "target": "你平时做什么最开心？",
+   "topic": "feelings",
+   "roman": "nǐ píngshí zuò shénme zuì kāixīn?",
+   "ask": true,
+   "audio": "audio/chinese/t-90.mp3",
+   "promptAudio": "audio/chinese/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "你做什么工作？",
+   "topic": "work",
+   "roman": "nǐ zuò shénme gōngzuò?",
+   "ask": true,
+   "audio": "audio/chinese/t-91.mp3",
+   "promptAudio": "audio/chinese/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work from home.",
+   "target": "我在家工作。",
+   "topic": "work",
+   "roman": "wǒ zài jiā gōngzuò.",
+   "audio": "audio/chinese/t-92.mp3",
+   "promptAudio": "audio/chinese/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "Work has been busy lately.",
+   "target": "最近工作很忙。",
+   "topic": "work",
+   "roman": "zuìjìn gōngzuò hěn máng.",
+   "audio": "audio/chinese/t-93.mp3",
+   "promptAudio": "audio/chinese/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I have a meeting at ten.",
+   "target": "我十点有个会。",
+   "topic": "work",
+   "roman": "wǒ shí diǎn yǒu ge huì.",
+   "audio": "audio/chinese/t-94.mp3",
+   "promptAudio": "audio/chinese/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "Do you like your job?",
+   "target": "你喜欢你的工作吗？",
+   "topic": "work",
+   "roman": "nǐ xǐhuan nǐ de gōngzuò ma?",
+   "ask": true,
+   "audio": "audio/chinese/t-95.mp3",
+   "promptAudio": "audio/chinese/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I get off work at six.",
+   "target": "我六点下班。",
+   "topic": "work",
+   "roman": "wǒ liù diǎn xiàbān.",
+   "audio": "audio/chinese/t-96.mp3",
+   "promptAudio": "audio/chinese/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "How do you get to work?",
+   "target": "你怎么去上班？",
+   "topic": "work",
+   "roman": "nǐ zěnme qù shàngbān?",
+   "ask": true,
+   "audio": "audio/chinese/t-97.mp3",
+   "promptAudio": "audio/chinese/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I'm off tomorrow.",
+   "target": "我明天休息。",
+   "topic": "work",
+   "roman": "wǒ míngtiān xiūxi.",
+   "audio": "audio/chinese/t-98.mp3",
+   "promptAudio": "audio/chinese/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "Thanks for all your hard work, everyone.",
+   "target": "大家辛苦了！",
+   "topic": "work",
+   "roman": "dàjiā xīnkǔ le!",
+   "audio": "audio/chinese/t-99.mp3",
+   "promptAudio": "audio/chinese/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I'm working on a new project.",
+   "target": "我在做一个新项目。",
+   "topic": "work",
+   "roman": "wǒ zài zuò yí ge xīn xiàngmù.",
+   "audio": "audio/chinese/t-100.mp3",
+   "promptAudio": "audio/chinese/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "Hi, I'd like to check in.",
+   "target": "你好，我要办理入住。",
+   "topic": "travel",
+   "roman": "nǐ hǎo, wǒ yào bànlǐ rùzhù.",
+   "audio": "audio/chinese/t-101.mp3",
+   "promptAudio": "audio/chinese/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "I booked a room online.",
+   "target": "我在网上订了房间。",
+   "topic": "travel",
+   "roman": "wǒ zài wǎngshàng dìng le fángjiān.",
+   "audio": "audio/chinese/t-102.mp3",
+   "promptAudio": "audio/chinese/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "What time is checkout?",
+   "target": "几点退房？",
+   "topic": "travel",
+   "roman": "jǐ diǎn tuìfáng?",
+   "audio": "audio/chinese/t-103.mp3",
+   "promptAudio": "audio/chinese/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "One ticket to Beijing, please.",
+   "target": "我要一张去北京的票。",
+   "topic": "travel",
+   "roman": "wǒ yào yì zhāng qù Běijīng de piào.",
+   "audio": "audio/chinese/t-104.mp3",
+   "promptAudio": "audio/chinese/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "What are some fun places around here?",
+   "target": "这里有什么好玩的地方？",
+   "topic": "travel",
+   "roman": "zhèlǐ yǒu shénme hǎowán de dìfang?",
+   "ask": true,
+   "audio": "audio/chinese/t-105.mp3",
+   "promptAudio": "audio/chinese/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Could you take a photo of us?",
+   "target": "能帮我们拍张照吗？",
+   "topic": "travel",
+   "roman": "néng bāng wǒmen pāi zhāng zhào ma?",
+   "audio": "audio/chinese/t-106.mp3",
+   "promptAudio": "audio/chinese/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "I lost my passport.",
+   "target": "我的护照丢了。",
+   "topic": "travel",
+   "roman": "wǒ de hùzhào diū le.",
+   "audio": "audio/chinese/t-107.mp3",
+   "promptAudio": "audio/chinese/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Have you ever been to the US?",
+   "target": "你去过美国吗？",
+   "topic": "travel",
+   "roman": "nǐ qù guo Měiguó ma?",
+   "ask": true,
+   "audio": "audio/chinese/t-108.mp3",
+   "promptAudio": "audio/chinese/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Which city do you like best?",
+   "target": "你最喜欢哪个城市？",
+   "topic": "travel",
+   "roman": "nǐ zuì xǐhuan nǎge chéngshì?",
+   "ask": true,
+   "audio": "audio/chinese/t-109.mp3",
+   "promptAudio": "audio/chinese/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "How long does the high-speed train take?",
+   "target": "坐高铁要多长时间？",
+   "topic": "travel",
+   "roman": "zuò gāotiě yào duō cháng shíjiān?",
+   "audio": "audio/chinese/t-110.mp3",
+   "promptAudio": "audio/chinese/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "The weather is lovely today.",
+   "target": "今天天气真好。",
+   "topic": "small-talk",
+   "roman": "jīntiān tiānqì zhēn hǎo.",
+   "audio": "audio/chinese/t-111.mp3",
+   "promptAudio": "audio/chinese/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "It's so hot today!",
+   "target": "今天好热啊！",
+   "topic": "small-talk",
+   "roman": "jīntiān hǎo rè a!",
+   "audio": "audio/chinese/t-112.mp3",
+   "promptAudio": "audio/chinese/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Your English is really good.",
+   "target": "你英语说得真好。",
+   "topic": "small-talk",
+   "roman": "nǐ Yīngyǔ shuō de zhēn hǎo.",
+   "audio": "audio/chinese/t-113.mp3",
+   "promptAudio": "audio/chinese/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "How many people are in your family?",
+   "target": "你家有几口人？",
+   "topic": "small-talk",
+   "roman": "nǐ jiā yǒu jǐ kǒu rén?",
+   "ask": true,
+   "audio": "audio/chinese/t-114.mp3",
+   "promptAudio": "audio/chinese/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Oh no, I still have a long way to go.",
+   "target": "哪里哪里，还差得远呢。",
+   "topic": "small-talk",
+   "roman": "nǎlǐ nǎlǐ, hái chà de yuǎn ne.",
+   "audio": "audio/chinese/t-115.mp3",
+   "promptAudio": "audio/chinese/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Seen any good movies lately?",
+   "target": "最近有什么好看的电影吗？",
+   "topic": "small-talk",
+   "roman": "zuìjìn yǒu shénme hǎokàn de diànyǐng ma?",
+   "ask": true,
+   "audio": "audio/chinese/t-116.mp3",
+   "promptAudio": "audio/chinese/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "What's good to eat in your hometown?",
+   "target": "你老家有什么好吃的？",
+   "topic": "small-talk",
+   "roman": "nǐ lǎojiā yǒu shénme hǎochī de?",
+   "ask": true,
+   "audio": "audio/chinese/t-117.mp3",
+   "promptAudio": "audio/chinese/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Do you have any pets?",
+   "target": "你养宠物吗？",
+   "topic": "small-talk",
+   "roman": "nǐ yǎng chǒngwù ma?",
+   "audio": "audio/chinese/t-118.mp3",
+   "promptAudio": "audio/chinese/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Really? That's so interesting!",
+   "target": "真的吗？太有意思了！",
+   "topic": "small-talk",
+   "roman": "zhēnde ma? tài yǒu yìsi le!",
+   "audio": "audio/chinese/t-119.mp3",
+   "promptAudio": "audio/chinese/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "It was great chatting with you.",
+   "target": "跟你聊天很开心。",
+   "topic": "small-talk",
+   "roman": "gēn nǐ liáotiān hěn kāixīn.",
+   "audio": "audio/chinese/t-120.mp3",
+   "promptAudio": "audio/chinese/e-120.mp3"
+  }
+ ]
+}

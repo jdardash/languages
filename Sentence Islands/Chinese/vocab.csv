@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,的,de,part,"possessive and linking particle ('s, of)",这是我的手机。,zhè shì wǒ de shǒujī.,This is my phone.
+2,我,wǒ,pron,"I, me",我是美国人。,wǒ shì Měiguórén.,I'm American.
+3,你,nǐ,pron,you,你饿吗？,nǐ è ma?,Are you hungry?
+4,了,le,part,marks a change or a finished action,我到了。,wǒ dào le.,I'm here.
+5,是,shì,verb,"to be (am, is, are); yes",我是学生。,wǒ shì xuésheng.,I'm a student.
+6,在,zài,prep,"at, in; to be at; -ing",我在家。,wǒ zài jiā.,I'm at home.
+7,我们,wǒmen,pron,"we, us",我们走吧。,wǒmen zǒu ba.,Let's go.
+8,他,tā,pron,"he, him",他是我朋友。,tā shì wǒ péngyou.,He's my friend.
+9,吗,ma,part,turns a statement into a yes/no question,你忙吗？,nǐ máng ma?,Are you busy?
+10,不,bù,adv,"not, no (bú before a 4th tone)",我不知道。,wǒ bù zhīdao.,I don't know.
+11,什么,shénme,pron,what,这是什么？,zhè shì shénme?,What is this?
+12,好,hǎo,adj,"good, well; OK",好，没问题。,"hǎo, méi wèntí.","OK, no problem."
+13,有,yǒu,verb,to have; there is,你有时间吗？,nǐ yǒu shíjiān ma?,Do you have time?
+14,就,jiù,adv,"just, right away; then",我马上就来。,wǒ mǎshàng jiù lái.,I'll be right there.
+15,吧,ba,part,"softens a suggestion (let's, right?)",我们吃饭吧。,wǒmen chīfàn ba.,Let's eat.
+16,她,tā,pron,"she, her",她是我姐姐。,tā shì wǒ jiějie.,She's my older sister.
+17,说,shuō,verb,"to say, speak",你说什么？,nǐ shuō shénme?,What did you say?
+18,这,zhè,pron,this (also said zhèi),这是我家。,zhè shì wǒ jiā.,This is my home.
+19,知道,zhīdao,verb,to know (a fact),我知道了。,wǒ zhīdao le.,Got it.
+20,都,dōu,adv,"all, both; already",我们都很好。,wǒmen dōu hěn hǎo.,We're all well.
+21,去,qù,verb,to go,你去哪里？,nǐ qù nǎlǐ?,Where are you going?
+22,很,hěn,adv,very (often just links an adjective),今天很冷。,jīntiān hěn lěng.,It's cold today.
+23,他们,tāmen,pron,"they, them",他们是我的同事。,tāmen shì wǒ de tóngshì.,They're my coworkers.
+24,啊,a,part,"adds warmth or surprise (oh, ah)",好啊！,hǎo a!,"Sure, sounds good!"
+25,要,yào,verb,to want; will; need to,我要一杯咖啡。,wǒ yào yì bēi kāfēi.,I'd like a coffee.
+26,会,huì,verb,can (a learned skill); will,你会说英语吗？,nǐ huì shuō Yīngyǔ ma?,Can you speak English?
+27,也,yě,adv,"also, too",我也是。,wǒ yě shì.,Me too.
+28,来,lái,verb,to come,你什么时候来？,nǐ shénme shíhou lái?,When are you coming?
+29,和,hé,conj,"and, with (joins nouns)",我和朋友去吃饭。,wǒ hé péngyou qù chīfàn.,I'm going to eat with a friend.
+30,那,nà,pron,"that; then, in that case",那是谁？,nà shì shéi?,Who is that?
+31,想,xiǎng,verb,to want to; to think; to miss,我想回家。,wǒ xiǎng huíjiā.,I want to go home.
+32,人,rén,noun,"person, people",这里人很多。,zhèlǐ rén hěn duō.,It's crowded here.
+33,对,duì,adj,"right, correct; toward",对，你说得对。,"duì, nǐ shuō de duì.","Yes, you're right."
+34,没有,méiyǒu,verb,to not have; there isn't; didn't,我没有时间。,wǒ méiyǒu shíjiān.,I don't have time.
+35,让,ràng,verb,to let; to make (someone do),让我看看。,ràng wǒ kànkan.,Let me see.
+36,把,bǎ,prep,moves the object before the verb,请把门关上。,qǐng bǎ mén guānshang.,Please close the door.
+37,做,zuò,verb,"to do, make",你做什么工作？,nǐ zuò shénme gōngzuò?,What do you do for work?
+38,给,gěi,verb,"to give; for, to",我给你打电话。,wǒ gěi nǐ dǎ diànhuà.,I'll call you.
+39,你们,nǐmen,pron,you (more than one),你们好！,nǐmen hǎo!,"Hi, everyone!"
+40,可以,kěyǐ,verb,"can, may (allowed)",我可以坐这里吗？,wǒ kěyǐ zuò zhèlǐ ma?,May I sit here?
+41,这个,zhège,pron,this one (also said zhèige),这个多少钱？,zhège duōshao qián?,How much is this?
+42,现在,xiànzài,noun,now,现在几点？,xiànzài jǐ diǎn?,What time is it?
+43,没,méi,adv,"not (with have, and for the past)",我没去。,wǒ méi qù.,I didn't go.
+44,呢,ne,part,and you?; marks an ongoing action,我很好，你呢？,"wǒ hěn hǎo, nǐ ne?","I'm good, and you?"
+45,但,dàn,conj,but,我想去，但没时间。,"wǒ xiǎng qù, dàn méi shíjiān.","I want to go, but I have no time."
+46,怎么,zěnme,pron,how; how come,这个怎么说？,zhège zěnme shuō?,How do you say this?
+47,到,dào,verb,"to arrive; to, until",我到家了。,wǒ dào jiā le.,I'm home.
+48,还,hái,adv,"still, yet; also (huán: give back)",我还没吃饭。,wǒ hái méi chīfàn.,I haven't eaten yet.
+49,能,néng,verb,"can, be able to",你能帮我吗？,nǐ néng bāng wǒ ma?,Can you help me?
+50,就是,jiùshì,adv,exactly; it's just that,我就是有点累。,wǒ jiùshì yǒudiǎn lèi.,I'm just a bit tired.
+51,这样,zhèyàng,pron,"like this, this way",这样可以吗？,zhèyàng kěyǐ ma?,Is this OK?
+52,跟,gēn,prep,with; and; to follow,你跟我来。,nǐ gēn wǒ lái.,Come with me.
+53,如果,rúguǒ,conj,if,如果下雨，我们就不去。,"rúguǒ xiàyǔ, wǒmen jiù bú qù.","If it rains, we won't go."
+54,它,tā,pron,it,它很可爱。,tā hěn kě'ài.,It's so cute.
+55,走,zǒu,verb,to walk; to leave,我先走了。,wǒ xiān zǒu le.,I'm heading out.
+56,个,gè,part,general measure word (said ge in phrases),我有两个孩子。,wǒ yǒu liǎng ge háizi.,I have two kids.
+57,这里,zhèlǐ,pron,here (northern speech also 这儿),这里很安静。,zhèlǐ hěn ānjìng.,It's quiet here.
+58,上,shàng,noun,"on, above; up; last (week)",我上个星期去了北京。,wǒ shàng ge xīngqī qù le Běijīng.,I went to Beijing last week.
+59,得,de,part,links a verb to how well (děi: must),你说得很好。,nǐ shuō de hěn hǎo.,You speak well.
+60,看,kàn,verb,"to look, watch, read; to visit",我在看电视。,wǒ zài kàn diànshì.,I'm watching TV.
+61,谁,shéi,pron,who (also read shuí),他是谁？,tā shì shéi?,Who is he?
+62,事,shì,noun,"matter, thing to deal with",你有什么事？,nǐ yǒu shénme shì?,What do you need?
+63,自己,zìjǐ,pron,oneself,我自己来。,wǒ zìjǐ lái.,I'll do it myself.
+64,着,zhe,part,marks an ongoing state,门开着。,mén kāi zhe.,The door is open.
+65,告诉,gàosu,verb,to tell,请告诉我怎么走。,qǐng gàosu wǒ zěnme zǒu.,Please tell me how to get there.
+66,过,guo,part,have done before (guò: to pass),你去过中国吗？,nǐ qù guo Zhōngguó ma?,Have you been to China?
+67,已经,yǐjīng,adv,already,我已经到了。,wǒ yǐjīng dào le.,I'm already here.
+68,为什么,wèishénme,pron,why,你为什么学中文？,nǐ wèishénme xué Zhōngwén?,Why are you learning Chinese?
+69,真的,zhēnde,adv,"really, truly",真的吗？太好了！,zhēnde ma? tài hǎo le!,Really? That's great!
+70,因为,yīnwèi,conj,because,我没去，因为我病了。,"wǒ méi qù, yīnwèi wǒ bìng le.",I didn't go because I was sick.
+71,先生,xiānsheng,noun,"Mr., sir; husband",王先生在吗？,Wáng xiānsheng zài ma?,Is Mr. Wang in?
+72,谢谢,xièxie,verb,thank you,谢谢你的帮助。,xièxie nǐ de bāngzhù.,Thanks for your help.
+73,不要,búyào,adv,don't; to not want,不要客气。,búyào kèqi.,Make yourself at home.
+74,这么,zhème,adv,"so, this (much)",今天这么热！,jīntiān zhème rè!,It's so hot today!
+75,那个,nàge,pron,that one; um (filler; also nèige),那个人是谁？,nàge rén shì shéi?,Who's that person?
+76,再,zài,adv,again (in future); then,请再说一遍。,qǐng zài shuō yí biàn.,Please say it again.
+77,里,lǐ,noun,"in, inside",钱在包里。,qián zài bāo lǐ.,The money is in the bag.
+78,哦,ò,interj,oh (I see),哦，我明白了。,"ò, wǒ míngbai le.","Oh, I see."
+79,需要,xūyào,verb,to need,你需要帮忙吗？,nǐ xūyào bāngmáng ma?,Do you need help?
+80,喜欢,xǐhuan,verb,to like,我很喜欢中国菜。,wǒ hěn xǐhuan Zhōngguó cài.,I really like Chinese food.
+81,像,xiàng,verb,"to look like, be like",你很像你妈妈。,nǐ hěn xiàng nǐ māma.,You look like your mom.
+82,听,tīng,verb,"to listen, hear",我喜欢听音乐。,wǒ xǐhuan tīng yīnyuè.,I like listening to music.
+83,别,bié,adv,don't (a command),别走，再坐一会儿。,"bié zǒu, zài zuò yíhuìr.","Don't go, stay a bit longer."
+84,可能,kěnéng,adv,"maybe, possibly; possible",他可能不来了。,tā kěnéng bù lái le.,He might not come after all.
+85,但是,dànshì,conj,but,很好吃，但是太贵了。,"hěn hǎochī, dànshì tài guì le.","It's tasty, but too expensive."
+86,时候,shíhou,noun,"time, moment (when)",你什么时候有空？,nǐ shénme shíhou yǒukòng?,When are you free?
+87,从,cóng,prep,from,我从美国来。,wǒ cóng Měiguó lái.,I'm from the US.
+88,觉得,juéde,verb,"to feel, think",你觉得怎么样？,nǐ juéde zěnmeyàng?,What do you think?
+89,还有,háiyǒu,conj,and also; there's still,还有别的吗？,háiyǒu biéde ma?,Anything else?
+90,所以,suǒyǐ,conj,"so, therefore",我病了，所以没来。,"wǒ bìng le, suǒyǐ méi lái.","I was sick, so I didn't come."
+91,东西,dōngxi,noun,"thing, stuff",我去买点东西。,wǒ qù mǎi diǎn dōngxi.,I'm going to buy a few things.
+92,又,yòu,adv,again (already happened),他又迟到了。,tā yòu chídào le.,He's late again.
+93,叫,jiào,verb,to be called; to call,你叫什么名字？,nǐ jiào shénme míngzi?,What's your name?
+94,快,kuài,adj,"fast; soon, almost",快到了。,kuài dào le.,We're almost there.
+95,这些,zhèxiē,pron,these,这些是我的。,zhèxiē shì wǒ de.,These are mine.
+96,找,zhǎo,verb,to look for; to find,我在找我的钥匙。,wǒ zài zhǎo wǒ de yàoshi.,I'm looking for my keys.
+97,应该,yīnggāi,verb,"should, ought to",你应该休息一下。,nǐ yīnggāi xiūxi yíxià.,You should rest a bit.
+98,请,qǐng,verb,"please; to invite, treat",今天我请你吃饭。,jīntiān wǒ qǐng nǐ chīfàn.,Dinner's on me today.
+99,等,děng,verb,to wait,请等一下。,qǐng děng yíxià.,Please wait a moment.
+100,那么,nàme,adv,"so, that (much); well then",没那么难。,méi nàme nán.,It's not that hard.
+101,多,duō,adj,"many, much; more",人太多了。,rén tài duō le.,There are too many people.
+102,一起,yìqǐ,adv,together,我们一起去吧。,wǒmen yìqǐ qù ba.,Let's go together.
+103,还是,háishi,conj,or (in questions); still; had better,你喝茶还是咖啡？,nǐ hē chá háishi kāfēi?,Do you want tea or coffee?
+104,孩子,háizi,noun,"child, kid",你有孩子吗？,nǐ yǒu háizi ma?,Do you have kids?
+105,问题,wèntí,noun,question; problem,我有一个问题。,wǒ yǒu yí ge wèntí.,I have a question.
+106,一下,yíxià,adv,"a moment, a bit (softens a verb)",你看一下。,nǐ kàn yíxià.,Take a look.
+107,一样,yíyàng,adj,the same,我们一样大。,wǒmen yíyàng dà.,We're the same age.
+108,开始,kāishǐ,verb,"to begin, start",我们开始吧。,wǒmen kāishǐ ba.,Let's get started.
+109,您,nín,pron,you (polite),您贵姓？,nín guìxìng?,May I ask your family name?
+110,才,cái,adv,"only then, not until; just",他十点才起床。,tā shí diǎn cái qǐchuáng.,He didn't get up until ten.
+111,用,yòng,verb,to use,你会用筷子吗？,nǐ huì yòng kuàizi ma?,Can you use chopsticks?
+112,嗯,ǹg,interj,"mm, yeah (agreeing)",嗯，我知道。,"ǹg, wǒ zhīdao.","Mm-hm, I know."
+113,工作,gōngzuò,noun,"work, job; to work",你在哪里工作？,nǐ zài nǎlǐ gōngzuò?,Where do you work?
+114,吃,chī,verb,to eat,你想吃什么？,nǐ xiǎng chī shénme?,What do you want to eat?
+115,回来,huílai,verb,to come back,你几点回来？,nǐ jǐ diǎn huílai?,What time will you be back?
+116,真,zhēn,adv,"really, truly",你真好。,nǐ zhēn hǎo.,You're so kind.
+117,当然,dāngrán,adv,of course,当然可以！,dāngrán kěyǐ!,Of course!
+118,帮,bāng,verb,to help,我来帮你吧。,wǒ lái bāng nǐ ba.,Let me help you.
+119,然后,ránhòu,conj,"then, after that",先吃饭，然后去看电影。,"xiān chīfàn, ránhòu qù kàn diànyǐng.","First we eat, then we see a movie."
+120,地方,dìfang,noun,place,这个地方很漂亮。,zhège dìfang hěn piàoliang.,This place is beautiful.
+121,没事,méishì,adj,it's fine; no problem; free (not busy),没事，别担心。,"méishì, bié dānxīn.","It's fine, don't worry."
+122,一定,yídìng,adv,"definitely, surely",我一定来。,wǒ yídìng lái.,I'll definitely come.
+123,希望,xīwàng,verb,to hope,希望你喜欢。,xīwàng nǐ xǐhuan.,I hope you like it.
+124,朋友,péngyou,noun,friend,这是我的朋友。,zhè shì wǒ de péngyou.,This is my friend.
+125,时间,shíjiān,noun,time,时间不早了。,shíjiān bù zǎo le.,It's getting late.
+126,钱,qián,noun,money,我没带钱。,wǒ méi dài qián.,I didn't bring any money.
+127,今天,jīntiān,noun,today,今天星期几？,jīntiān xīngqī jǐ?,What day is it today?
+128,拿,ná,verb,"to take, carry, hold",我帮你拿。,wǒ bāng nǐ ná.,Let me carry that for you.
+129,一,yī,num,"one (yí before a 4th tone, else yì)",我有一个哥哥。,wǒ yǒu yí ge gēge.,I have an older brother.
+130,事情,shìqing,noun,"matter, affair, thing",这件事情很重要。,zhè jiàn shìqing hěn zhòngyào.,This matter is important.
+131,一直,yìzhí,adv,"straight; all along, continuously",一直往前走。,yìzhí wǎng qián zǒu.,Go straight ahead.
+132,妈妈,māma,noun,mom,我妈妈做饭很好吃。,wǒ māma zuòfàn hěn hǎochī.,My mom is a great cook.
+133,哪,nǎ,pron,which (also said něi),你是哪国人？,nǐ shì nǎ guó rén?,What country are you from?
+134,离开,líkāi,verb,to leave (a place),你什么时候离开北京？,nǐ shénme shíhou líkāi Běijīng?,When are you leaving Beijing?
+135,爱,ài,verb,to love; to love to,我爱吃辣的。,wǒ ài chī là de.,I love spicy food.
+136,只,zhǐ,adv,"only, just",我只有一百块。,wǒ zhǐ yǒu yìbǎi kuài.,I only have a hundred yuan.
+137,发生,fāshēng,verb,to happen,发生了什么事？,fāshēng le shénme shì?,What happened?
+138,更,gèng,adv,"even more, -er",这个更好。,zhège gèng hǎo.,This one is even better.
+139,最,zuì,adv,"most, -est",我最喜欢饺子。,wǒ zuì xǐhuan jiǎozi.,I like dumplings best.
+140,必须,bìxū,adv,"must, have to",我必须走了。,wǒ bìxū zǒu le.,I really have to go.
+141,一点,yìdiǎn,num,"a little, a bit (also 一点儿 yìdiǎnr)",我会说一点中文。,wǒ huì shuō yìdiǎn Zhōngwén.,I speak a little Chinese.
+142,那些,nàxiē,pron,those,那些是谁的？,nàxiē shì shéi de?,Whose are those?
+143,明白,míngbai,verb,to understand; clear,你明白我的意思吗？,nǐ míngbai wǒ de yìsi ma?,Do you see what I mean?
+144,的话,dehuà,part,if (placed after the condition),有时间的话，一起吃饭吧。,"yǒu shíjiān dehuà, yìqǐ chīfàn ba.","If you have time, let's eat together."
+145,爸爸,bàba,noun,dad,我爸爸是老师。,wǒ bàba shì lǎoshī.,My dad is a teacher.
+146,下,xià,noun,"below, down; next (week); to get off",我们下个月见。,wǒmen xià ge yuè jiàn.,See you next month.
+147,点,diǎn,noun,o'clock; a bit; to order (food),我们几点见？,wǒmen jǐ diǎn jiàn?,What time shall we meet?
+148,太,tài,adv,too; so (very),太贵了！,tài guì le!,That's too expensive!
+149,相信,xiāngxìn,verb,"to believe, trust",我相信你。,wǒ xiāngxìn nǐ.,I believe you.
+150,打,dǎ,verb,to hit; to play; to make (a call),我们打车去吧。,wǒmen dǎchē qù ba.,Let's take a taxi.
+151,那里,nàlǐ,pron,there (northern speech also 那儿),你在那里等我。,nǐ zài nàlǐ děng wǒ.,Wait for me there.
+152,也许,yěxǔ,adv,"maybe, perhaps",也许明天会下雨。,yěxǔ míngtiān huì xiàyǔ.,Maybe it'll rain tomorrow.
+153,大,dà,adj,big; old (in age),这个房间很大。,zhège fángjiān hěn dà.,This room is big.
+154,哪里,nǎlǐ,pron,where (northern speech also 哪儿),洗手间在哪里？,xǐshǒujiān zài nǎlǐ?,Where is the restroom?
+155,你好,nǐ hǎo,interj,hello; also how you call a waiter,你好，我想点菜。,"nǐ hǎo, wǒ xiǎng diǎncài.","Hi, I'd like to order."
+156,准备,zhǔnbèi,verb,to prepare; to plan to,你准备好了吗？,nǐ zhǔnbèi hǎo le ma?,Are you ready?
+157,抱歉,bàoqiàn,adj,sorry (more formal than 对不起),很抱歉，我来晚了。,"hěn bàoqiàn, wǒ lái wǎn le.",I'm so sorry I'm late.
+158,非常,fēicháng,adv,"very, extremely",非常好吃！,fēicháng hǎochī!,Really delicious!
+159,带,dài,verb,"to bring, take along",你带伞了吗？,nǐ dài sǎn le ma?,Did you bring an umbrella?
+160,不过,búguò,conj,"but, however",好吃，不过有点辣。,"hǎochī, búguò yǒudiǎn là.","It's good, but a bit spicy."
+161,对不起,duìbuqǐ,verb,"sorry, excuse me",对不起，我听不懂。,"duìbuqǐ, wǒ tīng bu dǒng.","Sorry, I don't understand."
+162,天,tiān,noun,day; sky,我在这里住三天。,wǒ zài zhèlǐ zhù sān tiān.,I'm staying here three days.
+163,大家,dàjiā,pron,everyone,大家都来了吗？,dàjiā dōu lái le ma?,Is everyone here?
+164,意思,yìsi,noun,meaning; idea,这是什么意思？,zhè shì shénme yìsi?,What does this mean?
+165,过来,guòlai,verb,to come over (here),你过来一下。,nǐ guòlai yíxià.,Come here a second.
+166,怎么样,zěnmeyàng,pron,how about; how is it,明天怎么样？,míngtiān zěnmeyàng?,How about tomorrow?
+167,一些,yìxiē,num,"some, a few",我买了一些水果。,wǒ mǎi le yìxiē shuǐguǒ.,I bought some fruit.
+168,见,jiàn,verb,"to see, meet",明天见！,míngtiān jiàn!,See you tomorrow!
+169,为了,wèile,prep,"for, in order to",我学中文是为了工作。,wǒ xué Zhōngwén shì wèile gōngzuò.,I'm learning Chinese for work.
+170,感觉,gǎnjué,verb,to feel; feeling,我感觉好多了。,wǒ gǎnjué hǎo duō le.,I feel much better.
+171,快点,kuài diǎn,adv,hurry up; a bit faster,快点，我们要迟到了。,"kuài diǎn, wǒmen yào chídào le.","Hurry, we're going to be late."
+172,比,bǐ,prep,than (compares two things),今天比昨天冷。,jīntiān bǐ zuótiān lěng.,Today is colder than yesterday.
+173,很多,hěn duō,adj,"a lot of, many",他有很多朋友。,tā yǒu hěn duō péngyou.,He has lots of friends.
+174,小,xiǎo,adj,small; young,我的房间很小。,wǒ de fángjiān hěn xiǎo.,My room is small.
+175,没错,méicuò,adj,"that's right, exactly",没错，就是这里。,"méicuò, jiùshì zhèlǐ.","That's right, this is the place."
+176,以为,yǐwéi,verb,"to think (wrongly), assume",我以为你不来了。,wǒ yǐwéi nǐ bù lái le.,I thought you weren't coming.
+177,年,nián,noun,year,我在这里住了两年。,wǒ zài zhèlǐ zhù le liǎng nián.,I've lived here two years.
+178,而且,érqiě,conj,"and also, moreover",这家店便宜，而且好吃。,"zhè jiā diàn piányi, érqiě hǎochī.",This place is cheap and good too.
+179,喂,wéi,interj,hello (on the phone); hey (wèi),喂，你在哪里？,"wéi, nǐ zài nǎlǐ?",Hello? Where are you?
+180,生活,shēnghuó,noun,"life, daily life; to live",这里的生活怎么样？,zhèlǐ de shēnghuó zěnmeyàng?,What's life like here?
+181,问,wèn,verb,to ask,你去问他吧。,nǐ qù wèn tā ba.,Go ask him.
+182,可是,kěshì,conj,but,我想去，可是太远了。,"wǒ xiǎng qù, kěshì tài yuǎn le.","I'd like to go, but it's too far."
+183,不错,búcuò,adj,"pretty good, not bad",你的中文很不错。,nǐ de Zhōngwén hěn búcuò.,Your Chinese is pretty good.
+184,记得,jìde,verb,to remember,你还记得我吗？,nǐ hái jìde wǒ ma?,Do you still remember me?
+185,不用,búyòng,adv,no need to,不用了，谢谢。,"búyòng le, xièxie.","No need, thanks."
+186,名字,míngzi,noun,name,你的名字很好听。,nǐ de míngzi hěn hǎotīng.,Your name sounds lovely.
+187,担心,dānxīn,verb,to worry,别担心，我没事。,"bié dānxīn, wǒ méishì.","Don't worry, I'm fine."
+188,有点,yǒudiǎn,adv,"a bit, rather (also 有点儿 yǒudiǎnr)",我有点累。,wǒ yǒudiǎn lèi.,I'm a bit tired.
+189,认识,rènshi,verb,"to know (a person), meet",很高兴认识你。,hěn gāoxìng rènshi nǐ.,Nice to meet you.
+190,干,gàn,verb,to do (casual); gān means dry,你在干什么？,nǐ zài gàn shénme?,What are you up to?
+191,住,zhù,verb,"to live, stay",你住在哪里？,nǐ zhù zài nǎlǐ?,Where do you live?
+192,新,xīn,adj,new,这是我的新手机。,zhè shì wǒ de xīn shǒujī.,This is my new phone.
+193,肯定,kěndìng,adv,"surely, definitely",他肯定知道。,tā kěndìng zhīdao.,He definitely knows.
+194,最好,zuìhǎo,adv,had better; best,你最好早点去。,nǐ zuìhǎo zǎo diǎn qù.,You'd better go early.
+195,不行,bùxíng,adj,"no way, won't work; not good",不行，太晚了。,"bùxíng, tài wǎn le.","No, it's too late."
+196,出去,chūqu,verb,to go out,我们出去吃吧。,wǒmen chūqu chī ba.,Let's eat out.
+197,先,xiān,adv,"first, before",你先吃吧。,nǐ xiān chī ba.,You go ahead and eat.
+198,医生,yīshēng,noun,doctor,你应该去看医生。,nǐ yīnggāi qù kàn yīshēng.,You should see a doctor.
+199,高兴,gāoxìng,adj,"happy, glad",我今天很高兴。,wǒ jīntiān hěn gāoxìng.,I'm really happy today.
+200,继续,jìxù,verb,"to continue, go on",请继续说。,qǐng jìxù shuō.,Please go on.
+201,再见,zàijiàn,interj,goodbye,再见，路上小心！,"zàijiàn, lùshang xiǎoxīn!","Bye, get home safe!"
+202,电话,diànhuà,noun,phone call; telephone,你的电话号码是多少？,nǐ de diànhuà hàomǎ shì duōshao?,What's your phone number?
+203,最后,zuìhòu,adj,"last, final; finally",最后一个问题。,zuìhòu yí ge wèntí.,One last question.
+204,正在,zhèngzài,adv,in the middle of (doing),我正在开会。,wǒ zhèngzài kāihuì.,I'm in a meeting right now.
+205,话,huà,noun,"words, speech",我想跟你说句话。,wǒ xiǎng gēn nǐ shuō jù huà.,Can I have a word with you?
+206,明天,míngtiān,noun,tomorrow,明天你有空吗？,míngtiān nǐ yǒukòng ma?,Are you free tomorrow?
+207,重要,zhòngyào,adj,important,这个很重要。,zhège hěn zhòngyào.,This is important.
+208,跑,pǎo,verb,to run,别跑，慢慢走。,"bié pǎo, mànmàn zǒu.","Don't run, take it slow."
+209,买,mǎi,verb,to buy,我想买这个。,wǒ xiǎng mǎi zhège.,I'd like to buy this.
+210,好像,hǎoxiàng,adv,"seems, looks like",好像要下雨了。,hǎoxiàng yào xiàyǔ le.,Looks like it's going to rain.
+211,过去,guòqu,verb,to go over (there); the past (guòqù),我们走过去吧。,wǒmen zǒu guòqu ba.,Let's walk over there.
+212,月,yuè,noun,month; moon,我下个月去中国。,wǒ xià ge yuè qù Zhōngguó.,I'm going to China next month.
+213,今晚,jīnwǎn,noun,tonight,今晚一起吃饭吧？,jīnwǎn yìqǐ chīfàn ba?,Dinner together tonight?
+214,儿子,érzi,noun,son,我儿子今年五岁。,wǒ érzi jīnnián wǔ suì.,My son is five this year.
+215,回家,huíjiā,verb,to go home,我该回家了。,wǒ gāi huíjiā le.,I should head home.
+216,多少,duōshao,pron,"how many, how much",一共多少钱？,yígòng duōshao qián?,How much is it altogether?
+217,美国,Měiguó,noun,the United States,我是从美国来的。,wǒ shì cóng Měiguó lái de.,I'm from the US.
+218,马上,mǎshàng,adv,"right away, soon",我马上到。,wǒ mǎshàng dào.,I'll be there soon.
+219,以前,yǐqián,noun,"before, in the past",我以前没来过这里。,wǒ yǐqián méi lái guo zhèlǐ.,I've never been here before.
+220,写,xiě,verb,to write,这个字怎么写？,zhège zì zěnme xiě?,How do you write this character?
+221,说话,shuōhuà,verb,"to talk, speak",你说话太快了。,nǐ shuōhuà tài kuài le.,You talk too fast.
+222,看见,kànjiàn,verb,to see,你看见我的手机了吗？,nǐ kànjiàn wǒ de shǒujī le ma?,Have you seen my phone?
+223,家,jiā,noun,"home, family; measure for shops",欢迎来我家！,huānyíng lái wǒ jiā!,Welcome to my home!
+224,情况,qíngkuàng,noun,situation,现在情况怎么样？,xiànzài qíngkuàng zěnmeyàng?,How are things now?
+225,回去,huíqu,verb,to go back,我明天回去。,wǒ míngtiān huíqu.,I'm going back tomorrow.
+226,别人,biérén,pron,"other people, others",别人都走了。,biérén dōu zǒu le.,Everyone else has left.
+227,其他,qítā,pron,"other, else",还有其他问题吗？,háiyǒu qítā wèntí ma?,Any other questions?
+228,结束,jiéshù,verb,"to end, finish",会议几点结束？,huìyì jǐ diǎn jiéshù?,What time does the meeting end?
+229,或者,huòzhě,conj,or (in statements),星期六或者星期天都可以。,xīngqīliù huòzhě xīngqītiān dōu kěyǐ.,Saturday or Sunday both work.
+230,机会,jīhuì,noun,"chance, opportunity",这是个好机会。,zhè shì ge hǎo jīhuì.,This is a good chance.
+231,错,cuò,adj,wrong; mistake,对不起，我错了。,"duìbuqǐ, wǒ cuò le.","Sorry, my mistake."
+232,决定,juédìng,verb,to decide; decision,你决定了吗？,nǐ juédìng le ma?,Have you decided?
+233,了解,liǎojiě,verb,"to understand, get to know",我想多了解中国文化。,wǒ xiǎng duō liǎojiě Zhōngguó wénhuà.,I want to learn more about Chinese culture.
+234,小心,xiǎoxīn,verb,be careful,小心，地很滑。,"xiǎoxīn, dì hěn huá.","Careful, the floor is slippery."
+235,总是,zǒngshì,adv,always,他总是迟到。,tā zǒngshì chídào.,He's always late.
+236,行,xíng,adj,"OK, will do (háng: row, trade)",行，没问题。,"xíng, méi wèntí.","Sure, no problem."
+237,号,hào,noun,day of the month; number,今天几号？,jīntiān jǐ hào?,What's the date today?
+238,送,sòng,verb,"to give (a gift); to see off, take",我送你回家。,wǒ sòng nǐ huíjiā.,I'll take you home.
+239,帮助,bāngzhù,verb,to help; help,他帮助了我很多。,tā bāngzhù le wǒ hěn duō.,He helped me a lot.
+240,办法,bànfǎ,noun,"way, method, solution",你有什么好办法？,nǐ yǒu shénme hǎo bànfǎ?,Do you have a good idea?
+241,玩,wán,verb,"to play, have fun, hang out",周末我们去玩吧。,zhōumò wǒmen qù wán ba.,Let's go have fun this weekend.
+242,小时,xiǎoshí,noun,hour,我等了一个小时。,wǒ děng le yí ge xiǎoshí.,I waited an hour.
+243,放,fàng,verb,"to put, place; to let go",放在这里吧。,fàng zài zhèlǐ ba.,Put it here.
+244,晚上,wǎnshang,noun,"evening, night",晚上你有空吗？,wǎnshang nǐ yǒukòng ma?,Are you free this evening?
+245,喝,hē,verb,to drink,你想喝点什么？,nǐ xiǎng hē diǎn shénme?,What would you like to drink?
+246,打电话,dǎ diànhuà,verb,to make a phone call,我晚点给你打电话。,wǒ wǎn diǎn gěi nǐ dǎ diànhuà.,I'll call you later.
+247,开,kāi,verb,to open; to drive; to turn on,请开一下门。,qǐng kāi yíxià mén.,Could you open the door?
+248,坐,zuò,verb,"to sit; to take (bus, train)",我们坐地铁去吧。,wǒmen zuò dìtiě qù ba.,Let's take the subway.
+249,女儿,nǚ'ér,noun,daughter,我女儿在上大学。,wǒ nǚ'ér zài shàng dàxué.,My daughter is in college.
+250,计划,jìhuà,noun,plan; to plan,你周末有什么计划？,nǐ zhōumò yǒu shénme jìhuà?,Any plans for the weekend?
+251,其实,qíshí,adv,"actually, in fact",其实我不太会做饭。,qíshí wǒ bú tài huì zuòfàn.,"Actually, I can't really cook."
+252,穿,chuān,verb,"to wear, put on",今天穿多一点。,jīntiān chuān duō yìdiǎn.,Dress warmly today.
+253,怎么办,zěnme bàn,pron,what to do?,怎么办？我迷路了。,zěnme bàn? wǒ mílù le.,What do I do? I'm lost.
+254,站,zhàn,noun,"station, stop; to stand",下一站是哪里？,xià yí zhàn shì nǎlǐ?,What's the next stop?
+255,清楚,qīngchu,adj,clear,我没听清楚。,wǒ méi tīng qīngchu.,I didn't catch that.
+256,那边,nàbiān,pron,over there,洗手间在那边。,xǐshǒujiān zài nàbiān.,The restroom is over there.
+257,公司,gōngsī,noun,"company, office",我在一家小公司工作。,wǒ zài yì jiā xiǎo gōngsī gōngzuò.,I work at a small company.
+258,懂,dǒng,verb,to understand,我不太懂。,wǒ bú tài dǒng.,I don't quite understand.
+259,车,chē,noun,"car, vehicle",我们的车来了。,wǒmen de chē lái le.,Our ride is here.
+260,麻烦,máfan,verb,to trouble (polite request); trouble,麻烦你了。,máfan nǐ le.,Thanks for going to the trouble.
+261,漂亮,piàoliang,adj,"pretty, beautiful",你的衣服很漂亮。,nǐ de yīfu hěn piàoliang.,Your outfit is lovely.
+262,房间,fángjiān,noun,room,我的房间在三楼。,wǒ de fángjiān zài sān lóu.,My room is on the third floor.
+263,愿意,yuànyì,verb,to be willing to,你愿意帮我吗？,nǐ yuànyì bāng wǒ ma?,Would you be willing to help me?
+264,回,huí,verb,"to return, go back; time (occurrence)",我下午回公司。,wǒ xiàwǔ huí gōngsī.,I'll go back to the office this afternoon.
+265,岁,suì,noun,years old,你孩子几岁了？,nǐ háizi jǐ suì le?,How old is your child?
+266,打算,dǎsuan,verb,to plan to; plan,你打算去哪里玩？,nǐ dǎsuan qù nǎlǐ wán?,Where are you planning to go?
+267,完,wán,verb,to finish; done (after a verb),我吃完了。,wǒ chīwán le.,I'm done eating.
+268,故事,gùshi,noun,story,给我讲个故事吧。,gěi wǒ jiǎng ge gùshi ba.,Tell me a story.
+269,害怕,hàipà,verb,to be afraid,我有点害怕。,wǒ yǒudiǎn hàipà.,I'm a little scared.
+270,刚才,gāngcái,noun,just now,你刚才说什么？,nǐ gāngcái shuō shénme?,What did you just say?
+271,结婚,jiéhūn,verb,to get married,你结婚了吗？,nǐ jiéhūn le ma?,Are you married?
+272,手,shǒu,noun,hand,我先去洗手。,wǒ xiān qù xǐ shǒu.,I'll wash my hands first.
+273,衣服,yīfu,noun,clothes,这件衣服多少钱？,zhè jiàn yīfu duōshao qián?,How much is this top?
+274,听说,tīngshuō,verb,"to hear (that), be told",听说那家店很好吃。,tīngshuō nà jiā diàn hěn hǎochī.,I hear that place is really good.
+275,没关系,méi guānxi,interj,"it's OK, never mind",没关系，慢慢来。,"méi guānxi, mànmàn lái.","It's OK, take your time."
+276,老,lǎo,adj,old; long-standing,我们是老朋友了。,wǒmen shì lǎo péngyou le.,We're old friends.
+277,特别,tèbié,adv,"especially, really; special",这个菜特别好吃。,zhège cài tèbié hǎochī.,This dish is really good.
+278,以后,yǐhòu,noun,"later, in the future; after",以后再说吧。,yǐhòu zài shuō ba.,Let's talk about it later.
+279,忙,máng,adj,busy,最近工作很忙。,zuìjìn gōngzuò hěn máng.,Work has been busy lately.
+280,开心,kāixīn,adj,"happy, having fun",今天玩得很开心。,jīntiān wán de hěn kāixīn.,I had a great time today.
+281,关系,guānxi,noun,relationship; connection,我们关系很好。,wǒmen guānxi hěn hǎo.,We get along well.
+282,学校,xuéxiào,noun,school,学校离这里很近。,xuéxiào lí zhèlǐ hěn jìn.,The school is close to here.
+283,电影,diànyǐng,noun,movie,我们去看电影吧。,wǒmen qù kàn diànyǐng ba.,Let's go see a movie.
+284,笑,xiào,verb,"to laugh, smile",你笑什么？,nǐ xiào shénme?,What are you laughing at?
+285,欢迎,huānyíng,verb,to welcome; welcome!,欢迎你来中国！,huānyíng nǐ lái Zhōngguó!,Welcome to China!
+286,讲,jiǎng,verb,"to speak, tell, explain",你能讲慢一点吗？,nǐ néng jiǎng màn yìdiǎn ma?,Could you speak a bit slower?
+287,挺,tǐng,adv,"quite, pretty (casual)",这个地方挺不错的。,zhège dìfang tǐng búcuò de.,This place is pretty nice.
+288,奇怪,qíguài,adj,"strange, odd",这个味道有点奇怪。,zhège wèidao yǒudiǎn qíguài.,This tastes a bit odd.
+289,这边,zhèbiān,pron,"this side, over here",请往这边走。,qǐng wǎng zhèbiān zǒu.,"This way, please."
+290,外面,wàimian,noun,outside,外面很冷。,wàimian hěn lěng.,It's cold outside.
+291,够,gòu,adj,enough,够了，谢谢。,"gòu le, xièxie.","That's enough, thanks."
+292,别的,biéde,pron,"other, something else",你还想吃别的吗？,nǐ hái xiǎng chī biéde ma?,Would you like anything else to eat?
+293,帮忙,bāngmáng,verb,"to help, give a hand",谢谢你帮忙。,xièxie nǐ bāngmáng.,Thanks for helping.
+294,照片,zhàopiàn,noun,photo,我可以看看照片吗？,wǒ kěyǐ kànkan zhàopiàn ma?,Can I see the photos?
+295,参加,cānjiā,verb,"to take part in, attend",你参加明天的会吗？,nǐ cānjiā míngtiān de huì ma?,Are you going to tomorrow's meeting?
+296,最近,zuìjìn,noun,"lately, recently",你最近怎么样？,nǐ zuìjìn zěnmeyàng?,How have you been lately?
+297,讨厌,tǎoyàn,verb,"to dislike, hate; annoying",我讨厌下雨天。,wǒ tǎoyàn xiàyǔ tiān.,I hate rainy days.
+298,照顾,zhàogù,verb,"to look after, take care of",照顾好自己。,zhàogù hǎo zìjǐ.,Take good care of yourself.
+299,长,cháng,adj,long (zhǎng: to grow),这条路很长。,zhè tiáo lù hěn cháng.,This road is long.
+300,进,jìn,verb,"to enter, come in",请进，随便坐。,"qǐng jìn, suíbiàn zuò.","Come in, sit anywhere."
+301,不好意思,bù hǎoyìsi,interj,"excuse me, sorry (light, everyday)",不好意思，借过一下。,"bù hǎoyìsi, jièguò yíxià.","Excuse me, coming through."
+302,老师,lǎoshī,noun,teacher,老师，这个字怎么读？,"lǎoshī, zhège zì zěnme dú?","Teacher, how do you read this character?"
+303,狗,gǒu,noun,dog,你家有狗吗？,nǐ jiā yǒu gǒu ma?,Do you have a dog?
+304,容易,róngyì,adj,easy,中文不容易。,Zhōngwén bù róngyì.,Chinese isn't easy.
+305,咱们,zánmen,pron,"we, us (including you; northern)",咱们走吧。,zánmen zǒu ba.,Let's go.
+306,身体,shēntǐ,noun,body; health,你身体怎么样？,nǐ shēntǐ zěnmeyàng?,How's your health?
+307,简单,jiǎndān,adj,"simple, easy",这个很简单。,zhège hěn jiǎndān.,This is simple.
+308,医院,yīyuàn,noun,hospital,医院在哪里？,yīyuàn zài nǎlǐ?,Where is the hospital?
+309,努力,nǔlì,adj,hardworking; to try hard,我会努力的。,wǒ huì nǔlì de.,I'll do my best.
+310,同意,tóngyì,verb,to agree,我同意你的看法。,wǒ tóngyì nǐ de kànfǎ.,I agree with you.
+311,每,měi,pron,"every, each",我每个星期去两次。,wǒ měi ge xīngqī qù liǎng cì.,I go twice a week.
+312,消息,xiāoxi,noun,news; message (texting),这是个好消息！,zhè shì ge hǎo xiāoxi!,That's good news!
+313,主意,zhǔyi,noun,"idea, plan",这是个好主意。,zhè shì ge hǎo zhǔyi.,That's a good idea.
+314,高,gāo,adj,"tall, high",他比我高。,tā bǐ wǒ gāo.,He's taller than me.
+315,晚安,wǎn'ān,interj,good night,晚安，明天见。,"wǎn'ān, míngtiān jiàn.","Good night, see you tomorrow."
+316,飞机,fēijī,noun,airplane,我坐飞机去上海。,wǒ zuò fēijī qù Shànghǎi.,I'm flying to Shanghai.
+317,多久,duōjiǔ,pron,how long,要等多久？,yào děng duōjiǔ?,How long is the wait?
+318,翻译,fānyì,verb,to translate; translator,你能帮我翻译一下吗？,nǐ néng bāng wǒ fānyì yíxià ma?,Could you translate this for me?
+319,父母,fùmǔ,noun,parents,我父母住在加州。,wǒ fùmǔ zhù zài Jiāzhōu.,My parents live in California.
+320,卖,mài,verb,to sell,这里卖水吗？,zhèlǐ mài shuǐ ma?,Do you sell water here?
+321,回答,huídá,verb,to answer; answer,我不知道怎么回答。,wǒ bù zhīdao zěnme huídá.,I don't know how to answer.
+322,早,zǎo,adj,early; morning! (greeting),你来得真早。,nǐ lái de zhēn zǎo.,You're here early.
+323,可爱,kě'ài,adj,"cute, lovely",你的孩子真可爱！,nǐ de háizi zhēn kě'ài!,Your kid is so cute!
+324,除了,chúle,prep,except; besides,除了我，大家都去了。,"chúle wǒ, dàjiā dōu qù le.",Everyone went except me.
+325,路,lù,noun,road; the way,我不认识路。,wǒ bú rènshi lù.,I don't know the way.
+326,早上,zǎoshang,noun,morning,我早上七点起床。,wǒ zǎoshang qī diǎn qǐchuáng.,I get up at seven in the morning.
+327,哥哥,gēge,noun,older brother,我哥哥在纽约工作。,wǒ gēge zài Niǔyuē gōngzuò.,My older brother works in New York.
+328,休息,xiūxi,verb,"to rest, take a break",我们休息一下吧。,wǒmen xiūxi yíxià ba.,Let's take a break.
+329,终于,zhōngyú,adv,"finally, at last",我们终于到了！,wǒmen zhōngyú dào le!,We're finally here!
+330,每天,měitiān,noun,every day,我每天学一点中文。,wǒ měitiān xué yìdiǎn Zhōngwén.,I study a little Chinese every day.
+331,大概,dàgài,adv,"probably, about",大概要二十分钟。,dàgài yào èrshí fēnzhōng.,It takes about twenty minutes.
+332,睡觉,shuìjiào,verb,"to sleep, go to bed",我要去睡觉了。,wǒ yào qù shuìjiào le.,I'm off to bed.
+333,花,huā,verb,"to spend (money, time); flower",这次旅行花了很多钱。,zhè cì lǚxíng huā le hěn duō qián.,This trip cost a lot.
+334,分钟,fēnzhōng,noun,minute,我五分钟就到。,wǒ wǔ fēnzhōng jiù dào.,I'll be there in five minutes.
+335,音乐,yīnyuè,noun,music,你喜欢什么音乐？,nǐ xǐhuan shénme yīnyuè?,What music do you like?
+336,家人,jiārén,noun,family members,我很想我的家人。,wǒ hěn xiǎng wǒ de jiārén.,I really miss my family.
+337,办公室,bàngōngshì,noun,office,他不在办公室。,tā bú zài bàngōngshì.,He's not in the office.
+338,停,tíng,verb,to stop; to park,请在这里停一下。,qǐng zài zhèlǐ tíng yíxià.,Please stop here.
+339,年轻,niánqīng,adj,young,我们都还年轻。,wǒmen dōu hái niánqīng.,We're all still young.
+340,老板,lǎobǎn,noun,"boss, shop owner; how you address one",老板，这个怎么卖？,"lǎobǎn, zhège zěnme mài?","Excuse me, how much is this?"
+341,水,shuǐ,noun,water,请给我一杯水。,qǐng gěi wǒ yì bēi shuǐ.,"A glass of water, please."
+342,快乐,kuàilè,adj,happy (in wishes),祝你生日快乐！,zhù nǐ shēngrì kuàilè!,Happy birthday!
+343,忘记,wàngjì,verb,to forget,我忘记带钥匙了。,wǒ wàngjì dài yàoshi le.,I forgot to bring my keys.
+344,哭,kū,verb,to cry,别哭了。,bié kū le.,Don't cry.
+345,联系,liánxì,verb,"to contact, keep in touch",我们保持联系吧。,wǒmen bǎochí liánxì ba.,Let's keep in touch.
+346,开车,kāichē,verb,to drive (a car),你会开车吗？,nǐ huì kāichē ma?,Can you drive?
+347,城市,chéngshì,noun,city,这个城市很大。,zhège chéngshì hěn dà.,This city is big.
+348,三,sān,num,three,我们三个人。,wǒmen sān ge rén.,There are three of us.
+349,姐姐,jiějie,noun,older sister,我姐姐比我大两岁。,wǒ jiějie bǐ wǒ dà liǎng suì.,My sister is two years older than me.
+350,离,lí,prep,"from (distance), away from",你家离这里远吗？,nǐ jiā lí zhèlǐ yuǎn ma?,Is your place far from here?
+351,昨天,zuótiān,noun,yesterday,昨天你去哪里了？,zuótiān nǐ qù nǎlǐ le?,Where did you go yesterday?
+352,附近,fùjìn,noun,nearby,附近有超市吗？,fùjìn yǒu chāoshì ma?,Is there a supermarket nearby?
+353,坏,huài,adj,bad; broken,我的手机坏了。,wǒ de shǒujī huài le.,My phone is broken.
+354,比较,bǐjiào,adv,"fairly, relatively; to compare",今天比较忙。,jīntiān bǐjiào máng.,Today is fairly busy.
+355,门,mén,noun,"door, gate",门在左边。,mén zài zuǒbian.,The door is on the left.
+356,安静,ānjìng,adj,quiet,请安静一点。,qǐng ānjìng yìdiǎn.,Please keep it down a little.
+357,咖啡,kāfēi,noun,coffee,我们去喝杯咖啡吧。,wǒmen qù hē bēi kāfēi ba.,Let's go get a coffee.
+358,书,shū,noun,book,你在看什么书？,nǐ zài kàn shénme shū?,What book are you reading?
+359,打扰,dǎrǎo,verb,"to disturb, bother",不好意思，打扰一下。,"bù hǎoyìsi, dǎrǎo yíxià.",Sorry to bother you.
+360,安排,ānpái,verb,"to arrange, plan; arrangement",明天的事我来安排。,míngtiān de shì wǒ lái ānpái.,I'll sort out tomorrow's plans.
+361,生气,shēngqì,adj,"angry, upset",你别生气。,nǐ bié shēngqì.,Please don't be upset.
+362,手机,shǒujī,noun,cell phone,我的手机没电了。,wǒ de shǒujī méi diàn le.,My phone is dead.
+363,钥匙,yàoshi,noun,key,钥匙在桌子上。,yàoshi zài zhuōzi shàng.,The keys are on the table.
+364,妹妹,mèimei,noun,younger sister,我妹妹还在上学。,wǒ mèimei hái zài shàngxué.,My little sister is still in school.
+365,教,jiāo,verb,to teach (jiào in some words),你可以教我吗？,nǐ kěyǐ jiāo wǒ ma?,Can you teach me?
+366,经常,jīngcháng,adv,often,我经常来这里。,wǒ jīngcháng lái zhèlǐ.,I come here often.
+367,礼物,lǐwù,noun,"gift, present",这是给你的礼物。,zhè shì gěi nǐ de lǐwù.,This is a gift for you.
+368,舒服,shūfu,adj,comfortable; feeling well,我有点不舒服。,wǒ yǒudiǎn bù shūfu.,I'm not feeling well.
+369,远,yuǎn,adj,far,不远，走路十分钟。,"bù yuǎn, zǒulù shí fēnzhōng.","Not far, a ten-minute walk."
+370,中国,Zhōngguó,noun,China,我很想去中国。,wǒ hěn xiǎng qù Zhōngguó.,I'd really like to go to China.
+371,星期,xīngqī,noun,week,下个星期我很忙。,xià ge xīngqī wǒ hěn máng.,I'm busy next week.
+372,二,èr,num,two (in counting; 两 before measure words),我住在二楼。,wǒ zhù zài èr lóu.,I live on the second floor.
+373,大学,dàxué,noun,"university, college",你在哪里上的大学？,nǐ zài nǎlǐ shàng de dàxué?,Where did you go to college?
+374,学生,xuésheng,noun,student,他是我的学生。,tā shì wǒ de xuésheng.,He's my student.
+375,差不多,chàbuduō,adv,almost; about the same,饭差不多好了。,fàn chàbuduō hǎo le.,The food is almost ready.
+376,弟弟,dìdi,noun,younger brother,我弟弟很高。,wǒ dìdi hěn gāo.,My little brother is tall.
+377,道歉,dàoqiàn,verb,to apologize,我向你道歉。,wǒ xiàng nǐ dàoqiàn.,I apologize to you.
+378,一会儿,yíhuìr,noun,"a moment, a little while",我一会儿就回来。,wǒ yíhuìr jiù huílai.,I'll be back in a minute.
+379,难,nán,adj,"difficult, hard",中文语法不难。,Zhōngwén yǔfǎ bù nán.,Chinese grammar isn't hard.
+380,学习,xuéxí,verb,"to study, learn",我在学习中文。,wǒ zài xuéxí Zhōngwén.,I'm studying Chinese.
+381,介绍,jièshào,verb,to introduce,我来介绍一下。,wǒ lái jièshào yíxià.,Let me introduce everyone.
+382,电视,diànshì,noun,television,晚上我喜欢看电视。,wǎnshang wǒ xǐhuan kàn diànshì.,I like watching TV in the evening.
+383,饿,è,adj,hungry,我饿死了！,wǒ è sǐ le!,I'm starving!
+384,客气,kèqi,adj,"polite, standing on ceremony",你太客气了。,nǐ tài kèqi le.,You're too kind.
+385,换,huàn,verb,"to change, exchange",我想换一个房间。,wǒ xiǎng huàn yí ge fángjiān.,I'd like to change rooms.
+386,好吃,hǎochī,adj,"tasty, delicious",这个真好吃！,zhège zhēn hǎochī!,This is delicious!
+387,味道,wèidao,noun,"taste, flavor; smell",味道怎么样？,wèidao zěnmeyàng?,How does it taste?
+388,迟到,chídào,verb,to be late,对不起，我迟到了。,"duìbuqǐ, wǒ chídào le.",Sorry I'm late.
+389,前面,qiánmian,noun,"in front, ahead",银行就在前面。,yínháng jiù zài qiánmian.,The bank is just up ahead.
+390,一遍,yí biàn,num,"once through, one time",我再看一遍。,wǒ zài kàn yí biàn.,I'll read it once more.
+391,下午,xiàwǔ,noun,afternoon,下午三点见。,xiàwǔ sān diǎn jiàn.,See you at three this afternoon.
+392,发,fā,verb,to send (a message); fà: hair,我发给你。,wǒ fā gěi nǐ.,I'll send it to you.
+393,少,shǎo,adj,"few, little; less",少放点辣。,shǎo fàng diǎn là.,Go easy on the chili.
+394,放心,fàngxīn,verb,"to relax, not worry",放心吧，我会小心的。,"fàngxīn ba, wǒ huì xiǎoxīn de.","Don't worry, I'll be careful."
+395,辛苦,xīnkǔ,adj,"hard, tiring; thanks for your effort",你今天辛苦了。,nǐ jīntiān xīnkǔ le.,Thanks for all your hard work today.
+396,药,yào,noun,medicine,你吃药了吗？,nǐ chī yào le ma?,Did you take your medicine?
+397,块,kuài,noun,"yuan (spoken); piece, chunk",这个十块钱。,zhège shí kuài qián.,This one is ten yuan.
+398,生日,shēngrì,noun,birthday,你的生日是几月几号？,nǐ de shēngrì shì jǐ yuè jǐ hào?,When is your birthday?
+399,干净,gānjìng,adj,clean,房间很干净。,fángjiān hěn gānjìng.,The room is clean.
+400,晚,wǎn,adj,late,太晚了，我们回家吧。,"tài wǎn le, wǒmen huíjiā ba.","It's late, let's go home."
+401,电脑,diànnǎo,noun,computer,我的电脑太慢了。,wǒ de diànnǎo tài màn le.,My computer is so slow.
+402,次,cì,part,"time, occurrence (measure word)",我去过两次。,wǒ qù guo liǎng cì.,I've been there twice.
+403,酒店,jiǔdiàn,noun,hotel,酒店离机场远吗？,jiǔdiàn lí jīchǎng yuǎn ma?,Is the hotel far from the airport?
+404,两,liǎng,num,two (before a measure word),两杯咖啡，谢谢。,"liǎng bēi kāfēi, xièxie.","Two coffees, please."
+405,上班,shàngbān,verb,"to go to work, be at work",你几点上班？,nǐ jǐ diǎn shàngbān?,What time do you start work?
+406,冷,lěng,adj,cold,今天好冷啊！,jīntiān hǎo lěng a!,It's so cold today!
+407,字,zì,noun,"character, written word",这个字是什么意思？,zhège zì shì shénme yìsi?,What does this character mean?
+408,猫,māo,noun,cat,我家有一只猫。,wǒ jiā yǒu yì zhī māo.,We have a cat.
+409,习惯,xíguàn,verb,to be used to; habit,你习惯这里的生活吗？,nǐ xíguàn zhèlǐ de shēnghuó ma?,Are you used to life here?
+410,啤酒,píjiǔ,noun,beer,来两瓶啤酒。,lái liǎng píng píjiǔ.,"Two beers, please."
+411,好看,hǎokàn,adj,good-looking; good (to watch),这部电影很好看。,zhè bù diànyǐng hěn hǎokàn.,This movie is really good.
+412,读,dú,verb,to read (aloud); to study,你能读给我听吗？,nǐ néng dú gěi wǒ tīng ma?,Could you read it to me?
+413,号码,hàomǎ,noun,"number (phone, room)",我把号码发给你。,wǒ bǎ hàomǎ fā gěi nǐ.,I'll send you the number.
+414,旅行,lǚxíng,verb,to travel; trip,我喜欢一个人旅行。,wǒ xǐhuan yí ge rén lǚxíng.,I like traveling alone.
+415,干杯,gānbēi,interj,cheers! (bottoms up),来，大家干杯！,"lái, dàjiā gānbēi!","Come on, cheers everyone!"
+416,旁边,pángbiān,noun,"next to, beside",超市就在银行旁边。,chāoshì jiù zài yínháng pángbiān.,The supermarket is right next to the bank.
+417,种,zhǒng,part,"kind, type (zhòng: to plant)",你喜欢哪种茶？,nǐ xǐhuan nǎ zhǒng chá?,What kind of tea do you like?
+418,鱼,yú,noun,fish,我不吃鱼。,wǒ bù chī yú.,I don't eat fish.
+419,有意思,yǒu yìsi,adj,"interesting, fun",这本书很有意思。,zhè běn shū hěn yǒu yìsi.,This book is really interesting.
+420,热,rè,adj,hot,外面太热了。,wàimian tài rè le.,It's too hot outside.
+421,无聊,wúliáo,adj,"bored, boring",周末在家有点无聊。,zhōumò zài jiā yǒudiǎn wúliáo.,Staying home on weekends is a bit boring.
+422,同学,tóngxué,noun,classmate,他是我的大学同学。,tā shì wǒ de dàxué tóngxué.,He was my college classmate.
+423,正好,zhènghǎo,adv,"just right, just in time",你来得正好。,nǐ lái de zhènghǎo.,Perfect timing.
+424,周末,zhōumò,noun,weekend,周末愉快！,zhōumò yúkuài!,Have a good weekend!
+425,疼,téng,adj,"sore, hurting",我头很疼。,wǒ tóu hěn téng.,My head really hurts.
+426,会议,huìyì,noun,meeting,会议改到明天了。,huìyì gǎi dào míngtiān le.,The meeting moved to tomorrow.
+427,张,zhāng,part,"measure word for flat things (tickets, maps)",请给我一张地图。,qǐng gěi wǒ yì zhāng dìtú.,"Could I have a map, please?"
+428,合适,héshì,adj,suitable; fits well,这件衣服很合适。,zhè jiàn yīfu hěn héshì.,This fits really well.
+429,运动,yùndòng,noun,"sport, exercise; to work out",你喜欢什么运动？,nǐ xǐhuan shénme yùndòng?,What sports do you like?
+430,四,sì,num,four,我们家有四口人。,wǒmen jiā yǒu sì kǒu rén.,There are four of us in my family.
+431,学,xué,verb,"to learn, study",你学中文多久了？,nǐ xué Zhōngwén duōjiǔ le?,How long have you studied Chinese?
+432,件,jiàn,part,measure word for clothes and matters,这件事我知道。,zhè jiàn shì wǒ zhīdao.,I know about this.
+433,机场,jīchǎng,noun,airport,去机场要多长时间？,qù jīchǎng yào duō cháng shíjiān?,How long does it take to get to the airport?
+434,今年,jīnnián,noun,this year,今年我想去中国。,jīnnián wǒ xiǎng qù Zhōngguó.,I want to go to China this year.
+435,颜色,yánsè,noun,color,你喜欢什么颜色？,nǐ xǐhuan shénme yánsè?,What color do you like?
+436,肉,ròu,noun,meat,我不太吃肉。,wǒ bú tài chī ròu.,I don't eat much meat.
+437,洗,xǐ,verb,to wash,我去洗个澡。,wǒ qù xǐ ge zǎo.,I'm going to take a shower.
+438,饭,fàn,noun,cooked rice; meal,饭好了，来吃吧！,"fàn hǎo le, lái chī ba!","Food's ready, come eat!"
+439,去年,qùnián,noun,last year,我去年去了上海。,wǒ qùnián qù le Shànghǎi.,I went to Shanghai last year.
+440,累,lèi,adj,tired,今天太累了。,jīntiān tài lèi le.,Today was exhausting.
+441,茶,chá,noun,tea,你要喝茶吗？,nǐ yào hē chá ma?,Would you like some tea?
+442,唱歌,chànggē,verb,to sing,我们去唱歌吧！,wǒmen qù chànggē ba!,Let's go to karaoke!
+443,五,wǔ,num,five,我五点下班。,wǒ wǔ diǎn xiàbān.,I get off work at five.
+444,天气,tiānqì,noun,weather,今天天气真好。,jīntiān tiānqì zhēn hǎo.,The weather is lovely today.
+445,同事,tóngshì,noun,coworker,我和同事去吃午饭。,wǒ hé tóngshì qù chī wǔfàn.,I'm going to lunch with a coworker.
+446,上学,shàngxué,verb,"to go to school, be in school",你还在上学吗？,nǐ hái zài shàngxué ma?,Are you still in school?
+447,您好,nín hǎo,interj,hello (polite),您好，请问您找谁？,"nín hǎo, qǐngwèn nín zhǎo shéi?","Hello, who are you looking for?"
+448,生病,shēngbìng,verb,to get sick,我生病了，今天不去上班。,"wǒ shēngbìng le, jīntiān bú qù shàngbān.","I'm sick, so I'm not going to work today."
+449,司机,sījī,noun,driver,司机在等我们。,sījī zài děng wǒmen.,The driver is waiting for us.
+450,地图,dìtú,noun,map,我看一下地图。,wǒ kàn yíxià dìtú.,Let me check the map.
+451,位,wèi,part,polite measure word for people,请问几位？,qǐngwèn jǐ wèi?,How many in your party?
+452,拜拜,báibái,interj,bye-bye (casual),拜拜，明天见！,"báibái, míngtiān jiàn!","Bye, see you tomorrow!"
+453,元,yuán,noun,yuan (written; spoken 块),一共五十元。,yígòng wǔshí yuán.,That's fifty yuan in total.
+454,英语,Yīngyǔ,noun,English (language),你的英语说得很好。,nǐ de Yīngyǔ shuō de hěn hǎo.,Your English is very good.
+455,菜,cài,noun,dish (of food); vegetable,这家的菜很好吃。,zhè jiā de cài hěn hǎochī.,The food here is great.
+456,近,jìn,adj,"near, close",我家离这里很近。,wǒ jiā lí zhèlǐ hěn jìn.,My place is close to here.
+457,便宜,piányi,adj,cheap,能便宜一点吗？,néng piányi yìdiǎn ma?,Could you make it a bit cheaper?
+458,行李,xíngli,noun,luggage,我的行李太重了。,wǒ de xíngli tài zhòng le.,My luggage is too heavy.
+459,起床,qǐchuáng,verb,to get up (out of bed),你几点起床？,nǐ jǐ diǎn qǐchuáng?,What time do you get up?
+460,半,bàn,num,half,现在三点半。,xiànzài sān diǎn bàn.,It's half past three.
+461,票,piào,noun,ticket,我买了两张票。,wǒ mǎi le liǎng zhāng piào.,I bought two tickets.
+462,楼,lóu,noun,floor; building,你住几楼？,nǐ zhù jǐ lóu?,What floor do you live on?
+463,右,yòu,noun,right (side),在前面右转。,zài qiánmian yòu zhuǎn.,Turn right up ahead.
+464,聊天,liáotiān,verb,to chat,我喜欢跟你聊天。,wǒ xǐhuan gēn nǐ liáotiān.,I like chatting with you.
+465,有空,yǒukòng,verb,"to be free, have time",你周末有空吗？,nǐ zhōumò yǒukòng ma?,Are you free this weekend?
+466,左,zuǒ,noun,left (side),到路口往左走。,dào lùkǒu wǎng zuǒ zǒu.,Go left at the intersection.
+467,六,liù,num,six,我们六点见吧。,wǒmen liù diǎn jiàn ba.,Let's meet at six.
+468,楼下,lóuxià,noun,downstairs,我在楼下等你。,wǒ zài lóuxià děng nǐ.,I'm waiting for you downstairs.
+469,电梯,diàntī,noun,elevator,电梯在哪里？,diàntī zài nǎlǐ?,Where is the elevator?
+470,七,qī,num,seven,我七点到。,wǒ qī diǎn dào.,I'll get there at seven.
+471,商店,shāngdiàn,noun,"store, shop",商店几点关门？,shāngdiàn jǐ diǎn guānmén?,What time does the store close?
+472,门口,ménkǒu,noun,"doorway, entrance",门口有人找你。,ménkǒu yǒu rén zhǎo nǐ.,Someone at the door is asking for you.
+473,下班,xiàbān,verb,to get off work,你几点下班？,nǐ jǐ diǎn xiàbān?,What time do you get off work?
+474,午饭,wǔfàn,noun,lunch,午饭吃什么？,wǔfàn chī shénme?,What's for lunch?
+475,晚饭,wǎnfàn,noun,dinner,晚饭我来做。,wǎnfàn wǒ lái zuò.,I'll make dinner.
+476,护照,hùzhào,noun,passport,我的护照不见了！,wǒ de hùzhào bú jiàn le!,My passport is missing!
+477,出租车,chūzūchē,noun,taxi,我们叫辆出租车吧。,wǒmen jiào liàng chūzūchē ba.,Let's get a taxi.
+478,慢,màn,adj,slow,请说慢一点。,qǐng shuō màn yìdiǎn.,Please speak a little slower.
+479,对面,duìmiàn,noun,"across, opposite",银行在超市对面。,yínháng zài chāoshì duìmiàn.,The bank is across from the supermarket.
+480,拍照,pāizhào,verb,to take a photo,这里可以拍照吗？,zhèlǐ kěyǐ pāizhào ma?,Can I take photos here?
+481,八,bā,num,eight,我八点上班。,wǒ bā diǎn shàngbān.,I start work at eight.
+482,洗手间,xǐshǒujiān,noun,restroom,我去一下洗手间。,wǒ qù yíxià xǐshǒujiān.,I'm just going to the restroom.
+483,零,líng,num,zero,现在零下五度。,xiànzài língxià wǔ dù.,It's five below zero.
+484,中午,zhōngwǔ,noun,"noon, midday",中午一起吃饭吧。,zhōngwǔ yìqǐ chīfàn ba.,Let's have lunch together.
+485,九,jiǔ,num,nine,商店九点开门。,shāngdiàn jiǔ diǎn kāimén.,The store opens at nine.
+486,贵,guì,adj,expensive,北京的房子很贵。,Běijīng de fángzi hěn guì.,Housing in Beijing is expensive.
+487,上午,shàngwǔ,noun,morning (before noon),我上午有课。,wǒ shàngwǔ yǒu kè.,I have class this morning.
+488,一共,yígòng,adv,"altogether, in total",我们一共五个人。,wǒmen yígòng wǔ ge rén.,There are five of us in total.
+489,十,shí,num,ten,我等了十分钟。,wǒ děng le shí fēnzhōng.,I waited ten minutes.
+490,几,jǐ,num,how many (small numbers); a few,你有几个孩子？,nǐ yǒu jǐ ge háizi?,How many kids do you have?
+491,水果,shuǐguǒ,noun,fruit,你喜欢吃什么水果？,nǐ xǐhuan chī shénme shuǐguǒ?,What fruit do you like?
+492,千,qiān,num,thousand,这个手机三千块。,zhège shǒujī sānqiān kuài.,This phone is three thousand yuan.
+493,超市,chāoshì,noun,supermarket,我想去超市。,wǒ xiǎng qù chāoshì.,I want to go to the supermarket.
+494,服务员,fúwùyuán,noun,"waiter, server",服务员，买单！,"fúwùyuán, mǎidān!","Excuse me, the check please!"
+495,地铁,dìtiě,noun,subway,坐地铁很方便。,zuò dìtiě hěn fāngbiàn.,Taking the subway is convenient.
+496,外国人,wàiguórén,noun,foreigner,这里外国人很多。,zhèlǐ wàiguórén hěn duō.,There are lots of foreigners here.
+497,早饭,zǎofàn,noun,breakfast,你吃早饭了吗？,nǐ chī zǎofàn le ma?,Have you had breakfast?
+498,菜单,càidān,noun,menu,可以给我看一下菜单吗？,kěyǐ gěi wǒ kàn yíxià càidān ma?,Could I see the menu?
+499,辣,là,adj,"spicy, hot",这个菜辣不辣？,zhège cài là bu là?,Is this dish spicy?
+500,中文,Zhōngwén,noun,Chinese (language),我在学中文。,wǒ zài xué Zhōngwén.,I'm learning Chinese.
