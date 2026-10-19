@@ -1,0 +1,1225 @@
+{
+ "language": "thai",
+ "label": "Thai",
+ "bcp47": "th-TH",
+ "resources": [
+  {
+   "label": "FSI Thai Basic Course, Volume 1 - public domain, Bangkok Thai, with audio",
+   "url": "https://www.livelingua.com/course/fsi/thai---basic-course-(volume-1)",
+   "kind": "listening"
+  },
+  {
+   "label": "Peace Corps Thai language lessons - public domain, 13 audio tracks",
+   "url": "https://www.livelingua.com/course/peace-corps/thai-language-lessons",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Complete Thai - Smyth (Teach Yourself)",
+  "free": "FSI Thai Basic Course"
+ },
+ "fsiHours": 1760,
+ "target": "A2",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello.",
+   "target": "สวัสดีครับ",
+   "topic": "greetings",
+   "roman": "sà-wàt-dii khráp",
+   "audio": "audio/thai/t-1.mp3",
+   "promptAudio": "audio/thai/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "How are you?",
+   "target": "สบายดีไหมครับ",
+   "topic": "greetings",
+   "roman": "sà-baai-dii mái khráp",
+   "ask": true,
+   "audio": "audio/thai/t-2.mp3",
+   "promptAudio": "audio/thai/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "I'm fine, thank you.",
+   "target": "ผมสบายดีครับ ขอบคุณครับ",
+   "topic": "greetings",
+   "roman": "phǒm sà-baai-dii khráp, khɔ̀ɔp-khun khráp",
+   "audio": "audio/thai/t-3.mp3",
+   "promptAudio": "audio/thai/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "And you?",
+   "target": "แล้วคุณล่ะครับ",
+   "topic": "greetings",
+   "roman": "lɛ́ɛo khun lâ khráp",
+   "ask": true,
+   "audio": "audio/thai/t-4.mp3",
+   "promptAudio": "audio/thai/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Nice to meet you.",
+   "target": "ยินดีที่ได้รู้จักครับ",
+   "topic": "greetings",
+   "roman": "yin-dii thîi dâai rúu-jàk khráp",
+   "audio": "audio/thai/t-5.mp3",
+   "promptAudio": "audio/thai/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "Thank you very much.",
+   "target": "ขอบคุณมากครับ",
+   "topic": "greetings",
+   "roman": "khɔ̀ɔp-khun mâak khráp",
+   "audio": "audio/thai/t-6.mp3",
+   "promptAudio": "audio/thai/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Excuse me. / Sorry.",
+   "target": "ขอโทษครับ",
+   "topic": "greetings",
+   "roman": "khɔ̌ɔ-thôot khráp",
+   "audio": "audio/thai/t-7.mp3",
+   "promptAudio": "audio/thai/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "That's okay. Never mind.",
+   "target": "ไม่เป็นไรครับ",
+   "topic": "greetings",
+   "roman": "mâi-pen-rai khráp",
+   "audio": "audio/thai/t-8.mp3",
+   "promptAudio": "audio/thai/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Have you eaten yet? (a friendly hello)",
+   "target": "กินข้าวหรือยังครับ",
+   "topic": "greetings",
+   "roman": "kin khâao rʉ̌ʉ yang khráp",
+   "ask": true,
+   "audio": "audio/thai/t-9.mp3",
+   "promptAudio": "audio/thai/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "See you again.",
+   "target": "แล้วเจอกันใหม่นะครับ",
+   "topic": "greetings",
+   "roman": "lɛ́ɛo jəə kan mài ná khráp",
+   "audio": "audio/thai/t-10.mp3",
+   "promptAudio": "audio/thai/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Could you speak a little slower?",
+   "target": "พูดช้าๆหน่อยได้ไหมครับ",
+   "topic": "learning",
+   "roman": "phûut cháa cháa nɔ̀i dâai mái khráp",
+   "audio": "audio/thai/t-11.mp3",
+   "promptAudio": "audio/thai/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that again?",
+   "target": "พูดอีกทีได้ไหมครับ",
+   "topic": "learning",
+   "roman": "phûut ìik thii dâai mái khráp",
+   "audio": "audio/thai/t-12.mp3",
+   "promptAudio": "audio/thai/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "Sorry, I don't understand.",
+   "target": "ขอโทษครับ ผมไม่เข้าใจ",
+   "topic": "learning",
+   "roman": "khɔ̌ɔ-thôot khráp, phǒm mâi khâo-jai",
+   "audio": "audio/thai/t-13.mp3",
+   "promptAudio": "audio/thai/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "What does this word mean?",
+   "target": "คำนี้แปลว่าอะไรครับ",
+   "topic": "learning",
+   "roman": "kham níi plɛɛ wâa à-rai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-14.mp3",
+   "promptAudio": "audio/thai/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "What is this called in Thai?",
+   "target": "อันนี้ภาษาไทยเรียกว่าอะไรครับ",
+   "topic": "learning",
+   "roman": "an níi phaa-sǎa-thai rîak wâa à-rai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-15.mp3",
+   "promptAudio": "audio/thai/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I'm learning Thai.",
+   "target": "ผมกำลังเรียนภาษาไทยครับ",
+   "topic": "learning",
+   "roman": "phǒm kam-lang rian phaa-sǎa-thai khráp",
+   "audio": "audio/thai/t-16.mp3",
+   "promptAudio": "audio/thai/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I speak a little Thai.",
+   "target": "ผมพูดภาษาไทยได้นิดหน่อยครับ",
+   "topic": "learning",
+   "roman": "phǒm phûut phaa-sǎa-thai dâai nít-nɔ̀i khráp",
+   "audio": "audio/thai/t-17.mp3",
+   "promptAudio": "audio/thai/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Do you speak English?",
+   "target": "คุณพูดภาษาอังกฤษได้ไหมครับ",
+   "topic": "learning",
+   "roman": "khun phûut phaa-sǎa-ang-krìt dâai mái khráp",
+   "ask": true,
+   "audio": "audio/thai/t-18.mp3",
+   "promptAudio": "audio/thai/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "If I say it wrong, please tell me.",
+   "target": "ถ้าผมพูดผิด ช่วยบอกด้วยนะครับ",
+   "topic": "learning",
+   "roman": "thâa phǒm phûut phìt, chûai bɔ̀ɔk dûai ná khráp",
+   "audio": "audio/thai/t-19.mp3",
+   "promptAudio": "audio/thai/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "Could you write it down for me?",
+   "target": "ช่วยเขียนให้หน่อยได้ไหมครับ",
+   "topic": "learning",
+   "roman": "chûai khǐan hâi nɔ̀i dâai mái khráp",
+   "audio": "audio/thai/t-20.mp3",
+   "promptAudio": "audio/thai/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "My name is Josh.",
+   "target": "ผมชื่อจอชครับ",
+   "topic": "about-me",
+   "roman": "phǒm chʉ̂ʉ jɔ̀ɔt khráp",
+   "audio": "audio/thai/t-21.mp3",
+   "promptAudio": "audio/thai/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "What's your name?",
+   "target": "คุณชื่ออะไรครับ",
+   "topic": "about-me",
+   "roman": "khun chʉ̂ʉ à-rai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-22.mp3",
+   "promptAudio": "audio/thai/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I'm American.",
+   "target": "ผมเป็นคนอเมริกันครับ",
+   "topic": "about-me",
+   "roman": "phǒm pen khon à-mee-rí-kan khráp",
+   "audio": "audio/thai/t-23.mp3",
+   "promptAudio": "audio/thai/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "Where are you from?",
+   "target": "คุณเป็นคนที่ไหนครับ",
+   "topic": "about-me",
+   "roman": "khun pen khon thîi-nǎi khráp",
+   "ask": true,
+   "audio": "audio/thai/t-24.mp3",
+   "promptAudio": "audio/thai/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "This is my first time in Thailand.",
+   "target": "ผมมาเมืองไทยครั้งแรกครับ",
+   "topic": "about-me",
+   "roman": "phǒm maa mʉang-thai khráng rɛ̂ɛk khráp",
+   "audio": "audio/thai/t-25.mp3",
+   "promptAudio": "audio/thai/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I'm here on vacation.",
+   "target": "ผมมาเที่ยวครับ",
+   "topic": "about-me",
+   "roman": "phǒm maa thîao khráp",
+   "audio": "audio/thai/t-26.mp3",
+   "promptAudio": "audio/thai/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I'm staying for two weeks.",
+   "target": "ผมจะอยู่สองอาทิตย์ครับ",
+   "topic": "about-me",
+   "roman": "phǒm jà yùu sɔ̌ɔng aa-thít khráp",
+   "audio": "audio/thai/t-27.mp3",
+   "promptAudio": "audio/thai/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "I'm staying at a hotel near here.",
+   "target": "ผมพักอยู่โรงแรมแถวนี้ครับ",
+   "topic": "about-me",
+   "roman": "phǒm phák yùu roong-rɛɛm thɛ̌ɛo níi khráp",
+   "audio": "audio/thai/t-28.mp3",
+   "promptAudio": "audio/thai/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "I'm not married yet.",
+   "target": "ผมยังไม่ได้แต่งงานครับ",
+   "topic": "about-me",
+   "roman": "phǒm yang mâi dâai tɛ̀ng-ngaan khráp",
+   "audio": "audio/thai/t-29.mp3",
+   "promptAudio": "audio/thai/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "I love to travel.",
+   "target": "ผมชอบเที่ยวมากครับ",
+   "topic": "about-me",
+   "roman": "phǒm chɔ̂ɔp thîao mâak khráp",
+   "audio": "audio/thai/t-30.mp3",
+   "promptAudio": "audio/thai/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "Can I see the menu, please?",
+   "target": "ขอดูเมนูหน่อยครับ",
+   "topic": "food",
+   "roman": "khɔ̌ɔ duu mee-nuu nɔ̀i khráp",
+   "audio": "audio/thai/t-31.mp3",
+   "promptAudio": "audio/thai/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "What do you recommend?",
+   "target": "มีอะไรแนะนำไหมครับ",
+   "topic": "food",
+   "roman": "mii à-rai nɛ́-nam mái khráp",
+   "ask": true,
+   "audio": "audio/thai/t-32.mp3",
+   "promptAudio": "audio/thai/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "One fried rice, please.",
+   "target": "ขอข้าวผัดหนึ่งจานครับ",
+   "topic": "food",
+   "roman": "khɔ̌ɔ khâao-phàt nʉ̀ng jaan khráp",
+   "audio": "audio/thai/t-33.mp3",
+   "promptAudio": "audio/thai/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Not spicy, please.",
+   "target": "ไม่เผ็ดนะครับ",
+   "topic": "food",
+   "roman": "mâi phèt ná khráp",
+   "audio": "audio/thai/t-34.mp3",
+   "promptAudio": "audio/thai/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "I'm allergic to peanuts.",
+   "target": "ผมแพ้ถั่วลิสงครับ",
+   "topic": "food",
+   "roman": "phǒm phɛ́ɛ thùa-lí-sǒng khráp",
+   "audio": "audio/thai/t-35.mp3",
+   "promptAudio": "audio/thai/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "A bottle of water, please.",
+   "target": "ขอน้ำเปล่าหนึ่งขวดครับ",
+   "topic": "food",
+   "roman": "khɔ̌ɔ náam-plàao nʉ̀ng khùat khráp",
+   "audio": "audio/thai/t-36.mp3",
+   "promptAudio": "audio/thai/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "It's delicious!",
+   "target": "อร่อยมากครับ",
+   "topic": "food",
+   "roman": "à-rɔ̀ɔi mâak khráp",
+   "audio": "audio/thai/t-37.mp3",
+   "promptAudio": "audio/thai/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "What is this dish called?",
+   "target": "จานนี้ชื่ออะไรครับ",
+   "topic": "food",
+   "roman": "jaan níi chʉ̂ʉ à-rai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-38.mp3",
+   "promptAudio": "audio/thai/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What's your favorite Thai food?",
+   "target": "คุณชอบอาหารไทยอะไรที่สุดครับ",
+   "topic": "food",
+   "roman": "khun chɔ̂ɔp aa-hǎan thai à-rai thîi-sùt khráp",
+   "ask": true,
+   "audio": "audio/thai/t-39.mp3",
+   "promptAudio": "audio/thai/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "The check, please.",
+   "target": "เช็คบิลด้วยครับ",
+   "topic": "food",
+   "roman": "chék-bin dûai khráp",
+   "audio": "audio/thai/t-40.mp3",
+   "promptAudio": "audio/thai/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Where is the bathroom?",
+   "target": "ห้องน้ำอยู่ที่ไหนครับ",
+   "topic": "directions",
+   "roman": "hɔ̂ng-náam yùu thîi-nǎi khráp",
+   "audio": "audio/thai/t-41.mp3",
+   "promptAudio": "audio/thai/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How do I get to the train station?",
+   "target": "ไปสถานีรถไฟยังไงครับ",
+   "topic": "directions",
+   "roman": "pai sà-thǎa-nii rót-fai yang-ngai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-42.mp3",
+   "promptAudio": "audio/thai/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "ไกลจากที่นี่ไหมครับ",
+   "topic": "directions",
+   "roman": "klai jàak thîi-nîi mái khráp",
+   "audio": "audio/thai/t-43.mp3",
+   "promptAudio": "audio/thai/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Can I walk there?",
+   "target": "เดินไปได้ไหมครับ",
+   "topic": "directions",
+   "roman": "dəən pai dâai mái khráp",
+   "audio": "audio/thai/t-44.mp3",
+   "promptAudio": "audio/thai/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Go straight, then turn left.",
+   "target": "ตรงไปแล้วเลี้ยวซ้ายครับ",
+   "topic": "directions",
+   "roman": "trong pai lɛ́ɛo líao sáai khráp",
+   "audio": "audio/thai/t-45.mp3",
+   "promptAudio": "audio/thai/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Turn right here.",
+   "target": "เลี้ยวขวาตรงนี้ครับ",
+   "topic": "directions",
+   "roman": "líao khwǎa trong níi khráp",
+   "audio": "audio/thai/t-46.mp3",
+   "promptAudio": "audio/thai/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Take me here, please. (showing the map)",
+   "target": "ไปที่นี่ครับ",
+   "topic": "directions",
+   "roman": "pai thîi-nîi khráp",
+   "audio": "audio/thai/t-47.mp3",
+   "promptAudio": "audio/thai/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Please use the meter.",
+   "target": "เปิดมิเตอร์ด้วยครับ",
+   "topic": "directions",
+   "roman": "pə̀ət mí-tə̂ə dûai khráp",
+   "audio": "audio/thai/t-48.mp3",
+   "promptAudio": "audio/thai/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Stop here, please.",
+   "target": "จอดตรงนี้ครับ",
+   "topic": "directions",
+   "roman": "jɔ̀ɔt trong níi khráp",
+   "audio": "audio/thai/t-49.mp3",
+   "promptAudio": "audio/thai/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Is there a pharmacy near here?",
+   "target": "แถวนี้มีร้านขายยาไหมครับ",
+   "topic": "directions",
+   "roman": "thɛ̌ɛo níi mii ráan-khǎai-yaa mái khráp",
+   "audio": "audio/thai/t-50.mp3",
+   "promptAudio": "audio/thai/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "อันนี้เท่าไหร่ครับ",
+   "topic": "shopping",
+   "roman": "an níi thâo-rài khráp",
+   "audio": "audio/thai/t-51.mp3",
+   "promptAudio": "audio/thai/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive.",
+   "target": "แพงไปครับ",
+   "topic": "shopping",
+   "roman": "phɛɛng pai khráp",
+   "audio": "audio/thai/t-52.mp3",
+   "promptAudio": "audio/thai/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Can you give me a discount?",
+   "target": "ลดหน่อยได้ไหมครับ",
+   "topic": "shopping",
+   "roman": "lót nɔ̀i dâai mái khráp",
+   "audio": "audio/thai/t-53.mp3",
+   "promptAudio": "audio/thai/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Do you have a bigger one?",
+   "target": "มีตัวใหญ่กว่านี้ไหมครับ",
+   "topic": "shopping",
+   "roman": "mii tua yài kwàa níi mái khráp",
+   "audio": "audio/thai/t-54.mp3",
+   "promptAudio": "audio/thai/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Can I try it on?",
+   "target": "ขอลองใส่ได้ไหมครับ",
+   "topic": "shopping",
+   "roman": "khɔ̌ɔ lɔɔng sài dâai mái khráp",
+   "audio": "audio/thai/t-55.mp3",
+   "promptAudio": "audio/thai/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "I'll take this one.",
+   "target": "เอาอันนี้ครับ",
+   "topic": "shopping",
+   "roman": "ao an níi khráp",
+   "audio": "audio/thai/t-56.mp3",
+   "promptAudio": "audio/thai/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Just looking, thanks.",
+   "target": "ดูเฉยๆครับ",
+   "topic": "shopping",
+   "roman": "duu chə̌əi chə̌əi khráp",
+   "audio": "audio/thai/t-57.mp3",
+   "promptAudio": "audio/thai/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Can I pay by card?",
+   "target": "จ่ายด้วยบัตรได้ไหมครับ",
+   "topic": "shopping",
+   "roman": "jàai dûai bàt dâai mái khráp",
+   "audio": "audio/thai/t-58.mp3",
+   "promptAudio": "audio/thai/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "How about a hundred baht?",
+   "target": "ร้อยบาทได้ไหมครับ",
+   "topic": "shopping",
+   "roman": "rɔ́ɔi bàat dâai mái khráp",
+   "audio": "audio/thai/t-59.mp3",
+   "promptAudio": "audio/thai/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Which one sells best?",
+   "target": "อันไหนขายดีที่สุดครับ",
+   "topic": "shopping",
+   "roman": "an nǎi khǎai-dii thîi-sùt khráp",
+   "ask": true,
+   "audio": "audio/thai/t-60.mp3",
+   "promptAudio": "audio/thai/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "กี่โมงแล้วครับ",
+   "topic": "time",
+   "roman": "kìi moong lɛ́ɛo khráp",
+   "audio": "audio/thai/t-61.mp3",
+   "promptAudio": "audio/thai/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's two in the afternoon.",
+   "target": "บ่ายสองโมงแล้วครับ",
+   "topic": "time",
+   "roman": "bàai sɔ̌ɔng moong lɛ́ɛo khráp",
+   "audio": "audio/thai/t-62.mp3",
+   "promptAudio": "audio/thai/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time does the shop open?",
+   "target": "ร้านเปิดกี่โมงครับ",
+   "topic": "time",
+   "roman": "ráan pə̀ət kìi moong khráp",
+   "audio": "audio/thai/t-63.mp3",
+   "promptAudio": "audio/thai/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "What time does it close?",
+   "target": "ปิดกี่โมงครับ",
+   "topic": "time",
+   "roman": "pìt kìi moong khráp",
+   "audio": "audio/thai/t-64.mp3",
+   "promptAudio": "audio/thai/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "What day is it today?",
+   "target": "วันนี้วันอะไรครับ",
+   "topic": "time",
+   "roman": "wan-níi wan à-rai khráp",
+   "audio": "audio/thai/t-65.mp3",
+   "promptAudio": "audio/thai/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "How long does it take?",
+   "target": "ใช้เวลานานเท่าไหร่ครับ",
+   "topic": "time",
+   "roman": "chái wee-laa naan thâo-rài khráp",
+   "audio": "audio/thai/t-66.mp3",
+   "promptAudio": "audio/thai/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "Please wait a moment.",
+   "target": "รอสักครู่นะครับ",
+   "topic": "time",
+   "roman": "rɔɔ sàk-khrûu ná khráp",
+   "audio": "audio/thai/t-67.mp3",
+   "promptAudio": "audio/thai/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "Sorry I'm late.",
+   "target": "ขอโทษที่มาสายครับ",
+   "topic": "time",
+   "roman": "khɔ̌ɔ-thôot thîi maa sǎai khráp",
+   "audio": "audio/thai/t-68.mp3",
+   "promptAudio": "audio/thai/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "See you tomorrow at nine.",
+   "target": "พรุ่งนี้เจอกันเก้าโมงนะครับ",
+   "topic": "time",
+   "roman": "phrûng-níi jəə kan kâao moong ná khráp",
+   "audio": "audio/thai/t-69.mp3",
+   "promptAudio": "audio/thai/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "When are you free?",
+   "target": "คุณว่างเมื่อไหร่ครับ",
+   "topic": "time",
+   "roman": "khun wâang mʉ̂a-rài khráp",
+   "ask": true,
+   "audio": "audio/thai/t-70.mp3",
+   "promptAudio": "audio/thai/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing this weekend?",
+   "target": "เสาร์อาทิตย์นี้คุณจะทำอะไรครับ",
+   "topic": "plans",
+   "roman": "sǎo-aa-thít níi khun jà tham à-rai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-71.mp3",
+   "promptAudio": "audio/thai/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Tomorrow I'm going to the market.",
+   "target": "พรุ่งนี้ผมจะไปตลาดครับ",
+   "topic": "plans",
+   "roman": "phrûng-níi phǒm jà pai tà-làat khráp",
+   "audio": "audio/thai/t-72.mp3",
+   "promptAudio": "audio/thai/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Do you want to come along?",
+   "target": "ไปด้วยกันไหมครับ",
+   "topic": "plans",
+   "roman": "pai dûai kan mái khráp",
+   "audio": "audio/thai/t-73.mp3",
+   "promptAudio": "audio/thai/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Shall we go eat?",
+   "target": "ไปกินข้าวกันไหมครับ",
+   "topic": "plans",
+   "roman": "pai kin khâao kan mái khráp",
+   "audio": "audio/thai/t-74.mp3",
+   "promptAudio": "audio/thai/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "I'd like to go to Chiang Mai.",
+   "target": "ผมอยากไปเชียงใหม่ครับ",
+   "topic": "plans",
+   "roman": "phǒm yàak pai chiang-mài khráp",
+   "audio": "audio/thai/t-75.mp3",
+   "promptAudio": "audio/thai/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Where would you like to go?",
+   "target": "คุณอยากไปไหนครับ",
+   "topic": "plans",
+   "roman": "khun yàak pai nǎi khráp",
+   "ask": true,
+   "audio": "audio/thai/t-76.mp3",
+   "promptAudio": "audio/thai/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "I'm not sure yet.",
+   "target": "ยังไม่แน่ใจครับ",
+   "topic": "plans",
+   "roman": "yang mâi nɛ̂ɛ-jai khráp",
+   "audio": "audio/thai/t-77.mp3",
+   "promptAudio": "audio/thai/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Let's meet here.",
+   "target": "เจอกันที่นี่นะครับ",
+   "topic": "plans",
+   "roman": "jəə kan thîi-nîi ná khráp",
+   "audio": "audio/thai/t-78.mp3",
+   "promptAudio": "audio/thai/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Sorry, I'm busy tomorrow.",
+   "target": "ขอโทษครับ พรุ่งนี้ผมไม่ว่าง",
+   "topic": "plans",
+   "roman": "khɔ̌ɔ-thôot khráp, phrûng-níi phǒm mâi wâang",
+   "audio": "audio/thai/t-79.mp3",
+   "promptAudio": "audio/thai/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Sounds great.",
+   "target": "ดีเลยครับ",
+   "topic": "plans",
+   "roman": "dii ləəi khráp",
+   "audio": "audio/thai/t-80.mp3",
+   "promptAudio": "audio/thai/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm so glad.",
+   "target": "ผมดีใจมากครับ",
+   "topic": "feelings",
+   "roman": "phǒm dii-jai mâak khráp",
+   "audio": "audio/thai/t-81.mp3",
+   "promptAudio": "audio/thai/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm tired.",
+   "target": "ผมเหนื่อยครับ",
+   "topic": "feelings",
+   "roman": "phǒm nʉ̀ai khráp",
+   "audio": "audio/thai/t-82.mp3",
+   "promptAudio": "audio/thai/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm getting hungry.",
+   "target": "ผมหิวแล้วครับ",
+   "topic": "feelings",
+   "roman": "phǒm hǐu lɛ́ɛo khráp",
+   "audio": "audio/thai/t-83.mp3",
+   "promptAudio": "audio/thai/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I miss home a little.",
+   "target": "ผมคิดถึงบ้านนิดหน่อยครับ",
+   "topic": "feelings",
+   "roman": "phǒm khít-thʉ̌ng bâan nít-nɔ̀i khráp",
+   "audio": "audio/thai/t-84.mp3",
+   "promptAudio": "audio/thai/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I don't feel very well.",
+   "target": "ผมไม่ค่อยสบายครับ",
+   "topic": "feelings",
+   "roman": "phǒm mâi khɔ̂i sà-baai khráp",
+   "audio": "audio/thai/t-85.mp3",
+   "promptAudio": "audio/thai/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I'm a little worried.",
+   "target": "ผมกังวลนิดหน่อยครับ",
+   "topic": "feelings",
+   "roman": "phǒm kang-won nít-nɔ̀i khráp",
+   "audio": "audio/thai/t-86.mp3",
+   "promptAudio": "audio/thai/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "Don't worry.",
+   "target": "ไม่ต้องห่วงครับ",
+   "topic": "feelings",
+   "roman": "mâi tɔ̂ng hùang khráp",
+   "audio": "audio/thai/t-87.mp3",
+   "promptAudio": "audio/thai/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "What's the matter?",
+   "target": "เป็นอะไรไปครับ",
+   "topic": "feelings",
+   "roman": "pen à-rai pai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-88.mp3",
+   "promptAudio": "audio/thai/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "How are you feeling today?",
+   "target": "วันนี้รู้สึกยังไงบ้างครับ",
+   "topic": "feelings",
+   "roman": "wan-níi rúu-sʉ̀k yang-ngai bâang khráp",
+   "ask": true,
+   "audio": "audio/thai/t-89.mp3",
+   "promptAudio": "audio/thai/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "I'm having a lot of fun.",
+   "target": "ผมสนุกมากครับ",
+   "topic": "feelings",
+   "roman": "phǒm sà-nùk mâak khráp",
+   "audio": "audio/thai/t-90.mp3",
+   "promptAudio": "audio/thai/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "คุณทำงานอะไรครับ",
+   "topic": "work",
+   "roman": "khun tham-ngaan à-rai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-91.mp3",
+   "promptAudio": "audio/thai/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work for a company.",
+   "target": "ผมทำงานบริษัทครับ",
+   "topic": "work",
+   "roman": "phǒm tham-ngaan bɔɔ-rí-sàt khráp",
+   "audio": "audio/thai/t-92.mp3",
+   "promptAudio": "audio/thai/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I work with computers.",
+   "target": "ผมทำงานเกี่ยวกับคอมพิวเตอร์ครับ",
+   "topic": "work",
+   "roman": "phǒm tham-ngaan kìao-kàp khɔm-phiu-tə̂ə khráp",
+   "audio": "audio/thai/t-93.mp3",
+   "promptAudio": "audio/thai/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I work from home.",
+   "target": "ผมทำงานที่บ้านครับ",
+   "topic": "work",
+   "roman": "phǒm tham-ngaan thîi bâan khráp",
+   "audio": "audio/thai/t-94.mp3",
+   "promptAudio": "audio/thai/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "Do you like your job?",
+   "target": "คุณชอบงานที่ทำไหมครับ",
+   "topic": "work",
+   "roman": "khun chɔ̂ɔp ngaan thîi tham mái khráp",
+   "ask": true,
+   "audio": "audio/thai/t-95.mp3",
+   "promptAudio": "audio/thai/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I'm busy with work this week.",
+   "target": "อาทิตย์นี้ผมงานยุ่งครับ",
+   "topic": "work",
+   "roman": "aa-thít níi phǒm ngaan yûng khráp",
+   "audio": "audio/thai/t-96.mp3",
+   "promptAudio": "audio/thai/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "How long have you worked here?",
+   "target": "คุณทำงานที่นี่มานานแค่ไหนแล้วครับ",
+   "topic": "work",
+   "roman": "khun tham-ngaan thîi-nîi maa naan khɛ̂ɛ-nǎi lɛ́ɛo khráp",
+   "ask": true,
+   "audio": "audio/thai/t-97.mp3",
+   "promptAudio": "audio/thai/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I'm on vacation right now.",
+   "target": "ตอนนี้ผมลาพักร้อนครับ",
+   "topic": "work",
+   "roman": "tɔɔn-níi phǒm laa-phák-rɔ́ɔn khráp",
+   "audio": "audio/thai/t-98.mp3",
+   "promptAudio": "audio/thai/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "What time do you finish work?",
+   "target": "คุณเลิกงานกี่โมงครับ",
+   "topic": "work",
+   "roman": "khun lə̂ək ngaan kìi moong khráp",
+   "audio": "audio/thai/t-99.mp3",
+   "promptAudio": "audio/thai/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "You can do it! Keep going!",
+   "target": "สู้ๆนะครับ",
+   "topic": "work",
+   "roman": "sûu sûu ná khráp",
+   "audio": "audio/thai/t-100.mp3",
+   "promptAudio": "audio/thai/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I have a reservation.",
+   "target": "ผมจองไว้แล้วครับ",
+   "topic": "travel",
+   "roman": "phǒm jɔɔng wái lɛ́ɛo khráp",
+   "audio": "audio/thai/t-101.mp3",
+   "promptAudio": "audio/thai/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "I'd like a room for three nights.",
+   "target": "ผมอยากได้ห้องสามคืนครับ",
+   "topic": "travel",
+   "roman": "phǒm yàak dâai hɔ̂ng sǎam khʉʉn khráp",
+   "audio": "audio/thai/t-102.mp3",
+   "promptAudio": "audio/thai/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "What time is checkout?",
+   "target": "เช็คเอาท์กี่โมงครับ",
+   "topic": "travel",
+   "roman": "chék-áo kìi moong khráp",
+   "audio": "audio/thai/t-103.mp3",
+   "promptAudio": "audio/thai/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Where can I buy a ticket?",
+   "target": "ซื้อตั๋วได้ที่ไหนครับ",
+   "topic": "travel",
+   "roman": "sʉ́ʉ tǔa dâai thîi-nǎi khráp",
+   "audio": "audio/thai/t-104.mp3",
+   "promptAudio": "audio/thai/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "One ticket to Chiang Mai, please.",
+   "target": "ขอตั๋วไปเชียงใหม่หนึ่งใบครับ",
+   "topic": "travel",
+   "roman": "khɔ̌ɔ tǔa pai chiang-mài nʉ̀ng bai khráp",
+   "audio": "audio/thai/t-105.mp3",
+   "promptAudio": "audio/thai/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "What time does the bus leave?",
+   "target": "รถออกกี่โมงครับ",
+   "topic": "travel",
+   "roman": "rót ɔ̀ɔk kìi moong khráp",
+   "audio": "audio/thai/t-106.mp3",
+   "promptAudio": "audio/thai/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "Does this bus go to the airport?",
+   "target": "รถคันนี้ไปสนามบินไหมครับ",
+   "topic": "travel",
+   "roman": "rót khan níi pai sà-nǎam-bin mái khráp",
+   "audio": "audio/thai/t-107.mp3",
+   "promptAudio": "audio/thai/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Is there Wi-Fi?",
+   "target": "มีไวไฟไหมครับ",
+   "topic": "travel",
+   "roman": "mii wai-fai mái khráp",
+   "audio": "audio/thai/t-108.mp3",
+   "promptAudio": "audio/thai/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Any places you'd recommend visiting?",
+   "target": "มีที่เที่ยวที่ไหนแนะนำบ้างครับ",
+   "topic": "travel",
+   "roman": "mii thîi-thîao thîi-nǎi nɛ́-nam bâang khráp",
+   "ask": true,
+   "audio": "audio/thai/t-109.mp3",
+   "promptAudio": "audio/thai/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Could you take a photo for me?",
+   "target": "ช่วยถ่ายรูปให้หน่อยได้ไหมครับ",
+   "topic": "travel",
+   "roman": "chûai thàai-rûup hâi nɔ̀i dâai mái khráp",
+   "audio": "audio/thai/t-110.mp3",
+   "promptAudio": "audio/thai/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "It's really hot today, isn't it?",
+   "target": "วันนี้ร้อนมากเลยนะครับ",
+   "topic": "small-talk",
+   "roman": "wan-níi rɔ́ɔn mâak ləəi ná khráp",
+   "audio": "audio/thai/t-111.mp3",
+   "promptAudio": "audio/thai/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Is it going to rain?",
+   "target": "ฝนจะตกไหมครับ",
+   "topic": "small-talk",
+   "roman": "fǒn jà tòk mái khráp",
+   "audio": "audio/thai/t-112.mp3",
+   "promptAudio": "audio/thai/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Thailand is beautiful.",
+   "target": "เมืองไทยสวยมากครับ",
+   "topic": "small-talk",
+   "roman": "mʉang-thai sǔai mâak khráp",
+   "audio": "audio/thai/t-113.mp3",
+   "promptAudio": "audio/thai/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "People here are very kind.",
+   "target": "คนที่นี่ใจดีมากครับ",
+   "topic": "small-talk",
+   "roman": "khon thîi-nîi jai-dii mâak khráp",
+   "audio": "audio/thai/t-114.mp3",
+   "promptAudio": "audio/thai/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "How long have you lived here?",
+   "target": "คุณอยู่ที่นี่มากี่ปีแล้วครับ",
+   "topic": "small-talk",
+   "roman": "khun yùu thîi-nîi maa kìi pii lɛ́ɛo khráp",
+   "ask": true,
+   "audio": "audio/thai/t-115.mp3",
+   "promptAudio": "audio/thai/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "How many brothers and sisters do you have?",
+   "target": "คุณมีพี่น้องกี่คนครับ",
+   "topic": "small-talk",
+   "roman": "khun mii phîi-nɔ́ɔng kìi khon khráp",
+   "ask": true,
+   "audio": "audio/thai/t-116.mp3",
+   "promptAudio": "audio/thai/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "Really?",
+   "target": "จริงเหรอครับ",
+   "topic": "small-talk",
+   "roman": "jing rə̌ə khráp",
+   "audio": "audio/thai/t-117.mp3",
+   "promptAudio": "audio/thai/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "That's great!",
+   "target": "ดีจังเลยครับ",
+   "topic": "small-talk",
+   "roman": "dii jang ləəi khráp",
+   "audio": "audio/thai/t-118.mp3",
+   "promptAudio": "audio/thai/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "What do you like to do in your free time?",
+   "target": "ว่างๆคุณชอบทำอะไรครับ",
+   "topic": "small-talk",
+   "roman": "wâang wâang khun chɔ̂ɔp tham à-rai khráp",
+   "ask": true,
+   "audio": "audio/thai/t-119.mp3",
+   "promptAudio": "audio/thai/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "It was nice talking with you.",
+   "target": "ดีใจที่ได้คุยกับคุณครับ",
+   "topic": "small-talk",
+   "roman": "dii-jai thîi dâai khui kàp khun khráp",
+   "audio": "audio/thai/t-120.mp3",
+   "promptAudio": "audio/thai/e-120.mp3"
+  }
+ ]
+}

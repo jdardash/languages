@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,ไม่,mâi,part,"not, no",ผมไม่เข้าใจครับ,phǒm mâi khâo-jai khráp,I don't understand.
+2,ฉัน,chǎn,pron,"I, me (mostly women; men say ผม)",ฉันชอบกาแฟเย็น,chǎn chɔ̂ɔp kaa-fɛɛ yen,I like iced coffee.
+3,ใช่,châi,interj,"yes, that's right; to be (so)",ใช่ครับ ผมเป็นคนอเมริกัน,"châi khráp, phǒm pen khon à-mee-rí-kan","Yes, I'm American."
+4,อะไร,à-rai,pron,what; something,นี่คืออะไรครับ,nîi khʉʉ à-rai khráp,What is this?
+5,นะ,ná,part,"softening particle (okay?, you know)",ร้อนนะวันนี้,rɔ́ɔn ná wan-níi,"It's hot today, huh."
+6,คุณ,khun,pron,"you (polite); Mr., Ms.",คุณชื่ออะไรครับ,khun chʉ̂ʉ à-rai khráp,What's your name?
+7,แล้ว,lɛ́ɛo,adv,already; and then,ผมกินข้าวแล้วครับ,phǒm kin khâao lɛ́ɛo khráp,I've already eaten.
+8,ได้,dâai,verb,can; to get; okay,ผมพูดไทยได้นิดหน่อย,phǒm phûut thai dâai nít-nɔ̀i,I can speak a little Thai.
+9,ไป,pai,verb,to go,ผมจะไปตลาดครับ,phǒm jà pai tà-làat khráp,I'm going to the market.
+10,ผม,phǒm,pron,"I, me (men); also hair",ผมหิวมากครับ,phǒm hǐu mâak khráp,I'm very hungry.
+11,ว่า,wâa,conj,that (introduces what is said or thought),ผมคิดว่าดีครับ,phǒm khít wâa dii khráp,I think it's good.
+12,ครับ,khráp,part,polite ending for men; yes,ขอบคุณมากครับ,khɔ̀ɔp-khun mâak khráp,Thank you very much.
+13,ไหม,mái,part,yes-no question particle (often written มั้ย),หิวไหมครับ,hǐu mái khráp,Are you hungry?
+14,รู้,rúu,verb,to know,ผมไม่รู้ครับ,phǒm mâi rúu khráp,I don't know.
+15,มัน,man,pron,it,มันแพงมาก,man phɛɛng mâak,It's very expensive.
+16,นี่,nîi,pron,"this; here, look",นี่ของคุณครับ,nîi khɔ̌ɔng khun khráp,This is yours.
+17,มา,maa,verb,to come,พรุ่งนี้มาได้ไหมครับ,phrûng-níi maa dâai mái khráp,Can you come tomorrow?
+18,สิ,sì,part,do it! (urging particle),มานั่งตรงนี้สิ,maa nâng trong níi sì,Come sit here.
+19,โอเค,oo-khee,interj,okay,โอเคครับ ไม่มีปัญหา,"oo-khee khráp, mâi mii pan-hǎa","Okay, no problem."
+20,เลย,ləəi,adv,"at all; really, so; right away",อร่อยมากเลย,à-rɔ̀ɔi mâak ləəi,It's really delicious.
+21,ก็,kɔ̂,adv,"also, then, well",ผมก็ชอบครับ,phǒm kɔ̂ chɔ̂ɔp khráp,I like it too.
+22,ล่ะ,lâ,part,what about...? (question softener),แล้วคุณล่ะครับ,lɛ́ɛo khun lâ khráp,What about you?
+23,โอ้,ôo,interj,oh!,โอ้ สวยมาก,"ôo, sǔai mâak","Oh, it's beautiful!"
+24,มี,mii,verb,to have; there is,มีห้องว่างไหมครับ,mii hɔ̂ng wâang mái khráp,Do you have a free room?
+25,ค่ะ,khâ,part,polite ending for women (statements); yes,ใช่ค่ะ ฉันเป็นครู,"châi khâ, chǎn pen khruu","Yes, I'm a teacher."
+26,เธอ,thəə,pron,"she, her; you (to a close friend)",เธอเป็นคนใจดี,thəə pen khon jai-dii,She is a kind person.
+27,จะ,jà,part,"will, going to",พรุ่งนี้ผมจะไปทะเล,phrûng-níi phǒm jà pai thá-lee,Tomorrow I'll go to the beach.
+28,เหรอ,rə̌ə,part,really? (question tag),เขาแต่งงานแล้วเหรอ,khǎo tɛ̀ng-ngaan lɛ́ɛo rə̌ə,He's already married?
+29,ทำ,tham,verb,"to do, make",คุณทำอะไรอยู่ครับ,khun tham à-rai yùu khráp,What are you doing?
+30,เป็น,pen,verb,to be (a role); know how to,คุณขับรถเป็นไหม,khun khàp rót pen mái,Do you know how to drive?
+31,ดี,dii,adj,good,ร้านนี้ดีมาก,ráan níi dii mâak,This shop is very good.
+32,เอา,ao,verb,"to take, want (I'll have)",เอาอันนี้ครับ,ao an níi khráp,I'll take this one.
+33,จริง,jing,adj,"true, real; really",จริงๆผมไม่หิว,jing jing phǒm mâi hǐu,"Actually, I'm not hungry."
+34,เฮ้,hée,interj,hey,เฮ้ รอด้วย,"hée, rɔɔ dûai","Hey, wait for me!"
+35,แต่,tɛ̀ɛ,conj,but,อร่อยแต่เผ็ดมาก,à-rɔ̀ɔi tɛ̀ɛ phèt mâak,Tasty but very spicy.
+36,ขอบคุณ,khɔ̀ɔp-khun,verb,thank you,ขอบคุณที่ช่วยครับ,khɔ̀ɔp-khun thîi chûai khráp,Thanks for helping.
+37,ขอโทษ,khɔ̌ɔ-thôot,verb,sorry; excuse me,ขอโทษครับ ห้องน้ำอยู่ไหน,"khɔ̌ɔ-thôot khráp, hɔ̂ng-náam yùu nǎi","Excuse me, where's the bathroom?"
+38,ไง,ngai,part,how?; so (short for ยังไง),เป็นไงบ้าง,pen ngai bâang,How's it going?
+39,เขา,khǎo,pron,"he, she, they",เขาเป็นเพื่อนผม,khǎo pen phʉ̂an phǒm,He's my friend.
+40,งั้น,ngán,conj,"in that case, then (short for อย่างนั้น)",งั้นไปกันเลย,ngán pai kan ləəi,Then let's go now.
+41,อยู่,yùu,verb,"to be at, stay, live; -ing",ผมอยู่โรงแรมแถวนี้,phǒm yùu roong-rɛɛm thɛ̌ɛo níi,I'm staying at a hotel nearby.
+42,กัน,kan,adv,"together, each other; let's",ไปกินข้าวกันไหม,pai kin khâao kan mái,Want to go eat together?
+43,ที่,thîi,prep,"at; that, which; place",ผมรอที่ร้านกาแฟ,phǒm rɔɔ thîi ráan-kaa-fɛɛ,I'll wait at the cafe.
+44,เรา,rao,pron,"we, us",เราไปกันเถอะ,rao pai kan thə̀,Let's go.
+45,คือ,khʉʉ,verb,"is, that is; namely",นี่คือเพื่อนผม,nîi khʉʉ phʉ̂an phǒm,This is my friend.
+46,นั่น,nân,pron,that (over there),นั่นอะไรครับ,nân à-rai khráp,What's that?
+47,นาย,naai,pron,you (to a male friend); Mr.,นายจะไปไหน,naai jà pai nǎi,"Where are you going, man?"
+48,เถอะ,thə̀,part,let's; go ahead (urging),กลับบ้านเถอะ,klàp bâan thə̀,Let's go home.
+49,มาก,mâak,adv,"very, a lot",ร้อนมากครับ,rɔ́ɔn mâak khráp,It's very hot.
+50,และ,lɛ́,conj,and,ผมชอบชาและกาแฟ,phǒm chɔ̂ɔp chaa lɛ́ kaa-fɛɛ,I like tea and coffee.
+51,นี้,níi,adj,this (after a noun),ร้านนี้อร่อย,ráan níi à-rɔ̀ɔi,This shop is tasty.
+52,ด้วย,dûai,adv,"also, too; with; please",ผมไปด้วยได้ไหม,phǒm pai dûai dâai mái,Can I come too?
+53,ต้อง,tɔ̂ng,verb,"must, have to",ผมต้องไปแล้วครับ,phǒm tɔ̂ng pai lɛ́ɛo khráp,I have to go now.
+54,หรือ,rʉ̌ʉ,conj,or,ชาหรือกาแฟครับ,chaa rʉ̌ʉ kaa-fɛɛ khráp,Tea or coffee?
+55,ทำไม,tham-mai,adv,why,ทำไมร้านปิดครับ,tham-mai ráan pìt khráp,Why is the shop closed?
+56,เดี๋ยว,dǐao,adv,in a moment; wait,เดี๋ยวผมมาครับ,dǐao phǒm maa khráp,I'll be right back.
+57,ไม่เป็นไร,mâi-pen-rai,interj,"it's okay, never mind, you're welcome",ไม่เป็นไรครับ ไม่ต้องห่วง,"mâi-pen-rai khráp, mâi tɔ̂ng hùang","It's okay, don't worry."
+58,ขึ้น,khʉ̂n,verb,"to go up, get on",ขึ้นรถตรงนี้ครับ,khʉ̂n rót trong níi khráp,Get on the bus here.
+59,เอ่อ,ə̀ə,interj,"um, uh",เอ่อ ผมไม่แน่ใจ,"ə̀ə, phǒm mâi nɛ̂ɛ-jai","Um, I'm not sure."
+60,อืม,ʉʉm,interj,"hmm, mm",อืม น่าสนใจนะ,"ʉʉm, nâa-sǒn-jai ná","Hmm, that's interesting."
+61,ยังไง,yang-ngai,adv,how (spoken form of อย่างไร),ไปสนามบินยังไงครับ,pai sà-nǎam-bin yang-ngai khráp,How do I get to the airport?
+62,สวัสดี,sà-wàt-dii,interj,hello; goodbye,สวัสดีครับ ยินดีที่ได้รู้จัก,"sà-wàt-dii khráp, yin-dii thîi dâai rúu-jàk","Hello, nice to meet you."
+63,นั้น,nán,adj,that (after a noun),ร้านนั้นปิดแล้ว,ráan nán pìt lɛ́ɛo,That shop is closed now.
+64,พูด,phûut,verb,"to speak, say",ผมพูดไทยไม่เก่ง,phǒm phûut thai mâi kèng,I don't speak Thai well.
+65,อย่า,yàa,adv,don't,อย่าลืมนะครับ,yàa lʉʉm ná khráp,Don't forget!
+66,ฟัง,fang,verb,to listen,ผมชอบฟังเพลงไทย,phǒm chɔ̂ɔp fang phleeng thai,I like listening to Thai music.
+67,คิด,khít,verb,to think,ผมคิดว่าไม่ไกล,phǒm khít wâa mâi klai,I think it's not far.
+68,คะ,khá,part,polite ending for women (questions),คุณจะไปไหนคะ,khun jà pai nǎi khá,Where are you going?
+69,เข้าใจ,khâo-jai,verb,to understand,ผมเข้าใจแล้วครับ,phǒm khâo-jai lɛ́ɛo khráp,I understand now.
+70,เร็ว,reo,adj,"fast, quick",เขาพูดเร็วมาก,khǎo phûut reo mâak,He speaks very fast.
+71,ดู,duu,verb,"to look, watch",ขอดูหน่อยได้ไหม,khɔ̌ɔ duu nɔ̀i dâai mái,Can I take a look?
+72,พระเจ้า,phrá-jâo,noun,God; oh my God!,โอ้ พระเจ้า สวยมาก,"ôo, phrá-jâo, sǔai mâak","Oh my God, it's beautiful!"
+73,ใคร,khrai,pron,who; anyone,นั่นใครครับ,nân khrai khráp,Who is that?
+74,เกิด,kə̀ət,verb,to happen; be born,ผมเกิดที่อเมริกา,phǒm kə̀ət thîi à-mee-rí-kaa,I was born in America.
+75,ก่อน,kɔ̀ɔn,adv,before; first,ผมไปก่อนนะครับ,phǒm pai kɔ̀ɔn ná khráp,I'm heading off first.
+76,คน,khon,noun,person; classifier for people,ร้านนี้คนเยอะมาก,ráan níi khon yə́ mâak,This shop is very crowded.
+77,ให้,hâi,verb,to give; let; for,ผมให้ของขวัญเธอ,phǒm hâi khɔ̌ɔng-khwǎn thəə,I gave her a gift.
+78,ของ,khɔ̌ɔng,prep,"of, belonging to; thing",นี่กระเป๋าของผม,nîi krà-pǎo khɔ̌ɔng phǒm,This is my bag.
+79,พ่อ,phɔ̂ɔ,noun,"father, dad",พ่อผมเป็นครู,phɔ̂ɔ phǒm pen khruu,My dad is a teacher.
+80,น่า,nâa,part,"worth -ing, -able (น่ารัก = cute)",หนังเรื่องนี้น่าดู,nǎng rʉ̂ang níi nâa duu,This movie looks worth seeing.
+81,เปล่า,plàao,adv,"no (denying); empty, plain",เปล่าครับ ผมแค่ดูเฉยๆ,"plàao khráp, phǒm khɛ̂ɛ duu chə̌əi chə̌əi","No, I'm just looking."
+82,น่ะ,nâ,part,"you see, I mean (soft emphasis)",ผมแค่เหนื่อยน่ะ,phǒm khɛ̂ɛ nʉ̀ai nâ,"I'm just tired, that's all."
+83,แม่,mɛ̂ɛ,noun,"mother, mom",แม่ผมทำอาหารเก่ง,mɛ̂ɛ phǒm tham aa-hǎan kèng,My mom is a great cook.
+84,หรอก,rɔ̀ɔk,part,not really (softens a negative),ไม่แพงหรอกครับ,mâi phɛɛng rɔ̀ɔk khráp,It's not that expensive.
+85,ใน,nai,prep,"in, inside",ในห้องร้อนมาก,nai hɔ̂ng rɔ́ɔn mâak,It's very hot in the room.
+86,แค่,khɛ̂ɛ,adv,"just, only",แค่นิดเดียวครับ,khɛ̂ɛ nít diao khráp,Just a little bit.
+87,ตอนนี้,tɔɔn-níi,adv,now,ตอนนี้กี่โมงครับ,tɔɔn-níi kìi moong khráp,What time is it now?
+88,เข้า,khâo,verb,"to enter, go in",เข้ามาได้เลยครับ,khâo maa dâai ləəi khráp,Come on in.
+89,บอก,bɔ̀ɔk,verb,to tell,ช่วยบอกทางหน่อยครับ,chûai bɔ̀ɔk thaang nɔ̀i khráp,Could you tell me the way?
+90,ตาย,taai,verb,to die (ตายแล้ว = oh no!),ตายแล้ว ผมลืมกระเป๋า,"taai lɛ́ɛo, phǒm lʉʉm krà-pǎo","Oh no, I forgot my bag!"
+91,ท่าน,thân,pron,"you, he, she (very respectful); sir",ท่านเป็นอาจารย์ของผม,thân pen aa-jaan khɔ̌ɔng phǒm,He is my professor.
+92,หยุด,yùt,verb,to stop,หยุดตรงนี้ครับ,yùt trong níi khráp,"Stop here, please."
+93,ปี,pii,noun,year,ผมมาเมืองไทยปีที่แล้ว,phǒm maa mʉang-thai pii thîi-lɛ́ɛo,I came to Thailand last year.
+94,แน่นอน,nɛ̂ɛ-nɔɔn,adv,"certainly, of course",แน่นอนครับ ไม่มีปัญหา,"nɛ̂ɛ-nɔɔn khráp, mâi mii pan-hǎa","Of course, no problem."
+95,กับ,kàp,prep,"with, and",ผมไปกับเพื่อน,phǒm pai kàp phʉ̂an,I'm going with a friend.
+96,ไหน,nǎi,pron,where; which,คุณจะไปไหนครับ,khun jà pai nǎi khráp,Where are you going?
+97,ที่นี่,thîi-nîi,pron,"here, this place",ที่นี่สวยมาก,thîi-nîi sǔai mâak,It's very beautiful here.
+98,อีก,ìik,adv,"again, more, another",ขออีกแก้วหนึ่งครับ,khɔ̌ɔ ìik kɛ̂ɛo nʉ̀ng khráp,"One more glass, please."
+99,โปรด,pròot,adv,"please (formal, on signs)",โปรดถอดรองเท้า,pròot thɔ̀ɔt rɔɔng-tháao,Please remove your shoes.
+100,ถ้า,thâa,conj,if,ถ้าฝนตก ผมไม่ไป,"thâa fǒn tòk, phǒm mâi pai","If it rains, I won't go."
+101,อย่าง,yàang,noun,"kind, type; like, as",ทำอย่างนี้ถูกไหมครับ,tham yàang níi thùuk mái khráp,Is this the right way to do it?
+102,ช่วย,chûai,verb,to help; please (ช่วย...หน่อย),ช่วยผมหน่อยได้ไหม,chûai phǒm nɔ̀i dâai mái,Can you help me?
+103,ที,thii,noun,"time, turn (อีกที = once more)",ขอลองอีกทีครับ,khɔ̌ɔ lɔɔng ìik thii khráp,Let me try once more.
+104,เรื่อง,rʉ̂ang,noun,"story, matter; about",เรื่องนี้สำคัญมาก,rʉ̂ang níi sǎm-khan mâak,This matter is very important.
+105,บ้า,bâa,adj,crazy,ร้อนเป็นบ้าเลย,rɔ́ɔn pen bâa ləəi,It's crazy hot.
+106,เอง,eeng,adv,"oneself; just, only",ผมทำเองครับ,phǒm tham eeng khráp,I made it myself.
+107,เยี่ยม,yîam,adj,"excellent, great",งานนี้เยี่ยมมาก,ngaan níi yîam mâak,This work is excellent.
+108,หมายถึง,mǎai-thʉ̌ng,verb,"to mean, refer to",คุณหมายถึงอันนี้ไหม,khun mǎai-thʉ̌ng an níi mái,Do you mean this one?
+109,ออก,ɔ̀ɔk,verb,"to go out, leave",ผมจะออกไปข้างนอก,phǒm jà ɔ̀ɔk pai khâang-nɔ̂ɔk,I'm going outside.
+110,ที่รัก,thîi-rák,noun,"darling, honey",ที่รัก กินข้าวหรือยัง,"thîi-rák, kin khâao rʉ̌ʉ yang","Honey, have you eaten?"
+111,กลับ,klàp,verb,"to return, go back",ผมจะกลับบ้านพรุ่งนี้,phǒm jà klàp bâan phrûng-níi,I'm going home tomorrow.
+112,เห็น,hěn,verb,to see,คุณเห็นกุญแจผมไหม,khun hěn kun-jɛɛ phǒm mái,Have you seen my keys?
+113,กว่า,kwàa,adv,"more than, -er",อันนี้ถูกกว่า,an níi thùuk kwàa,This one is cheaper.
+114,พวก,phûak,noun,group; plural marker for people,พวกคุณมาจากไหน,phûak khun maa jàak nǎi,Where are you all from?
+115,กำลัง,kam-lang,adv,in the middle of (-ing); power,ผมกำลังไปครับ,phǒm kam-lang pai khráp,I'm on my way.
+116,ตกลง,tòk-long,verb,"to agree; okay, deal",ตกลงครับ เจอกันพรุ่งนี้,"tòk-long khráp, jəə kan phrûng-níi","Okay, see you tomorrow."
+117,อ้อ,ɔ̂ɔ,interj,"oh, I see (also อ๋อ)",อ้อ เข้าใจแล้ว,"ɔ̂ɔ, khâo-jai lɛ́ɛo","Oh, I get it now."
+118,ต้องการ,tɔ̂ng-kaan,verb,"to want, need (formal)",คุณต้องการอะไรครับ,khun tɔ̂ng-kaan à-rai khráp,What would you like?
+119,หน่อย,nɔ̀i,adv,a little; please (softens a request),ช่วยพูดช้าหน่อยครับ,chûai phûut cháa nɔ̀i khráp,Please speak a little slower.
+120,เพื่อน,phʉ̂an,noun,friend,เพื่อนผมอยู่กรุงเทพฯ,phʉ̂an phǒm yùu krung-thêep,My friend lives in Bangkok.
+121,ถูก,thùuk,adj,cheap; correct,ที่นี่ของถูกมาก,thîi-nîi khɔ̌ɔng thùuk mâak,Things here are very cheap.
+122,ยัง,yang,adv,"still, yet",ผมยังไม่หิว,phǒm yang mâi hǐu,I'm not hungry yet.
+123,แบบ,bɛ̀ɛp,noun,"style, type, like",มีแบบอื่นไหมครับ,mii bɛ̀ɛp ʉ̀ʉn mái khráp,Do you have another style?
+124,ซะ,sá,part,go ahead and (urging),กินซะ เดี๋ยวเย็น,"kin sá, dǐao yen",Eat up before it gets cold.
+125,รัก,rák,verb,to love,ผมรักเมืองไทย,phǒm rák mʉang-thai,I love Thailand.
+126,อยาก,yàak,verb,to want to,ผมอยากไปทะเล,phǒm yàak pai thá-lee,I want to go to the beach.
+127,ทาง,thaang,noun,"way, path, direction",ไปทางนี้ครับ,pai thaang níi khráp,Go this way.
+128,เจอ,jəə,verb,"to meet, find",เจอกันพรุ่งนี้นะ,jəə kan phrûng-níi ná,See you tomorrow.
+129,วัน,wan,noun,day,ผมจะอยู่ห้าวัน,phǒm jà yùu hâa wan,I'll stay five days.
+130,จัง,jang,adv,"so, really (casual)",ร้อนจังเลย,rɔ́ɔn jang ləəi,It's so hot!
+131,จาก,jàak,prep,from,ผมมาจากอเมริกา,phǒm maa jàak à-mee-rí-kaa,I'm from America.
+132,ขอบใจ,khɔ̀ɔp-jai,verb,thanks (to someone younger),ขอบใจมากนะ,khɔ̀ɔp-jai mâak ná,Thanks a lot.
+133,เชื่อ,chʉ̂a,verb,to believe,ผมไม่เชื่อเลย,phǒm mâi chʉ̂a ləəi,I can't believe it.
+134,รอ,rɔɔ,verb,to wait,ผมรอรถเมล์อยู่,phǒm rɔɔ rót-mee yùu,I'm waiting for the bus.
+135,ลูก,lûuk,noun,child (son or daughter),คุณมีลูกกี่คนครับ,khun mii lûuk kìi khon khráp,How many kids do you have?
+136,ขอ,khɔ̌ɔ,verb,to ask for; may I,ขอน้ำแข็งหน่อยครับ,khɔ̌ɔ náam-khɛ̌ng nɔ̀i khráp,"Some ice, please."
+137,เพราะ,phrɔ́,conj,because,ผมไม่ไปเพราะฝนตก,phǒm mâi pai phrɔ́ fǒn tòk,I'm not going because it's raining.
+138,บ้าง,bâang,adv,some; any (in questions),มีอะไรบ้างครับ,mii à-rai bâang khráp,What do you have?
+139,ยินดี,yin-dii,adj,"glad, pleased",ยินดีที่ได้รู้จักครับ,yin-dii thîi dâai rúu-jàk khráp,Nice to meet you.
+140,ตอน,tɔɔn,noun,"time, period; episode",ตอนเช้าผมดื่มกาแฟ,tɔɔn cháao phǒm dʉ̀ʉm kaa-fɛɛ,In the morning I drink coffee.
+141,ว้าว,wáao,interj,wow,ว้าว สวยจังเลย,"wáao, sǔai jang ləəi","Wow, so pretty!"
+142,แก,kɛɛ,pron,"you (very casual, close friends)",แกกินข้าวหรือยัง,kɛɛ kin khâao rʉ̌ʉ yang,Have you eaten yet?
+143,ดังนั้น,dang-nán,conj,"therefore, so",ฝนตก ดังนั้นผมอยู่บ้าน,"fǒn tòk, dang-nán phǒm yùu bâan","It rained, so I stayed home."
+144,แหละ,lɛ̀,part,"that's it, exactly (emphasis)",นี่แหละบ้านผม,nîi lɛ̀ bâan phǒm,"This is my house, right here."
+145,ไว้,wái,verb,"to keep, put (for later)",เก็บไว้ก่อนนะ,kèp wái kɔ̀ɔn ná,Keep it for now.
+146,เสียใจ,sǐa-jai,adj,"sorry, sad",ผมเสียใจด้วยครับ,phǒm sǐa-jai dûai khráp,I'm sorry to hear that.
+147,ถึง,thʉ̌ng,verb,"to arrive; to, until",ผมถึงโรงแรมแล้ว,phǒm thʉ̌ng roong-rɛɛm lɛ́ɛo,I've arrived at the hotel.
+148,โทษ,thôot,noun,"blame, fault (โทษที = sorry)",โทษทีนะ ผมลืม,"thôot thii ná, phǒm lʉʉm","Sorry, I forgot."
+149,ชื่อ,chʉ̂ʉ,noun,name; to be named,ร้านนี้ชื่ออะไรครับ,ráan níi chʉ̂ʉ à-rai khráp,What's this shop called?
+150,ที่ไหน,thîi-nǎi,pron,where,คุณพักที่ไหนครับ,khun phák thîi-nǎi khráp,Where are you staying?
+151,เนี่ย,nîa,part,this here (casual emphasis),อันเนี่ยเท่าไหร่,an nîa thâo-rài,How much is this one here?
+152,จ้ะ,jâ,part,"friendly polite ending (yes, dear)",มากินข้าวกันจ้ะ,maa kin khâao kan jâ,"Come and eat, dear."
+153,หนู,nǔu,pron,"mouse; I or you (girls, children)",หนูชื่ออะไรจ๊ะ,nǔu chʉ̂ʉ à-rai já,"What's your name, sweetie?"
+154,พี่,phîi,noun,"older sibling; polite ""you"" for someone older",พี่ครับ ขอเมนูหน่อย,"phîi khráp, khɔ̌ɔ mee-nuu nɔ̀i","Excuse me, the menu, please."
+155,เออ,əə,interj,yeah (very casual),เออ ไปด้วยก็ได้,"əə, pai dûai kɔ̂ dâai","Yeah, I could come along."
+156,เวลา,wee-laa,noun,time,ผมไม่มีเวลาครับ,phǒm mâi mii wee-laa khráp,I don't have time.
+157,ตรง,trong,adj,"straight; exactly, at",ตรงไปเลยครับ,trong pai ləəi khráp,Go straight ahead.
+158,หา,hǎa,verb,to look for,ผมหากุญแจไม่เจอ,phǒm hǎa kun-jɛɛ mâi jəə,I can't find my keys.
+159,ครั้ง,khráng,noun,time (occurrence),ผมมาที่นี่ครั้งแรก,phǒm maa thîi-nîi khráng rɛ̂ɛk,This is my first time here.
+160,แน่ใจ,nɛ̂ɛ-jai,adj,"sure, certain",คุณแน่ใจไหมครับ,khun nɛ̂ɛ-jai mái khráp,Are you sure?
+161,ลง,long,verb,"to go down, get off",ผมจะลงป้ายหน้า,phǒm jà long pâai nâa,I'll get off at the next stop.
+162,ทุกคน,thúk-khon,pron,everyone,สวัสดีครับทุกคน,sà-wàt-dii khráp thúk-khon,"Hello, everyone."
+163,จำ,jam,verb,to remember,ผมจำชื่อคุณไม่ได้,phǒm jam chʉ̂ʉ khun mâi dâai,I can't remember your name.
+164,เด็ก,dèk,noun,"child, kid",เด็กๆชอบไอศกรีม,dèk dèk chɔ̂ɔp ai-sà-kriim,Kids love ice cream.
+165,พอ,phɔɔ,adj,enough,พอแล้วครับ ขอบคุณ,"phɔɔ lɛ́ɛo khráp, khɔ̀ɔp-khun","That's enough, thanks."
+166,นาที,naa-thii,noun,minute,รอห้านาทีครับ,rɔɔ hâa naa-thii khráp,Wait five minutes.
+167,ได้ยิน,dâai-yin,verb,to hear,ได้ยินไหมครับ,dâai-yin mái khráp,Can you hear me?
+168,เดี๋ยวนี้,dǐao-níi,adv,right now; these days,ไปเดี๋ยวนี้เลย,pai dǐao-níi ləəi,Go right now.
+169,แน่,nɛ̂ɛ,adv,"sure, definitely",เขามาแน่ครับ,khǎo maa nɛ̂ɛ khráp,He's definitely coming.
+170,หนึ่ง,nʉ̀ng,num,one,ขอกาแฟหนึ่งแก้วครับ,khɔ̌ɔ kaa-fɛɛ nʉ̀ng kɛ̂ɛo khráp,"One coffee, please."
+171,เหมือนกัน,mʉ̌an-kan,adv,"too, likewise; the same",ผมก็ชอบเหมือนกัน,phǒm kɔ̂ chɔ̂ɔp mʉ̌an-kan,I like it too.
+172,ฮัลโหล,han-lǒo,interj,hello (on the phone),ฮัลโหล ได้ยินไหม,"han-lǒo, dâai-yin mái","Hello, can you hear me?"
+173,ใจเย็น,jai-yen,adj,"calm, patient (calm down!)",ใจเย็นก่อนครับ,jai-yen kɔ̀ɔn khráp,Calm down a moment.
+174,ปล่อย,plɔ̀i,verb,"to let go, release; drop off",ปล่อยผมตรงนี้ได้ไหม,plɔ̀i phǒm trong níi dâai mái,Can you drop me off here?
+175,พวกเขา,phûak-khǎo,pron,"they, them",พวกเขาเป็นคนไทย,phûak-khǎo pen khon thai,They are Thai.
+176,สำหรับ,sǎm-ràp,prep,for,อันนี้สำหรับคุณครับ,an níi sǎm-ràp khun khráp,This is for you.
+177,พร้อม,phrɔ́ɔm,adj,ready,พร้อมหรือยังครับ,phrɔ́ɔm rʉ̌ʉ yang khráp,Are you ready?
+178,ถูกต้อง,thùuk-tɔ̂ng,adj,correct,คำตอบนี้ถูกต้องไหม,kham-tɔ̀ɔp níi thùuk-tɔ̂ng mái,Is this answer correct?
+179,ตาม,taam,prep,to follow; according to,ตามผมมาครับ,taam phǒm maa khráp,Follow me.
+180,บ้าน,bâan,noun,"house, home",บ้านผมอยู่ไกล,bâan phǒm yùu klai,My home is far away.
+181,พวกเรา,phûak-rao,pron,"we, all of us",พวกเรามาจากอเมริกา,phûak-rao maa jàak à-mee-rí-kaa,We're from America.
+182,บางที,baang-thii,adv,maybe; sometimes,บางทีพรุ่งนี้ฝนตก,baang-thii phrûng-níi fǒn tòk,Maybe it'll rain tomorrow.
+183,สบายดี,sà-baai-dii,adj,"well, fine",ทุกคนที่บ้านสบายดีไหม,thúk-khon thîi bâan sà-baai-dii mái,Is everyone at home well?
+184,ทุกอย่าง,thúk-yàang,pron,everything,ทุกอย่างโอเคไหมครับ,thúk-yàang oo-khee mái khráp,Is everything okay?
+185,บาย,baai,interj,bye,บาย เจอกันนะ,"baai, jəə kan ná","Bye, see you!"
+186,แย่,yɛ̂ɛ,adj,"bad, awful",อากาศวันนี้แย่มาก,aa-kàat wan-níi yɛ̂ɛ mâak,The weather is awful today.
+187,เหมือน,mʉ̌an,adj,"like, similar, the same as",เขาเหมือนพ่อมาก,khǎo mʉ̌an phɔ̂ɔ mâak,He looks a lot like his dad.
+188,ชอบ,chɔ̂ɔp,verb,to like,ผมชอบอาหารเผ็ด,phǒm chɔ̂ɔp aa-hǎan phèt,I like spicy food.
+189,เคย,khəəi,verb,have ever; used to,คุณเคยไปภูเก็ตไหม,khun khəəi pai phuu-kèt mái,Have you ever been to Phuket?
+190,สอง,sɔ̌ɔng,num,two,ขอตั๋วสองใบครับ,khɔ̌ɔ tǔa sɔ̌ɔng bai khráp,"Two tickets, please."
+191,ปัญหา,pan-hǎa,noun,problem,ไม่มีปัญหาครับ,mâi mii pan-hǎa khráp,No problem.
+192,ห่วง,hùang,verb,to worry about,ไม่ต้องห่วงผมนะ,mâi tɔ̂ng hùang phǒm ná,Don't worry about me.
+193,ทุก,thúk,adj,every,ผมดื่มกาแฟทุกวัน,phǒm dʉ̀ʉm kaa-fɛɛ thúk wan,I drink coffee every day.
+194,นั่ง,nâng,verb,to sit; to ride,นั่งตรงนี้ได้ไหมครับ,nâng trong níi dâai mái khráp,Can I sit here?
+195,ตัว,tua,noun,"body; classifier for animals, clothes",เสื้อตัวนี้เท่าไหร่,sʉ̂a tua níi thâo-rài,How much is this shirt?
+196,ต่อไป,tɔ̀ɔ-pai,adj,next; from now on,ป้ายต่อไปคือป้ายอะไรครับ,pâai tɔ̀ɔ-pai khʉʉ pâai à-rai khráp,What's the next stop?
+197,รู้จัก,rúu-jàk,verb,"to know (a person, a place)",คุณรู้จักร้านนี้ไหม,khun rúu-jàk ráan níi mái,Do you know this place?
+198,ระวัง,rá-wang,verb,to be careful; watch out,ระวังรถนะครับ,rá-wang rót ná khráp,Watch out for cars.
+199,ที่สุด,thîi-sùt,adv,"the most, -est",อันนี้ดีที่สุด,an níi dii thîi-sùt,This one is the best.
+200,สิ่ง,sìng,noun,thing,สิ่งนี้เรียกว่าอะไร,sìng níi rîak wâa à-rai,What is this thing called?
+201,รู้สึก,rúu-sʉ̀k,verb,to feel,ผมรู้สึกดีขึ้นแล้ว,phǒm rúu-sʉ̀k dii khʉ̂n lɛ́ɛo,I feel better now.
+202,ขอร้อง,khɔ̌ɔ-rɔ́ɔng,verb,"to beg, plead (please, I'm asking you)",ขอร้องล่ะ ช่วยผมหน่อย,"khɔ̌ɔ-rɔ́ɔng lâ, chûai phǒm nɔ̀i","Please, I'm begging you, help me."
+203,ผู้หญิง,phûu-yǐng,noun,"woman, girl",ผู้หญิงคนนั้นเป็นใคร,phûu-yǐng khon nán pen khrai,Who is that woman?
+204,ที่จริง,thîi-jing,adv,"actually, in fact",ที่จริงผมไม่ชอบเผ็ด,thîi-jing phǒm mâi chɔ̂ɔp phèt,"Actually, I don't like spicy food."
+205,วันนี้,wan-níi,noun,today,วันนี้อากาศดีมาก,wan-níi aa-kàat dii mâak,The weather is great today.
+206,สัญญา,sǎn-yaa,verb,to promise; contract,ผมสัญญาว่าจะมาอีก,phǒm sǎn-yaa wâa jà maa ìik,I promise I'll come again.
+207,ทั้งหมด,tháng-mòt,adj,"all, in total",ทั้งหมดเท่าไหร่ครับ,tháng-mòt thâo-rài khráp,How much is it altogether?
+208,ความจริง,khwaam-jing,noun,the truth; actually,บอกความจริงมาเถอะ,bɔ̀ɔk khwaam-jing maa thə̀,Just tell the truth.
+209,โชคดี,chôok-dii,adj,lucky; good luck!,ขอให้โชคดีนะครับ,khɔ̌ɔ hâi chôok-dii ná khráp,I wish you good luck.
+210,น้อย,nɔ́ɔi,adj,"little, few",ใส่น้ำตาลน้อยครับ,sài náam-taan nɔ́ɔi khráp,"Just a little sugar, please."
+211,โกหก,koo-hòk,verb,to lie,อย่าโกหกนะ,yàa koo-hòk ná,Don't lie to me.
+212,ที่แล้ว,thîi-lɛ́ɛo,adj,"last (week, month, year)",อาทิตย์ที่แล้วผมไปเชียงใหม่,aa-thít thîi-lɛ́ɛo phǒm pai chiang-mài,Last week I went to Chiang Mai.
+213,อรุณสวัสดิ์,à-run-sà-wàt,interj,good morning (formal),อรุณสวัสดิ์ครับทุกคน,à-run-sà-wàt khráp thúk-khon,"Good morning, everyone."
+214,ชั่วโมง,chûa-moong,noun,hour,ใช้เวลาสองชั่วโมง,chái wee-laa sɔ̌ɔng chûa-moong,It takes two hours.
+215,เมื่อ,mʉ̂a,conj,when; ago,ผมมาถึงเมื่อสองวันก่อน,phǒm maa thʉ̌ng mʉ̂a sɔ̌ɔng wan kɔ̀ɔn,I arrived two days ago.
+216,หมอ,mɔ̌ɔ,noun,doctor,ผมต้องไปหาหมอ,phǒm tɔ̂ng pai hǎa mɔ̌ɔ,I need to see a doctor.
+217,โอ๊ย,óoi,interj,ouch!; oh no,โอ๊ย เจ็บมาก,"óoi, jèp mâak","Ouch, that really hurts."
+218,เปิด,pə̀ət,verb,to open; turn on,เปิดแอร์ได้ไหมครับ,pə̀ət ɛɛ dâai mái khráp,Can you turn on the AC?
+219,สวย,sǔai,adj,"beautiful, pretty",ทะเลที่นี่สวยมาก,thá-lee thîi-nîi sǔai mâak,The sea here is beautiful.
+220,อัน,an,noun,"piece, thing (general classifier)",ขอสองอันครับ,khɔ̌ɔ sɔ̌ɔng an khráp,"Two of these, please."
+221,อาจจะ,àat-jà,adv,"maybe, might",พรุ่งนี้อาจจะฝนตก,phrûng-níi àat-jà fǒn tòk,It might rain tomorrow.
+222,เดือน,dʉan,noun,month; moon,ผมจะอยู่ที่นี่หนึ่งเดือน,phǒm jà yùu thîi-nîi nʉ̀ng dʉan,I'll be here for a month.
+223,เชิญ,chəən,verb,to invite; please (go ahead),เชิญนั่งครับ,chəən nâng khráp,"Please, have a seat."
+224,เพื่อ,phʉ̂a,prep,"for, in order to",ผมเรียนไทยเพื่อคุยกับคนไทย,phǒm rian thai phʉ̂a khui kàp khon thai,I study Thai to talk with Thai people.
+225,ต่อ,tɔ̀ɔ,verb,to continue; to connect,ทำต่อเลยครับ,tham tɔ̀ɔ ləəi khráp,Go ahead and continue.
+226,หัวหน้า,hǔa-nâa,noun,"boss, leader",หัวหน้าผมใจดีมาก,hǔa-nâa phǒm jai-dii mâak,My boss is very kind.
+227,กลัว,klua,verb,to be afraid,ผมกลัวหมา,phǒm klua mǎa,I'm afraid of dogs.
+228,เงียบ,ngîap,adj,quiet,ห้องนี้เงียบดี,hɔ̂ng níi ngîap dii,This room is nice and quiet.
+229,อายุ,aa-yú,noun,age,คุณอายุเท่าไหร่ครับ,khun aa-yú thâo-rài khráp,How old are you?
+230,เรียบร้อย,rîap-rɔ́ɔi,adj,"done, all set; neat",เรียบร้อยแล้วครับ,rîap-rɔ́ɔi lɛ́ɛo khráp,It's all done.
+231,ประตู,prà-tuu,noun,"door, gate",ปิดประตูด้วยครับ,pìt prà-tuu dûai khráp,Please close the door.
+232,ลาก่อน,laa-kɔ̀ɔn,interj,goodbye (for a long time),ลาก่อนนะ เพื่อน,"laa-kɔ̀ɔn ná, phʉ̂an","Goodbye, my friend."
+233,นาน,naan,adj,long (time),รอนานไหมครับ,rɔɔ naan mái khráp,Did you wait long?
+234,คุย,khui,verb,"to chat, talk",ผมชอบคุยกับคนไทย,phǒm chɔ̂ɔp khui kàp khon thai,I like chatting with Thai people.
+235,โง่,ngôo,adj,"stupid, silly",ผมโง่จัง ลืมอีกแล้ว,"phǒm ngôo jang, lʉʉm ìik lɛ́ɛo","How silly of me, I forgot again."
+236,เสียง,sǐang,noun,"sound, voice",เสียงดังมาก,sǐang dang mâak,It's very loud.
+237,บาท,bàat,noun,baht (Thai money),อันนี้ห้าสิบบาท,an níi hâa sìp bàat,This one is fifty baht.
+238,จบ,jòp,verb,"to end, finish",ผมเรียนจบแล้ว,phǒm rian jòp lɛ́ɛo,I've finished school.
+239,เดียว,diao,adj,"single, only one",ผมมาคนเดียวครับ,phǒm maa khon diao khráp,I came alone.
+240,จัดการ,jàt-kaan,verb,"to manage, handle",ผมจัดการเองครับ,phǒm jàt-kaan eeng khráp,I'll handle it myself.
+241,ล้อเล่น,lɔ́ɔ-lên,verb,"to joke, kid",ผมล้อเล่นนะ,phǒm lɔ́ɔ-lên ná,I'm just kidding.
+242,เรียก,rîak,verb,"to call (name, summon)",ช่วยเรียกแท็กซี่ให้หน่อย,chûai rîak thɛ́k-sîi hâi nɔ̀i,Could you call me a taxi?
+243,น่ารัก,nâa-rák,adj,"cute, lovely",หมาตัวนี้น่ารักจัง,mǎa tua níi nâa-rák jang,This dog is so cute.
+244,สาม,sǎam,num,three,ผมมีพี่น้องสามคน,phǒm mii phîi-nɔ́ɔng sǎam khon,I have three siblings.
+245,สำคัญ,sǎm-khan,adj,important,อันนี้สำคัญมากครับ,an níi sǎm-khan mâak khráp,This one is very important.
+246,ลอง,lɔɔng,verb,to try,ลองชิมดูครับ,lɔɔng chim duu khráp,Have a taste.
+247,ผิด,phìt,adj,wrong,ขอโทษ ผมพูดผิด,"khɔ̌ɔ-thôot, phǒm phûut phìt","Sorry, I said it wrong."
+248,ลืม,lʉʉm,verb,to forget,ผมลืมกระเป๋าไว้ในรถ,phǒm lʉʉm krà-pǎo wái nai rót,I left my bag in the car.
+249,เริ่ม,rə̂əm,verb,"to begin, start",หนังเริ่มกี่โมงครับ,nǎng rə̂əm kìi moong khráp,What time does the movie start?
+250,ผ่าน,phàan,verb,"to pass (by, through)",รถคันนี้ผ่านสยามไหม,rót khan níi phàan sà-yǎam mái,Does this bus pass Siam?
+251,รีบ,rîip,verb,to hurry,ไม่ต้องรีบครับ,mâi tɔ̂ng rîip khráp,No need to hurry.
+252,บางอย่าง,baang-yàang,pron,"something, some things",ผมอยากซื้อบางอย่าง,phǒm yàak sʉ́ʉ baang-yàang,I want to buy something.
+253,พยายาม,phá-yaa-yaam,verb,to try (hard),ผมพยายามพูดไทยทุกวัน,phǒm phá-yaa-yaam phûut thai thúk wan,I try to speak Thai every day.
+254,ตำรวจ,tam-rûat,noun,police,ช่วยเรียกตำรวจด้วย,chûai rîak tam-rûat dûai,Please call the police!
+255,วิ่ง,wîng,verb,to run,ผมชอบวิ่งตอนเช้า,phǒm chɔ̂ɔp wîng tɔɔn cháao,I like running in the morning.
+256,สาย,sǎai,adj,late (in the morning); line,ขอโทษ ผมมาสาย,"khɔ̌ɔ-thôot, phǒm maa sǎai","Sorry, I'm late."
+257,ทำงาน,tham-ngaan,verb,to work,คุณทำงานที่ไหนครับ,khun tham-ngaan thîi-nǎi khráp,Where do you work?
+258,เจ๋ง,jěng,adj,"cool, awesome",รองเท้าคู่นี้เจ๋งมาก,rɔɔng-tháao khûu níi jěng mâak,These shoes are really cool.
+259,แรก,rɛ̂ɛk,adj,first,วันแรกที่กรุงเทพฯ สนุกมาก,"wan rɛ̂ɛk thîi krung-thêep, sà-nùk mâak",The first day in Bangkok was fun.
+260,ล้าน,láan,num,million,บ้านหลังนี้ราคาสามล้านบาท,bâan lǎng níi raa-khaa sǎam láan bàat,This house costs three million baht.
+261,โทร,thoo,verb,"to phone, call",เดี๋ยวผมโทรหานะ,dǐao phǒm thoo hǎa ná,I'll call you later.
+262,อาจารย์,aa-jaan,noun,"teacher, professor",อาจารย์สอนภาษาไทย,aa-jaan sɔ̌ɔn phaa-sǎa-thai,The teacher teaches Thai.
+263,ปลอดภัย,plɔ̀ɔt-phai,adj,safe,แถวนี้ปลอดภัยไหมครับ,thɛ̌ɛo níi plɔ̀ɔt-phai mái khráp,Is this area safe?
+264,หลังจาก,lǎng-jàak,conj,after,หลังจากกินข้าว ผมจะไปเดินเล่น,"lǎng-jàak kin khâao, phǒm jà pai dəən lên","After eating, I'll go for a walk."
+265,ประมาณ,prà-maan,adv,"about, around",ประมาณสิบนาทีครับ,prà-maan sìp naa-thii khráp,About ten minutes.
+266,รถ,rót,noun,"car, vehicle",รถติดมากเลย,rót tìt mâak ləəi,The traffic is terrible.
+267,ดีใจ,dii-jai,adj,"glad, happy",ดีใจที่ได้เจอคุณ,dii-jai thîi dâai jəə khun,Glad to see you.
+268,แปลก,plɛ̀ɛk,adj,"strange, unusual",ผลไม้นี้แปลกดี,phǒn-lá-máai níi plɛ̀ɛk dii,This fruit is unusual.
+269,ชีวิต,chii-wít,noun,life,ชีวิตที่นี่สบาย,chii-wít thîi-nîi sà-baai,Life here is easy.
+270,ตื่น,tʉ̀ʉn,verb,to wake up,ปกติคุณตื่นกี่โมง,pòk-kà-tì khun tʉ̀ʉn kìi moong,What time do you usually wake up?
+271,ดูเหมือน,duu-mʉ̌an,verb,"to seem, look like",ดูเหมือนฝนจะตก,duu-mʉ̌an fǒn jà tòk,It looks like it's going to rain.
+272,ราตรีสวัสดิ์,raa-trii-sà-wàt,interj,good night,ราตรีสวัสดิ์ครับ ฝันดีนะ,"raa-trii-sà-wàt khráp, fǎn-dii ná","Good night, sweet dreams."
+273,คง,khong,adv,probably,เขาคงมาสาย,khǎo khong maa sǎai,He'll probably be late.
+274,อื่น,ʉ̀ʉn,adj,"other, else",มีสีอื่นไหมครับ,mii sǐi ʉ̀ʉn mái khráp,Do you have another color?
+275,มอง,mɔɔng,verb,to look at,อย่ามองผมแบบนั้น,yàa mɔɔng phǒm bɛ̀ɛp nán,Don't look at me like that.
+276,พรุ่งนี้,phrûng-níi,noun,tomorrow,พรุ่งนี้ว่างไหมครับ,phrûng-níi wâang mái khráp,Are you free tomorrow?
+277,คืนนี้,khʉʉn-níi,noun,tonight,คืนนี้ไปกินข้าวกัน,khʉʉn-níi pai kin khâao kan,Let's go eat tonight.
+278,ถาม,thǎam,verb,to ask,ขอถามหน่อยครับ,khɔ̌ɔ thǎam nɔ̀i khráp,May I ask something?
+279,ควร,khuan,verb,should,คุณควรไปเชียงใหม่,khun khuan pai chiang-mài,You should go to Chiang Mai.
+280,พบ,phóp,verb,"to meet, find (formal)",ยินดีที่ได้พบคุณ,yin-dii thîi dâai phóp khun,Pleased to meet you.
+281,สุดท้าย,sùt-tháai,adj,"last, final",นี่เป็นครั้งสุดท้าย,nîi pen khráng sùt-tháai,This is the last time.
+282,ดื่ม,dʉ̀ʉm,verb,to drink,คุณดื่มเบียร์ไหมครับ,khun dʉ̀ʉm bia mái khráp,Do you drink beer?
+283,ตลก,tà-lòk,adj,funny,เขาตลกมาก,khǎo tà-lòk mâak,He's very funny.
+284,เกี่ยวกับ,kìao-kàp,prep,"about, concerning",หนังเรื่องนี้เกี่ยวกับอะไร,nǎng rʉ̂ang níi kìao-kàp à-rai,What is this movie about?
+285,สาว,sǎao,noun,young woman; young (female),เธอเป็นสาวเชียงใหม่,thəə pen sǎao chiang-mài,She's a girl from Chiang Mai.
+286,จับ,jàp,verb,"to hold, catch, touch",อย่าจับนะครับ,yàa jàp ná khráp,Please don't touch.
+287,สนุก,sà-nùk,adj,fun,เที่ยวที่นี่สนุกมาก,thîao thîi-nîi sà-nùk mâak,Traveling here is so much fun.
+288,สุดยอด,sùt-yɔ̂ɔt,adj,"awesome, the best",อาหารร้านนี้สุดยอด,aa-hǎan ráan níi sùt-yɔ̂ɔt,The food here is the best.
+289,โมง,moong,noun,o'clock (daytime hours),ตอนนี้สิบโมงครับ,tɔɔn-níi sìp moong khráp,It's ten o'clock now.
+290,หาย,hǎai,verb,"to disappear, be lost; to get well",กระเป๋าผมหาย,krà-pǎo phǒm hǎai,My bag is missing.
+291,ง่าย,ngâai,adj,easy,ภาษาไทยไม่ง่ายเลย,phaa-sǎa-thai mâi ngâai ləəi,Thai is not easy at all.
+292,กังวล,kang-won,verb,"to be anxious, worry",ไม่ต้องกังวลครับ,mâi tɔ̂ng kang-won khráp,No need to worry.
+293,หวัง,wǎng,verb,to hope,ผมหวังว่าจะได้เจออีก,phǒm wǎng wâa jà dâai jəə ìik,I hope to see you again.
+294,อร่อย,à-rɔ̀ɔi,adj,delicious,ต้มยำนี้อร่อยมาก,tôm-yam níi à-rɔ̀ɔi mâak,This tom yum is delicious.
+295,ที่นั่น,thîi-nân,pron,there,ที่นั่นไกลไหมครับ,thîi-nân klai mái khráp,Is that place far?
+296,สามารถ,sǎa-mâat,verb,"can, be able to (formal)",คุณสามารถจ่ายด้วยบัตรได้,khun sǎa-mâat jàai dûai bàt dâai,You can pay by card.
+297,ตา,taa,noun,eye; grandpa (mother's father),ตาผมเจ็บ,taa phǒm jèp,My eye hurts.
+298,หัวเราะ,hǔa-rɔ́,verb,to laugh,เขาหัวเราะเสียงดัง,khǎo hǔa-rɔ́ sǐang dang,He laughs loudly.
+299,ทำให้,tham-hâi,verb,"to make, cause",อากาศร้อนทำให้เหนื่อย,aa-kàat rɔ́ɔn tham-hâi nʉ̀ai,Hot weather makes you tired.
+300,ทราบ,sâap,verb,"to know (polite, formal)",ผมไม่ทราบครับ,phǒm mâi sâap khráp,I'm afraid I don't know.
+301,อาทิตย์,aa-thít,noun,week; Sunday; sun,อาทิตย์หน้าผมว่าง,aa-thít nâa phǒm wâang,I'm free next week.
+302,เหตุผล,hèet-phǒn,noun,reason,เหตุผลคืออะไร,hèet-phǒn khʉʉ à-rai,What's the reason?
+303,เจ็บ,jèp,adj,"to hurt, be sore",ผมเจ็บคอครับ,phǒm jèp khɔɔ khráp,I have a sore throat.
+304,ตั้งแต่,tâng-tɛ̀ɛ,prep,"since, from",ผมอยู่ที่นี่ตั้งแต่เดือนที่แล้ว,phǒm yùu thîi-nîi tâng-tɛ̀ɛ dʉan thîi-lɛ́ɛo,I've been here since last month.
+305,ผู้ชาย,phûu-chaai,noun,"man, boy",ผู้ชายคนนั้นใจดี,phûu-chaai khon nán jai-dii,That man is kind.
+306,พี่ชาย,phîi-chaai,noun,older brother,พี่ชายผมอยู่อเมริกา,phîi-chaai phǒm yùu à-mee-rí-kaa,My older brother lives in America.
+307,เสร็จ,sèt,verb,"to finish, be done",ทำเสร็จแล้วครับ,tham sèt lɛ́ɛo khráp,It's finished.
+308,เดา,dao,verb,to guess,ลองเดาดูสิ,lɔɔng dao duu sì,Take a guess.
+309,ใช้,chái,verb,to use,ใช้บัตรได้ไหมครับ,chái bàt dâai mái khráp,Can I use a card?
+310,วินาที,wí-naa-thii,noun,second (of time),รอสามสิบวินาที,rɔɔ sǎam sìp wí-naa-thii,Wait thirty seconds.
+311,วาง,waang,verb,"to put down, place",วางไว้ตรงนี้ครับ,waang wái trong níi khráp,Put it here.
+312,หนุ่ม,nùm,noun,young man; young (male),เขาเป็นหนุ่มกรุงเทพฯ,khǎo pen nùm krung-thêep,He's a Bangkok guy.
+313,เจ้าหน้าที่,jâo-nâa-thîi,noun,"official, staff",ถามเจ้าหน้าที่ตรงนั้นครับ,thǎam jâo-nâa-thîi trong nán khráp,Ask the staff over there.
+314,ช้า,cháa,adj,slow,รถเมล์ช้ามาก,rót-mee cháa mâak,The bus is very slow.
+315,รับ,ráp,verb,"to receive, accept; pick up",ผมจะไปรับที่สนามบิน,phǒm jà pai ráp thîi sà-nǎam-bin,I'll pick you up at the airport.
+316,เดิม,dəəm,adj,"original, same as before",ขอแบบเดิมครับ,khɔ̌ɔ bɛ̀ɛp dəəm khráp,"The same as before, please."
+317,เมื่อไหร่,mʉ̂a-rài,adv,when,คุณจะกลับเมื่อไหร่,khun jà klàp mʉ̂a-rài,When are you going back?
+318,เงิน,ngən,noun,money; silver,ผมไม่มีเงินสด,phǒm mâi mii ngən sòt,I don't have cash.
+319,งาน,ngaan,noun,"work, job; event",งานเยอะมากอาทิตย์นี้,ngaan yə́ mâak aa-thít níi,Lots of work this week.
+320,ขวบ,khùap,noun,years old (young children),ลูกผมสามขวบ,lûuk phǒm sǎam khùap,My child is three years old.
+321,กิน,kin,verb,to eat,คุณกินเผ็ดได้ไหม,khun kin phèt dâai mái,Can you eat spicy food?
+322,สัก,sàk,adv,"about, just (one)",ขอสักแก้วครับ,khɔ̌ɔ sàk kɛ̂ɛo khráp,"Just one glass, please."
+323,คำถาม,kham-thǎam,noun,question,ผมมีคำถามครับ,phǒm mii kham-thǎam khráp,I have a question.
+324,หมด,mòt,verb,to run out; all,ข้าวผัดหมดแล้วครับ,khâao-phàt mòt lɛ́ɛo khráp,The fried rice is sold out.
+325,ครอบครัว,khrɔ̂ɔp-khrua,noun,family,ครอบครัวผมอยู่อเมริกา,khrɔ̂ɔp-khrua phǒm yùu à-mee-rí-kaa,My family lives in America.
+326,ยุ่ง,yûng,adj,busy,อาทิตย์นี้ผมยุ่งมาก,aa-thít níi phǒm yûng mâak,I'm very busy this week.
+327,เช่นกัน,chên-kan,adv,"likewise, as well",ยินดีที่ได้รู้จักเช่นกันครับ,yin-dii thîi dâai rúu-jàk chên-kan khráp,Nice to meet you too.
+328,ปิด,pìt,verb,to close; turn off,ปิดไฟด้วยครับ,pìt fai dûai khráp,Please turn off the light.
+329,ชนะ,chá-ná,verb,to win,ทีมไหนชนะครับ,thiim nǎi chá-ná khráp,Which team won?
+330,น่าจะ,nâa-jà,adv,"probably, should",น่าจะอร่อยนะ,nâa-jà à-rɔ̀ɔi ná,It's probably tasty.
+331,เห็นด้วย,hěn-dûai,verb,to agree,ผมเห็นด้วยครับ,phǒm hěn-dûai khráp,I agree.
+332,โดย,dooi,prep,"by, via",หนังสือเล่มนี้เขียนโดยคนไทย,nǎng-sʉ̌ʉ lêm níi khǐan dooi khon thai,This book was written by a Thai person.
+333,สักครู่,sàk-khrûu,adv,a moment,กรุณารอสักครู่,kà-rú-naa rɔɔ sàk-khrûu,Please wait a moment.
+334,ค่อย,khɔ̂i,adv,gradually (ไม่ค่อย = not very),ผมไม่ค่อยหิว,phǒm mâi khɔ̂i hǐu,I'm not very hungry.
+335,เช้า,cháao,noun,morning,เจอกันพรุ่งนี้เช้า,jəə kan phrûng-níi cháao,See you tomorrow morning.
+336,เกินไป,kəən-pai,adv,too (much),แพงเกินไปครับ,phɛɛng kəən-pai khráp,It's too expensive.
+337,ย่า,yâa,noun,grandmother (father's mother),ย่าผมอายุแปดสิบ,yâa phǒm aa-yú pɛ̀ɛt sìp,My grandma is eighty.
+338,แต่งงาน,tɛ̀ng-ngaan,verb,to marry,คุณแต่งงานแล้วหรือยัง,khun tɛ̀ng-ngaan lɛ́ɛo rʉ̌ʉ yang,Are you married?
+339,ตอบ,tɔ̀ɔp,verb,to answer,ตอบไม่ได้ครับ,tɔ̀ɔp mâi dâai khráp,I can't answer that.
+340,อันตราย,an-tà-raai,adj,dangerous,ว่ายน้ำที่นี่อันตราย,wâai-náam thîi-nîi an-tà-raai,Swimming here is dangerous.
+341,พระ,phrá,noun,monk; Buddha image,พระกำลังเดินมา,phrá kam-lang dəən maa,A monk is walking this way.
+342,จำเป็น,jam-pen,adj,necessary,ไม่จำเป็นครับ,mâi jam-pen khráp,It's not necessary.
+343,กรุณา,kà-rú-naa,adv,please (formal),กรุณาพูดช้าๆ,kà-rú-naa phûut cháa cháa,Please speak slowly.
+344,เช่น,chên,prep,"such as, for example",ผมชอบผลไม้ เช่น มะม่วง,"phǒm chɔ̂ɔp phǒn-lá-máai, chên má-mûang","I like fruit, like mango."
+345,ลุง,lung,noun,uncle; polite for an older man,ลุงครับ ไปสนามบินไหม,"lung khráp, pai sà-nǎam-bin mái","Sir, will you go to the airport?"
+346,คิดถึง,khít-thʉ̌ng,verb,to miss (someone),ผมคิดถึงบ้าน,phǒm khít-thʉ̌ng bâan,I miss home.
+347,ขวา,khwǎa,noun,right (side),เลี้ยวขวาครับ,líao khwǎa khráp,Turn right.
+348,บน,bon,prep,"on, above",กุญแจอยู่บนโต๊ะ,kun-jɛɛ yùu bon tó,The keys are on the table.
+349,มีความสุข,mii-khwaam-sùk,adj,happy,ผมมีความสุขที่นี่,phǒm mii-khwaam-sùk thîi-nîi,I'm happy here.
+350,คืน,khʉʉn,noun,night; to return (an item),ผมจะพักสองคืน,phǒm jà phák sɔ̌ɔng khʉʉn,I'll stay two nights.
+351,หิว,hǐu,adj,hungry (หิวน้ำ = thirsty),หิวน้ำมาก,hǐu náam mâak,I'm really thirsty.
+352,ฉลาด,chà-làat,adj,"smart, clever",หมาตัวนี้ฉลาดมาก,mǎa tua níi chà-làat mâak,This dog is very smart.
+353,ใหม่,mài,adj,new; again,ผมซื้อโทรศัพท์ใหม่,phǒm sʉ́ʉ thoo-rá-sàp mài,I bought a new phone.
+354,บางครั้ง,baang-khráng,adv,sometimes,บางครั้งผมก็ทำอาหารเอง,baang-khráng phǒm kɔ̂ tham aa-hǎan eeng,Sometimes I cook for myself.
+355,ใกล้,klâi,adj,"near, close",ใกล้ที่นี่มีร้านกาแฟไหม,klâi thîi-nîi mii ráan-kaa-fɛɛ mái,Is there a cafe near here?
+356,เพิ่ง,phə̂ng,adv,just (recently),ผมเพิ่งมาถึงครับ,phǒm phə̂ng maa thʉ̌ng khráp,I just arrived.
+357,ห้อง,hɔ̂ng,noun,room,ห้องนี้สะอาดมาก,hɔ̂ng níi sà-àat mâak,This room is very clean.
+358,เพลง,phleeng,noun,song,ผมชอบเพลงนี้,phǒm chɔ̂ɔp phleeng níi,I like this song.
+359,เท่าไหร่,thâo-rài,adv,"how much, how many",ค่าแท็กซี่เท่าไหร่ครับ,khâa thɛ́k-sîi thâo-rài khráp,How much is the taxi fare?
+360,โลก,lôok,noun,world,โลกนี้เล็กนิดเดียว,lôok níi lék nít diao,It's a small world.
+361,ส่ง,sòng,verb,to send; drop off,ส่งผมที่สถานีครับ,sòng phǒm thîi sà-thǎa-nii khráp,"Drop me at the station, please."
+362,สนใจ,sǒn-jai,verb,to be interested,ผมสนใจวัฒนธรรมไทย,phǒm sǒn-jai wát-thá-ná-tham thai,I'm interested in Thai culture.
+363,เก่ง,kèng,adj,"good at, skilled",คุณพูดอังกฤษเก่งมาก,khun phûut ang-krìt kèng mâak,You speak English really well.
+364,ได้รับ,dâai-ráp,verb,to receive,ผมได้รับข้อความแล้ว,phǒm dâai-ráp khɔ̂ɔ-khwaam lɛ́ɛo,I got your message.
+365,เย็น,yen,adj,"cool, cold; evening",ขอน้ำเย็นครับ,khɔ̌ɔ náam yen khráp,"Cold water, please."
+366,สัปดาห์,sàp-daa,noun,week (formal),ผมจะอยู่หนึ่งสัปดาห์,phǒm jà yùu nʉ̀ng sàp-daa,I'll stay one week.
+367,ดอลลาร์,dɔn-lâa,noun,dollar,หนึ่งดอลลาร์กี่บาทครับ,nʉ̀ng dɔn-lâa kìi bàat khráp,How many baht to a dollar?
+368,ข้างใน,khâang-nai,adv,inside,ข้างในเย็นสบาย,khâang-nai yen sà-baai,It's nice and cool inside.
+369,ยาก,yâak,adj,difficult,การออกเสียงยากมาก,kaan ɔ̀ɔk-sǐang yâak mâak,Pronunciation is very hard.
+370,หายใจ,hǎai-jai,verb,to breathe,หายใจลึกๆ,hǎai-jai lʉ́k lʉ́k,Take a deep breath.
+371,โทรศัพท์,thoo-rá-sàp,noun,telephone,โทรศัพท์ผมแบตหมด,thoo-rá-sàp phǒm bɛ̀t mòt,My phone's battery is dead.
+372,นิดหน่อย,nít-nɔ̀i,adv,a little,ผมพูดไทยได้นิดหน่อย,phǒm phûut thai dâai nít-nɔ̀i,I speak a little Thai.
+373,เป็นห่วง,pen-hùang,verb,to be worried about,แม่เป็นห่วงผม,mɛ̂ɛ pen-hùang phǒm,My mom worries about me.
+374,เปลี่ยน,plìan,verb,to change,ขอเปลี่ยนห้องได้ไหมครับ,khɔ̌ɔ plìan hɔ̂ng dâai mái khráp,Can I change rooms?
+375,ความคิด,khwaam-khít,noun,"idea, thought",เป็นความคิดที่ดีมาก,pen khwaam-khít thîi dii mâak,That's a great idea.
+376,เล่น,lên,verb,to play,เด็กๆเล่นอยู่ข้างนอก,dèk dèk lên yùu khâang-nɔ̂ɔk,The kids are playing outside.
+377,พา,phaa,verb,to take (someone) along,พาผมไปที่นี่ได้ไหม,phaa phǒm pai thîi-nîi dâai mái,Can you take me here?
+378,รอบ,rɔ̂ɔp,noun,round; showing; around,หนังรอบต่อไปกี่โมง,nǎng rɔ̂ɔp tɔ̀ɔ-pai kìi moong,When is the next showing?
+379,ตามสบาย,taam-sà-baai,adv,"make yourself at home, as you like",ตามสบายนะครับ,taam-sà-baai ná khráp,Make yourself at home.
+380,ชา,chaa,noun,tea,ขอชาเย็นหนึ่งแก้ว,khɔ̌ɔ chaa yen nʉ̀ng kɛ̂ɛo,"One Thai iced tea, please."
+381,เท่านั้น,thâo-nán,adv,only,ผมมีร้อยบาทเท่านั้น,phǒm mii rɔ́ɔi bàat thâo-nán,I only have a hundred baht.
+382,เดิน,dəən,verb,to walk,เดินไปห้านาที,dəən pai hâa naa-thii,It's a five-minute walk.
+383,คำ,kham,noun,word,คำนี้อ่านว่าอะไร,kham níi àan wâa à-rai,How do you read this word?
+384,หมา,mǎa,noun,dog,ผมมีหมาหนึ่งตัว,phǒm mii mǎa nʉ̀ng tua,I have one dog.
+385,ทั้ง,tháng,adv,"both, all, whole",ผมชอบทั้งสองอัน,phǒm chɔ̂ɔp tháng sɔ̌ɔng an,I like both of them.
+386,สงสัย,sǒng-sǎi,verb,"to wonder, suspect",สงสัยฝนจะตก,sǒng-sǎi fǒn jà tòk,I suspect it's going to rain.
+387,ป้า,pâa,noun,aunt; polite for an older woman,ป้าครับ ขอข้าวผัดจานหนึ่ง,"pâa khráp, khɔ̌ɔ khâao-phàt jaan nʉ̀ng","Auntie, one fried rice, please."
+388,ก่อนอื่น,kɔ̀ɔn-ʉ̀ʉn,adv,first of all,ก่อนอื่นต้องจองตั๋ว,kɔ̀ɔn-ʉ̀ʉn tɔ̂ng jɔɔng tǔa,"First of all, book the tickets."
+389,ยา,yaa,noun,medicine,ผมต้องซื้อยา,phǒm tɔ̂ng sʉ́ʉ yaa,I need to buy medicine.
+390,สบาย,sà-baai,adj,"comfortable, at ease",เตียงนี้นอนสบาย,tiang níi nɔɔn sà-baai,This bed is comfortable.
+391,แปล,plɛɛ,verb,to translate; to mean,ช่วยแปลให้หน่อยได้ไหม,chûai plɛɛ hâi nɔ̀i dâai mái,Could you translate for me?
+392,แฟน,fɛɛn,noun,"boyfriend, girlfriend, partner",คุณมีแฟนหรือยัง,khun mii fɛɛn rʉ̌ʉ yang,Do you have a partner?
+393,ครู,khruu,noun,teacher,ครูภาษาไทยของผมใจดี,khruu phaa-sǎa-thai khɔ̌ɔng phǒm jai-dii,My Thai teacher is kind.
+394,เกือบ,kʉ̀ap,adv,almost,ผมเกือบลืม,phǒm kʉ̀ap lʉʉm,I almost forgot.
+395,เจ้านาย,jâo-naai,noun,boss,เจ้านายผมเป็นคนญี่ปุ่น,jâo-naai phǒm pen khon yîi-pùn,My boss is Japanese.
+396,ช่างเถอะ,châng-thə̀,interj,"forget it, never mind",ช่างเถอะ ไม่เป็นไร,"châng-thə̀, mâi-pen-rai","Forget it, it's fine."
+397,สี่,sìi,num,four,เรามากันสี่คนครับ,rao maa kan sìi khon khráp,There are four of us.
+398,ดูแลตัวเอง,duu-lɛɛ-tua-eeng,verb,to take care of yourself,ดูแลตัวเองนะครับ,duu-lɛɛ-tua-eeng ná khráp,Take care of yourself.
+399,หน้า,nâa,noun,face; front; next,ร้านอยู่หน้าโรงแรม,ráan yùu nâa roong-rɛɛm,The shop is in front of the hotel.
+400,ข้อความ,khɔ̂ɔ-khwaam,noun,"message, text",ส่งข้อความหาผมนะ,sòng khɔ̂ɔ-khwaam hǎa phǒm ná,Send me a message.
+401,เมื่อคืน,mʉ̂a-khʉʉn,noun,last night,เมื่อคืนผมนอนไม่หลับ,mʉ̂a-khʉʉn phǒm nɔɔn mâi làp,I couldn't sleep last night.
+402,ปู่,pùu,noun,grandfather (father's father),ปู่ผมชอบเล่าเรื่อง,pùu phǒm chɔ̂ɔp lâo rʉ̂ang,My grandpa likes telling stories.
+403,เพราะฉะนั้น,phrɔ́-chà-nán,conj,"therefore, so",เพราะฉะนั้นเราต้องรีบ,phrɔ́-chà-nán rao tɔ̂ng rîip,So we have to hurry.
+404,ข้างนอก,khâang-nɔ̂ɔk,adv,outside,ข้างนอกร้อนมาก,khâang-nɔ̂ɔk rɔ́ɔn mâak,It's very hot outside.
+405,น้องชาย,nɔ́ɔng-chaai,noun,younger brother,น้องชายผมเรียนที่นี่,nɔ́ɔng-chaai phǒm rian thîi-nîi,My younger brother studies here.
+406,ตลอดเวลา,tà-lɔ̀ɔt-wee-laa,adv,all the time,เขาพูดตลอดเวลา,khǎo phûut tà-lɔ̀ɔt-wee-laa,He talks all the time.
+407,ขออภัย,khɔ̌ɔ-à-phai,verb,we apologize (formal),ขออภัยในความไม่สะดวก,khɔ̌ɔ-à-phai nai khwaam mâi sà-dùak,Sorry for the inconvenience.
+408,ระหว่าง,rá-wàang,prep,between; during,ระหว่างทางมีร้านเยอะ,rá-wàang thaang mii ráan yə́,There are lots of shops along the way.
+409,น่ากลัว,nâa-klua,adj,scary,หนังเรื่องนี้น่ากลัวมาก,nǎng rʉ̂ang níi nâa-klua mâak,This movie is really scary.
+410,ไร้สาระ,rái-sǎa-rá,adj,"nonsense, pointless",อย่าพูดเรื่องไร้สาระ,yàa phûut rʉ̂ang rái-sǎa-rá,Don't talk nonsense.
+411,หลาย,lǎai,adj,"many, several",ผมไปมาหลายที่,phǒm pai maa lǎai thîi,I've been to many places.
+412,ยอมรับ,yɔɔm-ráp,verb,"to accept, admit",ผมยอมรับว่าผมผิด,phǒm yɔɔm-ráp wâa phǒm phìt,I admit I was wrong.
+413,นอน,nɔɔn,verb,"to sleep, lie down",ผมนอนดึกเมื่อคืน,phǒm nɔɔn dʉ̀k mʉ̂a-khʉʉn,I went to bed late last night.
+414,เกลียด,klìat,verb,to hate,ผมเกลียดยุง,phǒm klìat yung,I hate mosquitoes.
+415,ห้า,hâa,num,five,ขอน้ำห้าขวดครับ,khɔ̌ɔ náam hâa khùat khráp,"Five bottles of water, please."
+416,ทิ้ง,thíng,verb,to throw away; leave behind,ทิ้งขยะที่ไหนครับ,thíng khà-yà thîi-nǎi khráp,Where can I throw away trash?
+417,น่าสนใจ,nâa-sǒn-jai,adj,interesting,พิพิธภัณฑ์นี้น่าสนใจ,phí-phít-thá-phan níi nâa-sǒn-jai,This museum is interesting.
+418,ร้องไห้,rɔ́ɔng-hâi,verb,to cry,อย่าร้องไห้นะ,yàa rɔ́ɔng-hâi ná,Don't cry.
+419,มั้ง,máng,part,"maybe, I guess (end of sentence)",เขาคงไม่มามั้ง,khǎo khong mâi maa máng,I guess he's not coming.
+420,เมื่อวาน,mʉ̂a-waan,noun,yesterday,เมื่อวานฝนตกทั้งวัน,mʉ̂a-waan fǒn tòk tháng wan,It rained all day yesterday.
+421,พี่สาว,phîi-sǎao,noun,older sister,พี่สาวผมเป็นหมอ,phîi-sǎao phǒm pen mɔ̌ɔ,My older sister is a doctor.
+422,ฝันดี,fǎn-dii,interj,sweet dreams,ฝันดีนะ เจอกันพรุ่งนี้,"fǎn-dii ná, jəə kan phrûng-níi","Sweet dreams, see you tomorrow."
+423,ลูกสาว,lûuk-sǎao,noun,daughter,ลูกสาวคุณน่ารักมาก,lûuk-sǎao khun nâa-rák mâak,Your daughter is so cute.
+424,ปกติ,pòk-kà-tì,adj,normal; usually,ปกติผมตื่นเจ็ดโมง,pòk-kà-tì phǒm tʉ̀ʉn jèt moong,I usually get up at seven.
+425,มั่นใจ,mân-jai,adj,"confident, sure",ผมมั่นใจว่าถูก,phǒm mân-jai wâa thùuk,I'm confident it's right.
+426,ตัวเอง,tua-eeng,pron,oneself,เชื่อในตัวเองนะ,chʉ̂a nai tua-eeng ná,Believe in yourself.
+427,มือ,mʉʉ,noun,hand,ล้างมือก่อนกินข้าว,láang mʉʉ kɔ̀ɔn kin khâao,Wash your hands before eating.
+428,สุขสันต์วันเกิด,sùk-sǎn-wan-kə̀ət,interj,happy birthday,สุขสันต์วันเกิดนะ เพื่อนรัก,"sùk-sǎn-wan-kə̀ət ná, phʉ̂an rák","Happy birthday, dear friend."
+429,เหนื่อย,nʉ̀ai,adj,tired,วันนี้ผมเหนื่อยมาก,wan-níi phǒm nʉ̀ai mâak,I'm very tired today.
+430,ตลอด,tà-lɔ̀ɔt,adv,"all through, always",ร้านนี้เปิดตลอดคืน,ráan níi pə̀ət tà-lɔ̀ɔt khʉʉn,This shop is open all night.
+431,เพียง,phiang,adv,"only, just (formal)",เหลือเพียงห้องเดียว,lʉ̌a phiang hɔ̂ng diao,Only one room is left.
+432,ทุ่ม,thûm,noun,o'clock (7 to 11 p.m.),เจอกันสองทุ่มนะ,jəə kan sɔ̌ɔng thûm ná,See you at eight tonight.
+433,เหลือ,lʉ̌a,verb,to be left over,เหลือเวลาอีกสิบนาที,lʉ̌a wee-laa ìik sìp naa-thii,There are ten minutes left.
+434,หมายเลข,mǎai-lêek,noun,number (formal),หมายเลขโทรศัพท์ของคุณคืออะไร,mǎai-lêek thoo-rá-sàp khɔ̌ɔng khun khʉʉ à-rai,What's your phone number?
+435,ยอดเยี่ยม,yɔ̂ɔt-yîam,adj,excellent,บริการยอดเยี่ยมมาก,bɔɔ-rí-kaan yɔ̂ɔt-yîam mâak,The service is excellent.
+436,กี่,kìi,adv,how many,ไปสนามบินใช้เวลากี่ชั่วโมง,pai sà-nǎam-bin chái wee-laa kìi chûa-moong,How many hours to the airport?
+437,ทีม,thiim,noun,team,คุณเชียร์ทีมไหน,khun chia thiim nǎi,Which team do you support?
+438,วิเศษ,wí-sèet,adj,"wonderful, magical",วันนี้วิเศษมาก,wan-níi wí-sèet mâak,Today was wonderful.
+439,ข่าวดี,khàao-dii,noun,good news,ผมมีข่าวดีจะบอก,phǒm mii khàao-dii jà bɔ̀ɔk,I have good news to tell you.
+440,เก็บ,kèp,verb,"to keep, collect, put away",เก็บเงินด้วยครับ,kèp ngən dûai khráp,"Check, please."
+441,น้ำ,náam,noun,water,น้ำนี้ดื่มได้ไหมครับ,náam níi dʉ̀ʉm dâai mái khráp,Is this water safe to drink?
+442,ไหว,wǎi,verb,"can manage, can handle",ผมเดินไม่ไหวแล้ว,phǒm dəən mâi wǎi lɛ́ɛo,I can't walk any more.
+443,แป๊บ,pɛ́p,adv,"a moment, a sec",รอแป๊บนะครับ,rɔɔ pɛ́p ná khráp,"Wait a sec, okay?"
+444,ส่วน,sùan,noun,part; as for,ส่วนผมขอกาแฟ,sùan phǒm khɔ̌ɔ kaa-fɛɛ,"As for me, I'll have coffee."
+445,ชัด,chát,adj,clear,เสียงไม่ค่อยชัด,sǐang mâi khɔ̂i chát,The sound isn't very clear.
+446,จน,jon,conj,until; poor,รอจนฝนหยุด,rɔɔ jon fǒn yùt,Wait until the rain stops.
+447,หลัง,lǎng,prep,after; behind; back,ห้องน้ำอยู่หลังร้าน,hɔ̂ng-náam yùu lǎng ráan,The bathroom is behind the shop.
+448,อาจ,àat,adv,"may, might",เขาอาจมาสายนิดหน่อย,khǎo àat maa sǎai nít-nɔ̀i,He might be a little late.
+449,ทั้งคู่,tháng-khûu,pron,both (people),ทั้งคู่เป็นคนไทย,tháng-khûu pen khon thai,They're both Thai.
+450,บิน,bin,verb,to fly,ผมจะบินไปภูเก็ตพรุ่งนี้,phǒm jà bin pai phuu-kèt phrûng-níi,I'll fly to Phuket tomorrow.
+451,ร้อน,rɔ́ɔn,adj,hot,ระวังนะ ร้อน,"rá-wang ná, rɔ́ɔn","Careful, it's hot."
+452,ภรรยา,phan-rá-yaa,noun,wife,ภรรยาผมเป็นคนไทย,phan-rá-yaa phǒm pen khon thai,My wife is Thai.
+453,เบา,bao,adj,"light; soft, quiet",พูดเบาๆหน่อยครับ,phûut bao bao nɔ̀i khráp,Please speak a bit more quietly.
+454,ตั้งใจ,tâng-jai,verb,to intend; to concentrate,ผมตั้งใจเรียนภาษาไทย,phǒm tâng-jai rian phaa-sǎa-thai,I'm determined to learn Thai.
+455,เท่าที่,thâo-thîi,conj,"as far as, as much as",เท่าที่ผมรู้ ร้านปิดแล้ว,"thâo-thîi phǒm rúu, ráan pìt lɛ́ɛo","As far as I know, the shop is closed."
+456,ใหญ่,yài,adj,big,ห้องนี้ใหญ่มาก,hɔ̂ng níi yài mâak,This room is very big.
+457,ลึก,lʉ́k,adj,deep,ทะเลตรงนี้ลึกไหม,thá-lee trong níi lʉ́k mái,Is the sea deep here?
+458,ตั้ง,tâng,verb,to set up; as many as,ตั้งนาฬิกาปลุกไว้เจ็ดโมง,tâng naa-lí-kaa plùk wái jèt moong,I set the alarm for seven.
+459,เท่า,thâo,adj,equal; times (as much),ราคาเท่ากัน,raa-khaa thâo kan,The price is the same.
+460,น้อง,nɔ́ɔng,noun,"younger sibling; polite ""you"" for someone younger",น้องครับ ขอน้ำแข็งหน่อย,"nɔ́ɔng khráp, khɔ̌ɔ náam-khɛ̌ng nɔ̀i","Excuse me, some ice, please."
+461,คอย,khɔɔi,verb,"to wait, keep (doing)",ผมจะคอยอยู่ตรงนี้,phǒm jà khɔɔi yùu trong níi,I'll wait right here.
+462,เมือง,mʉang,noun,"city, town; country",เมืองนี้สวยมาก,mʉang níi sǔai mâak,This city is very beautiful.
+463,จีน,jiin,noun,"China, Chinese",ผมชอบอาหารจีน,phǒm chɔ̂ɔp aa-hǎan jiin,I like Chinese food.
+464,โกรธ,kròot,adj,angry,อย่าโกรธนะครับ,yàa kròot ná khráp,Please don't be angry.
+465,บางคน,baang-khon,pron,some people,บางคนไม่กินเผ็ด,baang-khon mâi kin phèt,Some people don't eat spicy food.
+466,แผน,phɛ̌ɛn,noun,plan,คุณมีแผนอะไรพรุ่งนี้,khun mii phɛ̌ɛn à-rai phrûng-níi,What are your plans tomorrow?
+467,สี,sǐi,noun,color,คุณชอบสีอะไร,khun chɔ̂ɔp sǐi à-rai,What color do you like?
+468,อธิบาย,à-thí-baai,verb,to explain,ช่วยอธิบายอีกทีได้ไหม,chûai à-thí-baai ìik thii dâai mái,Could you explain again?
+469,โรงเรียน,roong-rian,noun,school,โรงเรียนอยู่ใกล้บ้าน,roong-rian yùu klâi bâan,The school is near home.
+470,ยกเว้น,yók-wén,prep,except,ร้านเปิดทุกวันยกเว้นวันจันทร์,ráan pə̀ət thúk wan yók-wén wan jan,Open every day except Monday.
+471,ถนน,thà-nǒn,noun,"road, street",ถนนนี้ชื่ออะไรครับ,thà-nǒn níi chʉ̂ʉ à-rai khráp,What's this street called?
+472,เลือก,lʉ̂ak,verb,to choose,เลือกไม่ถูกเลย,lʉ̂ak mâi thùuk ləəi,I can't decide.
+473,เล็ก,lék,adj,small,ขอแก้วเล็กครับ,khɔ̌ɔ kɛ̂ɛo lék khráp,"A small cup, please."
+474,บริษัท,bɔɔ-rí-sàt,noun,company,บริษัทของผมเล็กมาก,bɔɔ-rí-sàt khɔ̌ɔng phǒm lék mâak,My company is very small.
+475,ตกใจ,tòk-jai,adj,"startled, shocked",ผมตกใจหมดเลย,phǒm tòk-jai mòt ləəi,I got such a fright.
+476,ใจดี,jai-dii,adj,kind,คุณใจดีมากครับ,khun jai-dii mâak khráp,You're very kind.
+477,แพ้,phɛ́ɛ,verb,to lose; to be allergic,ผมแพ้กุ้ง,phǒm phɛ́ɛ kûng,I'm allergic to shrimp.
+478,อาหาร,aa-hǎan,noun,food,อาหารไทยอร่อยมาก,aa-hǎan thai à-rɔ̀ɔi mâak,Thai food is delicious.
+479,ยิ้ม,yím,verb,to smile,คนไทยยิ้มเก่ง,khon thai yím kèng,Thai people smile a lot.
+480,น่าเสียดาย,nâa-sǐa-daai,adj,what a pity,น่าเสียดายที่ร้านปิด,nâa-sǐa-daai thîi ráan pìt,Too bad the shop is closed.
+481,ผู้จัดการ,phûu-jàt-kaan,noun,manager,ขอพูดกับผู้จัดการครับ,khɔ̌ɔ phûut kàp phûu-jàt-kaan khráp,May I speak to the manager?
+482,ซ้าย,sáai,noun,left (side),เลี้ยวซ้ายที่ไฟแดง,líao sáai thîi fai-dɛɛng,Turn left at the traffic light.
+483,ดัง,dang,adj,loud; famous,เพลงนี้ดังมาก,phleeng níi dang mâak,This song is very popular.
+484,โรงพยาบาล,roong-phá-yaa-baan,noun,hospital,โรงพยาบาลอยู่ไกลไหม,roong-phá-yaa-baan yùu klai mái,Is the hospital far?
+485,ฝาก,fàak,verb,to leave in someone's care,ฝากกระเป๋าไว้ได้ไหม,fàak krà-pǎo wái dâai mái,Can I leave my bag here?
+486,ยาย,yaai,noun,grandmother (mother's mother),ยายผมทำขนมอร่อย,yaai phǒm tham khà-nǒm à-rɔ̀ɔi,My grandma makes great desserts.
+487,น้องสาว,nɔ́ɔng-sǎao,noun,younger sister,น้องสาวผมชอบแมว,nɔ́ɔng-sǎao phǒm chɔ̂ɔp mɛɛo,My younger sister loves cats.
+488,สูง,sǔung,adj,"tall, high",ตึกนี้สูงมาก,tʉ̀k níi sǔung mâak,This building is very tall.
+489,กุญแจ,kun-jɛɛ,noun,key,ผมลืมกุญแจห้อง,phǒm lʉʉm kun-jɛɛ hɔ̂ng,I forgot my room key.
+490,นอกจาก,nɔ̂ɔk-jàak,prep,"besides, except",นอกจากกาแฟ มีอะไรอีกบ้าง,"nɔ̂ɔk-jàak kaa-fɛɛ, mii à-rai ìik bâang","Besides coffee, what else is there?"
+491,นับ,náp,verb,to count,ช่วยนับเงินอีกที,chûai náp ngən ìik thii,Please count the money again.
+492,หก,hòk,num,six,ผมตื่นหกโมงเช้า,phǒm tʉ̀ʉn hòk moong cháao,I get up at six a.m.
+493,ข้างหน้า,khâang-nâa,adv,"in front, ahead",จอดข้างหน้าครับ,jɔ̀ɔt khâang-nâa khráp,"Stop up ahead, please."
+494,เกม,keem,noun,game,เด็กๆชอบเล่นเกม,dèk dèk chɔ̂ɔp lên keem,Kids like playing games.
+495,รบกวน,róp-kuan,verb,to bother (may I trouble you),ขอโทษที่รบกวนครับ,khɔ̌ɔ-thôot thîi róp-kuan khráp,Sorry to bother you.
+496,ชัดเจน,chát-jeen,adj,clear,คำอธิบายชัดเจนมาก,kham à-thí-baai chát-jeen mâak,The explanation is very clear.
+497,คำตอบ,kham-tɔ̀ɔp,noun,answer,คำตอบคืออะไร,kham-tɔ̀ɔp khʉʉ à-rai,What's the answer?
+498,สามี,sǎa-mii,noun,husband,สามีเธอเป็นคนอังกฤษ,sǎa-mii thəə pen khon ang-krìt,Her husband is English.
+499,ตัดสินใจ,tàt-sǐn-jai,verb,to decide,ผมยังตัดสินใจไม่ได้,phǒm yang tàt-sǐn-jai mâi dâai,I can't decide yet.
+500,ยาว,yaao,adj,long,ผมของเธอยาวมาก,phǒm khɔ̌ɔng thəə yaao mâak,Her hair is very long.

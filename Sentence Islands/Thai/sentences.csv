@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hello.,สวัสดีครับ,sà-wàt-dii khráp,0,,0,SEED
+2,greetings,How are you?,สบายดีไหมครับ,sà-baai-dii mái khráp,0,,0,ASK
+3,greetings,"I'm fine, thank you.",ผมสบายดีครับ ขอบคุณครับ,"phǒm sà-baai-dii khráp, khɔ̀ɔp-khun khráp",0,,0,SEED
+4,greetings,And you?,แล้วคุณล่ะครับ,lɛ́ɛo khun lâ khráp,0,,0,ASK
+5,greetings,Nice to meet you.,ยินดีที่ได้รู้จักครับ,yin-dii thîi dâai rúu-jàk khráp,0,,0,SEED
+6,greetings,Thank you very much.,ขอบคุณมากครับ,khɔ̀ɔp-khun mâak khráp,0,,0,SEED
+7,greetings,Excuse me. / Sorry.,ขอโทษครับ,khɔ̌ɔ-thôot khráp,0,,0,SEED
+8,greetings,That's okay. Never mind.,ไม่เป็นไรครับ,mâi-pen-rai khráp,0,,0,SEED
+9,greetings,Have you eaten yet? (a friendly hello),กินข้าวหรือยังครับ,kin khâao rʉ̌ʉ yang khráp,0,,0,ASK
+10,greetings,See you again.,แล้วเจอกันใหม่นะครับ,lɛ́ɛo jəə kan mài ná khráp,0,,0,SEED
+11,learning,Could you speak a little slower?,พูดช้าๆหน่อยได้ไหมครับ,phûut cháa cháa nɔ̀i dâai mái khráp,0,,0,SEED
+12,learning,Could you say that again?,พูดอีกทีได้ไหมครับ,phûut ìik thii dâai mái khráp,0,,0,SEED
+13,learning,"Sorry, I don't understand.",ขอโทษครับ ผมไม่เข้าใจ,"khɔ̌ɔ-thôot khráp, phǒm mâi khâo-jai",0,,0,SEED
+14,learning,What does this word mean?,คำนี้แปลว่าอะไรครับ,kham níi plɛɛ wâa à-rai khráp,0,,0,ASK
+15,learning,What is this called in Thai?,อันนี้ภาษาไทยเรียกว่าอะไรครับ,an níi phaa-sǎa-thai rîak wâa à-rai khráp,0,,0,ASK
+16,learning,I'm learning Thai.,ผมกำลังเรียนภาษาไทยครับ,phǒm kam-lang rian phaa-sǎa-thai khráp,0,,0,SEED
+17,learning,I speak a little Thai.,ผมพูดภาษาไทยได้นิดหน่อยครับ,phǒm phûut phaa-sǎa-thai dâai nít-nɔ̀i khráp,0,,0,SEED
+18,learning,Do you speak English?,คุณพูดภาษาอังกฤษได้ไหมครับ,khun phûut phaa-sǎa-ang-krìt dâai mái khráp,0,,0,ASK
+19,learning,"If I say it wrong, please tell me.",ถ้าผมพูดผิด ช่วยบอกด้วยนะครับ,"thâa phǒm phûut phìt, chûai bɔ̀ɔk dûai ná khráp",0,,0,SEED
+20,learning,Could you write it down for me?,ช่วยเขียนให้หน่อยได้ไหมครับ,chûai khǐan hâi nɔ̀i dâai mái khráp,0,,0,SEED
+21,about-me,My name is Josh.,ผมชื่อจอชครับ,phǒm chʉ̂ʉ jɔ̀ɔt khráp,0,,0,SEED
+22,about-me,What's your name?,คุณชื่ออะไรครับ,khun chʉ̂ʉ à-rai khráp,0,,0,ASK
+23,about-me,I'm American.,ผมเป็นคนอเมริกันครับ,phǒm pen khon à-mee-rí-kan khráp,0,,0,SEED
+24,about-me,Where are you from?,คุณเป็นคนที่ไหนครับ,khun pen khon thîi-nǎi khráp,0,,0,ASK
+25,about-me,This is my first time in Thailand.,ผมมาเมืองไทยครั้งแรกครับ,phǒm maa mʉang-thai khráng rɛ̂ɛk khráp,0,,0,SEED
+26,about-me,I'm here on vacation.,ผมมาเที่ยวครับ,phǒm maa thîao khráp,0,,0,SEED
+27,about-me,I'm staying for two weeks.,ผมจะอยู่สองอาทิตย์ครับ,phǒm jà yùu sɔ̌ɔng aa-thít khráp,0,,0,SEED
+28,about-me,I'm staying at a hotel near here.,ผมพักอยู่โรงแรมแถวนี้ครับ,phǒm phák yùu roong-rɛɛm thɛ̌ɛo níi khráp,0,,0,SEED
+29,about-me,I'm not married yet.,ผมยังไม่ได้แต่งงานครับ,phǒm yang mâi dâai tɛ̀ng-ngaan khráp,0,,0,SEED
+30,about-me,I love to travel.,ผมชอบเที่ยวมากครับ,phǒm chɔ̂ɔp thîao mâak khráp,0,,0,SEED
+31,food,"Can I see the menu, please?",ขอดูเมนูหน่อยครับ,khɔ̌ɔ duu mee-nuu nɔ̀i khráp,0,,0,SEED
+32,food,What do you recommend?,มีอะไรแนะนำไหมครับ,mii à-rai nɛ́-nam mái khráp,0,,0,ASK
+33,food,"One fried rice, please.",ขอข้าวผัดหนึ่งจานครับ,khɔ̌ɔ khâao-phàt nʉ̀ng jaan khráp,0,,0,SEED
+34,food,"Not spicy, please.",ไม่เผ็ดนะครับ,mâi phèt ná khráp,0,,0,SEED
+35,food,I'm allergic to peanuts.,ผมแพ้ถั่วลิสงครับ,phǒm phɛ́ɛ thùa-lí-sǒng khráp,0,,0,SEED
+36,food,"A bottle of water, please.",ขอน้ำเปล่าหนึ่งขวดครับ,khɔ̌ɔ náam-plàao nʉ̀ng khùat khráp,0,,0,SEED
+37,food,It's delicious!,อร่อยมากครับ,à-rɔ̀ɔi mâak khráp,0,,0,SEED
+38,food,What is this dish called?,จานนี้ชื่ออะไรครับ,jaan níi chʉ̂ʉ à-rai khráp,0,,0,ASK
+39,food,What's your favorite Thai food?,คุณชอบอาหารไทยอะไรที่สุดครับ,khun chɔ̂ɔp aa-hǎan thai à-rai thîi-sùt khráp,0,,0,ASK
+40,food,"The check, please.",เช็คบิลด้วยครับ,chék-bin dûai khráp,0,,0,SEED
+41,directions,Where is the bathroom?,ห้องน้ำอยู่ที่ไหนครับ,hɔ̂ng-náam yùu thîi-nǎi khráp,0,,0,SEED
+42,directions,How do I get to the train station?,ไปสถานีรถไฟยังไงครับ,pai sà-thǎa-nii rót-fai yang-ngai khráp,0,,0,ASK
+43,directions,Is it far from here?,ไกลจากที่นี่ไหมครับ,klai jàak thîi-nîi mái khráp,0,,0,SEED
+44,directions,Can I walk there?,เดินไปได้ไหมครับ,dəən pai dâai mái khráp,0,,0,SEED
+45,directions,"Go straight, then turn left.",ตรงไปแล้วเลี้ยวซ้ายครับ,trong pai lɛ́ɛo líao sáai khráp,0,,0,SEED
+46,directions,Turn right here.,เลี้ยวขวาตรงนี้ครับ,líao khwǎa trong níi khráp,0,,0,SEED
+47,directions,"Take me here, please. (showing the map)",ไปที่นี่ครับ,pai thîi-nîi khráp,0,,0,SEED
+48,directions,Please use the meter.,เปิดมิเตอร์ด้วยครับ,pə̀ət mí-tə̂ə dûai khráp,0,,0,SEED
+49,directions,"Stop here, please.",จอดตรงนี้ครับ,jɔ̀ɔt trong níi khráp,0,,0,SEED
+50,directions,Is there a pharmacy near here?,แถวนี้มีร้านขายยาไหมครับ,thɛ̌ɛo níi mii ráan-khǎai-yaa mái khráp,0,,0,SEED
+51,shopping,How much is this?,อันนี้เท่าไหร่ครับ,an níi thâo-rài khráp,0,,0,SEED
+52,shopping,That's too expensive.,แพงไปครับ,phɛɛng pai khráp,0,,0,SEED
+53,shopping,Can you give me a discount?,ลดหน่อยได้ไหมครับ,lót nɔ̀i dâai mái khráp,0,,0,SEED
+54,shopping,Do you have a bigger one?,มีตัวใหญ่กว่านี้ไหมครับ,mii tua yài kwàa níi mái khráp,0,,0,SEED
+55,shopping,Can I try it on?,ขอลองใส่ได้ไหมครับ,khɔ̌ɔ lɔɔng sài dâai mái khráp,0,,0,SEED
+56,shopping,I'll take this one.,เอาอันนี้ครับ,ao an níi khráp,0,,0,SEED
+57,shopping,"Just looking, thanks.",ดูเฉยๆครับ,duu chə̌əi chə̌əi khráp,0,,0,SEED
+58,shopping,Can I pay by card?,จ่ายด้วยบัตรได้ไหมครับ,jàai dûai bàt dâai mái khráp,0,,0,SEED
+59,shopping,How about a hundred baht?,ร้อยบาทได้ไหมครับ,rɔ́ɔi bàat dâai mái khráp,0,,0,SEED
+60,shopping,Which one sells best?,อันไหนขายดีที่สุดครับ,an nǎi khǎai-dii thîi-sùt khráp,0,,0,ASK
+61,time,What time is it?,กี่โมงแล้วครับ,kìi moong lɛ́ɛo khráp,0,,0,SEED
+62,time,It's two in the afternoon.,บ่ายสองโมงแล้วครับ,bàai sɔ̌ɔng moong lɛ́ɛo khráp,0,,0,SEED
+63,time,What time does the shop open?,ร้านเปิดกี่โมงครับ,ráan pə̀ət kìi moong khráp,0,,0,SEED
+64,time,What time does it close?,ปิดกี่โมงครับ,pìt kìi moong khráp,0,,0,SEED
+65,time,What day is it today?,วันนี้วันอะไรครับ,wan-níi wan à-rai khráp,0,,0,SEED
+66,time,How long does it take?,ใช้เวลานานเท่าไหร่ครับ,chái wee-laa naan thâo-rài khráp,0,,0,SEED
+67,time,Please wait a moment.,รอสักครู่นะครับ,rɔɔ sàk-khrûu ná khráp,0,,0,SEED
+68,time,Sorry I'm late.,ขอโทษที่มาสายครับ,khɔ̌ɔ-thôot thîi maa sǎai khráp,0,,0,SEED
+69,time,See you tomorrow at nine.,พรุ่งนี้เจอกันเก้าโมงนะครับ,phrûng-níi jəə kan kâao moong ná khráp,0,,0,SEED
+70,time,When are you free?,คุณว่างเมื่อไหร่ครับ,khun wâang mʉ̂a-rài khráp,0,,0,ASK
+71,plans,What are you doing this weekend?,เสาร์อาทิตย์นี้คุณจะทำอะไรครับ,sǎo-aa-thít níi khun jà tham à-rai khráp,0,,0,ASK
+72,plans,Tomorrow I'm going to the market.,พรุ่งนี้ผมจะไปตลาดครับ,phrûng-níi phǒm jà pai tà-làat khráp,0,,0,SEED
+73,plans,Do you want to come along?,ไปด้วยกันไหมครับ,pai dûai kan mái khráp,0,,0,SEED
+74,plans,Shall we go eat?,ไปกินข้าวกันไหมครับ,pai kin khâao kan mái khráp,0,,0,SEED
+75,plans,I'd like to go to Chiang Mai.,ผมอยากไปเชียงใหม่ครับ,phǒm yàak pai chiang-mài khráp,0,,0,SEED
+76,plans,Where would you like to go?,คุณอยากไปไหนครับ,khun yàak pai nǎi khráp,0,,0,ASK
+77,plans,I'm not sure yet.,ยังไม่แน่ใจครับ,yang mâi nɛ̂ɛ-jai khráp,0,,0,SEED
+78,plans,Let's meet here.,เจอกันที่นี่นะครับ,jəə kan thîi-nîi ná khráp,0,,0,SEED
+79,plans,"Sorry, I'm busy tomorrow.",ขอโทษครับ พรุ่งนี้ผมไม่ว่าง,"khɔ̌ɔ-thôot khráp, phrûng-níi phǒm mâi wâang",0,,0,SEED
+80,plans,Sounds great.,ดีเลยครับ,dii ləəi khráp,0,,0,SEED
+81,feelings,I'm so glad.,ผมดีใจมากครับ,phǒm dii-jai mâak khráp,0,,0,SEED
+82,feelings,I'm tired.,ผมเหนื่อยครับ,phǒm nʉ̀ai khráp,0,,0,SEED
+83,feelings,I'm getting hungry.,ผมหิวแล้วครับ,phǒm hǐu lɛ́ɛo khráp,0,,0,SEED
+84,feelings,I miss home a little.,ผมคิดถึงบ้านนิดหน่อยครับ,phǒm khít-thʉ̌ng bâan nít-nɔ̀i khráp,0,,0,SEED
+85,feelings,I don't feel very well.,ผมไม่ค่อยสบายครับ,phǒm mâi khɔ̂i sà-baai khráp,0,,0,SEED
+86,feelings,I'm a little worried.,ผมกังวลนิดหน่อยครับ,phǒm kang-won nít-nɔ̀i khráp,0,,0,SEED
+87,feelings,Don't worry.,ไม่ต้องห่วงครับ,mâi tɔ̂ng hùang khráp,0,,0,SEED
+88,feelings,What's the matter?,เป็นอะไรไปครับ,pen à-rai pai khráp,0,,0,ASK
+89,feelings,How are you feeling today?,วันนี้รู้สึกยังไงบ้างครับ,wan-níi rúu-sʉ̀k yang-ngai bâang khráp,0,,0,ASK
+90,feelings,I'm having a lot of fun.,ผมสนุกมากครับ,phǒm sà-nùk mâak khráp,0,,0,SEED
+91,work,What do you do for work?,คุณทำงานอะไรครับ,khun tham-ngaan à-rai khráp,0,,0,ASK
+92,work,I work for a company.,ผมทำงานบริษัทครับ,phǒm tham-ngaan bɔɔ-rí-sàt khráp,0,,0,SEED
+93,work,I work with computers.,ผมทำงานเกี่ยวกับคอมพิวเตอร์ครับ,phǒm tham-ngaan kìao-kàp khɔm-phiu-tə̂ə khráp,0,,0,SEED
+94,work,I work from home.,ผมทำงานที่บ้านครับ,phǒm tham-ngaan thîi bâan khráp,0,,0,SEED
+95,work,Do you like your job?,คุณชอบงานที่ทำไหมครับ,khun chɔ̂ɔp ngaan thîi tham mái khráp,0,,0,ASK
+96,work,I'm busy with work this week.,อาทิตย์นี้ผมงานยุ่งครับ,aa-thít níi phǒm ngaan yûng khráp,0,,0,SEED
+97,work,How long have you worked here?,คุณทำงานที่นี่มานานแค่ไหนแล้วครับ,khun tham-ngaan thîi-nîi maa naan khɛ̂ɛ-nǎi lɛ́ɛo khráp,0,,0,ASK
+98,work,I'm on vacation right now.,ตอนนี้ผมลาพักร้อนครับ,tɔɔn-níi phǒm laa-phák-rɔ́ɔn khráp,0,,0,SEED
+99,work,What time do you finish work?,คุณเลิกงานกี่โมงครับ,khun lə̂ək ngaan kìi moong khráp,0,,0,SEED
+100,work,You can do it! Keep going!,สู้ๆนะครับ,sûu sûu ná khráp,0,,0,SEED
+101,travel,I have a reservation.,ผมจองไว้แล้วครับ,phǒm jɔɔng wái lɛ́ɛo khráp,0,,0,SEED
+102,travel,I'd like a room for three nights.,ผมอยากได้ห้องสามคืนครับ,phǒm yàak dâai hɔ̂ng sǎam khʉʉn khráp,0,,0,SEED
+103,travel,What time is checkout?,เช็คเอาท์กี่โมงครับ,chék-áo kìi moong khráp,0,,0,SEED
+104,travel,Where can I buy a ticket?,ซื้อตั๋วได้ที่ไหนครับ,sʉ́ʉ tǔa dâai thîi-nǎi khráp,0,,0,SEED
+105,travel,"One ticket to Chiang Mai, please.",ขอตั๋วไปเชียงใหม่หนึ่งใบครับ,khɔ̌ɔ tǔa pai chiang-mài nʉ̀ng bai khráp,0,,0,SEED
+106,travel,What time does the bus leave?,รถออกกี่โมงครับ,rót ɔ̀ɔk kìi moong khráp,0,,0,SEED
+107,travel,Does this bus go to the airport?,รถคันนี้ไปสนามบินไหมครับ,rót khan níi pai sà-nǎam-bin mái khráp,0,,0,SEED
+108,travel,Is there Wi-Fi?,มีไวไฟไหมครับ,mii wai-fai mái khráp,0,,0,SEED
+109,travel,Any places you'd recommend visiting?,มีที่เที่ยวที่ไหนแนะนำบ้างครับ,mii thîi-thîao thîi-nǎi nɛ́-nam bâang khráp,0,,0,ASK
+110,travel,Could you take a photo for me?,ช่วยถ่ายรูปให้หน่อยได้ไหมครับ,chûai thàai-rûup hâi nɔ̀i dâai mái khráp,0,,0,SEED
+111,small-talk,"It's really hot today, isn't it?",วันนี้ร้อนมากเลยนะครับ,wan-níi rɔ́ɔn mâak ləəi ná khráp,0,,0,SEED
+112,small-talk,Is it going to rain?,ฝนจะตกไหมครับ,fǒn jà tòk mái khráp,0,,0,SEED
+113,small-talk,Thailand is beautiful.,เมืองไทยสวยมากครับ,mʉang-thai sǔai mâak khráp,0,,0,SEED
+114,small-talk,People here are very kind.,คนที่นี่ใจดีมากครับ,khon thîi-nîi jai-dii mâak khráp,0,,0,SEED
+115,small-talk,How long have you lived here?,คุณอยู่ที่นี่มากี่ปีแล้วครับ,khun yùu thîi-nîi maa kìi pii lɛ́ɛo khráp,0,,0,ASK
+116,small-talk,How many brothers and sisters do you have?,คุณมีพี่น้องกี่คนครับ,khun mii phîi-nɔ́ɔng kìi khon khráp,0,,0,ASK
+117,small-talk,Really?,จริงเหรอครับ,jing rə̌ə khráp,0,,0,SEED
+118,small-talk,That's great!,ดีจังเลยครับ,dii jang ləəi khráp,0,,0,SEED
+119,small-talk,What do you like to do in your free time?,ว่างๆคุณชอบทำอะไรครับ,wâang wâang khun chɔ̂ɔp tham à-rai khráp,0,,0,ASK
+120,small-talk,It was nice talking with you.,ดีใจที่ได้คุยกับคุณครับ,dii-jai thîi dâai khui kàp khun khráp,0,,0,SEED

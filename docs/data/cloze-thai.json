@@ -1,0 +1,4006 @@
+{
+ "language": "thai",
+ "bcp47": "th-TH",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "ผม____เข้าใจครับ",
+   "answer": "ไม่",
+   "en": "I don't understand.",
+   "gloss": "not, no"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____ชอบกาแฟเย็น",
+   "answer": "ฉัน",
+   "en": "I like iced coffee.",
+   "gloss": "I, me (mostly women; men say ผม)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ครับ ผมเป็นคนอเมริกัน",
+   "answer": "ใช่",
+   "en": "Yes, I'm American.",
+   "gloss": "yes, that's right; to be (so)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "นี่คือ____ครับ",
+   "answer": "อะไร",
+   "en": "What is this?",
+   "gloss": "what; something"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "ร้อน____วันนี้",
+   "answer": "นะ",
+   "en": "It's hot today, huh.",
+   "gloss": "softening particle (okay?, you know)"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "____ชื่ออะไรครับ",
+   "answer": "คุณ",
+   "en": "What's your name?",
+   "gloss": "you (polite); Mr., Ms."
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "ผมกินข้าว____ครับ",
+   "answer": "แล้ว",
+   "en": "I've already eaten.",
+   "gloss": "already; and then"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "ผมพูดไทย____นิดหน่อย",
+   "answer": "ได้",
+   "en": "I can speak a little Thai.",
+   "gloss": "can; to get; okay"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "ผมจะ____ตลาดครับ",
+   "answer": "ไป",
+   "en": "I'm going to the market.",
+   "gloss": "to go"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "____หิวมากครับ",
+   "answer": "ผม",
+   "en": "I'm very hungry.",
+   "gloss": "I, me (men); also hair"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "ผมคิด____ดีครับ",
+   "answer": "ว่า",
+   "en": "I think it's good.",
+   "gloss": "that (introduces what is said or thought)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "ขอบคุณมาก____",
+   "answer": "ครับ",
+   "en": "Thank you very much.",
+   "gloss": "polite ending for men; yes"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "หิว____ครับ",
+   "answer": "ไหม",
+   "en": "Are you hungry?",
+   "gloss": "yes-no question particle (often written มั้ย)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "ผมไม่____ครับ",
+   "answer": "รู้",
+   "en": "I don't know.",
+   "gloss": "to know"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____แพงมาก",
+   "answer": "มัน",
+   "en": "It's very expensive.",
+   "gloss": "it"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "____ของคุณครับ",
+   "answer": "นี่",
+   "en": "This is yours.",
+   "gloss": "this; here, look"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "พรุ่งนี้____ได้ไหมครับ",
+   "answer": "มา",
+   "en": "Can you come tomorrow?",
+   "gloss": "to come"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "มานั่งตรงนี้____",
+   "answer": "สิ",
+   "en": "Come sit here.",
+   "gloss": "do it! (urging particle)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ครับ ไม่มีปัญหา",
+   "answer": "โอเค",
+   "en": "Okay, no problem.",
+   "gloss": "okay"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "อร่อยมาก____",
+   "answer": "เลย",
+   "en": "It's really delicious.",
+   "gloss": "at all; really, so; right away"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "ผม____ชอบครับ",
+   "answer": "ก็",
+   "en": "I like it too.",
+   "gloss": "also, then, well"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "แล้วคุณ____ครับ",
+   "answer": "ล่ะ",
+   "en": "What about you?",
+   "gloss": "what about...? (question softener)"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "____ สวยมาก",
+   "answer": "โอ้",
+   "en": "Oh, it's beautiful!",
+   "gloss": "oh!"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "____ห้องว่างไหมครับ",
+   "answer": "มี",
+   "en": "Do you have a free room?",
+   "gloss": "to have; there is"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "ใช่____ ฉันเป็นครู",
+   "answer": "ค่ะ",
+   "en": "Yes, I'm a teacher.",
+   "gloss": "polite ending for women (statements); yes"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "____เป็นคนใจดี",
+   "answer": "เธอ",
+   "en": "She is a kind person.",
+   "gloss": "she, her; you (to a close friend)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "พรุ่งนี้ผม____ไปทะเล",
+   "answer": "จะ",
+   "en": "Tomorrow I'll go to the beach.",
+   "gloss": "will, going to"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "เขาแต่งงานแล้ว____",
+   "answer": "เหรอ",
+   "en": "He's already married?",
+   "gloss": "really? (question tag)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "คุณ____อะไรอยู่ครับ",
+   "answer": "ทำ",
+   "en": "What are you doing?",
+   "gloss": "to do, make"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "คุณขับรถ____ไหม",
+   "answer": "เป็น",
+   "en": "Do you know how to drive?",
+   "gloss": "to be (a role); know how to"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "ร้านนี้____มาก",
+   "answer": "ดี",
+   "en": "This shop is very good.",
+   "gloss": "good"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "____อันนี้ครับ",
+   "answer": "เอา",
+   "en": "I'll take this one.",
+   "gloss": "to take, want (I'll have)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "____ๆผมไม่หิว",
+   "answer": "จริง",
+   "en": "Actually, I'm not hungry.",
+   "gloss": "true, real; really"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "____ รอด้วย",
+   "answer": "เฮ้",
+   "en": "Hey, wait for me!",
+   "gloss": "hey"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "อร่อย____เผ็ดมาก",
+   "answer": "แต่",
+   "en": "Tasty but very spicy.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "____ที่ช่วยครับ",
+   "answer": "ขอบคุณ",
+   "en": "Thanks for helping.",
+   "gloss": "thank you"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "____ครับ ห้องน้ำอยู่ไหน",
+   "answer": "ขอโทษ",
+   "en": "Excuse me, where's the bathroom?",
+   "gloss": "sorry; excuse me"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "เป็น____บ้าง",
+   "answer": "ไง",
+   "en": "How's it going?",
+   "gloss": "how?; so (short for ยังไง)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____เป็นเพื่อนผม",
+   "answer": "เขา",
+   "en": "He's my friend.",
+   "gloss": "he, she, they"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "____ไปกันเลย",
+   "answer": "งั้น",
+   "en": "Then let's go now.",
+   "gloss": "in that case, then (short for อย่างนั้น)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "ผม____โรงแรมแถวนี้",
+   "answer": "อยู่",
+   "en": "I'm staying at a hotel nearby.",
+   "gloss": "to be at, stay, live; -ing"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "ไปกินข้าว____ไหม",
+   "answer": "กัน",
+   "en": "Want to go eat together?",
+   "gloss": "together, each other; let's"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "ผมรอ____ร้านกาแฟ",
+   "answer": "ที่",
+   "en": "I'll wait at the cafe.",
+   "gloss": "at; that, which; place"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "____ไปกันเถอะ",
+   "answer": "เรา",
+   "en": "Let's go.",
+   "gloss": "we, us"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "นี่____เพื่อนผม",
+   "answer": "คือ",
+   "en": "This is my friend.",
+   "gloss": "is, that is; namely"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "____อะไรครับ",
+   "answer": "นั่น",
+   "en": "What's that?",
+   "gloss": "that (over there)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____จะไปไหน",
+   "answer": "นาย",
+   "en": "Where are you going, man?",
+   "gloss": "you (to a male friend); Mr."
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "กลับบ้าน____",
+   "answer": "เถอะ",
+   "en": "Let's go home.",
+   "gloss": "let's; go ahead (urging)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "ร้อน____ครับ",
+   "answer": "มาก",
+   "en": "It's very hot.",
+   "gloss": "very, a lot"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "ผมชอบชา____กาแฟ",
+   "answer": "และ",
+   "en": "I like tea and coffee.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "ร้าน____อร่อย",
+   "answer": "นี้",
+   "en": "This shop is tasty.",
+   "gloss": "this (after a noun)"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "ผมไป____ได้ไหม",
+   "answer": "ด้วย",
+   "en": "Can I come too?",
+   "gloss": "also, too; with; please"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "ผม____ไปแล้วครับ",
+   "answer": "ต้อง",
+   "en": "I have to go now.",
+   "gloss": "must, have to"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "ชา____กาแฟครับ",
+   "answer": "หรือ",
+   "en": "Tea or coffee?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "____ร้านปิดครับ",
+   "answer": "ทำไม",
+   "en": "Why is the shop closed?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "____ผมมาครับ",
+   "answer": "เดี๋ยว",
+   "en": "I'll be right back.",
+   "gloss": "in a moment; wait"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "____ครับ ไม่ต้องห่วง",
+   "answer": "ไม่เป็นไร",
+   "en": "It's okay, don't worry.",
+   "gloss": "it's okay, never mind, you're welcome"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____รถตรงนี้ครับ",
+   "answer": "ขึ้น",
+   "en": "Get on the bus here.",
+   "gloss": "to go up, get on"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ ผมไม่แน่ใจ",
+   "answer": "เอ่อ",
+   "en": "Um, I'm not sure.",
+   "gloss": "um, uh"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ น่าสนใจนะ",
+   "answer": "อืม",
+   "en": "Hmm, that's interesting.",
+   "gloss": "hmm, mm"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "ไปสนามบิน____ครับ",
+   "answer": "ยังไง",
+   "en": "How do I get to the airport?",
+   "gloss": "how (spoken form of อย่างไร)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "____ครับ ยินดีที่ได้รู้จัก",
+   "answer": "สวัสดี",
+   "en": "Hello, nice to meet you.",
+   "gloss": "hello; goodbye"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "ร้าน____ปิดแล้ว",
+   "answer": "นั้น",
+   "en": "That shop is closed now.",
+   "gloss": "that (after a noun)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "ผม____ไทยไม่เก่ง",
+   "answer": "พูด",
+   "en": "I don't speak Thai well.",
+   "gloss": "to speak, say"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____ลืมนะครับ",
+   "answer": "อย่า",
+   "en": "Don't forget!",
+   "gloss": "don't"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "ผมชอบ____เพลงไทย",
+   "answer": "ฟัง",
+   "en": "I like listening to Thai music.",
+   "gloss": "to listen"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "ผม____ว่าไม่ไกล",
+   "answer": "คิด",
+   "en": "I think it's not far.",
+   "gloss": "to think"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "คุณจะไปไหน____",
+   "answer": "คะ",
+   "en": "Where are you going?",
+   "gloss": "polite ending for women (questions)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "ผม____แล้วครับ",
+   "answer": "เข้าใจ",
+   "en": "I understand now.",
+   "gloss": "to understand"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "เขาพูด____มาก",
+   "answer": "เร็ว",
+   "en": "He speaks very fast.",
+   "gloss": "fast, quick"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "ขอ____หน่อยได้ไหม",
+   "answer": "ดู",
+   "en": "Can I take a look?",
+   "gloss": "to look, watch"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "โอ้ ____ สวยมาก",
+   "answer": "พระเจ้า",
+   "en": "Oh my God, it's beautiful!",
+   "gloss": "God; oh my God!"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "นั่น____ครับ",
+   "answer": "ใคร",
+   "en": "Who is that?",
+   "gloss": "who; anyone"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "ผม____ที่อเมริกา",
+   "answer": "เกิด",
+   "en": "I was born in America.",
+   "gloss": "to happen; be born"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "ผมไป____นะครับ",
+   "answer": "ก่อน",
+   "en": "I'm heading off first.",
+   "gloss": "before; first"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "ร้านนี้____เยอะมาก",
+   "answer": "คน",
+   "en": "This shop is very crowded.",
+   "gloss": "person; classifier for people"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "ผม____ของขวัญเธอ",
+   "answer": "ให้",
+   "en": "I gave her a gift.",
+   "gloss": "to give; let; for"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "นี่กระเป๋า____ผม",
+   "answer": "ของ",
+   "en": "This is my bag.",
+   "gloss": "of, belonging to; thing"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "____ผมเป็นครู",
+   "answer": "พ่อ",
+   "en": "My dad is a teacher.",
+   "gloss": "father, dad"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "หนังเรื่องนี้____ดู",
+   "answer": "น่า",
+   "en": "This movie looks worth seeing.",
+   "gloss": "worth -ing, -able (น่ารัก = cute)"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "____ครับ ผมแค่ดูเฉยๆ",
+   "answer": "เปล่า",
+   "en": "No, I'm just looking.",
+   "gloss": "no (denying); empty, plain"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "ผมแค่เหนื่อย____",
+   "answer": "น่ะ",
+   "en": "I'm just tired, that's all.",
+   "gloss": "you see, I mean (soft emphasis)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "____ผมทำอาหารเก่ง",
+   "answer": "แม่",
+   "en": "My mom is a great cook.",
+   "gloss": "mother, mom"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "ไม่แพง____ครับ",
+   "answer": "หรอก",
+   "en": "It's not that expensive.",
+   "gloss": "not really (softens a negative)"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "____ห้องร้อนมาก",
+   "answer": "ใน",
+   "en": "It's very hot in the room.",
+   "gloss": "in, inside"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "____นิดเดียวครับ",
+   "answer": "แค่",
+   "en": "Just a little bit.",
+   "gloss": "just, only"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "____กี่โมงครับ",
+   "answer": "ตอนนี้",
+   "en": "What time is it now?",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "____มาได้เลยครับ",
+   "answer": "เข้า",
+   "en": "Come on in.",
+   "gloss": "to enter, go in"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "ช่วย____ทางหน่อยครับ",
+   "answer": "บอก",
+   "en": "Could you tell me the way?",
+   "gloss": "to tell"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "____แล้ว ผมลืมกระเป๋า",
+   "answer": "ตาย",
+   "en": "Oh no, I forgot my bag!",
+   "gloss": "to die (ตายแล้ว = oh no!)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "____เป็นอาจารย์ของผม",
+   "answer": "ท่าน",
+   "en": "He is my professor.",
+   "gloss": "you, he, she (very respectful); sir"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "____ตรงนี้ครับ",
+   "answer": "หยุด",
+   "en": "Stop here, please.",
+   "gloss": "to stop"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "ผมมาเมืองไทย____ที่แล้ว",
+   "answer": "ปี",
+   "en": "I came to Thailand last year.",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "____ครับ ไม่มีปัญหา",
+   "answer": "แน่นอน",
+   "en": "Of course, no problem.",
+   "gloss": "certainly, of course"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "ผมไป____เพื่อน",
+   "answer": "กับ",
+   "en": "I'm going with a friend.",
+   "gloss": "with, and"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "คุณจะไป____ครับ",
+   "answer": "ไหน",
+   "en": "Where are you going?",
+   "gloss": "where; which"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "____สวยมาก",
+   "answer": "ที่นี่",
+   "en": "It's very beautiful here.",
+   "gloss": "here, this place"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "ขอ____แก้วหนึ่งครับ",
+   "answer": "อีก",
+   "en": "One more glass, please.",
+   "gloss": "again, more, another"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "____ถอดรองเท้า",
+   "answer": "โปรด",
+   "en": "Please remove your shoes.",
+   "gloss": "please (formal, on signs)"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "____ฝนตก ผมไม่ไป",
+   "answer": "ถ้า",
+   "en": "If it rains, I won't go.",
+   "gloss": "if"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "ทำ____นี้ถูกไหมครับ",
+   "answer": "อย่าง",
+   "en": "Is this the right way to do it?",
+   "gloss": "kind, type; like, as"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____ผมหน่อยได้ไหม",
+   "answer": "ช่วย",
+   "en": "Can you help me?",
+   "gloss": "to help; please (ช่วย...หน่อย)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "ขอลองอีก____ครับ",
+   "answer": "ที",
+   "en": "Let me try once more.",
+   "gloss": "time, turn (อีกที = once more)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "____นี้สำคัญมาก",
+   "answer": "เรื่อง",
+   "en": "This matter is very important.",
+   "gloss": "story, matter; about"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "ร้อนเป็น____เลย",
+   "answer": "บ้า",
+   "en": "It's crazy hot.",
+   "gloss": "crazy"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "ผมทำ____ครับ",
+   "answer": "เอง",
+   "en": "I made it myself.",
+   "gloss": "oneself; just, only"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "งานนี้____มาก",
+   "answer": "เยี่ยม",
+   "en": "This work is excellent.",
+   "gloss": "excellent, great"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "คุณ____อันนี้ไหม",
+   "answer": "หมายถึง",
+   "en": "Do you mean this one?",
+   "gloss": "to mean, refer to"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "ผมจะ____ไปข้างนอก",
+   "answer": "ออก",
+   "en": "I'm going outside.",
+   "gloss": "to go out, leave"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "____ กินข้าวหรือยัง",
+   "answer": "ที่รัก",
+   "en": "Honey, have you eaten?",
+   "gloss": "darling, honey"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "ผมจะ____บ้านพรุ่งนี้",
+   "answer": "กลับ",
+   "en": "I'm going home tomorrow.",
+   "gloss": "to return, go back"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "คุณ____กุญแจผมไหม",
+   "answer": "เห็น",
+   "en": "Have you seen my keys?",
+   "gloss": "to see"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "อันนี้ถูก____",
+   "answer": "กว่า",
+   "en": "This one is cheaper.",
+   "gloss": "more than, -er"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "____คุณมาจากไหน",
+   "answer": "พวก",
+   "en": "Where are you all from?",
+   "gloss": "group; plural marker for people"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "ผม____ไปครับ",
+   "answer": "กำลัง",
+   "en": "I'm on my way.",
+   "gloss": "in the middle of (-ing); power"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "____ครับ เจอกันพรุ่งนี้",
+   "answer": "ตกลง",
+   "en": "Okay, see you tomorrow.",
+   "gloss": "to agree; okay, deal"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "____ เข้าใจแล้ว",
+   "answer": "อ้อ",
+   "en": "Oh, I get it now.",
+   "gloss": "oh, I see (also อ๋อ)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "คุณ____อะไรครับ",
+   "answer": "ต้องการ",
+   "en": "What would you like?",
+   "gloss": "to want, need (formal)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "ช่วยพูดช้า____ครับ",
+   "answer": "หน่อย",
+   "en": "Please speak a little slower.",
+   "gloss": "a little; please (softens a request)"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "____ผมอยู่กรุงเทพฯ",
+   "answer": "เพื่อน",
+   "en": "My friend lives in Bangkok.",
+   "gloss": "friend"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "ที่นี่ของ____มาก",
+   "answer": "ถูก",
+   "en": "Things here are very cheap.",
+   "gloss": "cheap; correct"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "ผม____ไม่หิว",
+   "answer": "ยัง",
+   "en": "I'm not hungry yet.",
+   "gloss": "still, yet"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "มี____อื่นไหมครับ",
+   "answer": "แบบ",
+   "en": "Do you have another style?",
+   "gloss": "style, type, like"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "กิน____ เดี๋ยวเย็น",
+   "answer": "ซะ",
+   "en": "Eat up before it gets cold.",
+   "gloss": "go ahead and (urging)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "ผม____เมืองไทย",
+   "answer": "รัก",
+   "en": "I love Thailand.",
+   "gloss": "to love"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "ผม____ไปทะเล",
+   "answer": "อยาก",
+   "en": "I want to go to the beach.",
+   "gloss": "to want to"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "ไป____นี้ครับ",
+   "answer": "ทาง",
+   "en": "Go this way.",
+   "gloss": "way, path, direction"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "____กันพรุ่งนี้นะ",
+   "answer": "เจอ",
+   "en": "See you tomorrow.",
+   "gloss": "to meet, find"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "ผมจะอยู่ห้า____",
+   "answer": "วัน",
+   "en": "I'll stay five days.",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "ร้อน____เลย",
+   "answer": "จัง",
+   "en": "It's so hot!",
+   "gloss": "so, really (casual)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "ผมมา____อเมริกา",
+   "answer": "จาก",
+   "en": "I'm from America.",
+   "gloss": "from"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "____มากนะ",
+   "answer": "ขอบใจ",
+   "en": "Thanks a lot.",
+   "gloss": "thanks (to someone younger)"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "ผมไม่____เลย",
+   "answer": "เชื่อ",
+   "en": "I can't believe it.",
+   "gloss": "to believe"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "ผม____รถเมล์อยู่",
+   "answer": "รอ",
+   "en": "I'm waiting for the bus.",
+   "gloss": "to wait"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "คุณมี____กี่คนครับ",
+   "answer": "ลูก",
+   "en": "How many kids do you have?",
+   "gloss": "child (son or daughter)"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "____น้ำแข็งหน่อยครับ",
+   "answer": "ขอ",
+   "en": "Some ice, please.",
+   "gloss": "to ask for; may I"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "ผมไม่ไป____ฝนตก",
+   "answer": "เพราะ",
+   "en": "I'm not going because it's raining.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "มีอะไร____ครับ",
+   "answer": "บ้าง",
+   "en": "What do you have?",
+   "gloss": "some; any (in questions)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "____ที่ได้รู้จักครับ",
+   "answer": "ยินดี",
+   "en": "Nice to meet you.",
+   "gloss": "glad, pleased"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "____เช้าผมดื่มกาแฟ",
+   "answer": "ตอน",
+   "en": "In the morning I drink coffee.",
+   "gloss": "time, period; episode"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "____ สวยจังเลย",
+   "answer": "ว้าว",
+   "en": "Wow, so pretty!",
+   "gloss": "wow"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "____กินข้าวหรือยัง",
+   "answer": "แก",
+   "en": "Have you eaten yet?",
+   "gloss": "you (very casual, close friends)"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "ฝนตก ____ผมอยู่บ้าน",
+   "answer": "ดังนั้น",
+   "en": "It rained, so I stayed home.",
+   "gloss": "therefore, so"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "นี่____บ้านผม",
+   "answer": "แหละ",
+   "en": "This is my house, right here.",
+   "gloss": "that's it, exactly (emphasis)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "เก็บ____ก่อนนะ",
+   "answer": "ไว้",
+   "en": "Keep it for now.",
+   "gloss": "to keep, put (for later)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "ผม____ด้วยครับ",
+   "answer": "เสียใจ",
+   "en": "I'm sorry to hear that.",
+   "gloss": "sorry, sad"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "ผม____โรงแรมแล้ว",
+   "answer": "ถึง",
+   "en": "I've arrived at the hotel.",
+   "gloss": "to arrive; to, until"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "____ทีนะ ผมลืม",
+   "answer": "โทษ",
+   "en": "Sorry, I forgot.",
+   "gloss": "blame, fault (โทษที = sorry)"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "ร้านนี้____อะไรครับ",
+   "answer": "ชื่อ",
+   "en": "What's this shop called?",
+   "gloss": "name; to be named"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "คุณพัก____ครับ",
+   "answer": "ที่ไหน",
+   "en": "Where are you staying?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "อัน____เท่าไหร่",
+   "answer": "เนี่ย",
+   "en": "How much is this one here?",
+   "gloss": "this here (casual emphasis)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "มากินข้าวกัน____",
+   "answer": "จ้ะ",
+   "en": "Come and eat, dear.",
+   "gloss": "friendly polite ending (yes, dear)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "____ชื่ออะไรจ๊ะ",
+   "answer": "หนู",
+   "en": "What's your name, sweetie?",
+   "gloss": "mouse; I or you (girls, children)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "____ครับ ขอเมนูหน่อย",
+   "answer": "พี่",
+   "en": "Excuse me, the menu, please.",
+   "gloss": "older sibling; polite \"you\" for someone older"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "____ ไปด้วยก็ได้",
+   "answer": "เออ",
+   "en": "Yeah, I could come along.",
+   "gloss": "yeah (very casual)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "ผมไม่มี____ครับ",
+   "answer": "เวลา",
+   "en": "I don't have time.",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "____ไปเลยครับ",
+   "answer": "ตรง",
+   "en": "Go straight ahead.",
+   "gloss": "straight; exactly, at"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "ผม____กุญแจไม่เจอ",
+   "answer": "หา",
+   "en": "I can't find my keys.",
+   "gloss": "to look for"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "ผมมาที่นี่____แรก",
+   "answer": "ครั้ง",
+   "en": "This is my first time here.",
+   "gloss": "time (occurrence)"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "คุณ____ไหมครับ",
+   "answer": "แน่ใจ",
+   "en": "Are you sure?",
+   "gloss": "sure, certain"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "ผมจะ____ป้ายหน้า",
+   "answer": "ลง",
+   "en": "I'll get off at the next stop.",
+   "gloss": "to go down, get off"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "สวัสดีครับ____",
+   "answer": "ทุกคน",
+   "en": "Hello, everyone.",
+   "gloss": "everyone"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "ผม____ชื่อคุณไม่ได้",
+   "answer": "จำ",
+   "en": "I can't remember your name.",
+   "gloss": "to remember"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "____ๆชอบไอศกรีม",
+   "answer": "เด็ก",
+   "en": "Kids love ice cream.",
+   "gloss": "child, kid"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "____แล้วครับ ขอบคุณ",
+   "answer": "พอ",
+   "en": "That's enough, thanks.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "รอห้า____ครับ",
+   "answer": "นาที",
+   "en": "Wait five minutes.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "____ไหมครับ",
+   "answer": "ได้ยิน",
+   "en": "Can you hear me?",
+   "gloss": "to hear"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "ไป____เลย",
+   "answer": "เดี๋ยวนี้",
+   "en": "Go right now.",
+   "gloss": "right now; these days"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "เขามา____ครับ",
+   "answer": "แน่",
+   "en": "He's definitely coming.",
+   "gloss": "sure, definitely"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "ขอกาแฟ____แก้วครับ",
+   "answer": "หนึ่ง",
+   "en": "One coffee, please.",
+   "gloss": "one"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "ผมก็ชอบ____",
+   "answer": "เหมือนกัน",
+   "en": "I like it too.",
+   "gloss": "too, likewise; the same"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "____ ได้ยินไหม",
+   "answer": "ฮัลโหล",
+   "en": "Hello, can you hear me?",
+   "gloss": "hello (on the phone)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "____ก่อนครับ",
+   "answer": "ใจเย็น",
+   "en": "Calm down a moment.",
+   "gloss": "calm, patient (calm down!)"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "____ผมตรงนี้ได้ไหม",
+   "answer": "ปล่อย",
+   "en": "Can you drop me off here?",
+   "gloss": "to let go, release; drop off"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "____เป็นคนไทย",
+   "answer": "พวกเขา",
+   "en": "They are Thai.",
+   "gloss": "they, them"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "อันนี้____คุณครับ",
+   "answer": "สำหรับ",
+   "en": "This is for you.",
+   "gloss": "for"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "____หรือยังครับ",
+   "answer": "พร้อม",
+   "en": "Are you ready?",
+   "gloss": "ready"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "คำตอบนี้____ไหม",
+   "answer": "ถูกต้อง",
+   "en": "Is this answer correct?",
+   "gloss": "correct"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "____ผมมาครับ",
+   "answer": "ตาม",
+   "en": "Follow me.",
+   "gloss": "to follow; according to"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "____ผมอยู่ไกล",
+   "answer": "บ้าน",
+   "en": "My home is far away.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "____มาจากอเมริกา",
+   "answer": "พวกเรา",
+   "en": "We're from America.",
+   "gloss": "we, all of us"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "____พรุ่งนี้ฝนตก",
+   "answer": "บางที",
+   "en": "Maybe it'll rain tomorrow.",
+   "gloss": "maybe; sometimes"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "ทุกคนที่บ้าน____ไหม",
+   "answer": "สบายดี",
+   "en": "Is everyone at home well?",
+   "gloss": "well, fine"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "____โอเคไหมครับ",
+   "answer": "ทุกอย่าง",
+   "en": "Is everything okay?",
+   "gloss": "everything"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "____ เจอกันนะ",
+   "answer": "บาย",
+   "en": "Bye, see you!",
+   "gloss": "bye"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "อากาศวันนี้____มาก",
+   "answer": "แย่",
+   "en": "The weather is awful today.",
+   "gloss": "bad, awful"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "เขา____พ่อมาก",
+   "answer": "เหมือน",
+   "en": "He looks a lot like his dad.",
+   "gloss": "like, similar, the same as"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "ผม____อาหารเผ็ด",
+   "answer": "ชอบ",
+   "en": "I like spicy food.",
+   "gloss": "to like"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "คุณ____ไปภูเก็ตไหม",
+   "answer": "เคย",
+   "en": "Have you ever been to Phuket?",
+   "gloss": "have ever; used to"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "ขอตั๋ว____ใบครับ",
+   "answer": "สอง",
+   "en": "Two tickets, please.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "ไม่มี____ครับ",
+   "answer": "ปัญหา",
+   "en": "No problem.",
+   "gloss": "problem"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "ไม่ต้อง____ผมนะ",
+   "answer": "ห่วง",
+   "en": "Don't worry about me.",
+   "gloss": "to worry about"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "ผมดื่มกาแฟ____วัน",
+   "answer": "ทุก",
+   "en": "I drink coffee every day.",
+   "gloss": "every"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "____ตรงนี้ได้ไหมครับ",
+   "answer": "นั่ง",
+   "en": "Can I sit here?",
+   "gloss": "to sit; to ride"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "เสื้อ____นี้เท่าไหร่",
+   "answer": "ตัว",
+   "en": "How much is this shirt?",
+   "gloss": "body; classifier for animals, clothes"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "ป้าย____คือป้ายอะไรครับ",
+   "answer": "ต่อไป",
+   "en": "What's the next stop?",
+   "gloss": "next; from now on"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "คุณ____ร้านนี้ไหม",
+   "answer": "รู้จัก",
+   "en": "Do you know this place?",
+   "gloss": "to know (a person, a place)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "____รถนะครับ",
+   "answer": "ระวัง",
+   "en": "Watch out for cars.",
+   "gloss": "to be careful; watch out"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "อันนี้ดี____",
+   "answer": "ที่สุด",
+   "en": "This one is the best.",
+   "gloss": "the most, -est"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "____นี้เรียกว่าอะไร",
+   "answer": "สิ่ง",
+   "en": "What is this thing called?",
+   "gloss": "thing"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "ผม____ดีขึ้นแล้ว",
+   "answer": "รู้สึก",
+   "en": "I feel better now.",
+   "gloss": "to feel"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "____ล่ะ ช่วยผมหน่อย",
+   "answer": "ขอร้อง",
+   "en": "Please, I'm begging you, help me.",
+   "gloss": "to beg, plead (please, I'm asking you)"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "____คนนั้นเป็นใคร",
+   "answer": "ผู้หญิง",
+   "en": "Who is that woman?",
+   "gloss": "woman, girl"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "____ผมไม่ชอบเผ็ด",
+   "answer": "ที่จริง",
+   "en": "Actually, I don't like spicy food.",
+   "gloss": "actually, in fact"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "____อากาศดีมาก",
+   "answer": "วันนี้",
+   "en": "The weather is great today.",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "ผม____ว่าจะมาอีก",
+   "answer": "สัญญา",
+   "en": "I promise I'll come again.",
+   "gloss": "to promise; contract"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "____เท่าไหร่ครับ",
+   "answer": "ทั้งหมด",
+   "en": "How much is it altogether?",
+   "gloss": "all, in total"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "บอก____มาเถอะ",
+   "answer": "ความจริง",
+   "en": "Just tell the truth.",
+   "gloss": "the truth; actually"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "ขอให้____นะครับ",
+   "answer": "โชคดี",
+   "en": "I wish you good luck.",
+   "gloss": "lucky; good luck!"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "ใส่น้ำตาล____ครับ",
+   "answer": "น้อย",
+   "en": "Just a little sugar, please.",
+   "gloss": "little, few"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "อย่า____นะ",
+   "answer": "โกหก",
+   "en": "Don't lie to me.",
+   "gloss": "to lie"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "อาทิตย์____ผมไปเชียงใหม่",
+   "answer": "ที่แล้ว",
+   "en": "Last week I went to Chiang Mai.",
+   "gloss": "last (week, month, year)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "____ครับทุกคน",
+   "answer": "อรุณสวัสดิ์",
+   "en": "Good morning, everyone.",
+   "gloss": "good morning (formal)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "ใช้เวลาสอง____",
+   "answer": "ชั่วโมง",
+   "en": "It takes two hours.",
+   "gloss": "hour"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "ผมมาถึง____สองวันก่อน",
+   "answer": "เมื่อ",
+   "en": "I arrived two days ago.",
+   "gloss": "when; ago"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "ผมต้องไปหา____",
+   "answer": "หมอ",
+   "en": "I need to see a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ เจ็บมาก",
+   "answer": "โอ๊ย",
+   "en": "Ouch, that really hurts.",
+   "gloss": "ouch!; oh no"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "____แอร์ได้ไหมครับ",
+   "answer": "เปิด",
+   "en": "Can you turn on the AC?",
+   "gloss": "to open; turn on"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "ทะเลที่นี่____มาก",
+   "answer": "สวย",
+   "en": "The sea here is beautiful.",
+   "gloss": "beautiful, pretty"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "ขอสอง____ครับ",
+   "answer": "อัน",
+   "en": "Two of these, please.",
+   "gloss": "piece, thing (general classifier)"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "พรุ่งนี้____ฝนตก",
+   "answer": "อาจจะ",
+   "en": "It might rain tomorrow.",
+   "gloss": "maybe, might"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "ผมจะอยู่ที่นี่หนึ่ง____",
+   "answer": "เดือน",
+   "en": "I'll be here for a month.",
+   "gloss": "month; moon"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "____นั่งครับ",
+   "answer": "เชิญ",
+   "en": "Please, have a seat.",
+   "gloss": "to invite; please (go ahead)"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "ผมเรียนไทย____คุยกับคนไทย",
+   "answer": "เพื่อ",
+   "en": "I study Thai to talk with Thai people.",
+   "gloss": "for, in order to"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "ทำ____เลยครับ",
+   "answer": "ต่อ",
+   "en": "Go ahead and continue.",
+   "gloss": "to continue; to connect"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "____ผมใจดีมาก",
+   "answer": "หัวหน้า",
+   "en": "My boss is very kind.",
+   "gloss": "boss, leader"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "ผม____หมา",
+   "answer": "กลัว",
+   "en": "I'm afraid of dogs.",
+   "gloss": "to be afraid"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "ห้องนี้____ดี",
+   "answer": "เงียบ",
+   "en": "This room is nice and quiet.",
+   "gloss": "quiet"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "คุณ____เท่าไหร่ครับ",
+   "answer": "อายุ",
+   "en": "How old are you?",
+   "gloss": "age"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "____แล้วครับ",
+   "answer": "เรียบร้อย",
+   "en": "It's all done.",
+   "gloss": "done, all set; neat"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "ปิด____ด้วยครับ",
+   "answer": "ประตู",
+   "en": "Please close the door.",
+   "gloss": "door, gate"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "____นะ เพื่อน",
+   "answer": "ลาก่อน",
+   "en": "Goodbye, my friend.",
+   "gloss": "goodbye (for a long time)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "รอ____ไหมครับ",
+   "answer": "นาน",
+   "en": "Did you wait long?",
+   "gloss": "long (time)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "ผมชอบ____กับคนไทย",
+   "answer": "คุย",
+   "en": "I like chatting with Thai people.",
+   "gloss": "to chat, talk"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "ผม____จัง ลืมอีกแล้ว",
+   "answer": "โง่",
+   "en": "How silly of me, I forgot again.",
+   "gloss": "stupid, silly"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "____ดังมาก",
+   "answer": "เสียง",
+   "en": "It's very loud.",
+   "gloss": "sound, voice"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "อันนี้ห้าสิบ____",
+   "answer": "บาท",
+   "en": "This one is fifty baht.",
+   "gloss": "baht (Thai money)"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "ผมเรียน____แล้ว",
+   "answer": "จบ",
+   "en": "I've finished school.",
+   "gloss": "to end, finish"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "ผมมาคน____ครับ",
+   "answer": "เดียว",
+   "en": "I came alone.",
+   "gloss": "single, only one"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "ผม____เองครับ",
+   "answer": "จัดการ",
+   "en": "I'll handle it myself.",
+   "gloss": "to manage, handle"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "ผม____นะ",
+   "answer": "ล้อเล่น",
+   "en": "I'm just kidding.",
+   "gloss": "to joke, kid"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "ช่วย____แท็กซี่ให้หน่อย",
+   "answer": "เรียก",
+   "en": "Could you call me a taxi?",
+   "gloss": "to call (name, summon)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "หมาตัวนี้____จัง",
+   "answer": "น่ารัก",
+   "en": "This dog is so cute.",
+   "gloss": "cute, lovely"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "ผมมีพี่น้อง____คน",
+   "answer": "สาม",
+   "en": "I have three siblings.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "อันนี้____มากครับ",
+   "answer": "สำคัญ",
+   "en": "This one is very important.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "____ชิมดูครับ",
+   "answer": "ลอง",
+   "en": "Have a taste.",
+   "gloss": "to try"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "ขอโทษ ผมพูด____",
+   "answer": "ผิด",
+   "en": "Sorry, I said it wrong.",
+   "gloss": "wrong"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "ผม____กระเป๋าไว้ในรถ",
+   "answer": "ลืม",
+   "en": "I left my bag in the car.",
+   "gloss": "to forget"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "หนัง____กี่โมงครับ",
+   "answer": "เริ่ม",
+   "en": "What time does the movie start?",
+   "gloss": "to begin, start"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "รถคันนี้____สยามไหม",
+   "answer": "ผ่าน",
+   "en": "Does this bus pass Siam?",
+   "gloss": "to pass (by, through)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "ไม่ต้อง____ครับ",
+   "answer": "รีบ",
+   "en": "No need to hurry.",
+   "gloss": "to hurry"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "ผมอยากซื้อ____",
+   "answer": "บางอย่าง",
+   "en": "I want to buy something.",
+   "gloss": "something, some things"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "ผม____พูดไทยทุกวัน",
+   "answer": "พยายาม",
+   "en": "I try to speak Thai every day.",
+   "gloss": "to try (hard)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "ช่วยเรียก____ด้วย",
+   "answer": "ตำรวจ",
+   "en": "Please call the police!",
+   "gloss": "police"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "ผมชอบ____ตอนเช้า",
+   "answer": "วิ่ง",
+   "en": "I like running in the morning.",
+   "gloss": "to run"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "ขอโทษ ผมมา____",
+   "answer": "สาย",
+   "en": "Sorry, I'm late.",
+   "gloss": "late (in the morning); line"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "คุณ____ที่ไหนครับ",
+   "answer": "ทำงาน",
+   "en": "Where do you work?",
+   "gloss": "to work"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "รองเท้าคู่นี้____มาก",
+   "answer": "เจ๋ง",
+   "en": "These shoes are really cool.",
+   "gloss": "cool, awesome"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "วัน____ที่กรุงเทพฯ สนุกมาก",
+   "answer": "แรก",
+   "en": "The first day in Bangkok was fun.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "บ้านหลังนี้ราคาสาม____บาท",
+   "answer": "ล้าน",
+   "en": "This house costs three million baht.",
+   "gloss": "million"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "เดี๋ยวผม____หานะ",
+   "answer": "โทร",
+   "en": "I'll call you later.",
+   "gloss": "to phone, call"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "____สอนภาษาไทย",
+   "answer": "อาจารย์",
+   "en": "The teacher teaches Thai.",
+   "gloss": "teacher, professor"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "แถวนี้____ไหมครับ",
+   "answer": "ปลอดภัย",
+   "en": "Is this area safe?",
+   "gloss": "safe"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "____กินข้าว ผมจะไปเดินเล่น",
+   "answer": "หลังจาก",
+   "en": "After eating, I'll go for a walk.",
+   "gloss": "after"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "____สิบนาทีครับ",
+   "answer": "ประมาณ",
+   "en": "About ten minutes.",
+   "gloss": "about, around"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "____ติดมากเลย",
+   "answer": "รถ",
+   "en": "The traffic is terrible.",
+   "gloss": "car, vehicle"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "____ที่ได้เจอคุณ",
+   "answer": "ดีใจ",
+   "en": "Glad to see you.",
+   "gloss": "glad, happy"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "ผลไม้นี้____ดี",
+   "answer": "แปลก",
+   "en": "This fruit is unusual.",
+   "gloss": "strange, unusual"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "____ที่นี่สบาย",
+   "answer": "ชีวิต",
+   "en": "Life here is easy.",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "ปกติคุณ____กี่โมง",
+   "answer": "ตื่น",
+   "en": "What time do you usually wake up?",
+   "gloss": "to wake up"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "____ฝนจะตก",
+   "answer": "ดูเหมือน",
+   "en": "It looks like it's going to rain.",
+   "gloss": "to seem, look like"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "____ครับ ฝันดีนะ",
+   "answer": "ราตรีสวัสดิ์",
+   "en": "Good night, sweet dreams.",
+   "gloss": "good night"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "เขา____มาสาย",
+   "answer": "คง",
+   "en": "He'll probably be late.",
+   "gloss": "probably"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "มีสี____ไหมครับ",
+   "answer": "อื่น",
+   "en": "Do you have another color?",
+   "gloss": "other, else"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "อย่า____ผมแบบนั้น",
+   "answer": "มอง",
+   "en": "Don't look at me like that.",
+   "gloss": "to look at"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "____ว่างไหมครับ",
+   "answer": "พรุ่งนี้",
+   "en": "Are you free tomorrow?",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "____ไปกินข้าวกัน",
+   "answer": "คืนนี้",
+   "en": "Let's go eat tonight.",
+   "gloss": "tonight"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "ขอ____หน่อยครับ",
+   "answer": "ถาม",
+   "en": "May I ask something?",
+   "gloss": "to ask"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "คุณ____ไปเชียงใหม่",
+   "answer": "ควร",
+   "en": "You should go to Chiang Mai.",
+   "gloss": "should"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "ยินดีที่ได้____คุณ",
+   "answer": "พบ",
+   "en": "Pleased to meet you.",
+   "gloss": "to meet, find (formal)"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "นี่เป็นครั้ง____",
+   "answer": "สุดท้าย",
+   "en": "This is the last time.",
+   "gloss": "last, final"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "คุณ____เบียร์ไหมครับ",
+   "answer": "ดื่ม",
+   "en": "Do you drink beer?",
+   "gloss": "to drink"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "เขา____มาก",
+   "answer": "ตลก",
+   "en": "He's very funny.",
+   "gloss": "funny"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "หนังเรื่องนี้____อะไร",
+   "answer": "เกี่ยวกับ",
+   "en": "What is this movie about?",
+   "gloss": "about, concerning"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "เธอเป็น____เชียงใหม่",
+   "answer": "สาว",
+   "en": "She's a girl from Chiang Mai.",
+   "gloss": "young woman; young (female)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "อย่า____นะครับ",
+   "answer": "จับ",
+   "en": "Please don't touch.",
+   "gloss": "to hold, catch, touch"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "เที่ยวที่นี่____มาก",
+   "answer": "สนุก",
+   "en": "Traveling here is so much fun.",
+   "gloss": "fun"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "อาหารร้านนี้____",
+   "answer": "สุดยอด",
+   "en": "The food here is the best.",
+   "gloss": "awesome, the best"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "ตอนนี้สิบ____ครับ",
+   "answer": "โมง",
+   "en": "It's ten o'clock now.",
+   "gloss": "o'clock (daytime hours)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "กระเป๋าผม____",
+   "answer": "หาย",
+   "en": "My bag is missing.",
+   "gloss": "to disappear, be lost; to get well"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "ภาษาไทยไม่____เลย",
+   "answer": "ง่าย",
+   "en": "Thai is not easy at all.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "ไม่ต้อง____ครับ",
+   "answer": "กังวล",
+   "en": "No need to worry.",
+   "gloss": "to be anxious, worry"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "ผม____ว่าจะได้เจออีก",
+   "answer": "หวัง",
+   "en": "I hope to see you again.",
+   "gloss": "to hope"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "ต้มยำนี้____มาก",
+   "answer": "อร่อย",
+   "en": "This tom yum is delicious.",
+   "gloss": "delicious"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "____ไกลไหมครับ",
+   "answer": "ที่นั่น",
+   "en": "Is that place far?",
+   "gloss": "there"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "คุณ____จ่ายด้วยบัตรได้",
+   "answer": "สามารถ",
+   "en": "You can pay by card.",
+   "gloss": "can, be able to (formal)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "____ผมเจ็บ",
+   "answer": "ตา",
+   "en": "My eye hurts.",
+   "gloss": "eye; grandpa (mother's father)"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "เขา____เสียงดัง",
+   "answer": "หัวเราะ",
+   "en": "He laughs loudly.",
+   "gloss": "to laugh"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "อากาศร้อน____เหนื่อย",
+   "answer": "ทำให้",
+   "en": "Hot weather makes you tired.",
+   "gloss": "to make, cause"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "ผมไม่____ครับ",
+   "answer": "ทราบ",
+   "en": "I'm afraid I don't know.",
+   "gloss": "to know (polite, formal)"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "____หน้าผมว่าง",
+   "answer": "อาทิตย์",
+   "en": "I'm free next week.",
+   "gloss": "week; Sunday; sun"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "____คืออะไร",
+   "answer": "เหตุผล",
+   "en": "What's the reason?",
+   "gloss": "reason"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "ผม____คอครับ",
+   "answer": "เจ็บ",
+   "en": "I have a sore throat.",
+   "gloss": "to hurt, be sore"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "ผมอยู่ที่นี่____เดือนที่แล้ว",
+   "answer": "ตั้งแต่",
+   "en": "I've been here since last month.",
+   "gloss": "since, from"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "____คนนั้นใจดี",
+   "answer": "ผู้ชาย",
+   "en": "That man is kind.",
+   "gloss": "man, boy"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "____ผมอยู่อเมริกา",
+   "answer": "พี่ชาย",
+   "en": "My older brother lives in America.",
+   "gloss": "older brother"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "ทำ____แล้วครับ",
+   "answer": "เสร็จ",
+   "en": "It's finished.",
+   "gloss": "to finish, be done"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "ลอง____ดูสิ",
+   "answer": "เดา",
+   "en": "Take a guess.",
+   "gloss": "to guess"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "____บัตรได้ไหมครับ",
+   "answer": "ใช้",
+   "en": "Can I use a card?",
+   "gloss": "to use"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "รอสามสิบ____",
+   "answer": "วินาที",
+   "en": "Wait thirty seconds.",
+   "gloss": "second (of time)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "____ไว้ตรงนี้ครับ",
+   "answer": "วาง",
+   "en": "Put it here.",
+   "gloss": "to put down, place"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "เขาเป็น____กรุงเทพฯ",
+   "answer": "หนุ่ม",
+   "en": "He's a Bangkok guy.",
+   "gloss": "young man; young (male)"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "ถาม____ตรงนั้นครับ",
+   "answer": "เจ้าหน้าที่",
+   "en": "Ask the staff over there.",
+   "gloss": "official, staff"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "รถเมล์____มาก",
+   "answer": "ช้า",
+   "en": "The bus is very slow.",
+   "gloss": "slow"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "ผมจะไป____ที่สนามบิน",
+   "answer": "รับ",
+   "en": "I'll pick you up at the airport.",
+   "gloss": "to receive, accept; pick up"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "ขอแบบ____ครับ",
+   "answer": "เดิม",
+   "en": "The same as before, please.",
+   "gloss": "original, same as before"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "คุณจะกลับ____",
+   "answer": "เมื่อไหร่",
+   "en": "When are you going back?",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "ผมไม่มี____สด",
+   "answer": "เงิน",
+   "en": "I don't have cash.",
+   "gloss": "money; silver"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "____เยอะมากอาทิตย์นี้",
+   "answer": "งาน",
+   "en": "Lots of work this week.",
+   "gloss": "work, job; event"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "ลูกผมสาม____",
+   "answer": "ขวบ",
+   "en": "My child is three years old.",
+   "gloss": "years old (young children)"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "คุณ____เผ็ดได้ไหม",
+   "answer": "กิน",
+   "en": "Can you eat spicy food?",
+   "gloss": "to eat"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "ขอ____แก้วครับ",
+   "answer": "สัก",
+   "en": "Just one glass, please.",
+   "gloss": "about, just (one)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "ผมมี____ครับ",
+   "answer": "คำถาม",
+   "en": "I have a question.",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "ข้าวผัด____แล้วครับ",
+   "answer": "หมด",
+   "en": "The fried rice is sold out.",
+   "gloss": "to run out; all"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "____ผมอยู่อเมริกา",
+   "answer": "ครอบครัว",
+   "en": "My family lives in America.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "อาทิตย์นี้ผม____มาก",
+   "answer": "ยุ่ง",
+   "en": "I'm very busy this week.",
+   "gloss": "busy"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "ยินดีที่ได้รู้จัก____ครับ",
+   "answer": "เช่นกัน",
+   "en": "Nice to meet you too.",
+   "gloss": "likewise, as well"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "____ไฟด้วยครับ",
+   "answer": "ปิด",
+   "en": "Please turn off the light.",
+   "gloss": "to close; turn off"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "ทีมไหน____ครับ",
+   "answer": "ชนะ",
+   "en": "Which team won?",
+   "gloss": "to win"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____อร่อยนะ",
+   "answer": "น่าจะ",
+   "en": "It's probably tasty.",
+   "gloss": "probably, should"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "ผม____ครับ",
+   "answer": "เห็นด้วย",
+   "en": "I agree.",
+   "gloss": "to agree"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "หนังสือเล่มนี้เขียน____คนไทย",
+   "answer": "โดย",
+   "en": "This book was written by a Thai person.",
+   "gloss": "by, via"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "กรุณารอ____",
+   "answer": "สักครู่",
+   "en": "Please wait a moment.",
+   "gloss": "a moment"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "ผมไม่____หิว",
+   "answer": "ค่อย",
+   "en": "I'm not very hungry.",
+   "gloss": "gradually (ไม่ค่อย = not very)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "เจอกันพรุ่งนี้____",
+   "answer": "เช้า",
+   "en": "See you tomorrow morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "แพง____ครับ",
+   "answer": "เกินไป",
+   "en": "It's too expensive.",
+   "gloss": "too (much)"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "____ผมอายุแปดสิบ",
+   "answer": "ย่า",
+   "en": "My grandma is eighty.",
+   "gloss": "grandmother (father's mother)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "คุณ____แล้วหรือยัง",
+   "answer": "แต่งงาน",
+   "en": "Are you married?",
+   "gloss": "to marry"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "____ไม่ได้ครับ",
+   "answer": "ตอบ",
+   "en": "I can't answer that.",
+   "gloss": "to answer"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "ว่ายน้ำที่นี่____",
+   "answer": "อันตราย",
+   "en": "Swimming here is dangerous.",
+   "gloss": "dangerous"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "____กำลังเดินมา",
+   "answer": "พระ",
+   "en": "A monk is walking this way.",
+   "gloss": "monk; Buddha image"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "ไม่____ครับ",
+   "answer": "จำเป็น",
+   "en": "It's not necessary.",
+   "gloss": "necessary"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "____พูดช้าๆ",
+   "answer": "กรุณา",
+   "en": "Please speak slowly.",
+   "gloss": "please (formal)"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "ผมชอบผลไม้ ____ มะม่วง",
+   "answer": "เช่น",
+   "en": "I like fruit, like mango.",
+   "gloss": "such as, for example"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "____ครับ ไปสนามบินไหม",
+   "answer": "ลุง",
+   "en": "Sir, will you go to the airport?",
+   "gloss": "uncle; polite for an older man"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "ผม____บ้าน",
+   "answer": "คิดถึง",
+   "en": "I miss home.",
+   "gloss": "to miss (someone)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "เลี้ยว____ครับ",
+   "answer": "ขวา",
+   "en": "Turn right.",
+   "gloss": "right (side)"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "กุญแจอยู่____โต๊ะ",
+   "answer": "บน",
+   "en": "The keys are on the table.",
+   "gloss": "on, above"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "ผม____ที่นี่",
+   "answer": "มีความสุข",
+   "en": "I'm happy here.",
+   "gloss": "happy"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "ผมจะพักสอง____",
+   "answer": "คืน",
+   "en": "I'll stay two nights.",
+   "gloss": "night; to return (an item)"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____น้ำมาก",
+   "answer": "หิว",
+   "en": "I'm really thirsty.",
+   "gloss": "hungry (หิวน้ำ = thirsty)"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "หมาตัวนี้____มาก",
+   "answer": "ฉลาด",
+   "en": "This dog is very smart.",
+   "gloss": "smart, clever"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "ผมซื้อโทรศัพท์____",
+   "answer": "ใหม่",
+   "en": "I bought a new phone.",
+   "gloss": "new; again"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "____ผมก็ทำอาหารเอง",
+   "answer": "บางครั้ง",
+   "en": "Sometimes I cook for myself.",
+   "gloss": "sometimes"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "____ที่นี่มีร้านกาแฟไหม",
+   "answer": "ใกล้",
+   "en": "Is there a cafe near here?",
+   "gloss": "near, close"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "ผม____มาถึงครับ",
+   "answer": "เพิ่ง",
+   "en": "I just arrived.",
+   "gloss": "just (recently)"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "____นี้สะอาดมาก",
+   "answer": "ห้อง",
+   "en": "This room is very clean.",
+   "gloss": "room"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "ผมชอบ____นี้",
+   "answer": "เพลง",
+   "en": "I like this song.",
+   "gloss": "song"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "ค่าแท็กซี่____ครับ",
+   "answer": "เท่าไหร่",
+   "en": "How much is the taxi fare?",
+   "gloss": "how much, how many"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "____นี้เล็กนิดเดียว",
+   "answer": "โลก",
+   "en": "It's a small world.",
+   "gloss": "world"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "____ผมที่สถานีครับ",
+   "answer": "ส่ง",
+   "en": "Drop me at the station, please.",
+   "gloss": "to send; drop off"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "ผม____วัฒนธรรมไทย",
+   "answer": "สนใจ",
+   "en": "I'm interested in Thai culture.",
+   "gloss": "to be interested"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "คุณพูดอังกฤษ____มาก",
+   "answer": "เก่ง",
+   "en": "You speak English really well.",
+   "gloss": "good at, skilled"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "ผม____ข้อความแล้ว",
+   "answer": "ได้รับ",
+   "en": "I got your message.",
+   "gloss": "to receive"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "ขอน้ำ____ครับ",
+   "answer": "เย็น",
+   "en": "Cold water, please.",
+   "gloss": "cool, cold; evening"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "ผมจะอยู่หนึ่ง____",
+   "answer": "สัปดาห์",
+   "en": "I'll stay one week.",
+   "gloss": "week (formal)"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "หนึ่ง____กี่บาทครับ",
+   "answer": "ดอลลาร์",
+   "en": "How many baht to a dollar?",
+   "gloss": "dollar"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "____เย็นสบาย",
+   "answer": "ข้างใน",
+   "en": "It's nice and cool inside.",
+   "gloss": "inside"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "การออกเสียง____มาก",
+   "answer": "ยาก",
+   "en": "Pronunciation is very hard.",
+   "gloss": "difficult"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "____ลึกๆ",
+   "answer": "หายใจ",
+   "en": "Take a deep breath.",
+   "gloss": "to breathe"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "____ผมแบตหมด",
+   "answer": "โทรศัพท์",
+   "en": "My phone's battery is dead.",
+   "gloss": "telephone"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "ผมพูดไทยได้____",
+   "answer": "นิดหน่อย",
+   "en": "I speak a little Thai.",
+   "gloss": "a little"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "แม่____ผม",
+   "answer": "เป็นห่วง",
+   "en": "My mom worries about me.",
+   "gloss": "to be worried about"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "ขอ____ห้องได้ไหมครับ",
+   "answer": "เปลี่ยน",
+   "en": "Can I change rooms?",
+   "gloss": "to change"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "เป็น____ที่ดีมาก",
+   "answer": "ความคิด",
+   "en": "That's a great idea.",
+   "gloss": "idea, thought"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "เด็กๆ____อยู่ข้างนอก",
+   "answer": "เล่น",
+   "en": "The kids are playing outside.",
+   "gloss": "to play"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "____ผมไปที่นี่ได้ไหม",
+   "answer": "พา",
+   "en": "Can you take me here?",
+   "gloss": "to take (someone) along"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "หนัง____ต่อไปกี่โมง",
+   "answer": "รอบ",
+   "en": "When is the next showing?",
+   "gloss": "round; showing; around"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "____นะครับ",
+   "answer": "ตามสบาย",
+   "en": "Make yourself at home.",
+   "gloss": "make yourself at home, as you like"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "ขอ____เย็นหนึ่งแก้ว",
+   "answer": "ชา",
+   "en": "One Thai iced tea, please.",
+   "gloss": "tea"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "ผมมีร้อยบาท____",
+   "answer": "เท่านั้น",
+   "en": "I only have a hundred baht.",
+   "gloss": "only"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "____ไปห้านาที",
+   "answer": "เดิน",
+   "en": "It's a five-minute walk.",
+   "gloss": "to walk"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "____นี้อ่านว่าอะไร",
+   "answer": "คำ",
+   "en": "How do you read this word?",
+   "gloss": "word"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "ผมมี____หนึ่งตัว",
+   "answer": "หมา",
+   "en": "I have one dog.",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "ผมชอบ____สองอัน",
+   "answer": "ทั้ง",
+   "en": "I like both of them.",
+   "gloss": "both, all, whole"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "____ฝนจะตก",
+   "answer": "สงสัย",
+   "en": "I suspect it's going to rain.",
+   "gloss": "to wonder, suspect"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "____ครับ ขอข้าวผัดจานหนึ่ง",
+   "answer": "ป้า",
+   "en": "Auntie, one fried rice, please.",
+   "gloss": "aunt; polite for an older woman"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "____ต้องจองตั๋ว",
+   "answer": "ก่อนอื่น",
+   "en": "First of all, book the tickets.",
+   "gloss": "first of all"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "ผมต้องซื้อ____",
+   "answer": "ยา",
+   "en": "I need to buy medicine.",
+   "gloss": "medicine"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "เตียงนี้นอน____",
+   "answer": "สบาย",
+   "en": "This bed is comfortable.",
+   "gloss": "comfortable, at ease"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "ช่วย____ให้หน่อยได้ไหม",
+   "answer": "แปล",
+   "en": "Could you translate for me?",
+   "gloss": "to translate; to mean"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "คุณมี____หรือยัง",
+   "answer": "แฟน",
+   "en": "Do you have a partner?",
+   "gloss": "boyfriend, girlfriend, partner"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "____ภาษาไทยของผมใจดี",
+   "answer": "ครู",
+   "en": "My Thai teacher is kind.",
+   "gloss": "teacher"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "ผม____ลืม",
+   "answer": "เกือบ",
+   "en": "I almost forgot.",
+   "gloss": "almost"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "____ผมเป็นคนญี่ปุ่น",
+   "answer": "เจ้านาย",
+   "en": "My boss is Japanese.",
+   "gloss": "boss"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "____ ไม่เป็นไร",
+   "answer": "ช่างเถอะ",
+   "en": "Forget it, it's fine.",
+   "gloss": "forget it, never mind"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "เรามากัน____คนครับ",
+   "answer": "สี่",
+   "en": "There are four of us.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "____นะครับ",
+   "answer": "ดูแลตัวเอง",
+   "en": "Take care of yourself.",
+   "gloss": "to take care of yourself"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "ร้านอยู่____โรงแรม",
+   "answer": "หน้า",
+   "en": "The shop is in front of the hotel.",
+   "gloss": "face; front; next"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "ส่ง____หาผมนะ",
+   "answer": "ข้อความ",
+   "en": "Send me a message.",
+   "gloss": "message, text"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "____ผมนอนไม่หลับ",
+   "answer": "เมื่อคืน",
+   "en": "I couldn't sleep last night.",
+   "gloss": "last night"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "____ผมชอบเล่าเรื่อง",
+   "answer": "ปู่",
+   "en": "My grandpa likes telling stories.",
+   "gloss": "grandfather (father's father)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____เราต้องรีบ",
+   "answer": "เพราะฉะนั้น",
+   "en": "So we have to hurry.",
+   "gloss": "therefore, so"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "____ร้อนมาก",
+   "answer": "ข้างนอก",
+   "en": "It's very hot outside.",
+   "gloss": "outside"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "____ผมเรียนที่นี่",
+   "answer": "น้องชาย",
+   "en": "My younger brother studies here.",
+   "gloss": "younger brother"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "เขาพูด____",
+   "answer": "ตลอดเวลา",
+   "en": "He talks all the time.",
+   "gloss": "all the time"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "____ในความไม่สะดวก",
+   "answer": "ขออภัย",
+   "en": "Sorry for the inconvenience.",
+   "gloss": "we apologize (formal)"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "____ทางมีร้านเยอะ",
+   "answer": "ระหว่าง",
+   "en": "There are lots of shops along the way.",
+   "gloss": "between; during"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "หนังเรื่องนี้____มาก",
+   "answer": "น่ากลัว",
+   "en": "This movie is really scary.",
+   "gloss": "scary"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "อย่าพูดเรื่อง____",
+   "answer": "ไร้สาระ",
+   "en": "Don't talk nonsense.",
+   "gloss": "nonsense, pointless"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "ผมไปมา____ที่",
+   "answer": "หลาย",
+   "en": "I've been to many places.",
+   "gloss": "many, several"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "ผม____ว่าผมผิด",
+   "answer": "ยอมรับ",
+   "en": "I admit I was wrong.",
+   "gloss": "to accept, admit"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "ผม____ดึกเมื่อคืน",
+   "answer": "นอน",
+   "en": "I went to bed late last night.",
+   "gloss": "to sleep, lie down"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "ผม____ยุง",
+   "answer": "เกลียด",
+   "en": "I hate mosquitoes.",
+   "gloss": "to hate"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "ขอน้ำ____ขวดครับ",
+   "answer": "ห้า",
+   "en": "Five bottles of water, please.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "____ขยะที่ไหนครับ",
+   "answer": "ทิ้ง",
+   "en": "Where can I throw away trash?",
+   "gloss": "to throw away; leave behind"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "พิพิธภัณฑ์นี้____",
+   "answer": "น่าสนใจ",
+   "en": "This museum is interesting.",
+   "gloss": "interesting"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "อย่า____นะ",
+   "answer": "ร้องไห้",
+   "en": "Don't cry.",
+   "gloss": "to cry"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "เขาคงไม่มา____",
+   "answer": "มั้ง",
+   "en": "I guess he's not coming.",
+   "gloss": "maybe, I guess (end of sentence)"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "____ฝนตกทั้งวัน",
+   "answer": "เมื่อวาน",
+   "en": "It rained all day yesterday.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "____ผมเป็นหมอ",
+   "answer": "พี่สาว",
+   "en": "My older sister is a doctor.",
+   "gloss": "older sister"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "____นะ เจอกันพรุ่งนี้",
+   "answer": "ฝันดี",
+   "en": "Sweet dreams, see you tomorrow.",
+   "gloss": "sweet dreams"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "____คุณน่ารักมาก",
+   "answer": "ลูกสาว",
+   "en": "Your daughter is so cute.",
+   "gloss": "daughter"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "____ผมตื่นเจ็ดโมง",
+   "answer": "ปกติ",
+   "en": "I usually get up at seven.",
+   "gloss": "normal; usually"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "ผม____ว่าถูก",
+   "answer": "มั่นใจ",
+   "en": "I'm confident it's right.",
+   "gloss": "confident, sure"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "เชื่อใน____นะ",
+   "answer": "ตัวเอง",
+   "en": "Believe in yourself.",
+   "gloss": "oneself"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "ล้าง____ก่อนกินข้าว",
+   "answer": "มือ",
+   "en": "Wash your hands before eating.",
+   "gloss": "hand"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "____นะ เพื่อนรัก",
+   "answer": "สุขสันต์วันเกิด",
+   "en": "Happy birthday, dear friend.",
+   "gloss": "happy birthday"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "วันนี้ผม____มาก",
+   "answer": "เหนื่อย",
+   "en": "I'm very tired today.",
+   "gloss": "tired"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "ร้านนี้เปิด____คืน",
+   "answer": "ตลอด",
+   "en": "This shop is open all night.",
+   "gloss": "all through, always"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "เหลือ____ห้องเดียว",
+   "answer": "เพียง",
+   "en": "Only one room is left.",
+   "gloss": "only, just (formal)"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "เจอกันสอง____นะ",
+   "answer": "ทุ่ม",
+   "en": "See you at eight tonight.",
+   "gloss": "o'clock (7 to 11 p.m.)"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "____เวลาอีกสิบนาที",
+   "answer": "เหลือ",
+   "en": "There are ten minutes left.",
+   "gloss": "to be left over"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "____โทรศัพท์ของคุณคืออะไร",
+   "answer": "หมายเลข",
+   "en": "What's your phone number?",
+   "gloss": "number (formal)"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "บริการ____มาก",
+   "answer": "ยอดเยี่ยม",
+   "en": "The service is excellent.",
+   "gloss": "excellent"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "ไปสนามบินใช้เวลา____ชั่วโมง",
+   "answer": "กี่",
+   "en": "How many hours to the airport?",
+   "gloss": "how many"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "คุณเชียร์____ไหน",
+   "answer": "ทีม",
+   "en": "Which team do you support?",
+   "gloss": "team"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "วันนี้____มาก",
+   "answer": "วิเศษ",
+   "en": "Today was wonderful.",
+   "gloss": "wonderful, magical"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "ผมมี____จะบอก",
+   "answer": "ข่าวดี",
+   "en": "I have good news to tell you.",
+   "gloss": "good news"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "____เงินด้วยครับ",
+   "answer": "เก็บ",
+   "en": "Check, please.",
+   "gloss": "to keep, collect, put away"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "____นี้ดื่มได้ไหมครับ",
+   "answer": "น้ำ",
+   "en": "Is this water safe to drink?",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "ผมเดินไม่____แล้ว",
+   "answer": "ไหว",
+   "en": "I can't walk any more.",
+   "gloss": "can manage, can handle"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "รอ____นะครับ",
+   "answer": "แป๊บ",
+   "en": "Wait a sec, okay?",
+   "gloss": "a moment, a sec"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "____ผมขอกาแฟ",
+   "answer": "ส่วน",
+   "en": "As for me, I'll have coffee.",
+   "gloss": "part; as for"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "เสียงไม่ค่อย____",
+   "answer": "ชัด",
+   "en": "The sound isn't very clear.",
+   "gloss": "clear"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "รอ____ฝนหยุด",
+   "answer": "จน",
+   "en": "Wait until the rain stops.",
+   "gloss": "until; poor"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "ห้องน้ำอยู่____ร้าน",
+   "answer": "หลัง",
+   "en": "The bathroom is behind the shop.",
+   "gloss": "after; behind; back"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "เขา____มาสายนิดหน่อย",
+   "answer": "อาจ",
+   "en": "He might be a little late.",
+   "gloss": "may, might"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "____เป็นคนไทย",
+   "answer": "ทั้งคู่",
+   "en": "They're both Thai.",
+   "gloss": "both (people)"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "ผมจะ____ไปภูเก็ตพรุ่งนี้",
+   "answer": "บิน",
+   "en": "I'll fly to Phuket tomorrow.",
+   "gloss": "to fly"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "ระวังนะ ____",
+   "answer": "ร้อน",
+   "en": "Careful, it's hot.",
+   "gloss": "hot"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "____ผมเป็นคนไทย",
+   "answer": "ภรรยา",
+   "en": "My wife is Thai.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "พูด____ๆหน่อยครับ",
+   "answer": "เบา",
+   "en": "Please speak a bit more quietly.",
+   "gloss": "light; soft, quiet"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "ผม____เรียนภาษาไทย",
+   "answer": "ตั้งใจ",
+   "en": "I'm determined to learn Thai.",
+   "gloss": "to intend; to concentrate"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "____ผมรู้ ร้านปิดแล้ว",
+   "answer": "เท่าที่",
+   "en": "As far as I know, the shop is closed.",
+   "gloss": "as far as, as much as"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "ห้องนี้____มาก",
+   "answer": "ใหญ่",
+   "en": "This room is very big.",
+   "gloss": "big"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "ทะเลตรงนี้____ไหม",
+   "answer": "ลึก",
+   "en": "Is the sea deep here?",
+   "gloss": "deep"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "____นาฬิกาปลุกไว้เจ็ดโมง",
+   "answer": "ตั้ง",
+   "en": "I set the alarm for seven.",
+   "gloss": "to set up; as many as"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "ราคา____กัน",
+   "answer": "เท่า",
+   "en": "The price is the same.",
+   "gloss": "equal; times (as much)"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "____ครับ ขอน้ำแข็งหน่อย",
+   "answer": "น้อง",
+   "en": "Excuse me, some ice, please.",
+   "gloss": "younger sibling; polite \"you\" for someone younger"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "ผมจะ____อยู่ตรงนี้",
+   "answer": "คอย",
+   "en": "I'll wait right here.",
+   "gloss": "to wait, keep (doing)"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "____นี้สวยมาก",
+   "answer": "เมือง",
+   "en": "This city is very beautiful.",
+   "gloss": "city, town; country"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "ผมชอบอาหาร____",
+   "answer": "จีน",
+   "en": "I like Chinese food.",
+   "gloss": "China, Chinese"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "อย่า____นะครับ",
+   "answer": "โกรธ",
+   "en": "Please don't be angry.",
+   "gloss": "angry"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "____ไม่กินเผ็ด",
+   "answer": "บางคน",
+   "en": "Some people don't eat spicy food.",
+   "gloss": "some people"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "คุณมี____อะไรพรุ่งนี้",
+   "answer": "แผน",
+   "en": "What are your plans tomorrow?",
+   "gloss": "plan"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "คุณชอบ____อะไร",
+   "answer": "สี",
+   "en": "What color do you like?",
+   "gloss": "color"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "ช่วย____อีกทีได้ไหม",
+   "answer": "อธิบาย",
+   "en": "Could you explain again?",
+   "gloss": "to explain"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "____อยู่ใกล้บ้าน",
+   "answer": "โรงเรียน",
+   "en": "The school is near home.",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "ร้านเปิดทุกวัน____วันจันทร์",
+   "answer": "ยกเว้น",
+   "en": "Open every day except Monday.",
+   "gloss": "except"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____นี้ชื่ออะไรครับ",
+   "answer": "ถนน",
+   "en": "What's this street called?",
+   "gloss": "road, street"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____ไม่ถูกเลย",
+   "answer": "เลือก",
+   "en": "I can't decide.",
+   "gloss": "to choose"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "ขอแก้ว____ครับ",
+   "answer": "เล็ก",
+   "en": "A small cup, please.",
+   "gloss": "small"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "____ของผมเล็กมาก",
+   "answer": "บริษัท",
+   "en": "My company is very small.",
+   "gloss": "company"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "ผม____หมดเลย",
+   "answer": "ตกใจ",
+   "en": "I got such a fright.",
+   "gloss": "startled, shocked"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "คุณ____มากครับ",
+   "answer": "ใจดี",
+   "en": "You're very kind.",
+   "gloss": "kind"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "ผม____กุ้ง",
+   "answer": "แพ้",
+   "en": "I'm allergic to shrimp.",
+   "gloss": "to lose; to be allergic"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "____ไทยอร่อยมาก",
+   "answer": "อาหาร",
+   "en": "Thai food is delicious.",
+   "gloss": "food"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "คนไทย____เก่ง",
+   "answer": "ยิ้ม",
+   "en": "Thai people smile a lot.",
+   "gloss": "to smile"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "____ที่ร้านปิด",
+   "answer": "น่าเสียดาย",
+   "en": "Too bad the shop is closed.",
+   "gloss": "what a pity"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "ขอพูดกับ____ครับ",
+   "answer": "ผู้จัดการ",
+   "en": "May I speak to the manager?",
+   "gloss": "manager"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "เลี้ยว____ที่ไฟแดง",
+   "answer": "ซ้าย",
+   "en": "Turn left at the traffic light.",
+   "gloss": "left (side)"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "เพลงนี้____มาก",
+   "answer": "ดัง",
+   "en": "This song is very popular.",
+   "gloss": "loud; famous"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____อยู่ไกลไหม",
+   "answer": "โรงพยาบาล",
+   "en": "Is the hospital far?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "____กระเป๋าไว้ได้ไหม",
+   "answer": "ฝาก",
+   "en": "Can I leave my bag here?",
+   "gloss": "to leave in someone's care"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "____ผมทำขนมอร่อย",
+   "answer": "ยาย",
+   "en": "My grandma makes great desserts.",
+   "gloss": "grandmother (mother's mother)"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "____ผมชอบแมว",
+   "answer": "น้องสาว",
+   "en": "My younger sister loves cats.",
+   "gloss": "younger sister"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "ตึกนี้____มาก",
+   "answer": "สูง",
+   "en": "This building is very tall.",
+   "gloss": "tall, high"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "ผมลืม____ห้อง",
+   "answer": "กุญแจ",
+   "en": "I forgot my room key.",
+   "gloss": "key"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "____กาแฟ มีอะไรอีกบ้าง",
+   "answer": "นอกจาก",
+   "en": "Besides coffee, what else is there?",
+   "gloss": "besides, except"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "ช่วย____เงินอีกที",
+   "answer": "นับ",
+   "en": "Please count the money again.",
+   "gloss": "to count"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "ผมตื่น____โมงเช้า",
+   "answer": "หก",
+   "en": "I get up at six a.m.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "จอด____ครับ",
+   "answer": "ข้างหน้า",
+   "en": "Stop up ahead, please.",
+   "gloss": "in front, ahead"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "เด็กๆชอบเล่น____",
+   "answer": "เกม",
+   "en": "Kids like playing games.",
+   "gloss": "game"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "ขอโทษที่____ครับ",
+   "answer": "รบกวน",
+   "en": "Sorry to bother you.",
+   "gloss": "to bother (may I trouble you)"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "คำอธิบาย____มาก",
+   "answer": "ชัดเจน",
+   "en": "The explanation is very clear.",
+   "gloss": "clear"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "____คืออะไร",
+   "answer": "คำตอบ",
+   "en": "What's the answer?",
+   "gloss": "answer"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "____เธอเป็นคนอังกฤษ",
+   "answer": "สามี",
+   "en": "Her husband is English.",
+   "gloss": "husband"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "ผมยัง____ไม่ได้",
+   "answer": "ตัดสินใจ",
+   "en": "I can't decide yet.",
+   "gloss": "to decide"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "ผมของเธอ____มาก",
+   "answer": "ยาว",
+   "en": "Her hair is very long.",
+   "gloss": "long"
+  }
+ ]
+}
