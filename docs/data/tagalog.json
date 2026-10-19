@@ -1,0 +1,1209 @@
+{
+ "language": "tagalog",
+ "label": "Tagalog",
+ "bcp47": "fil-PH",
+ "resources": [
+  {
+   "label": "Mango Filipino (Tagalog) - free with an LA Public Library card",
+   "url": "https://www.lapl.org/bn/node/59352",
+   "kind": "listening"
+  },
+  {
+   "label": "Pimsleur Tagalog - 60 spoken lessons, 7-day trial",
+   "url": "https://www.pimsleur.com/learn-tagalog/",
+   "kind": "listening"
+  },
+  {
+   "label": "Comprehensible Tagalog Podcast - 300+ episodes with transcripts",
+   "url": "https://www.tagalogpodcast.com/",
+   "kind": "listening"
+  },
+  {
+   "label": "Super Easy Filipino - street interviews with subtitles",
+   "url": "https://www.youtube.com/playlist?list=PLA5UIoabheFPuDJfl2d7A9Me58MmsKy50",
+   "kind": "video"
+  },
+  {
+   "label": "italki - Tagalog tutors (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Mango Filipino (Tagalog), free through a library card, or Pimsleur Tagalog",
+  "free": "Comprehensible Tagalog Podcast (tagalogpodcast.com)"
+ },
+ "fsiHours": 1760,
+ "soundCheck": "Self-check: do you hear where the stress falls (búkas, tomorrow; bukás, open) and the catch at the end of batà (child) and hindî (no)? There is no pairs trainer for Tagalog; the audio course and your grandparents carry the sounds. Ask one of them to say five words from the family list and repeat each one back.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-tl-stress",
+    "text": "I hear where the stress falls: búkas (tomorrow), bukás (open)"
+   },
+   {
+    "id": "p0-tl-glottal",
+    "text": "I hear the catch at the end of batà (child) and hindî (no)"
+   },
+   {
+    "id": "p0-tl-ng",
+    "text": "I can start a word with ng: ngayon, ngiti"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "target": "C1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Family sentences - say them aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "family",
+    "label": "Rehearse the next visit's phrases",
+    "href": "family.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "family",
+    "label": "One voice note or call in the language",
+    "href": "family.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "family",
+    "label": "A call in the language, or this week's visit topic",
+    "href": "family.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Say the family sentences"
+  }
+ },
+ "topics": [
+  {
+   "id": "greetings",
+   "title": "Greetings and goodbyes",
+   "activity": "Do the whole arrival in Tagalog: mano to each elder, \"Kumusta po kayo?\", then ask Lola to coach your goodbye at the door until it sounds right to her."
+  },
+  {
+   "id": "learning",
+   "title": "Learning out loud",
+   "activity": "Point at ten things in the kitchen, ask \"Ano po ang tawag dito?\" for each, and record Lola saying every word on your phone."
+  },
+  {
+   "id": "family",
+   "title": "Family tree",
+   "activity": "Draw the family tree together on paper; ask Lola to name each person and say how they are related in Tagalog (pinsan, kapatid, tiyahin)."
+  },
+  {
+   "id": "about-me",
+   "title": "About me",
+   "activity": "Tell Lola about your month in three short Tagalog sentences, then ask her to say them back the way she would, and repeat after her."
+  },
+  {
+   "id": "wellbeing",
+   "title": "Health and care",
+   "activity": "Walk through Lola's day with her: how she slept, what she ate, how her body feels; ask one question and let her answer at length."
+  },
+  {
+   "id": "food",
+   "title": "Cooking together",
+   "activity": "Cook adobo or sinigang with Lola; ask her to name every ingredient and step in Tagalog while you write it down and record her."
+  },
+  {
+   "id": "childhood",
+   "title": "Childhood stories",
+   "activity": "Ask one childhood question per visit (where she grew up, games, school) and record a five-minute story to replay before your next visit."
+  },
+  {
+   "id": "photos",
+   "title": "Old photos",
+   "activity": "Go through one photo album; for each picture ask \"Sino po ito?\" and \"Saan po ito?\" and write her answers on a sticky note on the back."
+  },
+  {
+   "id": "home",
+   "title": "Around the house",
+   "activity": "Help with one chore (dishes, sweeping, setting the table) and ask Lola to tell you what to do in Tagalog only."
+  },
+  {
+   "id": "calls",
+   "title": "Phone and video calls",
+   "activity": "Make one short weekly video call all in Tagalog: greet her, ask what she cooked today, and close with \"Ingat po kayo.\""
+  },
+  {
+   "id": "love-thanks",
+   "title": "Love and thanks",
+   "activity": "Before you leave, give each grandparent one specific thank-you in Tagalog, and ask Lola what she used to say to her own lola."
+  },
+  {
+   "id": "celebrations",
+   "title": "Holidays and birthdays",
+   "activity": "Before the next birthday or Pasko, ask Lola how it was celebrated in her province and practice the greeting she would use."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Lola, how are you?",
+   "target": "Kumusta po kayo, Lola?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/tagalog/t-1.mp3",
+   "promptAudio": "audio/tagalog/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Your blessing, Lolo (the mano greeting).",
+   "target": "Mano po, Lolo.",
+   "topic": "greetings",
+   "audio": "audio/tagalog/t-2.mp3",
+   "promptAudio": "audio/tagalog/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "Good morning, Lola!",
+   "target": "Magandang umaga po, Lola!",
+   "topic": "greetings",
+   "audio": "audio/tagalog/t-3.mp3",
+   "promptAudio": "audio/tagalog/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "I'm so happy to see you.",
+   "target": "Ang saya ko pong makita kayo.",
+   "topic": "greetings",
+   "audio": "audio/tagalog/t-4.mp3",
+   "promptAudio": "audio/tagalog/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "I missed you so much.",
+   "target": "Miss na miss ko na po kayo.",
+   "topic": "greetings",
+   "audio": "audio/tagalog/t-5.mp3",
+   "promptAudio": "audio/tagalog/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "How was your week?",
+   "target": "Kumusta po ang linggo ninyo?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/tagalog/t-6.mp3",
+   "promptAudio": "audio/tagalog/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "What's new with you, Lola?",
+   "target": "Ano pong bago sa inyo, Lola?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/tagalog/t-7.mp3",
+   "promptAudio": "audio/tagalog/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Have you eaten yet?",
+   "target": "Kumain na po ba kayo?",
+   "topic": "greetings",
+   "audio": "audio/tagalog/t-8.mp3",
+   "promptAudio": "audio/tagalog/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "I'm heading out now. Take care!",
+   "target": "Aalis na po ako. Ingat po kayo!",
+   "topic": "greetings",
+   "audio": "audio/tagalog/t-9.mp3",
+   "promptAudio": "audio/tagalog/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Let's see each other again next month.",
+   "target": "Magkita po ulit tayo sa susunod na buwan.",
+   "topic": "greetings",
+   "audio": "audio/tagalog/t-10.mp3",
+   "promptAudio": "audio/tagalog/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak slowly.",
+   "target": "Dahan-dahan lang po sa pagsasalita.",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-11.mp3",
+   "promptAudio": "audio/tagalog/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that again, Lola?",
+   "target": "Pakiulit po, Lola.",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-12.mp3",
+   "promptAudio": "audio/tagalog/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does \"tampo\" mean?",
+   "target": "Ano po ang ibig sabihin ng \"tampo\"?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/tagalog/t-13.mp3",
+   "promptAudio": "audio/tagalog/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say \"proud\" in Tagalog?",
+   "target": "Paano po sabihin ang \"proud\" sa Tagalog?",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-14.mp3",
+   "promptAudio": "audio/tagalog/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Tagalog so I can talk with you.",
+   "target": "Nag-aaral po ako ng Tagalog para makausap kayo.",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-15.mp3",
+   "promptAudio": "audio/tagalog/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "Please talk to me in Tagalog.",
+   "target": "Kausapin po ninyo ako sa Tagalog.",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-16.mp3",
+   "promptAudio": "audio/tagalog/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I understood a little.",
+   "target": "Medyo naintindihan ko po.",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-17.mp3",
+   "promptAudio": "audio/tagalog/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Please correct me if I'm wrong.",
+   "target": "Itama po ninyo ako kung mali ako.",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-18.mp3",
+   "promptAudio": "audio/tagalog/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Is my pronunciation right?",
+   "target": "Tama po ba ang bigkas ko?",
+   "topic": "learning",
+   "audio": "audio/tagalog/t-19.mp3",
+   "promptAudio": "audio/tagalog/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "What do you call this in Tagalog?",
+   "target": "Ano po ang tawag dito sa Tagalog?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/tagalog/t-20.mp3",
+   "promptAudio": "audio/tagalog/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "How many brothers and sisters do you have?",
+   "target": "Ilan po kayong magkakapatid?",
+   "topic": "family",
+   "ask": true,
+   "audio": "audio/tagalog/t-21.mp3",
+   "promptAudio": "audio/tagalog/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "Who's the oldest?",
+   "target": "Sino po ang panganay?",
+   "topic": "family",
+   "audio": "audio/tagalog/t-22.mp3",
+   "promptAudio": "audio/tagalog/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "How did you and Lolo meet?",
+   "target": "Paano po kayo nagkakilala ni Lolo?",
+   "topic": "family",
+   "ask": true,
+   "audio": "audio/tagalog/t-23.mp3",
+   "promptAudio": "audio/tagalog/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "Tell me about your parents.",
+   "target": "Magkuwento po kayo tungkol sa mga magulang ninyo.",
+   "topic": "family",
+   "ask": true,
+   "audio": "audio/tagalog/t-24.mp3",
+   "promptAudio": "audio/tagalog/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "Is this Mom's cousin?",
+   "target": "Pinsan po ba ito ni Mama?",
+   "topic": "family",
+   "audio": "audio/tagalog/t-25.mp3",
+   "promptAudio": "audio/tagalog/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "Mom says hello.",
+   "target": "Nagpapakumusta po si Mama.",
+   "topic": "family",
+   "audio": "audio/tagalog/t-26.mp3",
+   "promptAudio": "audio/tagalog/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "People say I look like Lolo.",
+   "target": "Kamukha ko raw po si Lolo.",
+   "topic": "family",
+   "audio": "audio/tagalog/t-27.mp3",
+   "promptAudio": "audio/tagalog/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Our family is big.",
+   "target": "Malaki po ang pamilya natin.",
+   "topic": "family",
+   "audio": "audio/tagalog/t-28.mp3",
+   "promptAudio": "audio/tagalog/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "Where do Tita and Tito live now?",
+   "target": "Saan na po nakatira sina Tita at Tito?",
+   "topic": "family",
+   "audio": "audio/tagalog/t-29.mp3",
+   "promptAudio": "audio/tagalog/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "How many grandchildren do you have in all?",
+   "target": "Ilan na po lahat ang apo ninyo?",
+   "topic": "family",
+   "ask": true,
+   "audio": "audio/tagalog/t-30.mp3",
+   "promptAudio": "audio/tagalog/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I live in California.",
+   "target": "Nakatira po ako sa California.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-31.mp3",
+   "promptAudio": "audio/tagalog/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "I work in an office.",
+   "target": "Nagtatrabaho po ako sa opisina.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-32.mp3",
+   "promptAudio": "audio/tagalog/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "I'm busy with work, but I'm okay.",
+   "target": "Abala po ako sa trabaho, pero ayos lang ako.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-33.mp3",
+   "promptAudio": "audio/tagalog/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "I cook adobo at home now.",
+   "target": "Nagluluto na po ako ng adobo sa bahay.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-34.mp3",
+   "promptAudio": "audio/tagalog/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "I drove here this morning.",
+   "target": "Nagmaneho po ako papunta rito kaninang umaga.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-35.mp3",
+   "promptAudio": "audio/tagalog/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "I'm tired, but happy.",
+   "target": "Pagod po ako, pero masaya.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-36.mp3",
+   "promptAudio": "audio/tagalog/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "I really love Filipino food.",
+   "target": "Gustong-gusto ko po ang pagkaing Pilipino.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-37.mp3",
+   "promptAudio": "audio/tagalog/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "I want to go to the Philippines someday.",
+   "target": "Gusto ko pong pumunta sa Pilipinas balang araw.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-38.mp3",
+   "promptAudio": "audio/tagalog/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "Do you want to see my photos?",
+   "target": "Gusto po ba ninyong makita ang mga litrato ko?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/tagalog/t-39.mp3",
+   "promptAudio": "audio/tagalog/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "My birthday is in May.",
+   "target": "Sa Mayo po ang kaarawan ko.",
+   "topic": "about-me",
+   "audio": "audio/tagalog/t-40.mp3",
+   "promptAudio": "audio/tagalog/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "How are you feeling today?",
+   "target": "Kumusta po ang pakiramdam ninyo ngayon?",
+   "topic": "wellbeing",
+   "ask": true,
+   "audio": "audio/tagalog/t-41.mp3",
+   "promptAudio": "audio/tagalog/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Did you sleep well?",
+   "target": "Nakatulog po ba kayo nang maayos?",
+   "topic": "wellbeing",
+   "audio": "audio/tagalog/t-42.mp3",
+   "promptAudio": "audio/tagalog/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Does anything hurt?",
+   "target": "May masakit po ba sa inyo?",
+   "topic": "wellbeing",
+   "audio": "audio/tagalog/t-43.mp3",
+   "promptAudio": "audio/tagalog/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Have you taken your medicine?",
+   "target": "Uminom na po ba kayo ng gamot?",
+   "topic": "wellbeing",
+   "audio": "audio/tagalog/t-44.mp3",
+   "promptAudio": "audio/tagalog/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Rest for a bit, Lola.",
+   "target": "Magpahinga po muna kayo, Lola.",
+   "topic": "wellbeing",
+   "audio": "audio/tagalog/t-45.mp3",
+   "promptAudio": "audio/tagalog/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Careful on the stairs.",
+   "target": "Ingat po sa hagdan.",
+   "topic": "wellbeing",
+   "audio": "audio/tagalog/t-46.mp3",
+   "promptAudio": "audio/tagalog/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Let me carry that.",
+   "target": "Ako na po ang magbubuhat niyan.",
+   "topic": "wellbeing",
+   "audio": "audio/tagalog/t-47.mp3",
+   "promptAudio": "audio/tagalog/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "What did the doctor say?",
+   "target": "Ano po ang sabi ng doktor?",
+   "topic": "wellbeing",
+   "ask": true,
+   "audio": "audio/tagalog/t-48.mp3",
+   "promptAudio": "audio/tagalog/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "What's your secret to staying strong?",
+   "target": "Ano po ang sikreto ng lakas ninyo?",
+   "topic": "wellbeing",
+   "ask": true,
+   "audio": "audio/tagalog/t-49.mp3",
+   "promptAudio": "audio/tagalog/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Drink some water, Lolo.",
+   "target": "Uminom po kayo ng tubig, Lolo.",
+   "topic": "wellbeing",
+   "audio": "audio/tagalog/t-50.mp3",
+   "promptAudio": "audio/tagalog/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "What are you cooking?",
+   "target": "Ano po ang niluluto ninyo?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/tagalog/t-51.mp3",
+   "promptAudio": "audio/tagalog/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "How do you cook sinigang?",
+   "target": "Paano po magluto ng sinigang?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/tagalog/t-52.mp3",
+   "promptAudio": "audio/tagalog/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Who taught you to cook?",
+   "target": "Sino po ang nagturo sa inyong magluto?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/tagalog/t-53.mp3",
+   "promptAudio": "audio/tagalog/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "What are the ingredients in this?",
+   "target": "Ano po ang mga sangkap nito?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/tagalog/t-54.mp3",
+   "promptAudio": "audio/tagalog/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "What was your favorite dish back then?",
+   "target": "Ano po ang paborito ninyong ulam noon?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/tagalog/t-55.mp3",
+   "promptAudio": "audio/tagalog/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Teach me how to cook this.",
+   "target": "Turuan po ninyo akong magluto nito.",
+   "topic": "food",
+   "audio": "audio/tagalog/t-56.mp3",
+   "promptAudio": "audio/tagalog/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "This is delicious!",
+   "target": "Ang sarap po nito!",
+   "topic": "food",
+   "audio": "audio/tagalog/t-57.mp3",
+   "promptAudio": "audio/tagalog/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "I'm full, thank you.",
+   "target": "Busog na po ako, salamat.",
+   "topic": "food",
+   "audio": "audio/tagalog/t-58.mp3",
+   "promptAudio": "audio/tagalog/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Can I have some more rice?",
+   "target": "Pahingi pa po ng kanin.",
+   "topic": "food",
+   "audio": "audio/tagalog/t-59.mp3",
+   "promptAudio": "audio/tagalog/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Is this how they cook it in your province too?",
+   "target": "Ganito rin po ba ang luto sa probinsya ninyo?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/tagalog/t-60.mp3",
+   "promptAudio": "audio/tagalog/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "Where did you grow up?",
+   "target": "Saan po kayo lumaki?",
+   "topic": "childhood",
+   "ask": true,
+   "audio": "audio/tagalog/t-61.mp3",
+   "promptAudio": "audio/tagalog/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "What was life like in the province back then?",
+   "target": "Kumusta po ang buhay sa probinsya noon?",
+   "topic": "childhood",
+   "ask": true,
+   "audio": "audio/tagalog/t-62.mp3",
+   "promptAudio": "audio/tagalog/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What did you play as a kid?",
+   "target": "Ano po ang nilalaro ninyo noong bata pa kayo?",
+   "topic": "childhood",
+   "ask": true,
+   "audio": "audio/tagalog/t-63.mp3",
+   "promptAudio": "audio/tagalog/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Did you help out on the farm?",
+   "target": "Tumulong po ba kayo sa bukid?",
+   "topic": "childhood",
+   "ask": true,
+   "audio": "audio/tagalog/t-64.mp3",
+   "promptAudio": "audio/tagalog/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "How did you get to school back then?",
+   "target": "Paano po kayo pumapasok sa eskuwela noon?",
+   "topic": "childhood",
+   "ask": true,
+   "audio": "audio/tagalog/t-65.mp3",
+   "promptAudio": "audio/tagalog/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Were your parents strict?",
+   "target": "Mahigpit po ba ang mga magulang ninyo?",
+   "topic": "childhood",
+   "ask": true,
+   "audio": "audio/tagalog/t-66.mp3",
+   "promptAudio": "audio/tagalog/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "Really? So it was hard back then.",
+   "target": "Talaga po? Ang hirap pala noon.",
+   "topic": "childhood",
+   "audio": "audio/tagalog/t-67.mp3",
+   "promptAudio": "audio/tagalog/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "You walked all that way?",
+   "target": "Nilakad lang po ninyo iyon?",
+   "topic": "childhood",
+   "audio": "audio/tagalog/t-68.mp3",
+   "promptAudio": "audio/tagalog/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "As a kid, what did you dream of being?",
+   "target": "Ano po ang pangarap ninyo noong bata pa kayo?",
+   "topic": "childhood",
+   "ask": true,
+   "audio": "audio/tagalog/t-69.mp3",
+   "promptAudio": "audio/tagalog/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "Tell me more, Lola.",
+   "target": "Ikuwento pa po ninyo, Lola.",
+   "topic": "childhood",
+   "audio": "audio/tagalog/t-70.mp3",
+   "promptAudio": "audio/tagalog/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "Who is this?",
+   "target": "Sino po ito?",
+   "topic": "photos",
+   "ask": true,
+   "audio": "audio/tagalog/t-71.mp3",
+   "promptAudio": "audio/tagalog/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Is this you, Lola?",
+   "target": "Kayo po ba ito, Lola?",
+   "topic": "photos",
+   "ask": true,
+   "audio": "audio/tagalog/t-72.mp3",
+   "promptAudio": "audio/tagalog/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "How old were you here?",
+   "target": "Ilang taon po kayo dito?",
+   "topic": "photos",
+   "ask": true,
+   "audio": "audio/tagalog/t-73.mp3",
+   "promptAudio": "audio/tagalog/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Where was this photo taken?",
+   "target": "Saan po kinunan ang litratong ito?",
+   "topic": "photos",
+   "ask": true,
+   "audio": "audio/tagalog/t-74.mp3",
+   "promptAudio": "audio/tagalog/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "You look so beautiful here!",
+   "target": "Ang ganda po ninyo dito!",
+   "topic": "photos",
+   "audio": "audio/tagalog/t-75.mp3",
+   "promptAudio": "audio/tagalog/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Lolo looks so handsome here.",
+   "target": "Ang guwapo po ni Lolo dito.",
+   "topic": "photos",
+   "audio": "audio/tagalog/t-76.mp3",
+   "promptAudio": "audio/tagalog/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "What was the occasion?",
+   "target": "Ano po ang okasyon dito?",
+   "topic": "photos",
+   "ask": true,
+   "audio": "audio/tagalog/t-77.mp3",
+   "promptAudio": "audio/tagalog/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Can I take a picture of this?",
+   "target": "Puwede ko po bang kunan ng litrato ito?",
+   "topic": "photos",
+   "audio": "audio/tagalog/t-78.mp3",
+   "promptAudio": "audio/tagalog/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "I look like you in this one.",
+   "target": "Kamukha ko po kayo dito.",
+   "topic": "photos",
+   "audio": "audio/tagalog/t-79.mp3",
+   "promptAudio": "audio/tagalog/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Please write the names on the back.",
+   "target": "Pakisulat po ang mga pangalan sa likod.",
+   "topic": "photos",
+   "audio": "audio/tagalog/t-80.mp3",
+   "promptAudio": "audio/tagalog/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "Your garden is beautiful.",
+   "target": "Ang ganda po ng halamanan ninyo.",
+   "topic": "home",
+   "audio": "audio/tagalog/t-81.mp3",
+   "promptAudio": "audio/tagalog/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "Can I help clean up?",
+   "target": "Puwede po ba akong tumulong maglinis?",
+   "topic": "home",
+   "audio": "audio/tagalog/t-82.mp3",
+   "promptAudio": "audio/tagalog/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "Where should I put this?",
+   "target": "Saan ko po ilalagay ito?",
+   "topic": "home",
+   "audio": "audio/tagalog/t-83.mp3",
+   "promptAudio": "audio/tagalog/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Where are the plates?",
+   "target": "Nasaan po ang mga plato?",
+   "topic": "home",
+   "audio": "audio/tagalog/t-84.mp3",
+   "promptAudio": "audio/tagalog/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "Just sit down, I'll do it.",
+   "target": "Maupo lang po kayo, ako na.",
+   "topic": "home",
+   "audio": "audio/tagalog/t-85.mp3",
+   "promptAudio": "audio/tagalog/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "How long have you lived here?",
+   "target": "Gaano na po kayo katagal nakatira dito?",
+   "topic": "home",
+   "ask": true,
+   "audio": "audio/tagalog/t-86.mp3",
+   "promptAudio": "audio/tagalog/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "What was your house in the Philippines like?",
+   "target": "Ano po ang hitsura ng bahay ninyo sa Pilipinas?",
+   "topic": "home",
+   "ask": true,
+   "audio": "audio/tagalog/t-87.mp3",
+   "promptAudio": "audio/tagalog/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "Who planted this tree?",
+   "target": "Sino po ang nagtanim ng punong ito?",
+   "topic": "home",
+   "ask": true,
+   "audio": "audio/tagalog/t-88.mp3",
+   "promptAudio": "audio/tagalog/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Should I close the window?",
+   "target": "Isara ko po ba ang bintana?",
+   "topic": "home",
+   "audio": "audio/tagalog/t-89.mp3",
+   "promptAudio": "audio/tagalog/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "I'll wash the dishes.",
+   "target": "Ako na po ang maghuhugas ng pinggan.",
+   "topic": "home",
+   "audio": "audio/tagalog/t-90.mp3",
+   "promptAudio": "audio/tagalog/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "Can you hear me?",
+   "target": "Naririnig po ba ninyo ako?",
+   "topic": "calls",
+   "audio": "audio/tagalog/t-91.mp3",
+   "promptAudio": "audio/tagalog/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I can't hear you.",
+   "target": "Hindi ko po kayo marinig.",
+   "topic": "calls",
+   "audio": "audio/tagalog/t-92.mp3",
+   "promptAudio": "audio/tagalog/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I can't see you, Lola.",
+   "target": "Hindi ko po kayo makita, Lola.",
+   "topic": "calls",
+   "audio": "audio/tagalog/t-93.mp3",
+   "promptAudio": "audio/tagalog/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "Hold the phone up a little.",
+   "target": "Itaas po ninyo nang kaunti ang cellphone.",
+   "topic": "calls",
+   "audio": "audio/tagalog/t-94.mp3",
+   "promptAudio": "audio/tagalog/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I'll call on Sunday.",
+   "target": "Tatawag po ako sa Linggo.",
+   "topic": "calls",
+   "audio": "audio/tagalog/t-95.mp3",
+   "promptAudio": "audio/tagalog/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "What did you do today?",
+   "target": "Ano po ang ginawa ninyo ngayong araw?",
+   "topic": "calls",
+   "ask": true,
+   "audio": "audio/tagalog/t-96.mp3",
+   "promptAudio": "audio/tagalog/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "What did you cook today?",
+   "target": "Ano po ang niluto ninyo ngayon?",
+   "topic": "calls",
+   "ask": true,
+   "audio": "audio/tagalog/t-97.mp3",
+   "promptAudio": "audio/tagalog/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "Who's there with you?",
+   "target": "Sino po ang kasama ninyo diyan?",
+   "topic": "calls",
+   "ask": true,
+   "audio": "audio/tagalog/t-98.mp3",
+   "promptAudio": "audio/tagalog/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "The signal is weak here.",
+   "target": "Mahina po ang signal dito.",
+   "topic": "calls",
+   "audio": "audio/tagalog/t-99.mp3",
+   "promptAudio": "audio/tagalog/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I'll call you back later.",
+   "target": "Tatawagan ko po kayo ulit mamaya.",
+   "topic": "calls",
+   "audio": "audio/tagalog/t-100.mp3",
+   "promptAudio": "audio/tagalog/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I love you, Lola.",
+   "target": "Mahal ko po kayo, Lola.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-101.mp3",
+   "promptAudio": "audio/tagalog/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "Thank you for everything.",
+   "target": "Salamat po sa lahat.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-102.mp3",
+   "promptAudio": "audio/tagalog/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Thank you for cooking for us.",
+   "target": "Salamat po sa pagluluto para sa amin.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-103.mp3",
+   "promptAudio": "audio/tagalog/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "I'm happy to be your grandchild.",
+   "target": "Masaya po akong maging apo ninyo.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-104.mp3",
+   "promptAudio": "audio/tagalog/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "You mean so much to me.",
+   "target": "Napakahalaga po ninyo sa akin.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-105.mp3",
+   "promptAudio": "audio/tagalog/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Sorry I couldn't visit last month.",
+   "target": "Pasensya na po, hindi ako nakadalaw noong isang buwan.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-106.mp3",
+   "promptAudio": "audio/tagalog/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "Don't worry about me.",
+   "target": "Huwag po kayong mag-alala sa akin.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-107.mp3",
+   "promptAudio": "audio/tagalog/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "What advice do you have for me?",
+   "target": "Ano po ang payo ninyo sa akin?",
+   "topic": "love-thanks",
+   "ask": true,
+   "audio": "audio/tagalog/t-108.mp3",
+   "promptAudio": "audio/tagalog/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "What makes you happy, Lola?",
+   "target": "Ano po ang nagpapasaya sa inyo, Lola?",
+   "topic": "love-thanks",
+   "ask": true,
+   "audio": "audio/tagalog/t-109.mp3",
+   "promptAudio": "audio/tagalog/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Thank you for teaching me.",
+   "target": "Salamat po sa pagtuturo sa akin.",
+   "topic": "love-thanks",
+   "audio": "audio/tagalog/t-110.mp3",
+   "promptAudio": "audio/tagalog/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "Happy birthday, Lola!",
+   "target": "Maligayang kaarawan po, Lola!",
+   "topic": "celebrations",
+   "audio": "audio/tagalog/t-111.mp3",
+   "promptAudio": "audio/tagalog/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Merry Christmas!",
+   "target": "Maligayang Pasko po!",
+   "topic": "celebrations",
+   "audio": "audio/tagalog/t-112.mp3",
+   "promptAudio": "audio/tagalog/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Happy New Year!",
+   "target": "Manigong Bagong Taon po!",
+   "topic": "celebrations",
+   "audio": "audio/tagalog/t-113.mp3",
+   "promptAudio": "audio/tagalog/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "What was Christmas like in the Philippines back then?",
+   "target": "Kumusta po ang Pasko sa Pilipinas noon?",
+   "topic": "celebrations",
+   "ask": true,
+   "audio": "audio/tagalog/t-114.mp3",
+   "promptAudio": "audio/tagalog/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "What should we bring to the party?",
+   "target": "Ano po ang dadalhin natin sa handaan?",
+   "topic": "celebrations",
+   "audio": "audio/tagalog/t-115.mp3",
+   "promptAudio": "audio/tagalog/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Let's take a photo of the whole family.",
+   "target": "Kunan po natin ng litrato ang buong pamilya.",
+   "topic": "celebrations",
+   "audio": "audio/tagalog/t-116.mp3",
+   "promptAudio": "audio/tagalog/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "What do you always serve on Christmas Eve?",
+   "target": "Ano po ang laging handa ninyo sa Noche Buena?",
+   "topic": "celebrations",
+   "ask": true,
+   "audio": "audio/tagalog/t-117.mp3",
+   "promptAudio": "audio/tagalog/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Who's coming tonight?",
+   "target": "Sino po ang darating mamayang gabi?",
+   "topic": "celebrations",
+   "audio": "audio/tagalog/t-118.mp3",
+   "promptAudio": "audio/tagalog/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Tell me about your wedding with Lolo.",
+   "target": "Ikuwento po ninyo ang kasal ninyo ni Lolo.",
+   "topic": "celebrations",
+   "ask": true,
+   "audio": "audio/tagalog/t-119.mp3",
+   "promptAudio": "audio/tagalog/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Blow out the candles, Lola!",
+   "target": "Hipan na po ninyo ang kandila, Lola!",
+   "topic": "celebrations",
+   "audio": "audio/tagalog/t-120.mp3",
+   "promptAudio": "audio/tagalog/e-120.mp3"
+  }
+ ]
+}

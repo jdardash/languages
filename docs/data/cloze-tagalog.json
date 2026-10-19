@@ -1,0 +1,3814 @@
+{
+ "language": "tagalog",
+ "bcp47": "fil-PH",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "Pupunta ako ____ bahay ni Lola.",
+   "answer": "sa",
+   "en": "I'm going to Lola's house.",
+   "gloss": "to, at, in, on, from (place marker)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "Kumain ako ____ kanin.",
+   "answer": "ng",
+   "en": "I ate rice.",
+   "gloss": "of; marks the object or owner (said \"nang\")"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "Masarap ____ adobo.",
+   "answer": "ang",
+   "en": "The adobo is delicious.",
+   "gloss": "the; marks the topic of the sentence"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "Kain ____ po tayo.",
+   "answer": "na",
+   "en": "Let's eat now.",
+   "gloss": "already, now; also links adjective to noun"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "Ang ganda ng ____ larawan.",
+   "answer": "mga",
+   "en": "The photos are beautiful.",
+   "gloss": "plural marker (said \"ma-NGA\")"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "Masaya si Lolo ____ si Lola.",
+   "answer": "at",
+   "en": "Lolo and Lola are happy.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "Ako ____ taga-California.",
+   "answer": "ay",
+   "en": "I am from California.",
+   "gloss": "links topic to comment (more formal word order)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "____ ko po alam.",
+   "answer": "Hindi",
+   "en": "I don't know.",
+   "gloss": "no, not"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "Ano po ____?",
+   "answer": "ito",
+   "en": "What is this?",
+   "gloss": "this (near me)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "Ito ang kapatid ____.",
+   "answer": "ko",
+   "en": "This is my sibling.",
+   "gloss": "my; I (as doer, after the verb)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "Tawagan po ninyo ako ____ may kailangan kayo.",
+   "answer": "kung",
+   "en": "Call me if you need anything.",
+   "gloss": "if; whether"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "____ tanong po ako.",
+   "answer": "May",
+   "en": "I have a question.",
+   "gloss": "there is, has (before a noun)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "Ito ang bahay ____ Lola.",
+   "answer": "ni",
+   "en": "This is Lola's house.",
+   "gloss": "of, by (before a person's name)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____ Lola ang nagluto.",
+   "answer": "Si",
+   "en": "Lola is the one who cooked.",
+   "gloss": "topic marker before a person's name"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "____ po ang apo ninyo.",
+   "answer": "Ako",
+   "en": "I'm your grandchild.",
+   "gloss": "I, me (topic form)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "Gusto ko ____ po.",
+   "answer": "pa",
+   "en": "I'd like some more, please.",
+   "gloss": "still, yet, more"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____ sa inyo po ito.",
+   "answer": "Para",
+   "en": "This is for you.",
+   "gloss": "for; in order to"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ Lunes hanggang Biyernes ang trabaho ko.",
+   "answer": "Mula",
+   "en": "I work Monday to Friday.",
+   "gloss": "from, since"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "____ ang pinsan ko.",
+   "answer": "Siya",
+   "en": "She is my cousin.",
+   "gloss": "he, she (topic form)"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "Ano ang pangalan ____?",
+   "answer": "mo",
+   "en": "What is your name?",
+   "gloss": "your (one person); you (as doer, after verb)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "Gusto po ba ninyo ng kape ____ tsaa?",
+   "answer": "o",
+   "en": "Would you like coffee or tea?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "____ may oras ka, tumawag ka.",
+   "answer": "Pag",
+   "en": "When you have time, call.",
+   "gloss": "when, if (short for kapag)"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "Ibigay mo ito sa ____.",
+   "answer": "kanya",
+   "en": "Give this to him.",
+   "gloss": "his, hers; to him or her (also kaniya)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "Isa ____ po, salamat.",
+   "answer": "lang",
+   "en": "Just one, thank you.",
+   "gloss": "only, just (short for lamang)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "Mabuti ____ po ako.",
+   "answer": "naman",
+   "en": "I'm fine, thank you.",
+   "gloss": "softener; also, on the other hand"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "Niluto ____ ang adobo.",
+   "answer": "niya",
+   "en": "She cooked the adobo.",
+   "gloss": "his, her; he or she (as doer, after verb)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "Kumain na ba ang ____?",
+   "answer": "lahat",
+   "en": "Has everyone eaten?",
+   "gloss": "all, everyone, everything"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "____ po ang niluluto ninyo?",
+   "answer": "Ano",
+   "en": "What are you cooking?",
+   "gloss": "what; anong = what (before a noun)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "Gusto ko ____ po iyan.",
+   "answer": "rin",
+   "en": "I like that too.",
+   "gloss": "also, too (after a vowel)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "Kumain ____ na ba?",
+   "answer": "ka",
+   "en": "Have you eaten?",
+   "gloss": "you (one person, informal, after the verb)"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "Masaya po ako ____ nandito kayo.",
+   "answer": "dahil",
+   "en": "I'm happy because you're here.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "Gutom ____ po ako.",
+   "answer": "din",
+   "en": "I'm hungry too.",
+   "gloss": "also, too (after a consonant)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "Nag-aaral po ako ____ makausap kayo.",
+   "answer": "upang",
+   "en": "I study so I can talk with you.",
+   "gloss": "in order to (formal; spoken: para)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "Umuulan, ____ dito muna tayo.",
+   "answer": "kaya",
+   "en": "It's raining, so let's stay here.",
+   "gloss": "so, that's why; kaya ko = I can manage"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "Ano ang tawag ____ sa Tagalog?",
+   "answer": "nito",
+   "en": "What is this called in Tagalog?",
+   "gloss": "of this; by this"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "Maraming ____ sa handaan.",
+   "answer": "tao",
+   "en": "There are lots of people at the party.",
+   "gloss": "person, people"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "Bahay ____ iyon.",
+   "answer": "nila",
+   "en": "That's their house.",
+   "gloss": "their; they (as doer, after verb)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____ pong problema.",
+   "answer": "Wala",
+   "en": "No problem.",
+   "gloss": "none, there isn't; walang = without, no"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "Nasaan na po ____?",
+   "answer": "sila",
+   "en": "Where are they now?",
+   "gloss": "they (topic form)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "____ masarap po ang luto ninyo.",
+   "answer": "Mas",
+   "en": "Your cooking tastes better.",
+   "gloss": "more (comparing)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "Gusto ko, ____ busog na ako.",
+   "answer": "pero",
+   "en": "I'd like to, but I'm already full.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "Salamat ____, Lola.",
+   "answer": "po",
+   "en": "Thank you, Lola.",
+   "gloss": "respect particle for elders and strangers"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "Magsalita po kayo ____ dahan-dahan.",
+   "answer": "nang",
+   "en": "Please speak slowly.",
+   "gloss": "when; so that; links a verb to its manner"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "Ang init ng ____ ngayon.",
+   "answer": "araw",
+   "en": "The sun is hot today.",
+   "gloss": "day; sun"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "Gutom ka na ____?",
+   "answer": "ba",
+   "en": "Are you hungry yet?",
+   "gloss": "question particle (yes/no questions)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____ apo, gusto kong matuto.",
+   "answer": "Bilang",
+   "en": "As a grandchild, I want to learn.",
+   "gloss": "as (in the role of); also: number, count"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "Ibigay mo ito ____ Lolo.",
+   "answer": "kay",
+   "en": "Give this to Lolo.",
+   "gloss": "to, for (before a person's name)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "Ano ang lulutuin natin ____?",
+   "answer": "ngayon",
+   "en": "What are we cooking today?",
+   "gloss": "now, today"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "Pakiulit ____ po, Lola.",
+   "answer": "nga",
+   "en": "Could you say that again, Lola?",
+   "gloss": "really, indeed; softens a request"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "Pupunta kami sa ____ bukas.",
+   "answer": "kanila",
+   "en": "We're going to their place tomorrow.",
+   "gloss": "theirs; to them, at their place"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "Kumusta po ang ____ sa probinsya?",
+   "answer": "buhay",
+   "en": "How is life in the province?",
+   "gloss": "life; alive"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "Masarap ito, ____ ba?",
+   "answer": "di",
+   "en": "This is delicious, right?",
+   "gloss": "not (short for hindi); di ba = right?"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "____ po kayong magpahinga.",
+   "answer": "Dapat",
+   "en": "You should rest.",
+   "gloss": "should, must"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "____ ang luto ni Lola.",
+   "answer": "Iba",
+   "en": "Lola's cooking is different.",
+   "gloss": "other, different; ibang = another"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "____ po ba akong magtanong?",
+   "answer": "Maaari",
+   "en": "May I ask a question?",
+   "gloss": "may, can, possible (formal; spoken: puwede)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "____ ano po, ayos lang.",
+   "answer": "Kahit",
+   "en": "Anything is fine.",
+   "gloss": "even, even if; kahit ano = anything"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____ pagod kayo, magpahinga po kayo.",
+   "answer": "Kapag",
+   "en": "When you're tired, please rest.",
+   "gloss": "when, whenever, if"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ po kayo lumaki?",
+   "answer": "Saan",
+   "en": "Where did you grow up?",
+   "gloss": "where; taga-saan = from where"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ adobo po ninyo ang paborito ko.",
+   "answer": "Yung",
+   "en": "Your adobo is my favorite.",
+   "gloss": "the, that one (spoken form of iyong)"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ po kayo umupo.",
+   "answer": "Dito",
+   "en": "Please sit here.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "Nag-uusap kami sa ____ ng video call.",
+   "answer": "pamamagitan",
+   "en": "We talk through video calls.",
+   "gloss": "sa pamamagitan ng = by means of, through (formal)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "____ bata pa po kayo, saan kayo nakatira?",
+   "answer": "Noong",
+   "en": "When you were young, where did you live?",
+   "gloss": "when (past), back in"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "Ito ang bahay ____.",
+   "answer": "natin",
+   "en": "This is our house.",
+   "gloss": "our (including you); we (as doer)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "Pagod ako ____ mahaba ang biyahe.",
+   "answer": "kasi",
+   "en": "I'm tired because the trip was long.",
+   "gloss": "because (spoken)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____ po ang apo ninyo?",
+   "answer": "Ilan",
+   "en": "How many grandchildren do you have?",
+   "gloss": "how many; ilang = a few, some"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "Isang kutsara ____ ng asukal.",
+   "answer": "lamang",
+   "en": "Only one spoonful of sugar.",
+   "gloss": "only, just (formal form of lang)"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "Gusto ko sana, ____ wala akong oras.",
+   "answer": "ngunit",
+   "en": "I'd like to, but I have no time.",
+   "gloss": "but (formal; spoken: pero)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "Ilang ____ na po kayo?",
+   "answer": "taon",
+   "en": "How old are you?",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "____ po ba ninyo ang kantang ito?",
+   "answer": "Alam",
+   "en": "Do you know this song?",
+   "gloss": "alam: know (a fact); no conjugation"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "____ kusina po si Lola.",
+   "answer": "Nasa",
+   "en": "Lola is in the kitchen.",
+   "gloss": "is at, is in (location)"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "Noong ____ po ninyo, ano ang uso?",
+   "answer": "panahon",
+   "en": "Back in your day, what was popular?",
+   "gloss": "time, era; weather, season"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____ po sa inyo ang damit.",
+   "answer": "Bagay",
+   "en": "That outfit suits you.",
+   "gloss": "thing; bagay sa = suits, looks good on"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "____ ko pong matutong magluto.",
+   "answer": "Gusto",
+   "en": "I want to learn to cook.",
+   "gloss": "gusto: want, like (gusto ko = I want)"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "Dito po ako ____ Linggo.",
+   "answer": "hanggang",
+   "en": "I'm here until Sunday.",
+   "gloss": "until, up to"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "____ na po ang bahala.",
+   "answer": "Kami",
+   "en": "We'll take care of it.",
+   "gloss": "we (not including you)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "Ito ang aso ____.",
+   "answer": "namin",
+   "en": "This is our dog.",
+   "gloss": "our (not including you); we (as doer)"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "Ang ganda po ng ____ ninyo.",
+   "answer": "bahay",
+   "en": "Your house is beautiful.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "____ po kayo lumipat sa Amerika?",
+   "answer": "Bakit",
+   "en": "Why did you move to America?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "____ kay Lola, mas masarap ito.",
+   "answer": "Ayon",
+   "en": "According to Lola, this one tastes better.",
+   "gloss": "ayon sa / ayon kay = according to"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "____ ko po ang nanay ko.",
+   "answer": "Kasama",
+   "en": "My mom is with me.",
+   "gloss": "companion; with, together with"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "____ masaya po ba kayo doon?",
+   "answer": "Naging",
+   "en": "Were you happy there?",
+   "gloss": "naging (maging): became; completed"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "____ kumain, maglakad tayo.",
+   "answer": "Pagkatapos",
+   "en": "After eating, let's take a walk.",
+   "gloss": "after, afterwards"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "Wala pong ____ ng luto ninyo.",
+   "answer": "tulad",
+   "en": "Nothing compares to your cooking.",
+   "gloss": "like, such as (tulad ng)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "____ po ang anak ng pinsan ko.",
+   "answer": "Babae",
+   "en": "My cousin's baby is a girl.",
+   "gloss": "woman, girl, female"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "Anong ____ po ang gusto ninyong puntahan?",
+   "answer": "bansa",
+   "en": "What country would you like to visit?",
+   "gloss": "country, nation"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "Gusto kong ____ nars.",
+   "answer": "maging",
+   "en": "I want to become a nurse.",
+   "gloss": "maging: to become; base form"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "Kahit ano ____ ang mangyari, nandito ako.",
+   "answer": "man",
+   "en": "Whatever happens, I'm here.",
+   "gloss": "even, -ever (kahit ano man = whatever)"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "____ ko na pong umalis.",
+   "answer": "Kailangan",
+   "en": "I need to go now.",
+   "gloss": "kailangan: need, must; no conjugation"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "Nasa ____ po si Lolo.",
+   "answer": "loob",
+   "en": "Lolo is inside.",
+   "gloss": "inside; sa loob = inside; also: feelings"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "____ na po, Lola.",
+   "answer": "Tayo",
+   "en": "Let's go, Lola.",
+   "gloss": "we, us (including you)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "____ nagluluto kayo, magkuwento po kayo.",
+   "answer": "Habang",
+   "en": "Tell me stories while you cook.",
+   "gloss": "while"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "____ po? Ang galing!",
+   "answer": "Talaga",
+   "en": "Really? That's amazing!",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Kumusta po ____?",
+   "answer": "kayo",
+   "en": "How are you?",
+   "gloss": "you (plural, or one elder politely)"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "Ilan po ang ____ ninyo?",
+   "answer": "anak",
+   "en": "How many children do you have?",
+   "gloss": "child (son or daughter)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "Masarap ____ po ang luto ninyo.",
+   "answer": "daw",
+   "en": "They say your cooking is delicious.",
+   "gloss": "they say, supposedly (raw after a vowel)"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "Ingatan po ninyo ang ____ ninyo.",
+   "answer": "sarili",
+   "en": "Please take care of yourself.",
+   "gloss": "self, own; sariling = one's own"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "Maghugas tayo ng kamay ____ kumain.",
+   "answer": "bago",
+   "en": "Let's wash our hands before eating.",
+   "gloss": "new; also: before (bago kumain)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "Ano po ang ____ ninyong trabaho?",
+   "answer": "una",
+   "en": "What was your first job?",
+   "gloss": "first; mauna = to go first"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____ po ang kapatid ko.",
+   "answer": "Dalawa",
+   "en": "I have two siblings.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "____ ni Lola, kain na.",
+   "answer": "Sabi",
+   "en": "Lola says it's time to eat.",
+   "gloss": "sabi (root): said; sabi ni Lola = Lola said"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "Ano po ang ____ sabihin nito?",
+   "answer": "ibig",
+   "en": "What does this mean?",
+   "gloss": "ibig: want (formal); ibig sabihin = meaning"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "Anong ____ na po?",
+   "answer": "oras",
+   "en": "What time is it?",
+   "gloss": "time, hour"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "____ ba iyan, apo?",
+   "answer": "Ikaw",
+   "en": "Is that you, grandchild?",
+   "gloss": "you (one person; standing alone or first)"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "____ po ninyo ito niluluto?",
+   "answer": "Paano",
+   "en": "How do you cook this?",
+   "gloss": "how"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "____ bahay ko na rin ito.",
+   "answer": "Parang",
+   "en": "This feels like my home too.",
+   "gloss": "like, as if, seems"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "Paano po ____ ito sa Tagalog?",
+   "answer": "sabihin",
+   "en": "How do you say this in Tagalog?",
+   "gloss": "sabihin (sabi): to say; object focus, base"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "____ na po ang plato ninyo.",
+   "answer": "Akin",
+   "en": "Let me take your plate.",
+   "gloss": "mine; sa akin = to me, mine"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "Ano po ang pangalan ng ____ ninyo?",
+   "answer": "bayan",
+   "en": "What's the name of your hometown?",
+   "gloss": "town; hometown, homeland"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "Nasa ____ ng mesa ang tsinelas.",
+   "answer": "ilalim",
+   "en": "The slippers are under the table.",
+   "gloss": "underneath; sa ilalim = under"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "Gusto ko ang lahat, ____ na ang pansit.",
+   "answer": "lalo",
+   "en": "I like everything, especially the pansit.",
+   "gloss": "more, even more; lalo na = especially"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "May ____ po ba kayo?",
+   "answer": "sakit",
+   "en": "Are you sick?",
+   "gloss": "illness, pain; masakit = painful"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "Anong ____ ng isda ito?",
+   "answer": "uri",
+   "en": "What kind of fish is this?",
+   "gloss": "kind, type"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "May regalo ang ____ apo.",
+   "answer": "bawat",
+   "en": "Every grandchild gets a gift.",
+   "gloss": "each, every"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "Anong ____ po ito sa larawan?",
+   "answer": "lugar",
+   "en": "What place is this in the photo?",
+   "gloss": "place"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Sino po ____ sa larawan?",
+   "answer": "iyon",
+   "en": "Who is that in the photo?",
+   "gloss": "that (far away); spoken: 'yun"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "Gusto kong ____ ng Tagalog.",
+   "answer": "mag-aral",
+   "en": "I want to study Tagalog.",
+   "gloss": "mag-aral (aral): to study; actor focus, base"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "Ito ang paborito kong ____.",
+   "answer": "bahagi",
+   "en": "This is my favorite part.",
+   "gloss": "part, portion"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "____ na ginto po ba ito?",
+   "answer": "Tunay",
+   "en": "Is this real gold?",
+   "gloss": "true, real, genuine"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "____ po kayong mag-alala.",
+   "answer": "Huwag",
+   "en": "Please don't worry.",
+   "gloss": "don't (commands); spoken: 'wag"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "Kayo po ang pinakamabait sa ____.",
+   "answer": "mundo",
+   "en": "You're the kindest person in the world.",
+   "gloss": "world"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "____ makabisita ulit ako.",
+   "answer": "Sana",
+   "en": "I hope I can visit again.",
+   "gloss": "I hope, hopefully; should have"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "Pareho po tayo ng ____.",
+   "answer": "mata",
+   "en": "We have the same eyes.",
+   "gloss": "eye"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "Ano po ____?",
+   "answer": "iyan",
+   "en": "What is that?",
+   "gloss": "that (near you); spoken: 'yan"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "Ano po ang ____ natin bukas?",
+   "answer": "gagawin",
+   "en": "What will we do tomorrow?",
+   "gloss": "gagawin (gawa): will do, will make; object focus, future"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "____ sa limampung taon na silang kasal.",
+   "answer": "Higit",
+   "en": "They've been married over fifty years.",
+   "gloss": "more than (higit sa)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "____ po ang bagong apo ninyo.",
+   "answer": "Lalaki",
+   "en": "Your new grandchild is a boy.",
+   "gloss": "man, boy, male"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "____ po ang bahay ninyo.",
+   "answer": "Malaki",
+   "en": "Your house is big.",
+   "gloss": "big, large"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "Ano po ang buong ____ ninyo?",
+   "answer": "pangalan",
+   "en": "What's your full name?",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "Nasa ____ ko po kayo palagi.",
+   "answer": "puso",
+   "en": "You're always in my heart.",
+   "gloss": "heart"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "____ kumain, nagkuwentuhan kami.",
+   "answer": "Matapos",
+   "en": "After eating, we traded stories.",
+   "gloss": "after (also: to be finished)"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "Magkuwento po kayo ____ kay Lolo.",
+   "answer": "tungkol",
+   "en": "Tell me about Lolo.",
+   "gloss": "about (tungkol sa / tungkol kay)"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "Ano po ang puwede kong ____?",
+   "answer": "gawin",
+   "en": "What can I do to help?",
+   "gloss": "gawin (gawa): to do, to make; object focus, base"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "Sino po ang matalik ninyong ____ noon?",
+   "answer": "kaibigan",
+   "en": "Who was your best friend back then?",
+   "gloss": "friend"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "____ po ito sa larawan?",
+   "answer": "Sino",
+   "en": "Who is this in the photo?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "Ang ____ pa po ninyo dito!",
+   "answer": "bata",
+   "en": "You look so young here!",
+   "gloss": "child; young (noong bata pa = when young)"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "____, busog na po ako.",
+   "answer": "Eh",
+   "en": "Well, I'm already full.",
+   "gloss": "well, you see (spoken filler)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "Ano po ang ____ ninyo?",
+   "answer": "ginagawa",
+   "en": "What are you doing?",
+   "gloss": "ginagawa (gawa): doing, making; object focus, ongoing"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "Nanonood si Lolo ng ____ ng basketball.",
+   "answer": "laban",
+   "en": "Lolo is watching the basketball game.",
+   "gloss": "fight, match; laban sa = against"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "Nasa ____ ng dalawang bahay ang tindahan.",
+   "answer": "pagitan",
+   "en": "The store is between the two houses.",
+   "gloss": "between (sa pagitan ng)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ ko po ang lumang larawan ninyo.",
+   "answer": "Nakita",
+   "en": "I saw your old photo.",
+   "gloss": "nakita (kita): saw, found; object focus, completed"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "Ano po ang ____ ninyo?",
+   "answer": "sinabi",
+   "en": "What did you say?",
+   "gloss": "sinabi (sabi): said; object focus, completed"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "Masakit po ba ang ____ ninyo?",
+   "answer": "ulo",
+   "en": "Do you have a headache?",
+   "gloss": "head"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "Tatawag po ako ____ pagdating ko.",
+   "answer": "agad",
+   "en": "I'll call as soon as I arrive.",
+   "gloss": "immediately, right away"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "____ po ba kayong lumang larawan?",
+   "answer": "Mayroon",
+   "en": "Do you have any old photos?",
+   "gloss": "there is, to have (spoken: meron)"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ umulan mamaya.",
+   "answer": "Baka",
+   "en": "It might rain later.",
+   "gloss": "maybe, might (with worry)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "____ po ang lolo at lola ko.",
+   "answer": "Pilipino",
+   "en": "My grandparents are Filipino.",
+   "gloss": "Filipino (person or adjective)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "Kayo po ang ____ kung bakit ako nag-aaral.",
+   "answer": "dahilan",
+   "en": "You're the reason I'm studying.",
+   "gloss": "reason, cause"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "____ po ba kayong nakatira sa Maynila?",
+   "answer": "Dati",
+   "en": "Did you use to live in Manila?",
+   "gloss": "before, formerly; dating = former"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "Ang sarap po ng ____!",
+   "answer": "pagkain",
+   "en": "The food is so good!",
+   "gloss": "food"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "Tagalog ang ____ ng pamilya namin.",
+   "answer": "wika",
+   "en": "Tagalog is our family's language.",
+   "gloss": "language"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "____ ng dati, masarap po ang luto ninyo.",
+   "answer": "Gaya",
+   "en": "As always, your cooking is delicious.",
+   "gloss": "like, just as (gaya ng)"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "____ po ba ninyo ito?",
+   "answer": "Ginawa",
+   "en": "Did you make this?",
+   "gloss": "ginawa (gawa): did, made; object focus, completed"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "Para sa ____ po ito, Lola.",
+   "answer": "inyo",
+   "en": "This is for you, Lola.",
+   "gloss": "yours; sa inyo = to you, yours (polite)"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "Ganoon po ____ iyon, Lola!",
+   "answer": "pala",
+   "en": "Oh, so that's how it is, Lola!",
+   "gloss": "oh, so it turns out (surprise)"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "May ____ po ba, Lolo?",
+   "answer": "problema",
+   "en": "Is something wrong, Lolo?",
+   "gloss": "problem"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "Hawakan ko po ang ____ ninyo.",
+   "answer": "kamay",
+   "en": "Let me hold your hand.",
+   "gloss": "hand"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "Masakit po ba ang ____ ninyo?",
+   "answer": "katawan",
+   "en": "Is your body aching?",
+   "gloss": "body"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ lang po ang bahay namin.",
+   "answer": "Malapit",
+   "en": "Our house is close by.",
+   "gloss": "near, close"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Tinuruan ko si Lola sa ____ ng cellphone.",
+   "answer": "paggamit",
+   "en": "I taught Lola how to use the cellphone.",
+   "gloss": "use, using"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "Magandang ____ po, Lola!",
+   "answer": "gabi",
+   "en": "Good evening, Lola!",
+   "gloss": "night, evening"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "Ano po ang paborito ninyong ____?",
+   "answer": "laro",
+   "en": "What's your favorite game?",
+   "gloss": "game, play; maglaro = to play"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "Salamat po sa ____ mabait sa akin.",
+   "answer": "pagiging",
+   "en": "Thank you for being kind to me.",
+   "gloss": "being (pagiging + adjective)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "Mahalaga ang ____ sa amin.",
+   "answer": "pamilya",
+   "en": "Family is important to us.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "____ si Lolo, sumayaw!",
+   "answer": "Pati",
+   "en": "Even Lolo danced!",
+   "gloss": "even, including, as well as"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "Ano po ang pangalan ng ____ ninyo?",
+   "answer": "ama",
+   "en": "What was your father's name?",
+   "gloss": "father (formal; spoken: tatay, papa)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "Puwede po ba kayong magbigay ng ____?",
+   "answer": "halimbawa",
+   "en": "Can you give me an example?",
+   "gloss": "example; for example"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "Nasaan po ang mga ____ ko?",
+   "answer": "gamit",
+   "en": "Where are my things?",
+   "gloss": "things, belongings; use"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "Sino po ang ____ ng leche flan?",
+   "answer": "gumawa",
+   "en": "Who made the leche flan?",
+   "gloss": "gumawa (gawa): made, did; actor focus, completed"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "____ araw-araw po akong nag-aaral.",
+   "answer": "Halos",
+   "en": "I study almost every day.",
+   "gloss": "almost, nearly"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Ilan po ang ____ ninyo?",
+   "answer": "kapatid",
+   "en": "How many siblings do you have?",
+   "gloss": "sibling (brother or sister)"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Masaya po akong ____ kayo.",
+   "answer": "makita",
+   "en": "I'm happy to see you.",
+   "gloss": "makita (kita): to see, get to see; object focus, base"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "____, nagluluto rin po ako ng adobo.",
+   "answer": "Minsan",
+   "en": "Sometimes I cook adobo too.",
+   "gloss": "sometimes; once"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "Kumain kami, ____ natulog si Lolo.",
+   "answer": "tapos",
+   "en": "We ate, then Lolo took a nap.",
+   "gloss": "then, and then; also: finished"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Gusto po ba ninyo ng ____?",
+   "answer": "tubig",
+   "en": "Would you like some water?",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "Hindi ko po naiintindihan ang ____ ninyo.",
+   "answer": "sinasabi",
+   "en": "I don't understand what you're saying.",
+   "gloss": "sinasabi (sabi): saying; object focus, ongoing"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "____ pa lang ako noon.",
+   "answer": "Maliit",
+   "en": "I was still little then.",
+   "gloss": "small, little"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "____ po kaming magkakapatid.",
+   "answer": "Tatlo",
+   "en": "There are three of us kids.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "Nag-aral po si Tito ng ____.",
+   "answer": "batas",
+   "en": "Tito studied law.",
+   "gloss": "law"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "____ na mahal ko po kayo.",
+   "answer": "Mahal",
+   "en": "I love you so much.",
+   "gloss": "dear, loved; also: expensive"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "Maupo ____ po kayo.",
+   "answer": "muna",
+   "en": "Please have a seat first.",
+   "gloss": "first, for now (before something else)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "Huwag na po kayong magbigay ng ____.",
+   "answer": "pera",
+   "en": "Please, you don't need to give me money.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "Mahal ____, apo ko.",
+   "answer": "kita",
+   "en": "I love you, my grandchild.",
+   "gloss": "ko + ka in one: mahal kita = I love you"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "Iba po ang ____ ninyo ng pagluluto.",
+   "answer": "paraan",
+   "en": "You have a different way of cooking.",
+   "gloss": "way, method"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "Bumibisita po ako ____-buwan.",
+   "answer": "buwan",
+   "en": "I visit every month.",
+   "gloss": "month; moon"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "Nakatira si Tita sa ____ kalye.",
+   "answer": "kabilang",
+   "en": "Tita lives on the next street over.",
+   "gloss": "the other (side), next; also: included among"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "____ po kayo sa larawang ito.",
+   "answer": "Maganda",
+   "en": "You look beautiful in this photo.",
+   "gloss": "beautiful, nice; magandang umaga = good morning"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "____ maayos din po ang lahat.",
+   "answer": "Magiging",
+   "en": "Everything will be okay.",
+   "gloss": "magiging (maging): will become; future"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "____ ko po ng maanghang.",
+   "answer": "Ayaw",
+   "en": "I don't like spicy food.",
+   "gloss": "ayaw: don't want, dislike (ayoko = I don't want)"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "May ____ po ako, Lola.",
+   "answer": "tanong",
+   "en": "I have a question, Lola.",
+   "gloss": "question; magtanong = to ask"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "Taga-saan po ang ____ ninyo?",
+   "answer": "ina",
+   "en": "Where was your mother from?",
+   "gloss": "mother (formal; spoken: nanay, mama)"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "Nasa ____ ko po kayo palagi.",
+   "answer": "isip",
+   "en": "You're always on my mind.",
+   "gloss": "mind, thought; mag-isip = to think"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "____ po ba ang presyon ninyo?",
+   "answer": "Mataas",
+   "en": "Is your blood pressure high?",
+   "gloss": "high, tall"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "____ po bukas na lang.",
+   "answer": "Siguro",
+   "en": "Maybe tomorrow instead.",
+   "gloss": "maybe, probably"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "____ po ba iyon?",
+   "answer": "Totoo",
+   "en": "Is that true?",
+   "gloss": "true, real"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "Sa ____ na lang tayo kumain.",
+   "answer": "atin",
+   "en": "Let's just eat at our place.",
+   "gloss": "ours (including you); sa atin = at our place"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "____ pa po ba ninyo ito?",
+   "answer": "Ginagamit",
+   "en": "Are you still using this?",
+   "gloss": "ginagamit (gamit): using; object focus, ongoing"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "Gusto ko sana, ____ may trabaho ako.",
+   "answer": "kaso",
+   "en": "I'd like to, but I have work.",
+   "gloss": "the thing is, but (spoken); also: legal case"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "Ano po ang paborito ninyong ____?",
+   "answer": "kanta",
+   "en": "What's your favorite song?",
+   "gloss": "song; kumanta = to sing"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "____ po ba kayong magluto ng sinigang?",
+   "answer": "Madalas",
+   "en": "Do you cook sinigang often?",
+   "gloss": "often"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "Hanggang sa ____ po, Lola!",
+   "answer": "muli",
+   "en": "Until next time, Lola!",
+   "gloss": "again (formal; spoken: ulit)"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "Anong ____ po ang paborito ninyo noon?",
+   "answer": "pelikula",
+   "en": "What was your favorite movie back then?",
+   "gloss": "movie, film"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "____ po ba ang sinabi ko?",
+   "answer": "Tama",
+   "en": "Did I say that right?",
+   "gloss": "right, correct"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "Pakisabi po ____.",
+   "answer": "ulit",
+   "en": "Please say it again.",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "Ang ganda po ng ____ ninyo.",
+   "answer": "buhok",
+   "en": "Your hair looks lovely.",
+   "gloss": "hair"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "____ po ba ninyo ang kumot na ito?",
+   "answer": "Gawa",
+   "en": "Did you make this blanket?",
+   "gloss": "made by, handiwork; root of gumawa"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "May ____ po ba kayo sa probinsya?",
+   "answer": "lupa",
+   "en": "Do you have land in the province?",
+   "gloss": "land, soil, ground"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "Walang ____, apo.",
+   "answer": "anuman",
+   "en": "You're welcome, dear.",
+   "gloss": "anything; walang anuman = you're welcome"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ po kayo ng nanay ko.",
+   "answer": "Katulad",
+   "en": "You're just like my mom.",
+   "gloss": "like, similar to (katulad ng)"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "____ po ba ninyo siya?",
+   "answer": "Kilala",
+   "en": "Do you know him?",
+   "gloss": "kilala: know (a person); no conjugation"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "____ na po ba kayo?",
+   "answer": "Kumain",
+   "en": "Have you eaten yet?",
+   "gloss": "kumain (kain): ate, to eat; actor focus, completed or base"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "____ po ba kayo ng aso noon?",
+   "answer": "Nagkaroon",
+   "en": "Did you have a dog back then?",
+   "gloss": "nagkaroon (magkaroon): had, came to have; completed"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "____ po ba ninyo ako?",
+   "answer": "Nakikita",
+   "en": "Can you see me?",
+   "gloss": "nakikita (kita): can see, seeing; object focus, ongoing"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "____ sa pamilya namin ay nasa California.",
+   "answer": "Karamihan",
+   "en": "Most of our family is in California.",
+   "gloss": "most, the majority"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "Hindi po ninyo ____ iyon.",
+   "answer": "kasalanan",
+   "en": "That's not your fault.",
+   "gloss": "fault; sin"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "Lumaki po ba kayo sa ____?",
+   "answer": "lungsod",
+   "en": "Did you grow up in the city?",
+   "gloss": "city (formal; spoken: siyudad)"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "Paano po ninyo nakilala ang ____ ninyo?",
+   "answer": "asawa",
+   "en": "How did you meet your husband?",
+   "gloss": "spouse, husband, wife"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "Kumusta po ang buhay ninyo ____?",
+   "answer": "noon",
+   "en": "What was your life like back then?",
+   "gloss": "then, back then"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "Nagtrabaho po si Lolo sa ____.",
+   "answer": "pamahalaan",
+   "en": "Lolo worked for the government.",
+   "gloss": "government (formal; also gobyerno)"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "Anong ____ po ang gusto ninyo?",
+   "answer": "kulay",
+   "en": "What color would you like?",
+   "gloss": "color"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "Nasa ____ po si Lolo.",
+   "answer": "labas",
+   "en": "Lolo is outside.",
+   "gloss": "outside; lumabas = went out"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "____ po ako na nandito ako.",
+   "answer": "Masaya",
+   "en": "I'm happy to be here.",
+   "gloss": "happy, fun"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "Dumating na ____ Tita at Tito.",
+   "answer": "sina",
+   "en": "Tita and Tito are here.",
+   "gloss": "plural of si (sina Tita at Tito)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "Ang ____ po ninyong magluto!",
+   "answer": "galing",
+   "en": "You cook so well!",
+   "gloss": "from (galing sa); ang galing = how great"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "Si Lolo ang ____ ng ihawan.",
+   "answer": "hari",
+   "en": "Lolo is the king of the grill.",
+   "gloss": "king"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "____ po ang Tagalog, pero kaya ko.",
+   "answer": "Mahirap",
+   "en": "Tagalog is hard, but I can do it.",
+   "gloss": "hard, difficult; also: poor"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "____ na po ba kayong kasal?",
+   "answer": "Matagal",
+   "en": "Have you been married long?",
+   "gloss": "long (time); matagal na = for a long time"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "____ po tayong mahilig sa mangga.",
+   "answer": "Pareho",
+   "en": "We both love mangoes.",
+   "gloss": "same, both"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "Hindi ko po alam ang ____.",
+   "answer": "sagot",
+   "en": "I don't know the answer.",
+   "gloss": "answer; sumagot = to answer"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "____ po ba ang paghiwa?",
+   "answer": "Ganito",
+   "en": "Is this how you cut it?",
+   "gloss": "like this, this way"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "Gusto ko pong ____ ang kuwento ninyo.",
+   "answer": "malaman",
+   "en": "I want to know your story.",
+   "gloss": "malaman (alam): to find out, to know; object focus, base"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "Lagi po kayong ____ ng pagkain.",
+   "answer": "nagbibigay",
+   "en": "You're always giving us food.",
+   "gloss": "nagbibigay (magbigay): giving; actor focus, ongoing"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "____ na oras ang biyahe namin.",
+   "answer": "Apat",
+   "en": "Our trip was four hours.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "Ang ____ mo na, apo!",
+   "answer": "laki",
+   "en": "You've gotten so big, dear!",
+   "gloss": "size; ang laki = how big"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____ noon, dito na kami nakatira.",
+   "answer": "Simula",
+   "en": "Since then, we've lived here.",
+   "gloss": "start, beginning; simula noon = since then"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "May ____ ang mga kuwento ng lola.",
+   "answer": "kapangyarihan",
+   "en": "A grandmother's stories have power.",
+   "gloss": "power, authority (formal)"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "Hindi lang ako, ____ pati ang kapatid ko.",
+   "answer": "kundi",
+   "en": "Not just me, but my sibling too.",
+   "gloss": "but rather; not only... but also (with hindi lang)"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "Salamat po sa tulong ____.",
+   "answer": "ninyo",
+   "en": "Thank you for your help.",
+   "gloss": "your (plural or polite); you (as doer); spoken: niyo"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "Malaki po ba ang ____ sa bayan ninyo?",
+   "answer": "pagbabago",
+   "en": "Has your town changed a lot?",
+   "gloss": "change"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "Ang ____ pong pagkain!",
+   "answer": "dami",
+   "en": "There's so much food!",
+   "gloss": "amount; ang dami = so much, so many"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "Mas masarap ito ____ sa restawran.",
+   "answer": "kaysa",
+   "en": "This is better than a restaurant.",
+   "gloss": "than (kaysa sa)"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "____ po si Lolo para maglakad.",
+   "answer": "Lumabas",
+   "en": "Lolo went out for a walk.",
+   "gloss": "lumabas (labas): went out; actor focus, completed"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "____ naman po ako.",
+   "answer": "Maayos",
+   "en": "I'm doing okay.",
+   "gloss": "okay, fine, in good order"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "____ pa rin po kayo, Lolo!",
+   "answer": "Malakas",
+   "en": "You're still strong, Lolo!",
+   "gloss": "strong; loud"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "Ayoko pong ____ ang mga kuwento ninyo.",
+   "answer": "mawala",
+   "en": "I don't want your stories to be lost.",
+   "gloss": "mawala (wala): to be lost, disappear; base"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "Kumusta raw po kayo, sabi ni ____.",
+   "answer": "Papa",
+   "en": "Dad says hello.",
+   "gloss": "dad (also: tatay)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "Ano po ang ____ ng sakit ninyo?",
+   "answer": "sanhi",
+   "en": "What caused your illness?",
+   "gloss": "cause (formal)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "Pagod ako, ____ masaya.",
+   "answer": "subalit",
+   "en": "I'm tired, but happy.",
+   "gloss": "but, however (formal; spoken: pero)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "Babalik po ako sa ____ na buwan.",
+   "answer": "susunod",
+   "en": "I'll be back next month.",
+   "gloss": "next; sa susunod = next time"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "Ano po ang ____ ninyo dito?",
+   "answer": "tinatawag",
+   "en": "What do you call this?",
+   "gloss": "tinatawag (tawag): calling, is called; object focus, ongoing"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "Mag-ingat po kayo sa ____.",
+   "answer": "daan",
+   "en": "Be careful on the road.",
+   "gloss": "road, way; also: hundred"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "____ po katagal lutuin ito?",
+   "answer": "Gaano",
+   "en": "How long does this take to cook?",
+   "gloss": "how (much, long, far): gaano katagal = how long"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "Kumanta po ang ____ nila sa handaan.",
+   "answer": "grupo",
+   "en": "Their group sang at the party.",
+   "gloss": "group"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "Ang ____ po ng ulan.",
+   "answer": "lakas",
+   "en": "The rain is so heavy.",
+   "gloss": "strength; ang lakas = so strong, so loud"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "____ pagod po ako.",
+   "answer": "Medyo",
+   "en": "I'm a bit tired.",
+   "gloss": "somewhat, a bit"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "Ano po ang ____?",
+   "answer": "nangyari",
+   "en": "What happened?",
+   "gloss": "nangyari (yari): happened; completed"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "Sino po ang ____ noong bata pa kayo?",
+   "answer": "pangulo",
+   "en": "Who was president when you were young?",
+   "gloss": "president (of a country)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "Anong ____ po ang pinapanood ninyo?",
+   "answer": "programa",
+   "en": "What show are you watching?",
+   "gloss": "program, show"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "____ kami sa palengke kanina.",
+   "answer": "Pumunta",
+   "en": "We went to the market earlier.",
+   "gloss": "pumunta (punta): went, to go; actor focus, completed"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "____ po sa lahat.",
+   "answer": "Salamat",
+   "en": "Thank you for everything.",
+   "gloss": "thanks; salamat po = thank you (polite)"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Malapit po ba ang ____ dito?",
+   "answer": "simbahan",
+   "en": "Is the church near here?",
+   "gloss": "church"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "____ po sa inyo ang maalat.",
+   "answer": "Bawal",
+   "en": "You're not supposed to eat salty food.",
+   "gloss": "forbidden, not allowed"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "____ ko po kayo ulit sa Pasko.",
+   "answer": "Makikita",
+   "en": "I'll see you again at Christmas.",
+   "gloss": "makikita (kita): will see; object focus, future"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "____ po bang magtanong?",
+   "answer": "Puwede",
+   "en": "May I ask something?",
+   "gloss": "can, may, possible (often written pwede)"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "Sa ____ ko po, tama kayo.",
+   "answer": "tingin",
+   "en": "I think you're right.",
+   "gloss": "look, view; sa tingin ko = I think"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "Ano po ang ____ ninyo noong ikinasal kayo?",
+   "answer": "edad",
+   "en": "How old were you when you got married?",
+   "gloss": "age"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "Ito ang bahay ____ Lolo at Lola.",
+   "answer": "nina",
+   "en": "This is Lolo and Lola's house.",
+   "gloss": "of, by (plural of ni)"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "Nagpapasalamat ako sa ____ ng mabuting pamilya.",
+   "answer": "pagkakaroon",
+   "en": "I'm grateful for having a good family.",
+   "gloss": "having, existence (formal)"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "Malaki ang ____ nito sa akin.",
+   "answer": "halaga",
+   "en": "This means a lot to me.",
+   "gloss": "value, worth; mahalaga = important"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "Masakit po ba ang ____ ninyo?",
+   "answer": "likod",
+   "en": "Does your back hurt?",
+   "gloss": "back; sa likod = behind"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "____, apo, kain na.",
+   "answer": "Oo",
+   "en": "Yes, dear, let's eat.",
+   "gloss": "yes (to peers; to elders say opo)"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "Ano po ang sikreto ng ____ ninyo?",
+   "answer": "relasyon",
+   "en": "What's the secret of your relationship?",
+   "gloss": "relationship"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "____ po kayo!",
+   "answer": "Tuloy",
+   "en": "Please come in!",
+   "gloss": "go ahead, continue; tuloy po kayo = come in"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "____ po, anong oras kayo gumigising?",
+   "answer": "Karaniwan",
+   "en": "What time do you usually wake up?",
+   "gloss": "usual, ordinary; karaniwan = usually"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "____ po sa akin ang Tagalog.",
+   "answer": "Mahalaga",
+   "en": "Tagalog is important to me.",
+   "gloss": "important, valuable"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "____ po ang susi ko.",
+   "answer": "Nawala",
+   "en": "I lost my key.",
+   "gloss": "nawala (wala): got lost, disappeared; completed"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "Naging ____ po ba si Lolo sa barangay?",
+   "answer": "opisyal",
+   "en": "Was Lolo ever a barangay official?",
+   "gloss": "official"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "Turuan po ninyo ako ng ____.",
+   "answer": "Tagalog",
+   "en": "Please teach me Tagalog.",
+   "gloss": "Tagalog (the language)"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "Magandang ____ po, Lolo!",
+   "answer": "umaga",
+   "en": "Good morning, Lolo!",
+   "gloss": "morning; magandang umaga = good morning"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "____ po at nandito kayo.",
+   "answer": "Mabuti",
+   "en": "It's good that you're here.",
+   "gloss": "good, well; mabuti naman = I'm fine"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "____ po tayong kumain.",
+   "answer": "Sabay",
+   "en": "Let's eat together.",
+   "gloss": "together, at the same time"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Saang ____ po kayo lumaki?",
+   "answer": "barangay",
+   "en": "Which barangay did you grow up in?",
+   "gloss": "village or neighborhood district"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "____ po ako ng pandesal.",
+   "answer": "Bumili",
+   "en": "I bought some pandesal.",
+   "gloss": "bumili (bili): bought; actor focus, completed"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "Ang ____ po ngayon!",
+   "answer": "init",
+   "en": "It's so hot today!",
+   "gloss": "heat; ang init = it's so hot"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "____ po ba kayo ng samahan?",
+   "answer": "Miyembro",
+   "en": "Are you a member of the association?",
+   "gloss": "member"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "Tinuruan ako ni Lola sa ____ ng lumpia.",
+   "answer": "paggawa",
+   "en": "Lola taught me how to make lumpia.",
+   "gloss": "making, doing"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "____ kasama ko po kayo, masaya ako.",
+   "answer": "Basta",
+   "en": "As long as I'm with you, I'm happy.",
+   "gloss": "just, as long as"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "____ po akong mag-aaral.",
+   "answer": "Patuloy",
+   "en": "I'll keep on studying.",
+   "gloss": "continuously, keep on"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "____ kayo po ang nakakaalam ng lutong ito.",
+   "answer": "Tanging",
+   "en": "Only you know how to cook this.",
+   "gloss": "only, sole"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "____ Pasko, umuuwi kami kina Lola.",
+   "answer": "Tuwing",
+   "en": "Every Christmas, we go home to Lola's.",
+   "gloss": "every, whenever: tuwing Linggo = every Sunday"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "____ po ba?",
+   "answer": "Ganoon",
+   "en": "Is that so?",
+   "gloss": "like that, that way (spoken: ganun)"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Sa ____, nag-aaral po ako.",
+   "answer": "kasalukuyan",
+   "en": "Right now, I'm studying.",
+   "gloss": "current, present; sa kasalukuyan = currently"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Bibisita po ako sa susunod na ____.",
+   "answer": "linggo",
+   "en": "I'll visit next week.",
+   "gloss": "week; Linggo = Sunday"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "Ano po ang ____ ninyo noong dalaga kayo?",
+   "answer": "pangarap",
+   "en": "What was your dream as a young woman?",
+   "gloss": "dream, aspiration"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "____ po kayo, mainit sa labas.",
+   "answer": "Pumasok",
+   "en": "Come in, it's hot outside.",
+   "gloss": "pumasok (pasok): enter, entered; actor focus, base or completed"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "Ang ____ po ng sinigang ninyo!",
+   "answer": "sarap",
+   "en": "Your sinigang is so delicious!",
+   "gloss": "deliciousness; ang sarap = so delicious"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "____ po ninyo ito, Lola.",
+   "answer": "Tingnan",
+   "en": "Look at this, Lola.",
+   "gloss": "tingnan (tingin): to look at; object focus, base"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "____ ko po kayo ng kape?",
+   "answer": "Bigyan",
+   "en": "Shall I get you some coffee?",
+   "gloss": "bigyan (bigay): to give (someone something); object focus, base"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "____ po ba kayo sa akin?",
+   "answer": "Galit",
+   "en": "Are you mad at me?",
+   "gloss": "angry; anger"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "____ na alas-otso ang hapunan.",
+   "answer": "Ganap",
+   "en": "Dinner is at eight sharp.",
+   "gloss": "full, exact: ganap na alas-otso = at eight sharp"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "Sampung taong ____ po ako noon.",
+   "answer": "gulang",
+   "en": "I was ten years old then.",
+   "gloss": "age (formal): sampung taong gulang = ten years old"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "Ikuwento po ninyo ang ____ ng pamilya natin.",
+   "answer": "kasaysayan",
+   "en": "Please tell me our family's history.",
+   "gloss": "history"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "____ po kayong nagluluto para sa amin.",
+   "answer": "Lagi",
+   "en": "You always cook for us.",
+   "gloss": "always (also: palagi)"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "Kumusta na po ang ____ ninyo?",
+   "answer": "pakiramdam",
+   "en": "How are you feeling now?",
+   "gloss": "feeling; kumusta ang pakiramdam = how do you feel"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "____ po ba kayo sa aso?",
+   "answer": "Takot",
+   "en": "Are you afraid of dogs?",
+   "gloss": "afraid; fear"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "____ na po ako, Lola!",
+   "answer": "Dumating",
+   "en": "I'm here, Lola!",
+   "gloss": "dumating (dating): arrived; actor focus, completed"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "____ po ba kayo ipinanganak?",
+   "answer": "Doon",
+   "en": "Were you born there?",
+   "gloss": "there (far); spoken: dun"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "Mahigpit po ba ang mga ____ ninyo?",
+   "answer": "magulang",
+   "en": "Were your parents strict?",
+   "gloss": "parent; mga magulang = parents"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "Ano po ang ____ ng check-up ninyo?",
+   "answer": "resulta",
+   "en": "What were your check-up results?",
+   "gloss": "result"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "Maayos po ba ang ____ sa ospital?",
+   "answer": "serbisyo",
+   "en": "Is the service at the hospital good?",
+   "gloss": "service"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "Anong ____ po ang binabasa ninyo?",
+   "answer": "aklat",
+   "en": "What book are you reading?",
+   "gloss": "book (formal; spoken: libro)"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "Isang ____ lang po ako nakapunta sa Pilipinas.",
+   "answer": "beses",
+   "en": "I've only been to the Philippines once.",
+   "gloss": "time(s): isang beses = once"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "Malapit po ba sa ____ ang probinsya ninyo?",
+   "answer": "dagat",
+   "en": "Is your province near the sea?",
+   "gloss": "sea, ocean"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "____ po kayo ikinasal?",
+   "answer": "Kailan",
+   "en": "When did you get married?",
+   "gloss": "when (question)"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "____ lang po ba itong lutuin?",
+   "answer": "Madali",
+   "en": "Is this easy to cook?",
+   "gloss": "easy; madaling-araw = before dawn"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____ po ba ang pakiramdam ninyo?",
+   "answer": "Masama",
+   "en": "Are you feeling unwell?",
+   "gloss": "bad; masama ang pakiramdam = feeling unwell"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "____ pong maanghang para sa akin.",
+   "answer": "Masyado",
+   "en": "It's too spicy for me.",
+   "gloss": "too, overly"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "Pakisulat po sa ____, Lola.",
+   "answer": "papel",
+   "en": "Please write it on paper, Lola.",
+   "gloss": "paper; also: role"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "Bagong ____ po ito, regalo ni Mama.",
+   "answer": "damit",
+   "en": "This is a new outfit, a gift from Mom.",
+   "gloss": "clothes, outfit, dress"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "Ano po ang ____ ng salitang ito?",
+   "answer": "kahulugan",
+   "en": "What's the meaning of this word?",
+   "gloss": "meaning (formal; spoken: ibig sabihin)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "____ po si Lola sa bingo!",
+   "answer": "Nanalo",
+   "en": "Lola won at bingo!",
+   "gloss": "nanalo (panalo): won; actor focus, completed"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "Masakit po ba ang ____ ninyo?",
+   "answer": "paa",
+   "en": "Do your feet hurt?",
+   "gloss": "foot, feet"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "Ano po ang ____ ninyo noon?",
+   "answer": "trabaho",
+   "en": "What was your job back then?",
+   "gloss": "work, job"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "____ sa adobo, ano pa po ang niluto?",
+   "answer": "Bukod",
+   "en": "Besides adobo, what else got cooked?",
+   "gloss": "besides, apart from (bukod sa)"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "____ na po si Lola ng video call.",
+   "answer": "Gumagamit",
+   "en": "Lola uses video calls now.",
+   "gloss": "gumagamit (gamit): using; actor focus, ongoing"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "Salamat po sa ____.",
+   "answer": "impormasyon",
+   "en": "Thank you for the information.",
+   "gloss": "information"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "Kailan po ____ ang lolo ninyo?",
+   "answer": "namatay",
+   "en": "When did your grandfather pass away?",
+   "gloss": "namatay (patay): died, passed away; completed"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "May ____ po ba kayo ng mangga noon?",
+   "answer": "puno",
+   "en": "Did you have a mango tree back then?",
+   "gloss": "tree; also: full"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "Iba ang ____ ng paaralan noon.",
+   "answer": "sistema",
+   "en": "The school system was different back then.",
+   "gloss": "system"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "Hanggang anong ____ po kayo nag-aral?",
+   "answer": "antas",
+   "en": "How far did you go in school?",
+   "gloss": "level, grade"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "Paano po ____ ito?",
+   "answer": "gamitin",
+   "en": "How do you use this?",
+   "gloss": "gamitin (gamit): to use; object focus, base"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "Ang ganda po ng mga ____ ninyo.",
+   "answer": "halaman",
+   "en": "Your plants are beautiful.",
+   "gloss": "plant"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "Para sa ____ ito, apo.",
+   "answer": "iyo",
+   "en": "This is for you, dear.",
+   "gloss": "yours (one person); sa iyo = to you, yours"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Mabait po kayo sa ____.",
+   "answer": "kapwa",
+   "en": "You're kind to other people.",
+   "gloss": "fellow person, others; also: both"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "Bata pa po ang ____ ko dito.",
+   "answer": "nanay",
+   "en": "My mom is still a little girl here.",
+   "gloss": "mom, mother"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "____ po ako sa payo ninyo.",
+   "answer": "Sumusunod",
+   "en": "I follow your advice.",
+   "gloss": "sumusunod (sunod): following, obeying; actor focus, ongoing"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "____ po ba kayo sa probinsya?",
+   "answer": "Bumalik",
+   "en": "Did you ever go back to the province?",
+   "gloss": "bumalik (balik): came back, returned; actor focus, completed"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "Sa ____ na kanin, tinapay ang kinain ko.",
+   "answer": "halip",
+   "en": "Instead of rice, I ate bread.",
+   "gloss": "instead (sa halip na)"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "Magandang ____ po, Lola!",
+   "answer": "hapon",
+   "en": "Good afternoon, Lola!",
+   "gloss": "afternoon; Hapon = Japan, Japanese"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "May mga ____ po ba kayo sa bukid?",
+   "answer": "hayop",
+   "en": "Did you have animals on the farm?",
+   "gloss": "animal"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "Ang ____ po ng buhay noon, ano?",
+   "answer": "hirap",
+   "en": "Life was so hard back then, wasn't it?",
+   "gloss": "hardship; ang hirap = so hard"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "____ ko pong makausap kayo sa Tagalog.",
+   "answer": "Layunin",
+   "en": "My goal is to talk with you in Tagalog.",
+   "gloss": "goal, aim (formal)"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "____ po kaming magpipinsan dito.",
+   "answer": "Lima",
+   "en": "There are five of us cousins here.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "____ po ako sa inyo.",
+   "answer": "Naniniwala",
+   "en": "I believe in you.",
+   "gloss": "naniniwala (paniwala): believing, believes; actor focus, ongoing"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Malayo po ba ang ____ ninyo noon?",
+   "answer": "paaralan",
+   "en": "Was your school far away back then?",
+   "gloss": "school (formal; spoken: eskuwela)"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "Ano po ang pinakamasayang ____ sa buhay ninyo?",
+   "answer": "pangyayari",
+   "en": "What was the happiest moment of your life?",
+   "gloss": "event, happening"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "Masaya po ako ____ kasama ko kayo.",
+   "answer": "sapagkat",
+   "en": "I'm happy because I'm with you.",
+   "gloss": "because (formal; spoken: kasi)"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "____ po ito sa luto ni Lola.",
+   "answer": "Batay",
+   "en": "This is based on Lola's cooking.",
+   "gloss": "based on (batay sa)"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "Babalik po ako ____.",
+   "answer": "bukas",
+   "en": "I'll come back tomorrow.",
+   "gloss": "tomorrow; also: open"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "Magpakuha tayo ng litrato sa ____ ng bahay.",
+   "answer": "harap",
+   "en": "Let's take a photo in front of the house.",
+   "gloss": "front; sa harap = in front of"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "Nasa ____ po ng mesa ang susi.",
+   "answer": "ibabaw",
+   "en": "The key is on the table.",
+   "gloss": "top, surface; sa ibabaw = on top of"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "Ano po ang ____?",
+   "answer": "nangyayari",
+   "en": "What's going on?",
+   "gloss": "nangyayari (yari): happening; ongoing"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "Salamat po sa ____ ninyo.",
+   "answer": "pagmamahal",
+   "en": "Thank you for your love.",
+   "gloss": "love, affection"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "Ano po ang ____ na gagawin?",
+   "answer": "sunod",
+   "en": "What do we do next?",
+   "gloss": "next, following; sumunod = followed"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "Salamat po sa ____, Lola.",
+   "answer": "tawag",
+   "en": "Thanks for the call, Lola.",
+   "gloss": "call; what something is called"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "Masaya po ang ____ natin.",
+   "answer": "usapan",
+   "en": "I enjoyed our talk.",
+   "gloss": "conversation, talk; also: agreement"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "____ po ito ng kuwento ninyo kanina.",
+   "answer": "Kaugnay",
+   "en": "This connects to your story earlier.",
+   "gloss": "related, connected (formal; for relatives say kamag-anak)"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "Medyo ____ po kayong magsalita.",
+   "answer": "mabilis",
+   "en": "You speak a little fast.",
+   "gloss": "fast, quick"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "____ na po ba ang kalan?",
+   "answer": "Patay",
+   "en": "Is the stove off?",
+   "gloss": "dead; also: switched off"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "Kayo po ang ____ ko.",
+   "answer": "tahanan",
+   "en": "You are my home.",
+   "gloss": "home (warm, slightly formal)"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "Iba na ang ____ ng bayan ngayon.",
+   "answer": "anyo",
+   "en": "The town looks different now.",
+   "gloss": "form, appearance"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "Mahalaga po sa inyo ang ____, di ba?",
+   "answer": "edukasyon",
+   "en": "Education matters to you, right?",
+   "gloss": "education"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "Ang ____ po ng ngiti ninyo.",
+   "answer": "ganda",
+   "en": "You have a beautiful smile.",
+   "gloss": "beauty; ang ganda = how beautiful"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "Kung ____, bukas na lang tayo.",
+   "answer": "gayon",
+   "en": "In that case, let's do it tomorrow.",
+   "gloss": "so, like that (formal); kung gayon = in that case"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Anong suka po ang ____ ninyo?",
+   "answer": "ginamit",
+   "en": "What vinegar did you use?",
+   "gloss": "ginamit (gamit): used; object focus, completed"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "Nasa ____ po si Lola sa larawan.",
+   "answer": "gitna",
+   "en": "Lola is in the middle of the photo.",
+   "gloss": "middle, center"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "Anong ____ po ng tinapay ito?",
+   "answer": "klase",
+   "en": "What kind of bread is this?",
+   "gloss": "class (school); kind, type"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "Iba na ang ____ ngayon.",
+   "answer": "lipunan",
+   "en": "Society is different now.",
+   "gloss": "society (formal)"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "Malawak po ba ang ____ ng pamilya ninyo?",
+   "answer": "lupain",
+   "en": "Did your family have a lot of land?",
+   "gloss": "land, lands, property"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "Sana ____ ako ng oras bukas.",
+   "answer": "magkaroon",
+   "en": "I hope I'll have time tomorrow.",
+   "gloss": "magkaroon (mayroon): to have, to get; base"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "____ na po ba kayo ng Amerika?",
+   "answer": "Mamamayan",
+   "en": "Are you an American citizen now?",
+   "gloss": "citizen"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "____ na po, salamat.",
+   "answer": "Sapat",
+   "en": "That's enough, thank you.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "Kailan po kayo ____ sa Pilipinas?",
+   "answer": "umalis",
+   "en": "When did you leave the Philippines?",
+   "gloss": "umalis (alis): left, departed; actor focus, completed"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "____ po si Mama mamaya.",
+   "answer": "Darating",
+   "en": "Mom is coming later.",
+   "gloss": "darating (dating): will arrive, is coming; future"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "Nasa ____ po ng kalye ang bahay nila.",
+   "answer": "dulo",
+   "en": "Their house is at the end of the street.",
+   "gloss": "end, tip"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "____ po ba ang mga gulay na ito?",
+   "answer": "Lokal",
+   "en": "Are these vegetables local?",
+   "gloss": "local"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "Ano po ang ____ ninyo?",
+   "answer": "nararamdaman",
+   "en": "How are you feeling?",
+   "gloss": "nararamdaman (damdam): feeling; object focus, ongoing"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "Tatawag po ako ____ ko sa bahay.",
+   "answer": "pagdating",
+   "en": "I'll call when I get home.",
+   "gloss": "arrival; pagdating ko = when I arrive"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "Kain muna tayo, ____ tayo mag-usap.",
+   "answer": "saka",
+   "en": "Let's eat first, then we'll talk.",
+   "gloss": "and then, and also"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "____ po ako kay Lola sa kusina.",
+   "answer": "Sumunod",
+   "en": "I followed Lola into the kitchen.",
+   "gloss": "sumunod (sunod): followed; actor focus, completed"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "____ po akong natuwa.",
+   "answer": "Labis",
+   "en": "I was overjoyed.",
+   "gloss": "very much, excessive (formal)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____ ko po ang lumpia!",
+   "answer": "Nagawa",
+   "en": "I managed to make the lumpia!",
+   "gloss": "nagawa (gawa): managed to do or make; object focus, completed"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "May ____ po ba ang pamilya ninyo noon?",
+   "answer": "negosyo",
+   "en": "Did your family have a business back then?",
+   "gloss": "business"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "May aklat po ako ____ sa Pilipinas.",
+   "answer": "ukol",
+   "en": "I have a book about the Philippines.",
+   "gloss": "about, concerning (ukol sa; formal)"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "Bumisita po kayo sa ____ minsan.",
+   "answer": "amin",
+   "en": "Come visit us sometime.",
+   "gloss": "ours (not including you); sa amin = at our place"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "Ano po ang ____ ng gamot sa inyo?",
+   "answer": "epekto",
+   "en": "How is the medicine affecting you?",
+   "gloss": "effect"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "____ po ito sa akin ni Lola.",
+   "answer": "Ibinigay",
+   "en": "Lola gave this to me.",
+   "gloss": "ibinigay (bigay): gave; object focus, completed"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "Mas sanay po ako sa ____.",
+   "answer": "Ingles",
+   "en": "I'm more used to English.",
+   "gloss": "English (the language)"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "____ ko po siyang kapatid.",
+   "answer": "Itinuturing",
+   "en": "I think of her as a sister.",
+   "gloss": "itinuturing (turing): considering, regarding as; object focus, ongoing"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "May alam po ba kayong kuwento ng ____?",
+   "answer": "kaharian",
+   "en": "Do you know a story about a kingdom?",
+   "gloss": "kingdom"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "Ano po ang pinakamagandang ____ ni Lolo?",
+   "answer": "katangian",
+   "en": "What's Lolo's best quality?",
+   "gloss": "trait, quality"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "Pakisabi po kung ____ ako.",
+   "answer": "mali",
+   "en": "Please tell me if I'm wrong.",
+   "gloss": "wrong, mistaken"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "May ____ po ako tungkol sa pamilya natin.",
+   "answer": "pananaliksik",
+   "en": "I'm doing research on our family.",
+   "gloss": "research (formal)"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "Mahaba po ba ang ____ ng paggawa nito?",
+   "answer": "proseso",
+   "en": "Does making this take a long time?",
+   "gloss": "process"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "May kilala po ba kayong ____?",
+   "answer": "artista",
+   "en": "Do you know any celebrities?",
+   "gloss": "actor, actress, celebrity"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "Nainom na po ba ninyo ang ____ ninyo?",
+   "answer": "gamot",
+   "en": "Have you taken your medicine?",
+   "gloss": "medicine"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "Nasa ____ po ang kuwarto ko.",
+   "answer": "itaas",
+   "en": "My room is upstairs.",
+   "gloss": "up, above; sa itaas = upstairs"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "Ang mga ____ ang nagluto ng handa.",
+   "answer": "kababaihan",
+   "en": "The women cooked the feast.",
+   "gloss": "women (as a group, formal)"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "Magkasama sila hanggang ____.",
+   "answer": "kamatayan",
+   "en": "They were together until death.",
+   "gloss": "death (formal)"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "____, pakiabot naman ng kanin.",
+   "answer": "Kuya",
+   "en": "Kuya, could you pass the rice?",
+   "gloss": "older brother; respectful for an older young man"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "____ isang oras ang biyahe namin.",
+   "answer": "Mahigit",
+   "en": "Our trip took over an hour.",
+   "gloss": "more than, over (with numbers)"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "____ pa po kami noon.",
+   "answer": "Maliliit",
+   "en": "We were still little then.",
+   "gloss": "small (plural)"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "Si Lola ang ____ nito sa akin.",
+   "answer": "nagbigay",
+   "en": "Lola is the one who gave me this.",
+   "gloss": "nagbigay (bigay): gave; actor focus, completed"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "____ madali na po ang Tagalog sa akin.",
+   "answer": "Nagiging",
+   "en": "Tagalog is getting easier for me.",
+   "gloss": "nagiging (maging): becoming; ongoing"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "Ano po ang ____ ninyo dito?",
+   "answer": "pananaw",
+   "en": "What's your view on this?",
+   "gloss": "view, outlook, opinion"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "Kayo po ang ____ magluto.",
+   "answer": "pinakamahusay",
+   "en": "You're the best cook.",
+   "gloss": "the best, most skilled"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "Kamukha raw ni Lola ang sikat na ____.",
+   "answer": "aktres",
+   "en": "People say Lola looked like a famous actress.",
+   "gloss": "actress"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "____ na taon po ako nang lumipat kami.",
+   "answer": "Anim",
+   "en": "I was six when we moved.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "Mag-ingat ka, ____?",
+   "answer": "ha",
+   "en": "Take care, okay?",
+   "gloss": "okay? (tag); Ha? = What? (didn't catch that)"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "Ang ____ po ng pila sa palengke.",
+   "answer": "haba",
+   "en": "The line at the market was so long.",
+   "gloss": "length; ang haba = so long"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "Ang lamig ng ____ ngayon.",
+   "answer": "hangin",
+   "en": "The wind is cold today.",
+   "gloss": "wind, air"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "____ po ba ang salamin ninyo?",
+   "answer": "Nawawala",
+   "en": "Are your glasses missing?",
+   "gloss": "nawawala (wala): missing, getting lost; ongoing"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "Gusto ko pong matutunan ang ____ ninyo.",
+   "answer": "pamamaraan",
+   "en": "I want to learn your method.",
+   "gloss": "method, way (formal)"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "____ ang buong pamilya tuwing Pasko.",
+   "answer": "Sama-sama",
+   "en": "The whole family gets together every Christmas.",
+   "gloss": "all together"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "Ano po ang ____ ko?",
+   "answer": "sasabihin",
+   "en": "What should I say?",
+   "gloss": "sasabihin (sabi): will say; object focus, future"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Anong ____ po ng buhay ninyo ito?",
+   "answer": "yugto",
+   "en": "What stage of your life was this?",
+   "gloss": "stage, phase, chapter (formal)"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "____ ko po umalis na kayo.",
+   "answer": "Akala",
+   "en": "I thought you had already left.",
+   "gloss": "assumption; akala ko = I thought"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "Ano po ang ginagawa ninyo noong ____ ninyo?",
+   "answer": "kabataan",
+   "en": "What did you do in your youth?",
+   "gloss": "youth; young people"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "Sa ____ ng hirap, masaya kami.",
+   "answer": "kabila",
+   "en": "Despite the hardship, we were happy.",
+   "gloss": "other side; sa kabila ng = despite"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "Naaalala po ba ninyo ang ____ noong digmaan?",
+   "answer": "labanan",
+   "en": "Do you remember the fighting during the war?",
+   "gloss": "battle, fighting"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "Ano po ang ____ ng kahon?",
+   "answer": "laman",
+   "en": "What's in the box?",
+   "gloss": "contents; flesh, meat"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "Gagawa po ako ng ____ ng bibilhin.",
+   "answer": "listahan",
+   "en": "I'll make a shopping list.",
+   "gloss": "list"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "May ____ po ba kayo sa doktor bukas?",
+   "answer": "pagsusuri",
+   "en": "Do you have a doctor's checkup tomorrow?",
+   "gloss": "examination, checkup, analysis (formal)"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "____ po ba ang kantang ito noon?",
+   "answer": "Sikat",
+   "en": "Was this song popular back then?",
+   "gloss": "famous, popular"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "____ na itim po ang buhok ninyo dito.",
+   "answer": "Itim",
+   "en": "Your hair was still jet black here.",
+   "gloss": "black"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "Tumawag po ako ____.",
+   "answer": "kahapon",
+   "en": "I called yesterday.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Kayo po ang pinakamabait na ____.",
+   "answer": "lola",
+   "en": "You're the kindest grandma.",
+   "gloss": "grandmother"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "Kayo po ____ ang nagtanim nito?",
+   "answer": "mismo",
+   "en": "Did you plant this yourself?",
+   "gloss": "oneself, itself; exactly"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "Paano po kayo ____ noon sa bukid?",
+   "answer": "nabubuhay",
+   "en": "How did you make a living on the farm?",
+   "gloss": "nabubuhay (buhay): living, making a living; ongoing"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "Mahina po ba ang ____ noon?",
+   "answer": "ekonomiya",
+   "en": "Was the economy weak back then?",
+   "gloss": "economy"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "Saang ____ po nakatira si Tito?",
+   "answer": "estado",
+   "en": "Which state does Tito live in?",
+   "gloss": "state; status"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____ po ba kayo dati?",
+   "answer": "Guro",
+   "en": "Were you a teacher before?",
+   "gloss": "teacher"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "May ____ kang magtanong, apo.",
+   "answer": "karapatan",
+   "en": "You have every right to ask, dear.",
+   "gloss": "right (legal or moral)"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "Sabihin mo ang ____, apo.",
+   "answer": "katotohanan",
+   "en": "Tell the truth, dear.",
+   "gloss": "truth (formal)"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "____ ko na po ang tamang bigkas.",
+   "answer": "Nakuha",
+   "en": "I got the pronunciation right.",
+   "gloss": "nakuha (kuha): got, managed to get; object focus, completed"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "Kailangan po ba ninyo ng ____?",
+   "answer": "tulong",
+   "en": "Do you need help?",
+   "gloss": "help; tumulong = to help"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "Tatanggalin ko po ba ang ____?",
+   "answer": "balat",
+   "en": "Should I take the peel off?",
+   "gloss": "skin; peel"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "Mag-ingat po kayo sa ____ sa daan.",
+   "answer": "bato",
+   "en": "Watch out for rocks on the road.",
+   "gloss": "stone, rock; also: kidney"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "May ____ po akong pasalubong.",
+   "answer": "dala",
+   "en": "I brought you a little gift.",
+   "gloss": "something brought; may dala = brought along"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "____ po ba ang paghawak?",
+   "answer": "Ganyan",
+   "en": "Is that how you hold it?",
+   "gloss": "like that (near you), that way"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "____ na po ang hapunan.",
+   "answer": "Handa",
+   "en": "Dinner is ready.",
+   "gloss": "ready; as noun: party food, feast"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "Ano po ang ____ ninyo sa larawan?",
+   "answer": "hawak",
+   "en": "What are you holding in the photo?",
+   "gloss": "hold, grip; hawak = holding"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "Kahanga-hanga po ang ____ ninyong magluto.",
+   "answer": "kakayahan",
+   "en": "Your cooking skill is amazing.",
+   "gloss": "ability, skill (formal)"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "____ lang po ang bisita ko ngayon.",
+   "answer": "Maikli",
+   "en": "My visit is short this time.",
+   "gloss": "short (length or time)"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "Kinakain ko ang lahat, ____ sa ampalaya.",
+   "answer": "maliban",
+   "en": "I eat everything except bitter melon.",
+   "gloss": "except (maliban sa)"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "Lagi pong ____ si Lola ng lumang litrato.",
+   "answer": "nagpapakita",
+   "en": "Lola is always showing old photos.",
+   "gloss": "nagpapakita (pakita): showing; actor focus, ongoing"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "Si Lolo ang ____ ng pamilya.",
+   "answer": "pinuno",
+   "en": "Lolo is the head of the family.",
+   "gloss": "leader, head"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "Ang ____ mo na, apo!",
+   "answer": "taas",
+   "en": "You've gotten so tall, dear!",
+   "gloss": "height; ang taas = so tall"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____ na matutuwa si Lola.",
+   "answer": "Tiyak",
+   "en": "Lola will surely be happy.",
+   "gloss": "surely, certainly"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____ po tayo sa Tagalog.",
+   "answer": "Mag-usap",
+   "en": "Let's talk in Tagalog.",
+   "gloss": "mag-usap (usap): to talk together; actor focus, base"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "Ang talas pa rin po ng ____ ninyo!",
+   "answer": "utak",
+   "en": "Your mind is still so sharp!",
+   "gloss": "brain"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "Sino po ang paborito ninyong ____ noon?",
+   "answer": "aktor",
+   "en": "Who was your favorite actor back then?",
+   "gloss": "actor"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "____ po si Lola ng turon.",
+   "answer": "Gumagawa",
+   "en": "Lola is making turon.",
+   "gloss": "gumagawa (gawa): making, doing; actor focus, ongoing"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "Ano po ang ____ ninyo?",
+   "answer": "iniisip",
+   "en": "What are you thinking about?",
+   "gloss": "iniisip (isip): thinking about; object focus, ongoing"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "May ____ po bang ulam na gusto ninyo?",
+   "answer": "partikular",
+   "en": "Is there a particular dish you'd like?",
+   "gloss": "particular, specific (formal)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "Sino po ang paborito ninyong ____ sa kuwento?",
+   "answer": "tauhan",
+   "en": "Who's your favorite character in the story?",
+   "gloss": "character (in a story); staff"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "____ na po ako, Lola.",
+   "answer": "Aalis",
+   "en": "I'm heading out now, Lola.",
+   "gloss": "aalis (alis): will leave; actor focus, future"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "____, saan ka pupunta?",
+   "answer": "Ate",
+   "en": "Where are you going, Ate?",
+   "gloss": "older sister; respectful for an older young woman"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "____ po ako ni Lolo ng pera.",
+   "answer": "Binigyan",
+   "en": "Lolo gave me some money.",
+   "gloss": "binigyan (bigay): gave (to someone); object focus, completed"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "____ po kayong manahi.",
+   "answer": "Mahusay",
+   "en": "You're very good at sewing.",
+   "gloss": "skilled, excellent"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____ pa po ang kanin.",
+   "answer": "Mainit",
+   "en": "The rice is still hot.",
+   "gloss": "hot (temperature)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "Sana walang masamang ____.",
+   "answer": "mangyari",
+   "en": "I hope nothing bad happens.",
+   "gloss": "mangyari (yari): to happen; base"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "Saan po ____ ang bayan ninyo?",
+   "answer": "matatagpuan",
+   "en": "Where is your town located?",
+   "gloss": "matatagpuan (tagpo): is found, is located; object focus, future"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "____ po ako ni Lola para kumain.",
+   "answer": "Tinawag",
+   "en": "Lola called me to come eat.",
+   "gloss": "tinawag (tawag): called; object focus, completed"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "Busog na busog na po ang ____ ko.",
+   "answer": "tiyan",
+   "en": "My stomach is so full.",
+   "gloss": "stomach, belly"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "Mahal na mahal nila ang ____.",
+   "answer": "isa't isa",
+   "en": "They love each other so much.",
+   "gloss": "each other"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "Huwag na po ninyong ____ iyon.",
+   "answer": "isipin",
+   "en": "Don't worry about that anymore.",
+   "gloss": "isipin (isip): to think about; object focus, base"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "____ pa po ba ng asin?",
+   "answer": "Kulang",
+   "en": "Does it need more salt?",
+   "gloss": "lacking, not enough"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "____ na po ang larawang ito.",
+   "answer": "Luma",
+   "en": "This photo is old.",
+   "gloss": "old (things, not people)"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "____ ko pong matuto ng Tagalog.",
+   "answer": "Nais",
+   "en": "I would like to learn Tagalog.",
+   "gloss": "nais: want, wish (formal; spoken: gusto)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "Salamat po sa ____ ng oras ninyo.",
+   "answer": "pagbibigay",
+   "en": "Thank you for giving your time.",
+   "gloss": "giving"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "Ano po ang mga ____ noon sa probinsya?",
+   "answer": "paniniwala",
+   "en": "What did people believe back then in the province?",
+   "gloss": "belief"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "Ano po ang ____ natin ngayong araw?",
+   "answer": "plano",
+   "en": "What's our plan for today?",
+   "gloss": "plan"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "May ____ po ako tungkol sa inyo.",
+   "answer": "proyekto",
+   "en": "I have a project about you.",
+   "gloss": "project"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "____, magluto muna tayo.",
+   "answer": "Samantala",
+   "en": "In the meantime, let's start cooking.",
+   "gloss": "meanwhile; samantalang = while, whereas"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "Ano po ang trabaho ng ____ ninyo?",
+   "answer": "tatay",
+   "en": "What did your dad do for work?",
+   "gloss": "dad, father"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "Nakatira po ba kayo malapit sa ____?",
+   "answer": "bundok",
+   "en": "Did you live near the mountains?",
+   "gloss": "mountain"
+  }
+ ]
+}

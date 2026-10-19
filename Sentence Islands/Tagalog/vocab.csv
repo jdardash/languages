@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,sa,,prep,"to, at, in, on, from (place marker)",Pupunta ako sa bahay ni Lola.,,I'm going to Lola's house.
+2,ng,,prep,"of; marks the object or owner (said ""nang"")",Kumain ako ng kanin.,,I ate rice.
+3,ang,,part,the; marks the topic of the sentence,Masarap ang adobo.,,The adobo is delicious.
+4,na,,part,"already, now; also links adjective to noun",Kain na po tayo.,,Let's eat now.
+5,mga,,part,"plural marker (said ""ma-NGA"")",Ang ganda ng mga larawan.,,The photos are beautiful.
+6,at,,conj,and,Masaya si Lolo at si Lola.,,Lolo and Lola are happy.
+7,ay,,part,links topic to comment (more formal word order),Ako ay taga-California.,,I am from California.
+8,isa,,num,"one; isang = a, one (before a noun)",May isang kapatid ako.,,I have one sibling.
+9,hindi,,adv,"no, not",Hindi ko po alam.,,I don't know.
+10,ito,,pron,this (near me),Ano po ito?,,What is this?
+11,ko,,pron,"my; I (as doer, after the verb)",Ito ang kapatid ko.,,This is my sibling.
+12,kung,,conj,if; whether,Tawagan po ninyo ako kung may kailangan kayo.,,Call me if you need anything.
+13,may,,part,"there is, has (before a noun)",May tanong po ako.,,I have a question.
+14,ni,,prep,"of, by (before a person's name)",Ito ang bahay ni Lola.,,This is Lola's house.
+15,si,,part,topic marker before a person's name,Si Lola ang nagluto.,,Lola is the one who cooked.
+16,ako,,pron,"I, me (topic form)",Ako po ang apo ninyo.,,I'm your grandchild.
+17,pa,,part,"still, yet, more",Gusto ko pa po.,,"I'd like some more, please."
+18,para,,prep,for; in order to,Para sa inyo po ito.,,This is for you.
+19,mula,,prep,"from, since",Mula Lunes hanggang Biyernes ang trabaho ko.,,I work Monday to Friday.
+20,siya,,pron,"he, she (topic form)",Siya ang pinsan ko.,,She is my cousin.
+21,mo,,pron,"your (one person); you (as doer, after verb)",Ano ang pangalan mo?,,What is your name?
+22,o,,conj,or,Gusto po ba ninyo ng kape o tsaa?,,Would you like coffee or tea?
+23,pag,,conj,"when, if (short for kapag)","Pag may oras ka, tumawag ka.",,"When you have time, call."
+24,kanya,,pron,"his, hers; to him or her (also kaniya)",Ibigay mo ito sa kanya.,,Give this to him.
+25,lang,,part,"only, just (short for lamang)","Isa lang po, salamat.",,"Just one, thank you."
+26,naman,,part,"softener; also, on the other hand",Mabuti naman po ako.,,"I'm fine, thank you."
+27,niya,,pron,"his, her; he or she (as doer, after verb)",Niluto niya ang adobo.,,She cooked the adobo.
+28,lahat,,pron,"all, everyone, everything",Kumain na ba ang lahat?,,Has everyone eaten?
+29,ano,,pron,what; anong = what (before a noun),Ano po ang niluluto ninyo?,,What are you cooking?
+30,rin,,part,"also, too (after a vowel)",Gusto ko rin po iyan.,,I like that too.
+31,ka,,pron,"you (one person, informal, after the verb)",Kumain ka na ba?,,Have you eaten?
+32,dahil,,conj,because,Masaya po ako dahil nandito kayo.,,I'm happy because you're here.
+33,din,,part,"also, too (after a consonant)",Gutom din po ako.,,I'm hungry too.
+34,upang,,conj,in order to (formal; spoken: para),Nag-aaral po ako upang makausap kayo.,,I study so I can talk with you.
+35,kaya,,conj,"so, that's why; kaya ko = I can manage","Umuulan, kaya dito muna tayo.",,"It's raining, so let's stay here."
+36,nito,,pron,of this; by this,Ano ang tawag nito sa Tagalog?,,What is this called in Tagalog?
+37,tao,,noun,"person, people",Maraming tao sa handaan.,,There are lots of people at the party.
+38,nila,,pron,"their; they (as doer, after verb)",Bahay nila iyon.,,That's their house.
+39,wala,,adv,"none, there isn't; walang = without, no",Wala pong problema.,,No problem.
+40,sila,,pron,they (topic form),Nasaan na po sila?,,Where are they now?
+41,mas,,adv,more (comparing),Mas masarap po ang luto ninyo.,,Your cooking tastes better.
+42,pero,,conj,but,"Gusto ko, pero busog na ako.",,"I'd like to, but I'm already full."
+43,po,,part,respect particle for elders and strangers,"Salamat po, Lola.",,"Thank you, Lola."
+44,nang,,conj,when; so that; links a verb to its manner,Magsalita po kayo nang dahan-dahan.,,Please speak slowly.
+45,araw,,noun,day; sun,Ang init ng araw ngayon.,,The sun is hot today.
+46,ba,,part,question particle (yes/no questions),Gutom ka na ba?,,Are you hungry yet?
+47,bilang,,prep,"as (in the role of); also: number, count","Bilang apo, gusto kong matuto.",,"As a grandchild, I want to learn."
+48,kay,,prep,"to, for (before a person's name)",Ibigay mo ito kay Lolo.,,Give this to Lolo.
+49,ngayon,,adv,"now, today",Ano ang lulutuin natin ngayon?,,What are we cooking today?
+50,nga,,part,"really, indeed; softens a request","Pakiulit nga po, Lola.",,"Could you say that again, Lola?"
+51,kanila,,pron,"theirs; to them, at their place",Pupunta kami sa kanila bukas.,,We're going to their place tomorrow.
+52,buhay,,noun,life; alive,Kumusta po ang buhay sa probinsya?,,How is life in the province?
+53,di,,adv,not (short for hindi); di ba = right?,"Masarap ito, di ba?",,"This is delicious, right?"
+54,dapat,,adv,"should, must",Dapat po kayong magpahinga.,,You should rest.
+55,iba,,adj,"other, different; ibang = another",Iba ang luto ni Lola.,,Lola's cooking is different.
+56,maaari,,adv,"may, can, possible (formal; spoken: puwede)",Maaari po ba akong magtanong?,,May I ask a question?
+57,kahit,,conj,"even, even if; kahit ano = anything","Kahit ano po, ayos lang.",,Anything is fine.
+58,kapag,,conj,"when, whenever, if","Kapag pagod kayo, magpahinga po kayo.",,"When you're tired, please rest."
+59,saan,,pron,where; taga-saan = from where,Saan po kayo lumaki?,,Where did you grow up?
+60,yung,,part,"the, that one (spoken form of iyong)",Yung adobo po ninyo ang paborito ko.,,Your adobo is my favorite.
+61,dito,,adv,here,Dito po kayo umupo.,,Please sit here.
+62,pamamagitan,,noun,"sa pamamagitan ng = by means of, through (formal)",Nag-uusap kami sa pamamagitan ng video call.,,We talk through video calls.
+63,noong,,prep,"when (past), back in","Noong bata pa po kayo, saan kayo nakatira?",,"When you were young, where did you live?"
+64,natin,,pron,our (including you); we (as doer),Ito ang bahay natin.,,This is our house.
+65,kasi,,conj,because (spoken),Pagod ako kasi mahaba ang biyahe.,,I'm tired because the trip was long.
+66,ilan,,pron,"how many; ilang = a few, some",Ilan po ang apo ninyo?,,How many grandchildren do you have?
+67,lamang,,part,"only, just (formal form of lang)",Isang kutsara lamang ng asukal.,,Only one spoonful of sugar.
+68,ngunit,,conj,but (formal; spoken: pero),"Gusto ko sana, ngunit wala akong oras.",,"I'd like to, but I have no time."
+69,taon,,noun,year,Ilang taon na po kayo?,,How old are you?
+70,alam,,verb,alam: know (a fact); no conjugation,Alam po ba ninyo ang kantang ito?,,Do you know this song?
+71,nasa,,prep,"is at, is in (location)",Nasa kusina po si Lola.,,Lola is in the kitchen.
+72,panahon,,noun,"time, era; weather, season","Noong panahon po ninyo, ano ang uso?",,"Back in your day, what was popular?"
+73,bagay,,noun,"thing; bagay sa = suits, looks good on",Bagay po sa inyo ang damit.,,That outfit suits you.
+74,gusto,,verb,"gusto: want, like (gusto ko = I want)",Gusto ko pong matutong magluto.,,I want to learn to cook.
+75,hanggang,,prep,"until, up to",Dito po ako hanggang Linggo.,,I'm here until Sunday.
+76,kami,,pron,we (not including you),Kami na po ang bahala.,,We'll take care of it.
+77,namin,,pron,our (not including you); we (as doer),Ito ang aso namin.,,This is our dog.
+78,bahay,,noun,"house, home",Ang ganda po ng bahay ninyo.,,Your house is beautiful.
+79,bakit,,adv,why,Bakit po kayo lumipat sa Amerika?,,Why did you move to America?
+80,ayon,,prep,ayon sa / ayon kay = according to,"Ayon kay Lola, mas masarap ito.",,"According to Lola, this one tastes better."
+81,kasama,,noun,"companion; with, together with",Kasama ko po ang nanay ko.,,My mom is with me.
+82,marami,,adj,"many, a lot; maraming salamat = thanks so much",Maraming salamat po sa pagkain.,,Thank you so much for the food.
+83,naging,,verb,naging (maging): became; completed,Naging masaya po ba kayo doon?,,Were you happy there?
+84,pagkatapos,,adv,"after, afterwards","Pagkatapos kumain, maglakad tayo.",,"After eating, let's take a walk."
+85,tulad,,prep,"like, such as (tulad ng)",Wala pong tulad ng luto ninyo.,,Nothing compares to your cooking.
+86,babae,,noun,"woman, girl, female",Babae po ang anak ng pinsan ko.,,My cousin's baby is a girl.
+87,bansa,,noun,"country, nation",Anong bansa po ang gusto ninyong puntahan?,,What country would you like to visit?
+88,maging,,verb,maging: to become; base form,Gusto kong maging nars.,,I want to become a nurse.
+89,man,,part,"even, -ever (kahit ano man = whatever)","Kahit ano man ang mangyari, nandito ako.",,"Whatever happens, I'm here."
+90,kailangan,,verb,"kailangan: need, must; no conjugation",Kailangan ko na pong umalis.,,I need to go now.
+91,loob,,noun,inside; sa loob = inside; also: feelings,Nasa loob po si Lolo.,,Lolo is inside.
+92,tayo,,pron,"we, us (including you)","Tayo na po, Lola.",,"Let's go, Lola."
+93,habang,,conj,while,"Habang nagluluto kayo, magkuwento po kayo.",,Tell me stories while you cook.
+94,talaga,,adv,"really, truly",Talaga po? Ang galing!,,Really? That's amazing!
+95,kayo,,pron,"you (plural, or one elder politely)",Kumusta po kayo?,,How are you?
+96,anak,,noun,child (son or daughter),Ilan po ang anak ninyo?,,How many children do you have?
+97,buo,,adj,"whole, complete; buong = the whole",Buong pamilya ang nandito.,,The whole family is here.
+98,daw,,part,"they say, supposedly (raw after a vowel)",Masarap daw po ang luto ninyo.,,They say your cooking is delicious.
+99,sarili,,noun,"self, own; sariling = one's own",Ingatan po ninyo ang sarili ninyo.,,Please take care of yourself.
+100,bago,,adj,new; also: before (bago kumain),Maghugas tayo ng kamay bago kumain.,,Let's wash our hands before eating.
+101,una,,adj,first; mauna = to go first,Ano po ang una ninyong trabaho?,,What was your first job?
+102,dalawa,,num,two,Dalawa po ang kapatid ko.,,I have two siblings.
+103,mukha,,noun,"face; mukhang = looks like, seems",Mukhang masarap po iyan!,,That looks delicious!
+104,sabi,,verb,sabi (root): said; sabi ni Lola = Lola said,"Sabi ni Lola, kain na.",,Lola says it's time to eat.
+105,ibig,,verb,ibig: want (formal); ibig sabihin = meaning,Ano po ang ibig sabihin nito?,,What does this mean?
+106,oras,,noun,"time, hour",Anong oras na po?,,What time is it?
+107,ikaw,,pron,you (one person; standing alone or first),"Ikaw ba iyan, apo?",,"Is that you, grandchild?"
+108,paano,,adv,how,Paano po ninyo ito niluluto?,,How do you cook this?
+109,parang,,adv,"like, as if, seems",Parang bahay ko na rin ito.,,This feels like my home too.
+110,sabihin,,verb,"sabihin (sabi): to say; object focus, base",Paano po sabihin ito sa Tagalog?,,How do you say this in Tagalog?
+111,akin,,pron,"mine; sa akin = to me, mine",Akin na po ang plato ninyo.,,Let me take your plate.
+112,bayan,,noun,"town; hometown, homeland",Ano po ang pangalan ng bayan ninyo?,,What's the name of your hometown?
+113,ilalim,,noun,underneath; sa ilalim = under,Nasa ilalim ng mesa ang tsinelas.,,The slippers are under the table.
+114,lalo,,adv,"more, even more; lalo na = especially","Gusto ko ang lahat, lalo na ang pansit.",,"I like everything, especially the pansit."
+115,sakit,,noun,"illness, pain; masakit = painful",May sakit po ba kayo?,,Are you sick?
+116,uri,,noun,"kind, type",Anong uri ng isda ito?,,What kind of fish is this?
+117,bawat,,adj,"each, every",May regalo ang bawat apo.,,Every grandchild gets a gift.
+118,lugar,,noun,place,Anong lugar po ito sa larawan?,,What place is this in the photo?
+119,iyon,,pron,that (far away); spoken: 'yun,Sino po iyon sa larawan?,,Who is that in the photo?
+120,mag-aral,,verb,"mag-aral (aral): to study; actor focus, base",Gusto kong mag-aral ng Tagalog.,,I want to study Tagalog.
+121,bahagi,,noun,"part, portion",Ito ang paborito kong bahagi.,,This is my favorite part.
+122,tunay,,adj,"true, real, genuine",Tunay na ginto po ba ito?,,Is this real gold?
+123,huwag,,adv,don't (commands); spoken: 'wag,Huwag po kayong mag-alala.,,Please don't worry.
+124,mundo,,noun,world,Kayo po ang pinakamabait sa mundo.,,You're the kindest person in the world.
+125,sana,,part,"I hope, hopefully; should have",Sana makabisita ulit ako.,,I hope I can visit again.
+126,mata,,noun,eye,Pareho po tayo ng mata.,,We have the same eyes.
+127,iyan,,pron,that (near you); spoken: 'yan,Ano po iyan?,,What is that?
+128,gagawin,,verb,"gagawin (gawa): will do, will make; object focus, future",Ano po ang gagawin natin bukas?,,What will we do tomorrow?
+129,higit,,adv,more than (higit sa),Higit sa limampung taon na silang kasal.,,They've been married over fifty years.
+130,lalaki,,noun,"man, boy, male",Lalaki po ang bagong apo ninyo.,,Your new grandchild is a boy.
+131,malaki,,adj,"big, large",Malaki po ang bahay ninyo.,,Your house is big.
+132,pangalan,,noun,name,Ano po ang buong pangalan ninyo?,,What's your full name?
+133,puso,,noun,heart,Nasa puso ko po kayo palagi.,,You're always in my heart.
+134,iba't iba,,adj,"various, all kinds (iba't ibang + noun)",Iba't ibang ulam ang niluto ni Lola.,,Lola cooked all kinds of dishes.
+135,matapos,,conj,after (also: to be finished),"Matapos kumain, nagkuwentuhan kami.",,"After eating, we traded stories."
+136,tungkol,,prep,about (tungkol sa / tungkol kay),Magkuwento po kayo tungkol kay Lolo.,,Tell me about Lolo.
+137,gawin,,verb,"gawin (gawa): to do, to make; object focus, base",Ano po ang puwede kong gawin?,,What can I do to help?
+138,kaibigan,,noun,friend,Sino po ang matalik ninyong kaibigan noon?,,Who was your best friend back then?
+139,sino,,pron,who,Sino po ito sa larawan?,,Who is this in the photo?
+140,bata,,noun,child; young (noong bata pa = when young),Ang bata pa po ninyo dito!,,You look so young here!
+141,eh,,interj,"well, you see (spoken filler)","Eh, busog na po ako.",,"Well, I'm already full."
+142,ginagawa,,verb,"ginagawa (gawa): doing, making; object focus, ongoing",Ano po ang ginagawa ninyo?,,What are you doing?
+143,laban,,noun,"fight, match; laban sa = against",Nanonood si Lolo ng laban ng basketball.,,Lolo is watching the basketball game.
+144,pagitan,,noun,between (sa pagitan ng),Nasa pagitan ng dalawang bahay ang tindahan.,,The store is between the two houses.
+145,nakita,,verb,"nakita (kita): saw, found; object focus, completed",Nakita ko po ang lumang larawan ninyo.,,I saw your old photo.
+146,sinabi,,verb,"sinabi (sabi): said; object focus, completed",Ano po ang sinabi ninyo?,,What did you say?
+147,ulo,,noun,head,Masakit po ba ang ulo ninyo?,,Do you have a headache?
+148,agad,,adv,"immediately, right away",Tatawag po ako agad pagdating ko.,,I'll call as soon as I arrive.
+149,mayroon,,part,"there is, to have (spoken: meron)",Mayroon po ba kayong lumang larawan?,,Do you have any old photos?
+150,baka,,adv,"maybe, might (with worry)",Baka umulan mamaya.,,It might rain later.
+151,Pilipino,,noun,Filipino (person or adjective),Pilipino po ang lolo at lola ko.,,My grandparents are Filipino.
+152,dahilan,,noun,"reason, cause",Kayo po ang dahilan kung bakit ako nag-aaral.,,You're the reason I'm studying.
+153,dati,,adv,"before, formerly; dating = former",Dati po ba kayong nakatira sa Maynila?,,Did you use to live in Manila?
+154,pagkain,,noun,food,Ang sarap po ng pagkain!,,The food is so good!
+155,wika,,noun,language,Tagalog ang wika ng pamilya namin.,,Tagalog is our family's language.
+156,gaya,,prep,"like, just as (gaya ng)","Gaya ng dati, masarap po ang luto ninyo.",,"As always, your cooking is delicious."
+157,ginawa,,verb,"ginawa (gawa): did, made; object focus, completed",Ginawa po ba ninyo ito?,,Did you make this?
+158,inyo,,pron,"yours; sa inyo = to you, yours (polite)","Para sa inyo po ito, Lola.",,"This is for you, Lola."
+159,pala,,part,"oh, so it turns out (surprise)","Ganoon po pala iyon, Lola!",,"Oh, so that's how it is, Lola!"
+160,problema,,noun,problem,"May problema po ba, Lolo?",,"Is something wrong, Lolo?"
+161,kamay,,noun,hand,Hawakan ko po ang kamay ninyo.,,Let me hold your hand.
+162,katawan,,noun,body,Masakit po ba ang katawan ninyo?,,Is your body aching?
+163,malapit,,adj,"near, close",Malapit lang po ang bahay namin.,,Our house is close by.
+164,paggamit,,noun,"use, using",Tinuruan ko si Lola sa paggamit ng cellphone.,,I taught Lola how to use the cellphone.
+165,gabi,,noun,"night, evening","Magandang gabi po, Lola!",,"Good evening, Lola!"
+166,laro,,noun,"game, play; maglaro = to play",Ano po ang paborito ninyong laro?,,What's your favorite game?
+167,pagiging,,noun,being (pagiging + adjective),Salamat po sa pagiging mabait sa akin.,,Thank you for being kind to me.
+168,pamilya,,noun,family,Mahalaga ang pamilya sa amin.,,Family is important to us.
+169,pati,,conj,"even, including, as well as","Pati si Lolo, sumayaw!",,Even Lolo danced!
+170,ama,,noun,"father (formal; spoken: tatay, papa)",Ano po ang pangalan ng ama ninyo?,,What was your father's name?
+171,halimbawa,,noun,example; for example,Puwede po ba kayong magbigay ng halimbawa?,,Can you give me an example?
+172,gamit,,noun,"things, belongings; use",Nasaan po ang mga gamit ko?,,Where are my things?
+173,gumawa,,verb,"gumawa (gawa): made, did; actor focus, completed",Sino po ang gumawa ng leche flan?,,Who made the leche flan?
+174,halos,,adv,"almost, nearly",Halos araw-araw po akong nag-aaral.,,I study almost every day.
+175,kapatid,,noun,sibling (brother or sister),Ilan po ang kapatid ninyo?,,How many siblings do you have?
+176,makita,,verb,"makita (kita): to see, get to see; object focus, base",Masaya po akong makita kayo.,,I'm happy to see you.
+177,minsan,,adv,sometimes; once,"Minsan, nagluluto rin po ako ng adobo.",,Sometimes I cook adobo too.
+178,tapos,,adv,"then, and then; also: finished","Kumain kami, tapos natulog si Lolo.",,"We ate, then Lolo took a nap."
+179,tubig,,noun,water,Gusto po ba ninyo ng tubig?,,Would you like some water?
+180,sinasabi,,verb,"sinasabi (sabi): saying; object focus, ongoing",Hindi ko po naiintindihan ang sinasabi ninyo.,,I don't understand what you're saying.
+181,maliit,,adj,"small, little",Maliit pa lang ako noon.,,I was still little then.
+182,tatlo,,num,three,Tatlo po kaming magkakapatid.,,There are three of us kids.
+183,batas,,noun,law,Nag-aral po si Tito ng batas.,,Tito studied law.
+184,mahal,,adj,"dear, loved; also: expensive",Mahal na mahal ko po kayo.,,I love you so much.
+185,muna,,adv,"first, for now (before something else)",Maupo muna po kayo.,,Please have a seat first.
+186,pera,,noun,money,Huwag na po kayong magbigay ng pera.,,"Please, you don't need to give me money."
+187,kita,,pron,ko + ka in one: mahal kita = I love you,"Mahal kita, apo ko.",,"I love you, my grandchild."
+188,paraan,,noun,"way, method",Iba po ang paraan ninyo ng pagluluto.,,You have a different way of cooking.
+189,buwan,,noun,month; moon,Bumibisita po ako buwan-buwan.,,I visit every month.
+190,kabilang,,adj,"the other (side), next; also: included among",Nakatira si Tita sa kabilang kalye.,,Tita lives on the next street over.
+191,maganda,,adj,"beautiful, nice; magandang umaga = good morning",Maganda po kayo sa larawang ito.,,You look beautiful in this photo.
+192,magiging,,verb,magiging (maging): will become; future,Magiging maayos din po ang lahat.,,Everything will be okay.
+193,ayaw,,verb,"ayaw: don't want, dislike (ayoko = I don't want)",Ayaw ko po ng maanghang.,,I don't like spicy food.
+194,tanong,,noun,question; magtanong = to ask,"May tanong po ako, Lola.",,"I have a question, Lola."
+195,ina,,noun,"mother (formal; spoken: nanay, mama)",Taga-saan po ang ina ninyo?,,Where was your mother from?
+196,isip,,noun,"mind, thought; mag-isip = to think",Nasa isip ko po kayo palagi.,,You're always on my mind.
+197,mataas,,adj,"high, tall",Mataas po ba ang presyon ninyo?,,Is your blood pressure high?
+198,pinaka-,,part,most (prefix): pinakamasarap = the most delicious,Ito po ang pinakamasarap na adobo!,,This is the most delicious adobo!
+199,siguro,,adv,"maybe, probably",Siguro po bukas na lang.,,Maybe tomorrow instead.
+200,totoo,,adj,"true, real",Totoo po ba iyon?,,Is that true?
+201,atin,,pron,ours (including you); sa atin = at our place,Sa atin na lang tayo kumain.,,Let's just eat at our place.
+202,ginagamit,,verb,"ginagamit (gamit): using; object focus, ongoing",Ginagamit pa po ba ninyo ito?,,Are you still using this?
+203,sobra,,adj,"too much, extra; sobrang = so, very",Sobrang sarap po nito!,,This is so delicious!
+204,kaso,,conj,"the thing is, but (spoken); also: legal case","Gusto ko sana, kaso may trabaho ako.",,"I'd like to, but I have work."
+205,salita,,noun,word; magsalita = to speak,Bago po sa akin ang salitang iyan.,,That word is new to me.
+206,kanta,,noun,song; kumanta = to sing,Ano po ang paborito ninyong kanta?,,What's your favorite song?
+207,madalas,,adv,often,Madalas po ba kayong magluto ng sinigang?,,Do you cook sinigang often?
+208,muli,,adv,again (formal; spoken: ulit),"Hanggang sa muli po, Lola!",,"Until next time, Lola!"
+209,pelikula,,noun,"movie, film",Anong pelikula po ang paborito ninyo noon?,,What was your favorite movie back then?
+210,tama,,adj,"right, correct",Tama po ba ang sinabi ko?,,Did I say that right?
+211,ulit,,adv,again,Pakisabi po ulit.,,Please say it again.
+212,buhok,,noun,hair,Ang ganda po ng buhok ninyo.,,Your hair looks lovely.
+213,gawa,,noun,"made by, handiwork; root of gumawa",Gawa po ba ninyo ang kumot na ito?,,Did you make this blanket?
+214,lupa,,noun,"land, soil, ground",May lupa po ba kayo sa probinsya?,,Do you have land in the province?
+215,pangunahin,,adj,"main, primary (formal)",Kanin ang pangunahing pagkain namin.,,Rice is our main food.
+216,anuman,,pron,anything; walang anuman = you're welcome,"Walang anuman, apo.",,"You're welcome, dear."
+217,katulad,,prep,"like, similar to (katulad ng)",Katulad po kayo ng nanay ko.,,You're just like my mom.
+218,kilala,,verb,kilala: know (a person); no conjugation,Kilala po ba ninyo siya?,,Do you know him?
+219,kumain,,verb,"kumain (kain): ate, to eat; actor focus, completed or base",Kumain na po ba kayo?,,Have you eaten yet?
+220,nagkaroon,,verb,"nagkaroon (magkaroon): had, came to have; completed",Nagkaroon po ba kayo ng aso noon?,,Did you have a dog back then?
+221,nakikita,,verb,"nakikita (kita): can see, seeing; object focus, ongoing",Nakikita po ba ninyo ako?,,Can you see me?
+222,huli,,adj,last; late (nahuli = was late),Ito na po ang huling piraso.,,This is the last piece.
+223,karamihan,,noun,"most, the majority",Karamihan sa pamilya namin ay nasa California.,,Most of our family is in California.
+224,kasalanan,,noun,fault; sin,Hindi po ninyo kasalanan iyon.,,That's not your fault.
+225,lungsod,,noun,city (formal; spoken: siyudad),Lumaki po ba kayo sa lungsod?,,Did you grow up in the city?
+226,asawa,,noun,"spouse, husband, wife",Paano po ninyo nakilala ang asawa ninyo?,,How did you meet your husband?
+227,noon,,adv,"then, back then",Kumusta po ang buhay ninyo noon?,,What was your life like back then?
+228,pamahalaan,,noun,government (formal; also gobyerno),Nagtrabaho po si Lolo sa pamahalaan.,,Lolo worked for the government.
+229,kulay,,noun,color,Anong kulay po ang gusto ninyo?,,What color would you like?
+230,labas,,noun,outside; lumabas = went out,Nasa labas po si Lolo.,,Lolo is outside.
+231,masaya,,adj,"happy, fun",Masaya po ako na nandito ako.,,I'm happy to be here.
+232,sina,,part,plural of si (sina Tita at Tito),Dumating na sina Tita at Tito.,,Tita and Tito are here.
+233,galing,,adj,from (galing sa); ang galing = how great,Ang galing po ninyong magluto!,,You cook so well!
+234,hari,,noun,king,Si Lolo ang hari ng ihawan.,,Lolo is the king of the grill.
+235,mahirap,,adj,"hard, difficult; also: poor","Mahirap po ang Tagalog, pero kaya ko.",,"Tagalog is hard, but I can do it."
+236,matagal,,adj,long (time); matagal na = for a long time,Matagal na po ba kayong kasal?,,Have you been married long?
+237,pareho,,adj,"same, both",Pareho po tayong mahilig sa mangga.,,We both love mangoes.
+238,sagot,,noun,answer; sumagot = to answer,Hindi ko po alam ang sagot.,,I don't know the answer.
+239,ganito,,adv,"like this, this way",Ganito po ba ang paghiwa?,,Is this how you cut it?
+240,malaman,,verb,"malaman (alam): to find out, to know; object focus, base",Gusto ko pong malaman ang kuwento ninyo.,,I want to know your story.
+241,nagbibigay,,verb,"nagbibigay (magbigay): giving; actor focus, ongoing",Lagi po kayong nagbibigay ng pagkain.,,You're always giving us food.
+242,taga-,,part,from (a place): taga-saan = from where,Taga-saan po kayo?,,Where are you from?
+243,apat,,num,four,Apat na oras ang biyahe namin.,,Our trip was four hours.
+244,laki,,noun,size; ang laki = how big,"Ang laki mo na, apo!",,"You've gotten so big, dear!"
+245,simula,,noun,"start, beginning; simula noon = since then","Simula noon, dito na kami nakatira.",,"Since then, we've lived here."
+246,kapangyarihan,,noun,"power, authority (formal)",May kapangyarihan ang mga kuwento ng lola.,,A grandmother's stories have power.
+247,kundi,,conj,but rather; not only... but also (with hindi lang),"Hindi lang ako, kundi pati ang kapatid ko.",,"Not just me, but my sibling too."
+248,ninyo,,pron,your (plural or polite); you (as doer); spoken: niyo,Salamat po sa tulong ninyo.,,Thank you for your help.
+249,pagbabago,,noun,change,Malaki po ba ang pagbabago sa bayan ninyo?,,Has your town changed a lot?
+250,dami,,noun,"amount; ang dami = so much, so many",Ang dami pong pagkain!,,There's so much food!
+251,kaysa,,conj,than (kaysa sa),Mas masarap ito kaysa sa restawran.,,This is better than a restaurant.
+252,lumabas,,verb,"lumabas (labas): went out; actor focus, completed",Lumabas po si Lolo para maglakad.,,Lolo went out for a walk.
+253,maayos,,adj,"okay, fine, in good order",Maayos naman po ako.,,I'm doing okay.
+254,malakas,,adj,strong; loud,"Malakas pa rin po kayo, Lolo!",,"You're still strong, Lolo!"
+255,mawala,,verb,"mawala (wala): to be lost, disappear; base",Ayoko pong mawala ang mga kuwento ninyo.,,I don't want your stories to be lost.
+256,papa,,noun,dad (also: tatay),"Kumusta raw po kayo, sabi ni Papa.",,Dad says hello.
+257,sanhi,,noun,cause (formal),Ano po ang sanhi ng sakit ninyo?,,What caused your illness?
+258,subalit,,conj,"but, however (formal; spoken: pero)","Pagod ako, subalit masaya.",,"I'm tired, but happy."
+259,susunod,,adj,next; sa susunod = next time,Babalik po ako sa susunod na buwan.,,I'll be back next month.
+260,tinatawag,,verb,"tinatawag (tawag): calling, is called; object focus, ongoing",Ano po ang tinatawag ninyo dito?,,What do you call this?
+261,daan,,noun,"road, way; also: hundred",Mag-ingat po kayo sa daan.,,Be careful on the road.
+262,gaano,,adv,"how (much, long, far): gaano katagal = how long",Gaano po katagal lutuin ito?,,How long does this take to cook?
+263,grupo,,noun,group,Kumanta po ang grupo nila sa handaan.,,Their group sang at the party.
+264,lakas,,noun,"strength; ang lakas = so strong, so loud",Ang lakas po ng ulan.,,The rain is so heavy.
+265,medyo,,adv,"somewhat, a bit",Medyo pagod po ako.,,I'm a bit tired.
+266,nangyari,,verb,nangyari (yari): happened; completed,Ano po ang nangyari?,,What happened?
+267,pangulo,,noun,president (of a country),Sino po ang pangulo noong bata pa kayo?,,Who was president when you were young?
+268,programa,,noun,"program, show",Anong programa po ang pinapanood ninyo?,,What show are you watching?
+269,pumunta,,verb,"pumunta (punta): went, to go; actor focus, completed",Pumunta kami sa palengke kanina.,,We went to the market earlier.
+270,salamat,,interj,thanks; salamat po = thank you (polite),Salamat po sa lahat.,,Thank you for everything.
+271,simbahan,,noun,church,Malapit po ba ang simbahan dito?,,Is the church near here?
+272,bawal,,adj,"forbidden, not allowed",Bawal po sa inyo ang maalat.,,You're not supposed to eat salty food.
+273,makikita,,verb,"makikita (kita): will see; object focus, future",Makikita ko po kayo ulit sa Pasko.,,I'll see you again at Christmas.
+274,puwede,,adv,"can, may, possible (often written pwede)",Puwede po bang magtanong?,,May I ask something?
+275,tingin,,noun,"look, view; sa tingin ko = I think","Sa tingin ko po, tama kayo.",,I think you're right.
+276,edad,,noun,age,Ano po ang edad ninyo noong ikinasal kayo?,,How old were you when you got married?
+277,gawain,,noun,"task, chore; gawaing bahay = housework",Tutulong po ako sa mga gawaing bahay.,,I'll help with the housework.
+278,kuwento,,noun,story; magkuwento = to tell a story,"Magkuwento naman po kayo, Lola.",,"Tell me a story, Lola."
+279,nina,,prep,"of, by (plural of ni)",Ito ang bahay nina Lolo at Lola.,,This is Lolo and Lola's house.
+280,pagkakaroon,,noun,"having, existence (formal)",Nagpapasalamat ako sa pagkakaroon ng mabuting pamilya.,,I'm grateful for having a good family.
+281,halaga,,noun,"value, worth; mahalaga = important",Malaki ang halaga nito sa akin.,,This means a lot to me.
+282,likod,,noun,back; sa likod = behind,Masakit po ba ang likod ninyo?,,Does your back hurt?
+283,oo,,interj,yes (to peers; to elders say opo),"Oo, apo, kain na.",,"Yes, dear, let's eat."
+284,relasyon,,noun,relationship,Ano po ang sikreto ng relasyon ninyo?,,What's the secret of your relationship?
+285,tuloy,,adv,"go ahead, continue; tuloy po kayo = come in",Tuloy po kayo!,,Please come in!
+286,karaniwan,,adj,"usual, ordinary; karaniwan = usually","Karaniwan po, anong oras kayo gumigising?",,What time do you usually wake up?
+287,mahalaga,,adj,"important, valuable",Mahalaga po sa akin ang Tagalog.,,Tagalog is important to me.
+288,nawala,,verb,"nawala (wala): got lost, disappeared; completed",Nawala po ang susi ko.,,I lost my key.
+289,opisyal,,noun,official,Naging opisyal po ba si Lolo sa barangay?,,Was Lolo ever a barangay official?
+290,Tagalog,,noun,Tagalog (the language),Turuan po ninyo ako ng Tagalog.,,Please teach me Tagalog.
+291,umaga,,noun,morning; magandang umaga = good morning,"Magandang umaga po, Lolo!",,"Good morning, Lolo!"
+292,mabuti,,adj,"good, well; mabuti naman = I'm fine",Mabuti po at nandito kayo.,,It's good that you're here.
+293,sabay,,adv,"together, at the same time",Sabay po tayong kumain.,,Let's eat together.
+294,barangay,,noun,village or neighborhood district,Saang barangay po kayo lumaki?,,Which barangay did you grow up in?
+295,bumili,,verb,"bumili (bili): bought; actor focus, completed",Bumili po ako ng pandesal.,,I bought some pandesal.
+296,init,,noun,heat; ang init = it's so hot,Ang init po ngayon!,,It's so hot today!
+297,miyembro,,noun,member,Miyembro po ba kayo ng samahan?,,Are you a member of the association?
+298,paggawa,,noun,"making, doing",Tinuruan ako ni Lola sa paggawa ng lumpia.,,Lola taught me how to make lumpia.
+299,basta,,adv,"just, as long as","Basta kasama ko po kayo, masaya ako.",,"As long as I'm with you, I'm happy."
+300,patuloy,,adv,"continuously, keep on",Patuloy po akong mag-aaral.,,I'll keep on studying.
+301,tanging,,adj,"only, sole",Tanging kayo po ang nakakaalam ng lutong ito.,,Only you know how to cook this.
+302,tuwing,,prep,"every, whenever: tuwing Linggo = every Sunday","Tuwing Pasko, umuuwi kami kina Lola.",,"Every Christmas, we go home to Lola's."
+303,ganoon,,adv,"like that, that way (spoken: ganun)",Ganoon po ba?,,Is that so?
+304,kasalukuyan,,adj,"current, present; sa kasalukuyan = currently","Sa kasalukuyan, nag-aaral po ako.",,"Right now, I'm studying."
+305,linggo,,noun,week; Linggo = Sunday,Bibisita po ako sa susunod na linggo.,,I'll visit next week.
+306,pangarap,,noun,"dream, aspiration",Ano po ang pangarap ninyo noong dalaga kayo?,,What was your dream as a young woman?
+307,pumasok,,verb,"pumasok (pasok): enter, entered; actor focus, base or completed","Pumasok po kayo, mainit sa labas.",,"Come in, it's hot outside."
+308,sarap,,noun,deliciousness; ang sarap = so delicious,Ang sarap po ng sinigang ninyo!,,Your sinigang is so delicious!
+309,tingnan,,verb,"tingnan (tingin): to look at; object focus, base","Tingnan po ninyo ito, Lola.",,"Look at this, Lola."
+310,bigyan,,verb,"bigyan (bigay): to give (someone something); object focus, base",Bigyan ko po kayo ng kape?,,Shall I get you some coffee?
+311,dugo,,noun,blood,May dugong Pilipino po ako.,,I have Filipino blood.
+312,galit,,adj,angry; anger,Galit po ba kayo sa akin?,,Are you mad at me?
+313,ganap,,adj,"full, exact: ganap na alas-otso = at eight sharp",Ganap na alas-otso ang hapunan.,,Dinner is at eight sharp.
+314,gulang,,noun,age (formal): sampung taong gulang = ten years old,Sampung taong gulang po ako noon.,,I was ten years old then.
+315,kasaysayan,,noun,history,Ikuwento po ninyo ang kasaysayan ng pamilya natin.,,Please tell me our family's history.
+316,lagi,,adv,always (also: palagi),Lagi po kayong nagluluto para sa amin.,,You always cook for us.
+317,pakiramdam,,noun,feeling; kumusta ang pakiramdam = how do you feel,Kumusta na po ang pakiramdam ninyo?,,How are you feeling now?
+318,takot,,adj,afraid; fear,Takot po ba kayo sa aso?,,Are you afraid of dogs?
+319,dumating,,verb,"dumating (dating): arrived; actor focus, completed","Dumating na po ako, Lola!",,"I'm here, Lola!"
+320,doon,,adv,there (far); spoken: dun,Doon po ba kayo ipinanganak?,,Were you born there?
+321,magulang,,noun,parent; mga magulang = parents,Mahigpit po ba ang mga magulang ninyo?,,Were your parents strict?
+322,resulta,,noun,result,Ano po ang resulta ng check-up ninyo?,,What were your check-up results?
+323,serbisyo,,noun,service,Maayos po ba ang serbisyo sa ospital?,,Is the service at the hospital good?
+324,aklat,,noun,book (formal; spoken: libro),Anong aklat po ang binabasa ninyo?,,What book are you reading?
+325,beses,,noun,time(s): isang beses = once,Isang beses lang po ako nakapunta sa Pilipinas.,,I've only been to the Philippines once.
+326,dagat,,noun,"sea, ocean",Malapit po ba sa dagat ang probinsya ninyo?,,Is your province near the sea?
+327,kailan,,adv,when (question),Kailan po kayo ikinasal?,,When did you get married?
+328,larawan,,noun,"picture, photo (spoken also: litrato)",Sino po ang nasa larawang ito?,,Who is in this photo?
+329,madali,,adj,easy; madaling-araw = before dawn,Madali lang po ba itong lutuin?,,Is this easy to cook?
+330,masama,,adj,bad; masama ang pakiramdam = feeling unwell,Masama po ba ang pakiramdam ninyo?,,Are you feeling unwell?
+331,masyado,,adv,"too, overly",Masyado pong maanghang para sa akin.,,It's too spicy for me.
+332,papel,,noun,paper; also: role,"Pakisulat po sa papel, Lola.",,"Please write it on paper, Lola."
+333,damit,,noun,"clothes, outfit, dress","Bagong damit po ito, regalo ni Mama.",,"This is a new outfit, a gift from Mom."
+334,kahulugan,,noun,meaning (formal; spoken: ibig sabihin),Ano po ang kahulugan ng salitang ito?,,What's the meaning of this word?
+335,nanalo,,verb,"nanalo (panalo): won; actor focus, completed",Nanalo po si Lola sa bingo!,,Lola won at bingo!
+336,paa,,noun,"foot, feet",Masakit po ba ang paa ninyo?,,Do your feet hurt?
+337,pagkakataon,,noun,"chance, opportunity",Salamat po sa pagkakataong matuto.,,Thank you for the chance to learn.
+338,trabaho,,noun,"work, job",Ano po ang trabaho ninyo noon?,,What was your job back then?
+339,bukod,,prep,"besides, apart from (bukod sa)","Bukod sa adobo, ano pa po ang niluto?",,"Besides adobo, what else got cooked?"
+340,gumagamit,,verb,"gumagamit (gamit): using; actor focus, ongoing",Gumagamit na po si Lola ng video call.,,Lola uses video calls now.
+341,impormasyon,,noun,information,Salamat po sa impormasyon.,,Thank you for the information.
+342,namatay,,verb,"namatay (patay): died, passed away; completed",Kailan po namatay ang lolo ninyo?,,When did your grandfather pass away?
+343,puno,,noun,tree; also: full,May puno po ba kayo ng mangga noon?,,Did you have a mango tree back then?
+344,sistema,,noun,system,Iba ang sistema ng paaralan noon.,,The school system was different back then.
+345,antas,,noun,"level, grade",Hanggang anong antas po kayo nag-aral?,,How far did you go in school?
+346,gamitin,,verb,"gamitin (gamit): to use; object focus, base",Paano po gamitin ito?,,How do you use this?
+347,halaman,,noun,plant,Ang ganda po ng mga halaman ninyo.,,Your plants are beautiful.
+348,iyo,,pron,"yours (one person); sa iyo = to you, yours","Para sa iyo ito, apo.",,"This is for you, dear."
+349,kapwa,,noun,"fellow person, others; also: both",Mabait po kayo sa kapwa.,,You're kind to other people.
+350,katutubo,,noun,"native, indigenous; katutubong = native (before noun)",Katutubong pagkain po ba ito sa probinsya ninyo?,,Is this a traditional dish from your province?
+351,nagsimula,,verb,"nagsimula (simula): started, began; actor focus, completed",Kailan po kayo nagsimulang magluto?,,When did you start cooking?
+352,nanay,,noun,"mom, mother",Bata pa po ang nanay ko dito.,,My mom is still a little girl here.
+353,sumusunod,,verb,"sumusunod (sunod): following, obeying; actor focus, ongoing",Sumusunod po ako sa payo ninyo.,,I follow your advice.
+354,bumalik,,verb,"bumalik (balik): came back, returned; actor focus, completed",Bumalik po ba kayo sa probinsya?,,Did you ever go back to the province?
+355,halip,,adv,instead (sa halip na),"Sa halip na kanin, tinapay ang kinain ko.",,"Instead of rice, I ate bread."
+356,hapon,,noun,"afternoon; Hapon = Japan, Japanese","Magandang hapon po, Lola!",,"Good afternoon, Lola!"
+357,hayop,,noun,animal,May mga hayop po ba kayo sa bukid?,,Did you have animals on the farm?
+358,hirap,,noun,hardship; ang hirap = so hard,"Ang hirap po ng buhay noon, ano?",,"Life was so hard back then, wasn't it?"
+359,layunin,,noun,"goal, aim (formal)",Layunin ko pong makausap kayo sa Tagalog.,,My goal is to talk with you in Tagalog.
+360,lima,,num,five,Lima po kaming magpipinsan dito.,,There are five of us cousins here.
+361,naniniwala,,verb,"naniniwala (paniwala): believing, believes; actor focus, ongoing",Naniniwala po ako sa inyo.,,I believe in you.
+362,paaralan,,noun,school (formal; spoken: eskuwela),Malayo po ba ang paaralan ninyo noon?,,Was your school far away back then?
+363,pangyayari,,noun,"event, happening",Ano po ang pinakamasayang pangyayari sa buhay ninyo?,,What was the happiest moment of your life?
+364,sapagkat,,conj,because (formal; spoken: kasi),Masaya po ako sapagkat kasama ko kayo.,,I'm happy because I'm with you.
+365,batay,,prep,based on (batay sa),Batay po ito sa luto ni Lola.,,This is based on Lola's cooking.
+366,bukas,,adv,tomorrow; also: open,Babalik po ako bukas.,,I'll come back tomorrow.
+367,harap,,noun,front; sa harap = in front of,Magpakuha tayo ng litrato sa harap ng bahay.,,Let's take a photo in front of the house.
+368,ibabaw,,noun,"top, surface; sa ibabaw = on top of",Nasa ibabaw po ng mesa ang susi.,,The key is on the table.
+369,nangyayari,,verb,nangyayari (yari): happening; ongoing,Ano po ang nangyayari?,,What's going on?
+370,napaka-,,part,so very (prefix): napakaganda = so beautiful,Napakasarap po ng luto ninyo!,,Your cooking is so delicious!
+371,pagmamahal,,noun,"love, affection",Salamat po sa pagmamahal ninyo.,,Thank you for your love.
+372,sunod,,noun,"next, following; sumunod = followed",Ano po ang sunod na gagawin?,,What do we do next?
+373,tawag,,noun,call; what something is called,"Salamat po sa tawag, Lola.",,"Thanks for the call, Lola."
+374,usapan,,noun,"conversation, talk; also: agreement",Masaya po ang usapan natin.,,I enjoyed our talk.
+375,kaugnay,,adj,"related, connected (formal; for relatives say kamag-anak)",Kaugnay po ito ng kuwento ninyo kanina.,,This connects to your story earlier.
+376,mabilis,,adj,"fast, quick",Medyo mabilis po kayong magsalita.,,You speak a little fast.
+377,patay,,adj,dead; also: switched off,Patay na po ba ang kalan?,,Is the stove off?
+378,produkto,,noun,product,Gawa sa Pilipinas ang produktong ito.,,This product is made in the Philippines.
+379,tahanan,,noun,"home (warm, slightly formal)",Kayo po ang tahanan ko.,,You are my home.
+380,anyo,,noun,"form, appearance",Iba na ang anyo ng bayan ngayon.,,The town looks different now.
+381,bigla,,adv,suddenly; biglang = suddenly (before a verb),Biglang umulan kanina.,,It suddenly rained earlier.
+382,edukasyon,,noun,education,"Mahalaga po sa inyo ang edukasyon, di ba?",,"Education matters to you, right?"
+383,ganda,,noun,beauty; ang ganda = how beautiful,Ang ganda po ng ngiti ninyo.,,You have a beautiful smile.
+384,gayon,,adv,"so, like that (formal); kung gayon = in that case","Kung gayon, bukas na lang tayo.",,"In that case, let's do it tomorrow."
+385,ginamit,,verb,"ginamit (gamit): used; object focus, completed",Anong suka po ang ginamit ninyo?,,What vinegar did you use?
+386,gitna,,noun,"middle, center",Nasa gitna po si Lola sa larawan.,,Lola is in the middle of the photo.
+387,klase,,noun,"class (school); kind, type",Anong klase po ng tinapay ito?,,What kind of bread is this?
+388,lipunan,,noun,society (formal),Iba na ang lipunan ngayon.,,Society is different now.
+389,lupain,,noun,"land, lands, property",Malawak po ba ang lupain ng pamilya ninyo?,,Did your family have a lot of land?
+390,magkaroon,,verb,"magkaroon (mayroon): to have, to get; base",Sana magkaroon ako ng oras bukas.,,I hope I'll have time tomorrow.
+391,mamamayan,,noun,citizen,Mamamayan na po ba kayo ng Amerika?,,Are you an American citizen now?
+392,pambansa,,adj,national,Ano po ang pambansang ulam ng Pilipinas?,,What's the national dish of the Philippines?
+393,sapat,,adj,enough,"Sapat na po, salamat.",,"That's enough, thank you."
+394,umalis,,verb,"umalis (alis): left, departed; actor focus, completed",Kailan po kayo umalis sa Pilipinas?,,When did you leave the Philippines?
+395,darating,,verb,"darating (dating): will arrive, is coming; future",Darating po si Mama mamaya.,,Mom is coming later.
+396,dulo,,noun,"end, tip",Nasa dulo po ng kalye ang bahay nila.,,Their house is at the end of the street.
+397,lokal,,adj,local,Lokal po ba ang mga gulay na ito?,,Are these vegetables local?
+398,nararamdaman,,verb,"nararamdaman (damdam): feeling; object focus, ongoing",Ano po ang nararamdaman ninyo?,,How are you feeling?
+399,pagdating,,noun,arrival; pagdating ko = when I arrive,Tatawag po ako pagdating ko sa bahay.,,I'll call when I get home.
+400,saka,,conj,"and then, and also","Kain muna tayo, saka tayo mag-usap.",,"Let's eat first, then we'll talk."
+401,sumunod,,verb,"sumunod (sunod): followed; actor focus, completed",Sumunod po ako kay Lola sa kusina.,,I followed Lola into the kitchen.
+402,labis,,adj,"very much, excessive (formal)",Labis po akong natuwa.,,I was overjoyed.
+403,nagawa,,verb,"nagawa (gawa): managed to do or make; object focus, completed",Nagawa ko po ang lumpia!,,I managed to make the lumpia!
+404,negosyo,,noun,business,May negosyo po ba ang pamilya ninyo noon?,,Did your family have a business back then?
+405,ukol,,prep,"about, concerning (ukol sa; formal)",May aklat po ako ukol sa Pilipinas.,,I have a book about the Philippines.
+406,amin,,pron,ours (not including you); sa amin = at our place,Bumisita po kayo sa amin minsan.,,Come visit us sometime.
+407,epekto,,noun,effect,Ano po ang epekto ng gamot sa inyo?,,How is the medicine affecting you?
+408,ibinigay,,verb,"ibinigay (bigay): gave; object focus, completed",Ibinigay po ito sa akin ni Lola.,,Lola gave this to me.
+409,Ingles,,noun,English (the language),Mas sanay po ako sa Ingles.,,I'm more used to English.
+410,itinuturing,,verb,"itinuturing (turing): considering, regarding as; object focus, ongoing",Itinuturing ko po siyang kapatid.,,I think of her as a sister.
+411,kaharian,,noun,kingdom,May alam po ba kayong kuwento ng kaharian?,,Do you know a story about a kingdom?
+412,katangian,,noun,"trait, quality",Ano po ang pinakamagandang katangian ni Lolo?,,What's Lolo's best quality?
+413,mali,,adj,"wrong, mistaken",Pakisabi po kung mali ako.,,Please tell me if I'm wrong.
+414,pananaliksik,,noun,research (formal),May pananaliksik po ako tungkol sa pamilya natin.,,I'm doing research on our family.
+415,proseso,,noun,process,Mahaba po ba ang proseso ng paggawa nito?,,Does making this take a long time?
+416,artista,,noun,"actor, actress, celebrity",May kilala po ba kayong artista?,,Do you know any celebrities?
+417,gamot,,noun,medicine,Nainom na po ba ninyo ang gamot ninyo?,,Have you taken your medicine?
+418,itaas,,noun,"up, above; sa itaas = upstairs",Nasa itaas po ang kuwarto ko.,,My room is upstairs.
+419,kababaihan,,noun,"women (as a group, formal)",Ang mga kababaihan ang nagluto ng handa.,,The women cooked the feast.
+420,kamatayan,,noun,death (formal),Magkasama sila hanggang kamatayan.,,They were together until death.
+421,kuya,,noun,older brother; respectful for an older young man,"Kuya, pakiabot naman ng kanin.",,"Kuya, could you pass the rice?"
+422,mahigit,,adv,"more than, over (with numbers)",Mahigit isang oras ang biyahe namin.,,Our trip took over an hour.
+423,maliliit,,adj,small (plural),Maliliit pa po kami noon.,,We were still little then.
+424,nagbigay,,verb,"nagbigay (bigay): gave; actor focus, completed",Si Lola ang nagbigay nito sa akin.,,Lola is the one who gave me this.
+425,nagiging,,verb,nagiging (maging): becoming; ongoing,Nagiging madali na po ang Tagalog sa akin.,,Tagalog is getting easier for me.
+426,pananaw,,noun,"view, outlook, opinion",Ano po ang pananaw ninyo dito?,,What's your view on this?
+427,pinakamahusay,,adj,"the best, most skilled",Kayo po ang pinakamahusay magluto.,,You're the best cook.
+428,aktres,,noun,actress,Kamukha raw ni Lola ang sikat na aktres.,,People say Lola looked like a famous actress.
+429,anim,,num,six,Anim na taon po ako nang lumipat kami.,,I was six when we moved.
+430,ha,,interj,okay? (tag); Ha? = What? (didn't catch that),"Mag-ingat ka, ha?",,"Take care, okay?"
+431,haba,,noun,length; ang haba = so long,Ang haba po ng pila sa palengke.,,The line at the market was so long.
+432,hangin,,noun,"wind, air",Ang lamig ng hangin ngayon.,,The wind is cold today.
+433,nawawala,,verb,"nawawala (wala): missing, getting lost; ongoing",Nawawala po ba ang salamin ninyo?,,Are your glasses missing?
+434,pamamaraan,,noun,"method, way (formal)",Gusto ko pong matutunan ang pamamaraan ninyo.,,I want to learn your method.
+435,sama-sama,,adv,all together,Sama-sama ang buong pamilya tuwing Pasko.,,The whole family gets together every Christmas.
+436,sasabihin,,verb,"sasabihin (sabi): will say; object focus, future",Ano po ang sasabihin ko?,,What should I say?
+437,yugto,,noun,"stage, phase, chapter (formal)",Anong yugto po ng buhay ninyo ito?,,What stage of your life was this?
+438,akala,,noun,assumption; akala ko = I thought,Akala ko po umalis na kayo.,,I thought you had already left.
+439,kabataan,,noun,youth; young people,Ano po ang ginagawa ninyo noong kabataan ninyo?,,What did you do in your youth?
+440,kabila,,noun,other side; sa kabila ng = despite,"Sa kabila ng hirap, masaya kami.",,"Despite the hardship, we were happy."
+441,labanan,,noun,"battle, fighting",Naaalala po ba ninyo ang labanan noong digmaan?,,Do you remember the fighting during the war?
+442,laman,,noun,"contents; flesh, meat",Ano po ang laman ng kahon?,,What's in the box?
+443,listahan,,noun,list,Gagawa po ako ng listahan ng bibilhin.,,I'll make a shopping list.
+444,pagsusuri,,noun,"examination, checkup, analysis (formal)",May pagsusuri po ba kayo sa doktor bukas?,,Do you have a doctor's checkup tomorrow?
+445,sikat,,adj,"famous, popular",Sikat po ba ang kantang ito noon?,,Was this song popular back then?
+446,itim,,adj,black,Itim na itim po ang buhok ninyo dito.,,Your hair was still jet black here.
+447,kahapon,,adv,yesterday,Tumawag po ako kahapon.,,I called yesterday.
+448,lola,,noun,grandmother,Kayo po ang pinakamabait na lola.,,You're the kindest grandma.
+449,mismo,,adv,"oneself, itself; exactly",Kayo po mismo ang nagtanim nito?,,Did you plant this yourself?
+450,nabubuhay,,verb,"nabubuhay (buhay): living, making a living; ongoing",Paano po kayo nabubuhay noon sa bukid?,,How did you make a living on the farm?
+451,ekonomiya,,noun,economy,Mahina po ba ang ekonomiya noon?,,Was the economy weak back then?
+452,estado,,noun,state; status,Saang estado po nakatira si Tito?,,Which state does Tito live in?
+453,guro,,noun,teacher,Guro po ba kayo dati?,,Were you a teacher before?
+454,karapatan,,noun,right (legal or moral),"May karapatan kang magtanong, apo.",,"You have every right to ask, dear."
+455,katotohanan,,noun,truth (formal),"Sabihin mo ang katotohanan, apo.",,"Tell the truth, dear."
+456,nakuha,,verb,"nakuha (kuha): got, managed to get; object focus, completed",Nakuha ko na po ang tamang bigkas.,,I got the pronunciation right.
+457,tulong,,noun,help; tumulong = to help,Kailangan po ba ninyo ng tulong?,,Do you need help?
+458,balat,,noun,skin; peel,Tatanggalin ko po ba ang balat?,,Should I take the peel off?
+459,bato,,noun,"stone, rock; also: kidney",Mag-ingat po kayo sa bato sa daan.,,Watch out for rocks on the road.
+460,dala,,noun,something brought; may dala = brought along,May dala po akong pasalubong.,,I brought you a little gift.
+461,ganyan,,adv,"like that (near you), that way",Ganyan po ba ang paghawak?,,Is that how you hold it?
+462,handa,,adj,"ready; as noun: party food, feast",Handa na po ang hapunan.,,Dinner is ready.
+463,hawak,,noun,"hold, grip; hawak = holding",Ano po ang hawak ninyo sa larawan?,,What are you holding in the photo?
+464,kakayahan,,noun,"ability, skill (formal)",Kahanga-hanga po ang kakayahan ninyong magluto.,,Your cooking skill is amazing.
+465,maikli,,adj,short (length or time),Maikli lang po ang bisita ko ngayon.,,My visit is short this time.
+466,maliban,,prep,except (maliban sa),"Kinakain ko ang lahat, maliban sa ampalaya.",,I eat everything except bitter melon.
+467,nagpapakita,,verb,"nagpapakita (pakita): showing; actor focus, ongoing",Lagi pong nagpapakita si Lola ng lumang litrato.,,Lola is always showing old photos.
+468,nakaraan,,noun,past; nakaraang = last (nakaraang buwan),Bumisita po ako noong nakaraang buwan.,,I visited last month.
+469,pinuno,,noun,"leader, head",Si Lolo ang pinuno ng pamilya.,,Lolo is the head of the family.
+470,taas,,noun,height; ang taas = so tall,"Ang taas mo na, apo!",,"You've gotten so tall, dear!"
+471,tiyak,,adv,"surely, certainly",Tiyak na matutuwa si Lola.,,Lola will surely be happy.
+472,mag-usap,,verb,"mag-usap (usap): to talk together; actor focus, base",Mag-usap po tayo sa Tagalog.,,Let's talk in Tagalog.
+473,utak,,noun,brain,Ang talas pa rin po ng utak ninyo!,,Your mind is still so sharp!
+474,aktor,,noun,actor,Sino po ang paborito ninyong aktor noon?,,Who was your favorite actor back then?
+475,gumagawa,,verb,"gumagawa (gawa): making, doing; actor focus, ongoing",Gumagawa po si Lola ng turon.,,Lola is making turon.
+476,iniisip,,verb,"iniisip (isip): thinking about; object focus, ongoing",Ano po ang iniisip ninyo?,,What are you thinking about?
+477,kultura,,noun,culture,Gusto ko pong matuto ng kulturang Pilipino.,,I want to learn about Filipino culture.
+478,partikular,,adj,"particular, specific (formal)",May partikular po bang ulam na gusto ninyo?,,Is there a particular dish you'd like?
+479,tauhan,,noun,character (in a story); staff,Sino po ang paborito ninyong tauhan sa kuwento?,,Who's your favorite character in the story?
+480,aalis,,verb,"aalis (alis): will leave; actor focus, future","Aalis na po ako, Lola.",,"I'm heading out now, Lola."
+481,ate,,noun,older sister; respectful for an older young woman,"Ate, saan ka pupunta?",,"Where are you going, Ate?"
+482,binigyan,,verb,"binigyan (bigay): gave (to someone); object focus, completed",Binigyan po ako ni Lolo ng pera.,,Lolo gave me some money.
+483,mahusay,,adj,"skilled, excellent",Mahusay po kayong manahi.,,You're very good at sewing.
+484,mainit,,adj,hot (temperature),Mainit pa po ang kanin.,,The rice is still hot.
+485,mangyari,,verb,mangyari (yari): to happen; base,Sana walang masamang mangyari.,,I hope nothing bad happens.
+486,matatagpuan,,verb,"matatagpuan (tagpo): is found, is located; object focus, future",Saan po matatagpuan ang bayan ninyo?,,Where is your town located?
+487,tinawag,,verb,"tinawag (tawag): called; object focus, completed",Tinawag po ako ni Lola para kumain.,,Lola called me to come eat.
+488,tiyan,,noun,"stomach, belly",Busog na busog na po ang tiyan ko.,,My stomach is so full.
+489,isa't isa,,pron,each other,Mahal na mahal nila ang isa't isa.,,They love each other so much.
+490,isipin,,verb,"isipin (isip): to think about; object focus, base",Huwag na po ninyong isipin iyon.,,Don't worry about that anymore.
+491,kulang,,adj,"lacking, not enough",Kulang pa po ba ng asin?,,Does it need more salt?
+492,luma,,adj,"old (things, not people)",Luma na po ang larawang ito.,,This photo is old.
+493,nais,,verb,"nais: want, wish (formal; spoken: gusto)",Nais ko pong matuto ng Tagalog.,,I would like to learn Tagalog.
+494,pagbibigay,,noun,giving,Salamat po sa pagbibigay ng oras ninyo.,,Thank you for giving your time.
+495,paniniwala,,noun,belief,Ano po ang mga paniniwala noon sa probinsya?,,What did people believe back then in the province?
+496,plano,,noun,plan,Ano po ang plano natin ngayong araw?,,What's our plan for today?
+497,proyekto,,noun,project,May proyekto po ako tungkol sa inyo.,,I have a project about you.
+498,samantala,,adv,"meanwhile; samantalang = while, whereas","Samantala, magluto muna tayo.",,"In the meantime, let's start cooking."
+499,tatay,,noun,"dad, father",Ano po ang trabaho ng tatay ninyo?,,What did your dad do for work?
+500,bundok,,noun,mountain,Nakatira po ba kayo malapit sa bundok?,,Did you live near the mountains?

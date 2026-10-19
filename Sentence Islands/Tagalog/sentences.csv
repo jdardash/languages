@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Lola, how are you?","Kumusta po kayo, Lola?",,0,,0,ASK
+2,greetings,"Your blessing, Lolo (the mano greeting).","Mano po, Lolo.",,0,,0,SEED
+3,greetings,"Good morning, Lola!","Magandang umaga po, Lola!",,0,,0,SEED
+4,greetings,I'm so happy to see you.,Ang saya ko pong makita kayo.,,0,,0,SEED
+5,greetings,I missed you so much.,Miss na miss ko na po kayo.,,0,,0,SEED
+6,greetings,How was your week?,Kumusta po ang linggo ninyo?,,0,,0,ASK
+7,greetings,"What's new with you, Lola?","Ano pong bago sa inyo, Lola?",,0,,0,ASK
+8,greetings,Have you eaten yet?,Kumain na po ba kayo?,,0,,0,SEED
+9,greetings,I'm heading out now. Take care!,Aalis na po ako. Ingat po kayo!,,0,,0,SEED
+10,greetings,Let's see each other again next month.,Magkita po ulit tayo sa susunod na buwan.,,0,,0,SEED
+11,learning,Please speak slowly.,Dahan-dahan lang po sa pagsasalita.,,0,,0,SEED
+12,learning,"Could you say that again, Lola?","Pakiulit po, Lola.",,0,,0,SEED
+13,learning,"What does ""tampo"" mean?","Ano po ang ibig sabihin ng ""tampo""?",,0,,0,ASK
+14,learning,"How do you say ""proud"" in Tagalog?","Paano po sabihin ang ""proud"" sa Tagalog?",,0,,0,SEED
+15,learning,I'm learning Tagalog so I can talk with you.,Nag-aaral po ako ng Tagalog para makausap kayo.,,0,,0,SEED
+16,learning,Please talk to me in Tagalog.,Kausapin po ninyo ako sa Tagalog.,,0,,0,SEED
+17,learning,I understood a little.,Medyo naintindihan ko po.,,0,,0,SEED
+18,learning,Please correct me if I'm wrong.,Itama po ninyo ako kung mali ako.,,0,,0,SEED
+19,learning,Is my pronunciation right?,Tama po ba ang bigkas ko?,,0,,0,SEED
+20,learning,What do you call this in Tagalog?,Ano po ang tawag dito sa Tagalog?,,0,,0,ASK
+21,family,How many brothers and sisters do you have?,Ilan po kayong magkakapatid?,,0,,0,ASK
+22,family,Who's the oldest?,Sino po ang panganay?,,0,,0,SEED
+23,family,How did you and Lolo meet?,Paano po kayo nagkakilala ni Lolo?,,0,,0,ASK
+24,family,Tell me about your parents.,Magkuwento po kayo tungkol sa mga magulang ninyo.,,0,,0,ASK
+25,family,Is this Mom's cousin?,Pinsan po ba ito ni Mama?,,0,,0,SEED
+26,family,Mom says hello.,Nagpapakumusta po si Mama.,,0,,0,SEED
+27,family,People say I look like Lolo.,Kamukha ko raw po si Lolo.,,0,,0,SEED
+28,family,Our family is big.,Malaki po ang pamilya natin.,,0,,0,SEED
+29,family,Where do Tita and Tito live now?,Saan na po nakatira sina Tita at Tito?,,0,,0,SEED
+30,family,How many grandchildren do you have in all?,Ilan na po lahat ang apo ninyo?,,0,,0,ASK
+31,about-me,I live in California.,Nakatira po ako sa California.,,0,,0,SEED
+32,about-me,I work in an office.,Nagtatrabaho po ako sa opisina.,,0,,0,SEED
+33,about-me,"I'm busy with work, but I'm okay.","Abala po ako sa trabaho, pero ayos lang ako.",,0,,0,SEED
+34,about-me,I cook adobo at home now.,Nagluluto na po ako ng adobo sa bahay.,,0,,0,SEED
+35,about-me,I drove here this morning.,Nagmaneho po ako papunta rito kaninang umaga.,,0,,0,SEED
+36,about-me,"I'm tired, but happy.","Pagod po ako, pero masaya.",,0,,0,SEED
+37,about-me,I really love Filipino food.,Gustong-gusto ko po ang pagkaing Pilipino.,,0,,0,SEED
+38,about-me,I want to go to the Philippines someday.,Gusto ko pong pumunta sa Pilipinas balang araw.,,0,,0,SEED
+39,about-me,Do you want to see my photos?,Gusto po ba ninyong makita ang mga litrato ko?,,0,,0,ASK
+40,about-me,My birthday is in May.,Sa Mayo po ang kaarawan ko.,,0,,0,SEED
+41,wellbeing,How are you feeling today?,Kumusta po ang pakiramdam ninyo ngayon?,,0,,0,ASK
+42,wellbeing,Did you sleep well?,Nakatulog po ba kayo nang maayos?,,0,,0,SEED
+43,wellbeing,Does anything hurt?,May masakit po ba sa inyo?,,0,,0,SEED
+44,wellbeing,Have you taken your medicine?,Uminom na po ba kayo ng gamot?,,0,,0,SEED
+45,wellbeing,"Rest for a bit, Lola.","Magpahinga po muna kayo, Lola.",,0,,0,SEED
+46,wellbeing,Careful on the stairs.,Ingat po sa hagdan.,,0,,0,SEED
+47,wellbeing,Let me carry that.,Ako na po ang magbubuhat niyan.,,0,,0,SEED
+48,wellbeing,What did the doctor say?,Ano po ang sabi ng doktor?,,0,,0,ASK
+49,wellbeing,What's your secret to staying strong?,Ano po ang sikreto ng lakas ninyo?,,0,,0,ASK
+50,wellbeing,"Drink some water, Lolo.","Uminom po kayo ng tubig, Lolo.",,0,,0,SEED
+51,food,What are you cooking?,Ano po ang niluluto ninyo?,,0,,0,ASK
+52,food,How do you cook sinigang?,Paano po magluto ng sinigang?,,0,,0,ASK
+53,food,Who taught you to cook?,Sino po ang nagturo sa inyong magluto?,,0,,0,ASK
+54,food,What are the ingredients in this?,Ano po ang mga sangkap nito?,,0,,0,ASK
+55,food,What was your favorite dish back then?,Ano po ang paborito ninyong ulam noon?,,0,,0,ASK
+56,food,Teach me how to cook this.,Turuan po ninyo akong magluto nito.,,0,,0,SEED
+57,food,This is delicious!,Ang sarap po nito!,,0,,0,SEED
+58,food,"I'm full, thank you.","Busog na po ako, salamat.",,0,,0,SEED
+59,food,Can I have some more rice?,Pahingi pa po ng kanin.,,0,,0,SEED
+60,food,Is this how they cook it in your province too?,Ganito rin po ba ang luto sa probinsya ninyo?,,0,,0,ASK
+61,childhood,Where did you grow up?,Saan po kayo lumaki?,,0,,0,ASK
+62,childhood,What was life like in the province back then?,Kumusta po ang buhay sa probinsya noon?,,0,,0,ASK
+63,childhood,What did you play as a kid?,Ano po ang nilalaro ninyo noong bata pa kayo?,,0,,0,ASK
+64,childhood,Did you help out on the farm?,Tumulong po ba kayo sa bukid?,,0,,0,ASK
+65,childhood,How did you get to school back then?,Paano po kayo pumapasok sa eskuwela noon?,,0,,0,ASK
+66,childhood,Were your parents strict?,Mahigpit po ba ang mga magulang ninyo?,,0,,0,ASK
+67,childhood,Really? So it was hard back then.,Talaga po? Ang hirap pala noon.,,0,,0,SEED
+68,childhood,You walked all that way?,Nilakad lang po ninyo iyon?,,0,,0,SEED
+69,childhood,"As a kid, what did you dream of being?",Ano po ang pangarap ninyo noong bata pa kayo?,,0,,0,ASK
+70,childhood,"Tell me more, Lola.","Ikuwento pa po ninyo, Lola.",,0,,0,SEED
+71,photos,Who is this?,Sino po ito?,,0,,0,ASK
+72,photos,"Is this you, Lola?","Kayo po ba ito, Lola?",,0,,0,ASK
+73,photos,How old were you here?,Ilang taon po kayo dito?,,0,,0,ASK
+74,photos,Where was this photo taken?,Saan po kinunan ang litratong ito?,,0,,0,ASK
+75,photos,You look so beautiful here!,Ang ganda po ninyo dito!,,0,,0,SEED
+76,photos,Lolo looks so handsome here.,Ang guwapo po ni Lolo dito.,,0,,0,SEED
+77,photos,What was the occasion?,Ano po ang okasyon dito?,,0,,0,ASK
+78,photos,Can I take a picture of this?,Puwede ko po bang kunan ng litrato ito?,,0,,0,SEED
+79,photos,I look like you in this one.,Kamukha ko po kayo dito.,,0,,0,SEED
+80,photos,Please write the names on the back.,Pakisulat po ang mga pangalan sa likod.,,0,,0,SEED
+81,home,Your garden is beautiful.,Ang ganda po ng halamanan ninyo.,,0,,0,SEED
+82,home,Can I help clean up?,Puwede po ba akong tumulong maglinis?,,0,,0,SEED
+83,home,Where should I put this?,Saan ko po ilalagay ito?,,0,,0,SEED
+84,home,Where are the plates?,Nasaan po ang mga plato?,,0,,0,SEED
+85,home,"Just sit down, I'll do it.","Maupo lang po kayo, ako na.",,0,,0,SEED
+86,home,How long have you lived here?,Gaano na po kayo katagal nakatira dito?,,0,,0,ASK
+87,home,What was your house in the Philippines like?,Ano po ang hitsura ng bahay ninyo sa Pilipinas?,,0,,0,ASK
+88,home,Who planted this tree?,Sino po ang nagtanim ng punong ito?,,0,,0,ASK
+89,home,Should I close the window?,Isara ko po ba ang bintana?,,0,,0,SEED
+90,home,I'll wash the dishes.,Ako na po ang maghuhugas ng pinggan.,,0,,0,SEED
+91,calls,Can you hear me?,Naririnig po ba ninyo ako?,,0,,0,SEED
+92,calls,I can't hear you.,Hindi ko po kayo marinig.,,0,,0,SEED
+93,calls,"I can't see you, Lola.","Hindi ko po kayo makita, Lola.",,0,,0,SEED
+94,calls,Hold the phone up a little.,Itaas po ninyo nang kaunti ang cellphone.,,0,,0,SEED
+95,calls,I'll call on Sunday.,Tatawag po ako sa Linggo.,,0,,0,SEED
+96,calls,What did you do today?,Ano po ang ginawa ninyo ngayong araw?,,0,,0,ASK
+97,calls,What did you cook today?,Ano po ang niluto ninyo ngayon?,,0,,0,ASK
+98,calls,Who's there with you?,Sino po ang kasama ninyo diyan?,,0,,0,ASK
+99,calls,The signal is weak here.,Mahina po ang signal dito.,,0,,0,SEED
+100,calls,I'll call you back later.,Tatawagan ko po kayo ulit mamaya.,,0,,0,SEED
+101,love-thanks,"I love you, Lola.","Mahal ko po kayo, Lola.",,0,,0,SEED
+102,love-thanks,Thank you for everything.,Salamat po sa lahat.,,0,,0,SEED
+103,love-thanks,Thank you for cooking for us.,Salamat po sa pagluluto para sa amin.,,0,,0,SEED
+104,love-thanks,I'm happy to be your grandchild.,Masaya po akong maging apo ninyo.,,0,,0,SEED
+105,love-thanks,You mean so much to me.,Napakahalaga po ninyo sa akin.,,0,,0,SEED
+106,love-thanks,Sorry I couldn't visit last month.,"Pasensya na po, hindi ako nakadalaw noong isang buwan.",,0,,0,SEED
+107,love-thanks,Don't worry about me.,Huwag po kayong mag-alala sa akin.,,0,,0,SEED
+108,love-thanks,What advice do you have for me?,Ano po ang payo ninyo sa akin?,,0,,0,ASK
+109,love-thanks,"What makes you happy, Lola?","Ano po ang nagpapasaya sa inyo, Lola?",,0,,0,ASK
+110,love-thanks,Thank you for teaching me.,Salamat po sa pagtuturo sa akin.,,0,,0,SEED
+111,celebrations,"Happy birthday, Lola!","Maligayang kaarawan po, Lola!",,0,,0,SEED
+112,celebrations,Merry Christmas!,Maligayang Pasko po!,,0,,0,SEED
+113,celebrations,Happy New Year!,Manigong Bagong Taon po!,,0,,0,SEED
+114,celebrations,What was Christmas like in the Philippines back then?,Kumusta po ang Pasko sa Pilipinas noon?,,0,,0,ASK
+115,celebrations,What should we bring to the party?,Ano po ang dadalhin natin sa handaan?,,0,,0,SEED
+116,celebrations,Let's take a photo of the whole family.,Kunan po natin ng litrato ang buong pamilya.,,0,,0,SEED
+117,celebrations,What do you always serve on Christmas Eve?,Ano po ang laging handa ninyo sa Noche Buena?,,0,,0,ASK
+118,celebrations,Who's coming tonight?,Sino po ang darating mamayang gabi?,,0,,0,SEED
+119,celebrations,Tell me about your wedding with Lolo.,Ikuwento po ninyo ang kasal ninyo ni Lolo.,,0,,0,ASK
+120,celebrations,"Blow out the candles, Lola!","Hipan na po ninyo ang kandila, Lola!",,0,,0,SEED
