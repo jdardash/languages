@@ -1,0 +1,3254 @@
+{
+ "language": "tamil",
+ "bcp47": "ta-IN",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "____ காபி குடுங்க.",
+   "answer": "ஒரு",
+   "en": "One coffee, please.",
+   "gloss": "one, a (before a noun)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____ சீட் ஃப்ரீயா?",
+   "answer": "இந்த",
+   "en": "Is this seat free?",
+   "gloss": "this (before a noun)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ நாளைக்கு வரேன்.",
+   "answer": "நான்",
+   "en": "I'll come tomorrow.",
+   "gloss": "I"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "சீக்கிரம் இங்க ____.",
+   "answer": "வா",
+   "en": "Come here quick.",
+   "gloss": "come (vaa; to a friend; polite வாங்க)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "இது____ என் வீடு.",
+   "answer": "தான்",
+   "en": "This is my house.",
+   "gloss": "only, just; adds emphasis"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "____ என் ரூம்.",
+   "answer": "இது",
+   "en": "This is my room.",
+   "gloss": "this"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "____ கடைல கேளுங்க.",
+   "answer": "அந்த",
+   "en": "Ask at that shop.",
+   "gloss": "that (before a noun)"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "____ அம்மா டீச்சர்.",
+   "answer": "என்",
+   "en": "My mom is a teacher.",
+   "gloss": "my"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "____ என்ன கடை?",
+   "answer": "அது",
+   "en": "What shop is that?",
+   "gloss": "that, it"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "நாளைக்கு மழை ____.",
+   "answer": "இருக்கும்",
+   "en": "It'll rain tomorrow.",
+   "gloss": "will be, should be (from iru)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "____ என் ஃப்ரெண்ட்.",
+   "answer": "அவர்",
+   "en": "He's my friend.",
+   "gloss": "he, she (respectful)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "இன்னிக்கு ____ சாப்பாடு?",
+   "answer": "என்ன",
+   "en": "What's on the menu today?",
+   "gloss": "what"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "ஒரு டீ ____ போதும்.",
+   "answer": "மட்டும்",
+   "en": "Just one tea is enough.",
+   "gloss": "only"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "____ ஒரு டீ.",
+   "answer": "எனக்கு",
+   "en": "A tea for me.",
+   "gloss": "to me, for me"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____ ஊருக்கு போறீங்க?",
+   "answer": "எந்த",
+   "en": "Which town are you going to?",
+   "gloss": "which"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "என் ____ வாங்க.",
+   "answer": "கூட",
+   "en": "Come with me.",
+   "gloss": "with; also, even"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "இந்த வாரம் புது ____ வருது.",
+   "answer": "படம்",
+   "en": "A new film comes out this week.",
+   "gloss": "film, movie; picture"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "எத்தனை ____ இருப்பீங்க?",
+   "answer": "நாள்",
+   "en": "How many days will you stay?",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ என் தம்பி.",
+   "answer": "அவன்",
+   "en": "He's my younger brother.",
+   "gloss": "he (familiar)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "இங்க ____ ஹோட்டல் இருக்கா?",
+   "answer": "நல்ல",
+   "en": "Is there a good restaurant here?",
+   "gloss": "good (before a noun)"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "நீ முன்னாடி ____.",
+   "answer": "போ",
+   "en": "You go ahead (to a friend).",
+   "gloss": "go (pō; polite போங்க)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "____ பத்து நிமிஷம்.",
+   "answer": "இன்னும்",
+   "en": "Ten more minutes.",
+   "gloss": "still, yet; more"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "இது ரொம்ப ____ கோயில்.",
+   "answer": "பெரிய",
+   "en": "This is a very big temple.",
+   "gloss": "big, large"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "இத ____ சாப்பிடணும்?",
+   "answer": "எப்படி",
+   "en": "How do I eat this?",
+   "gloss": "how"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "இன்னிக்கு என்னால ____.",
+   "answer": "முடியாது",
+   "en": "I can't today.",
+   "gloss": "can't, not possible (from muDi)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "____ ரெடி, போலாம்.",
+   "answer": "எல்லாம்",
+   "en": "Everything's ready, let's go.",
+   "gloss": "all, everything"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____, எனக்கு வேணாம்.",
+   "answer": "இல்ல",
+   "en": "No, I don't want it.",
+   "gloss": "no; is not, there isn't (written இல்லை)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "எனக்கு ஒரு டிக்கெட் ____.",
+   "answer": "வேணும்",
+   "en": "I need a ticket.",
+   "gloss": "want, need (written வேண்டும்)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "நாங்க நாலு ____.",
+   "answer": "பேர்",
+   "en": "There are four of us.",
+   "gloss": "people, when counting"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "நாங்க ____ ஊரு.",
+   "answer": "ஒரே",
+   "en": "We're from the same town.",
+   "gloss": "same; just one"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "நாளைக்கு வர ____.",
+   "answer": "முடியும்",
+   "en": "I can come tomorrow.",
+   "gloss": "can, be able (from muDi)"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "____ இவ்ளோ லேட்?",
+   "answer": "ஏன்",
+   "en": "Why so late?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "____ அஞ்சு ஆச்சு.",
+   "answer": "மணி",
+   "en": "It's five o'clock.",
+   "gloss": "hour, o'clock"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "நல்லா இருக்கு, ____ காரம்.",
+   "answer": "ஆனா",
+   "en": "It's good, but spicy.",
+   "gloss": "but (written ஆனால்)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "____ எப்போ வருவ?",
+   "answer": "நீ",
+   "en": "When will you come?",
+   "gloss": "you (to close friends, children)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "இத ____ பண்ணுங்க.",
+   "answer": "இப்படி",
+   "en": "Do it like this.",
+   "gloss": "like this, this way"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____, நாளைக்கு போலாம்.",
+   "answer": "சரி",
+   "en": "OK, let's go tomorrow.",
+   "gloss": "OK, right, correct"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "இங்க வைஃபை ____.",
+   "answer": "இருக்கு",
+   "en": "There's WiFi here.",
+   "gloss": "is, there is; has (from iru, to be)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "இங்க ____ ரொம்ப நல்லவங்க.",
+   "answer": "மக்கள்",
+   "en": "People here are really kind.",
+   "gloss": "people"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "நான் கலிஃபோர்னியால ____ வரேன்.",
+   "answer": "இருந்து",
+   "en": "I'm from California.",
+   "gloss": "from (a place or time)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "உக்கார ____ இருக்கா?",
+   "answer": "இடம்",
+   "en": "Is there room to sit?",
+   "gloss": "place, spot; room, space"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "இது என் ____ தடவ.",
+   "answer": "முதல்",
+   "en": "This is my first time.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "____ ரொம்ப வெயில்.",
+   "answer": "இன்னிக்கு",
+   "en": "It's very hot today.",
+   "gloss": "today (written இன்று)"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "____ டிக்கெட் குடுங்க.",
+   "answer": "ரெண்டு",
+   "en": "Two tickets, please.",
+   "gloss": "two (written இரண்டு)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____ வெயிட் பண்ணுங்க.",
+   "answer": "கொஞ்சம்",
+   "en": "Please wait a bit.",
+   "gloss": "a little, a bit; softens a request"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "இது ____ ஊரு.",
+   "answer": "நம்ம",
+   "en": "This is our town.",
+   "gloss": "our, including you (written நம்)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "____ பேர் வரல.",
+   "answer": "சில",
+   "en": "A few people didn't come.",
+   "gloss": "some, a few"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "சென்னை ____ சொல்லுங்க.",
+   "answer": "பத்தி",
+   "en": "Tell me about Chennai.",
+   "gloss": "about (written பற்றி)"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "____ ஆயிடுச்சு, கிளம்பணும்.",
+   "answer": "நேரம்",
+   "en": "It's getting late, I need to go.",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "____ வீடு எங்க இருக்கு?",
+   "answer": "உங்க",
+   "en": "Where's your house?",
+   "gloss": "your (polite; written உங்கள்)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "____ ஒண்ணா போலாம்.",
+   "answer": "நாம",
+   "en": "Let's go together.",
+   "gloss": "we, including you (written நாம்)"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "____ எங்க போறீங்க?",
+   "answer": "நீங்க",
+   "en": "Where are you going?",
+   "gloss": "you (polite or plural; written நீங்கள்)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____ ரொம்ப அழகான மொழி.",
+   "answer": "தமிழ்",
+   "en": "Tamil is a beautiful language.",
+   "gloss": "Tamil"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ சொல்லாதீங்க, ப்ளீஸ்.",
+   "answer": "அப்படி",
+   "en": "Please don't say that.",
+   "gloss": "like that, that way"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "இது இட்லி ____ இருக்கு.",
+   "answer": "மாதிரி",
+   "en": "This looks like idli.",
+   "gloss": "like, similar to"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "எனக்கு வழி ____.",
+   "answer": "தெரியும்",
+   "en": "I know the way.",
+   "gloss": "know; can be seen (from theri)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "என் ____ பக்கத்துல தான்.",
+   "answer": "வீடு",
+   "en": "My house is just nearby.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "இந்த ஃபோன் ____.",
+   "answer": "புதுசு",
+   "en": "This phone is new.",
+   "gloss": "new, a new thing (written புதிய)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "____ எங்க கட்டணும்?",
+   "answer": "பணம்",
+   "en": "Where do I pay?",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____ இன்னும் வரல.",
+   "answer": "அவங்க",
+   "en": "They haven't come yet.",
+   "gloss": "they; she (respectful) (written அவர்கள்)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____ என்ன வேணும்?",
+   "answer": "உங்களுக்கு",
+   "en": "What would you like?",
+   "gloss": "to you, for you (polite)"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "அரை மணி நேரம் ____.",
+   "answer": "ஆகும்",
+   "en": "It'll take half an hour.",
+   "gloss": "will be, will take (time, money) (from aagu)"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "ஒரு ____ பிரச்சனை.",
+   "answer": "சின்ன",
+   "en": "A small problem.",
+   "gloss": "small, little (written சிறிய)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "இங்க ____ கோயில் இருக்கு.",
+   "answer": "நிறைய",
+   "en": "There are lots of temples here.",
+   "gloss": "a lot, many"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "____, நான் தான்.",
+   "answer": "ஆமா",
+   "en": "Yes, it's me.",
+   "gloss": "yes (written ஆம், ஆமாம்)"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "____ நல்லா தூங்குது.",
+   "answer": "குழந்தை",
+   "en": "The baby is sleeping soundly.",
+   "gloss": "child, baby"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "டிக்கெட் எங்க ____?",
+   "answer": "கிடைக்கும்",
+   "en": "Where can I get tickets?",
+   "gloss": "is available, can get (from kiDai)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "என் ____ நல்லா சமைப்பாங்க.",
+   "answer": "அம்மா",
+   "en": "My mom is a good cook.",
+   "gloss": "mother; ma'am, to an older woman"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "ரொம்ப ____, அண்ணா.",
+   "answer": "நன்றி",
+   "en": "Thank you so much, anna.",
+   "gloss": "thank you"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "இது ____, தேங்க்ஸ்.",
+   "answer": "போதும்",
+   "en": "That's enough, thanks.",
+   "gloss": "is enough (from pōdhu)"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "____ எப்போ வருவீங்க?",
+   "answer": "திரும்ப",
+   "en": "When will you come back?",
+   "gloss": "again; back (written மீண்டும்)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "____ ரொம்ப கூட்டம்.",
+   "answer": "இங்க",
+   "en": "It's very crowded here.",
+   "gloss": "here (written இங்கே)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "மொத்தம் ____ ரூபா ஆச்சு.",
+   "answer": "ஆயிரம்",
+   "en": "It came to a thousand rupees in all.",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "இதோட ____ என்ன?",
+   "answer": "விலை",
+   "en": "What's the price of this?",
+   "gloss": "price"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "____ நம்பர் குடு.",
+   "answer": "உன்",
+   "en": "Give me your number.",
+   "gloss": "your (familiar)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "இது ஒரு ____ படம்.",
+   "answer": "காதல்",
+   "en": "This is a love story.",
+   "gloss": "love (romantic)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "இந்த படத்தோட ____ என்ன?",
+   "answer": "கதை",
+   "en": "What's this film about?",
+   "gloss": "story"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "வீட்டுல ____ இல்ல.",
+   "answer": "யாரும்",
+   "en": "Nobody's home.",
+   "gloss": "nobody, with a negative"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "படம் நல்லா ____.",
+   "answer": "இருந்துச்சு",
+   "en": "The film was good.",
+   "gloss": "was (from iru; written இருந்தது)"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "மழை பெஞ்சுது, ____ லேட்.",
+   "answer": "அதனால",
+   "en": "It rained, so I'm late.",
+   "gloss": "so, because of that (written அதனால்)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "____ நேரா போங்க.",
+   "answer": "அப்படியே",
+   "en": "Just keep going straight.",
+   "gloss": "just like that; as it is"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "இன்னிக்கு ____ முடிஞ்சுதா?",
+   "answer": "வேல",
+   "en": "Are you done with work for today?",
+   "gloss": "work, job (written வேலை)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "____ நேரம் இல்ல.",
+   "answer": "இப்போ",
+   "en": "I don't have time now.",
+   "gloss": "now (written இப்போது)"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "இது அம்பது ____ தான்.",
+   "answer": "ரூபா",
+   "en": "This is only fifty rupees.",
+   "gloss": "rupee (written ரூபாய்)"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "அவங்க ____ அமெரிக்கால இருக்கா.",
+   "answer": "பொண்ணு",
+   "en": "Their daughter lives in America.",
+   "gloss": "girl; daughter (written பெண்)"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "ஒரு பாட்டில் ____ குடுங்க.",
+   "answer": "தண்ணி",
+   "en": "A bottle of water, please.",
+   "gloss": "water (written தண்ணீர்)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "நான் ____ வரேன்.",
+   "answer": "உடனே",
+   "en": "I'm coming right away.",
+   "gloss": "right away, immediately"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "____ மட்டும் குடுங்க.",
+   "answer": "ஒண்ணு",
+   "en": "Just give me one.",
+   "gloss": "one (written ஒன்று)"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "____ நாள் இங்க இருப்பேன்.",
+   "answer": "மூணு",
+   "en": "I'll be here three days.",
+   "gloss": "three (written மூன்று)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "இங்க வெயில் ____.",
+   "answer": "அதிகம்",
+   "en": "The heat is strong here.",
+   "gloss": "more, a lot"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "இந்த ____ வாங்க.",
+   "answer": "பக்கம்",
+   "en": "Come this way.",
+   "gloss": "side, direction; near"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "இது ____ நல்லா இருக்கு.",
+   "answer": "ரொம்ப",
+   "en": "This is really good.",
+   "gloss": "very, a lot"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "உங்களுக்கு எத்தனை ____ தெரியும்?",
+   "answer": "மொழி",
+   "en": "How many languages do you know?",
+   "gloss": "language"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "பஸ்ல ரொம்ப ____.",
+   "answer": "கூட்டம்",
+   "en": "The bus is really crowded.",
+   "gloss": "crowd; meeting"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "இன்னொரு ____ வாங்க.",
+   "answer": "தடவ",
+   "en": "Come again some time.",
+   "gloss": "time, occasion (written தடவை)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "____ பேர் வராங்க?",
+   "answer": "எத்தனை",
+   "en": "How many people are coming?",
+   "gloss": "how many"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "இந்த ____ ரொம்ப பழசு.",
+   "answer": "கோயில்",
+   "en": "This temple is very old.",
+   "gloss": "temple (also spelled கோவில்)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "சாப்பிடறதுக்கு ____ கை கழுவுங்க.",
+   "answer": "முன்னாடி",
+   "en": "Wash your hands before eating.",
+   "gloss": "before; in front (written முன்)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "பை டேபிள் ____ இருக்கு.",
+   "answer": "மேல",
+   "en": "The bag is on the table.",
+   "gloss": "up, above, on top (written மேலே)"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "அது உடம்புக்கு ____.",
+   "answer": "நல்லது",
+   "en": "That's good for your health.",
+   "gloss": "a good thing; good"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "____ வர மாதிரி இருக்கு.",
+   "answer": "மழை",
+   "en": "It looks like rain.",
+   "gloss": "rain"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "கடை கோயில் ____ இருக்கு.",
+   "answer": "பின்னாடி",
+   "en": "The shop is behind the temple.",
+   "gloss": "behind; after (written பின்)"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "____ ஏதாவது வேணுமா?",
+   "answer": "வேற",
+   "en": "Do you need anything else?",
+   "gloss": "other, another, else (written வேறு)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "____ ரொம்ப நல்ல பொண்ணு.",
+   "answer": "அவ",
+   "en": "She's a really nice girl.",
+   "gloss": "she (familiar; written அவள்)"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "____ எப்போ வருவாரு?",
+   "answer": "டாக்டர்",
+   "en": "When will the doctor come?",
+   "gloss": "doctor (written மருத்துவர்)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "ஸ்டேஷன் ____ இருக்கு?",
+   "answer": "எங்க",
+   "en": "Where's the station?",
+   "gloss": "where (written எங்கே); also our"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "____ தமிழ் தெரியும்.",
+   "answer": "அவருக்கு",
+   "en": "He knows Tamil.",
+   "gloss": "to him, to her (respectful)"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "கடை ____ மணிக்கு மூடுவாங்க.",
+   "answer": "ஆறு",
+   "en": "The shop closes at six.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "____ வந்தாச்சா, போலாமா?",
+   "answer": "எல்லாரும்",
+   "en": "Is everyone here? Shall we go?",
+   "gloss": "everyone (written எல்லோரும்)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "____ வீட்டுல இருக்காரு.",
+   "answer": "அப்பா",
+   "en": "Dad is at home.",
+   "gloss": "father"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "____ ரூபா தான்.",
+   "answer": "பத்து",
+   "en": "It's only ten rupees.",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "அவங்க ____ மீனா.",
+   "answer": "பேரு",
+   "en": "Her name is Meena.",
+   "gloss": "name (written பெயர்)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "____ ஒரு கோயில் இருக்கு.",
+   "answer": "அங்க",
+   "en": "There's a temple over there.",
+   "gloss": "there (written அங்கே)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "____, ஒரு சந்தேகம்.",
+   "answer": "சார்",
+   "en": "Sir, I have a question.",
+   "gloss": "sir"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "____ சாப்பிடறீங்களா, சார்?",
+   "answer": "ஏதாவது",
+   "en": "Will you have something to eat, sir?",
+   "gloss": "something, anything"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "____ எப்படி இருந்துச்சு?",
+   "answer": "பயணம்",
+   "en": "How was the trip?",
+   "gloss": "journey, trip"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "____ மெடிக்கல் ஷாப் இருக்கா?",
+   "answer": "பக்கத்துல",
+   "en": "Is there a pharmacy nearby?",
+   "gloss": "nearby, next to (written அருகில்)"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "ஒரு ____ இங்க இருப்பேன்.",
+   "answer": "மாசம்",
+   "en": "I'll be here for a month.",
+   "gloss": "month (written மாதம்)"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "அவரோட ____ டீச்சர்.",
+   "answer": "மனைவி",
+   "en": "His wife is a teacher.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "____ இல்லாம ஒரு டீ.",
+   "answer": "பால்",
+   "en": "One tea without milk.",
+   "gloss": "milk"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "அங்க நிக்கறது ____?",
+   "answer": "யாரு",
+   "en": "Who's that standing there?",
+   "gloss": "who (written யார்)"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "ஸ்டேஷன் ____ போகணும்.",
+   "answer": "வரைக்கும்",
+   "en": "I need to go as far as the station.",
+   "gloss": "until, up to, as far as (written வரை)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "____ சார், எப்படி இருக்கீங்க?",
+   "answer": "வாங்க",
+   "en": "Welcome, sir, how are you?",
+   "gloss": "come (polite); welcome; also 'to buy'"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "____ மணிக்கு வாங்க.",
+   "answer": "நாலு",
+   "en": "Come at four o'clock.",
+   "gloss": "four (written நான்கு)"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "உங்களுக்கு ____ ஆயிடுச்சா?",
+   "answer": "கல்யாணம்",
+   "en": "Are you married?",
+   "gloss": "wedding, marriage (written திருமணம்)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "____ டீ குடுங்க.",
+   "answer": "இன்னொரு",
+   "en": "One more tea, please.",
+   "gloss": "another, one more"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "எனக்கு நீச்சல் ____.",
+   "answer": "தெரியாது",
+   "en": "I can't swim.",
+   "gloss": "don't know; can't (a skill) (from theri)"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "சென்னை ரொம்ப ____ இருக்கு.",
+   "answer": "அழகா",
+   "en": "Chennai is really beautiful.",
+   "gloss": "beautifully, nicely (written அழகாக)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "இதுதான் ____ பஸ்ஸா?",
+   "answer": "கடைசி",
+   "en": "Is this the last bus?",
+   "gloss": "last"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "____ ரொம்ப வலிக்குது.",
+   "answer": "கால்",
+   "en": "My leg really hurts.",
+   "gloss": "leg, foot; quarter; phone call"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "ஃபோன் ____ விழுந்துடுச்சு.",
+   "answer": "கீழ",
+   "en": "The phone fell down.",
+   "gloss": "down, below (written கீழே)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "உங்க ____ எப்படி இருக்கு?",
+   "answer": "குடும்பம்",
+   "en": "How's your family?",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "எனக்கு ____ சுத்துது.",
+   "answer": "தலை",
+   "en": "I feel dizzy.",
+   "gloss": "head"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ நாளைக்கு கிளம்பறோம்.",
+   "answer": "நாங்க",
+   "en": "We're leaving tomorrow.",
+   "gloss": "we, not including you (written நாங்கள்)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "எனக்கு ____ வேணாம்.",
+   "answer": "ஒண்ணும்",
+   "en": "I don't need anything.",
+   "gloss": "nothing, with a negative (written ஒன்றும்)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "இது ரொம்ப ____.",
+   "answer": "முக்கியம்",
+   "en": "This is really important.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "____ சாப்பிடலாம், அப்புறம் போலாம்.",
+   "answer": "முதல்ல",
+   "en": "Let's eat first, then go.",
+   "gloss": "first, at first (written முதலில்)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "____ இப்போ பசிக்குதா?",
+   "answer": "உனக்கு",
+   "en": "Are you hungry now?",
+   "gloss": "to you, for you (familiar)"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "ஒரு ____ எவ்ளோ?",
+   "answer": "கிலோ",
+   "en": "How much for a kilo?",
+   "gloss": "kilo"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "போன ____ வந்தேன்.",
+   "answer": "வருஷம்",
+   "en": "I came last year.",
+   "gloss": "year (written ஆண்டு, வருடம்)"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "இந்த ____ எனக்கு ரொம்ப பிடிக்கும்.",
+   "answer": "பாட்டு",
+   "en": "I love this song.",
+   "gloss": "song (written பாடல்)"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "உங்க தமிழ் ____!",
+   "answer": "சூப்பர்",
+   "en": "Your Tamil is great!",
+   "gloss": "super, great"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "____ தெருவுல இருக்கு.",
+   "answer": "ரெண்டாவது",
+   "en": "It's on the second street.",
+   "gloss": "second (written இரண்டாவது)"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "உங்க பை ____?",
+   "answer": "எது",
+   "en": "Which one is your bag?",
+   "gloss": "which one"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "____, இது எவ்ளோ?",
+   "answer": "அண்ணா",
+   "en": "Anna, how much is this?",
+   "gloss": "older brother; polite to a man"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "உங்க ____ எங்க இருக்கு?",
+   "answer": "கார்",
+   "en": "Where's your car?",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ ரொம்ப அழகா இருக்கு.",
+   "answer": "கடல்",
+   "en": "The sea is really beautiful.",
+   "gloss": "sea"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "____ மீட் பண்ணலாமா?",
+   "answer": "நாளைக்கு",
+   "en": "Shall we meet tomorrow?",
+   "gloss": "tomorrow (written நாளை)"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "____ என்ன பண்ணலாம்?",
+   "answer": "அதுக்கு",
+   "en": "What can we do about that?",
+   "gloss": "for that, to that (written அதற்கு)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "____ நாளைக்கு பாக்கலாம்.",
+   "answer": "அப்போ",
+   "en": "So let's meet tomorrow.",
+   "gloss": "then; so, in that case (written அப்போது)"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "____ ரெடியா, அம்மா?",
+   "answer": "சாப்பாடு",
+   "en": "Is the food ready, Mom?",
+   "gloss": "food, meal (written உணவு)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "____ தான் முக்கியம்.",
+   "answer": "அன்பு",
+   "en": "Love is what matters.",
+   "gloss": "love, affection, kindness"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "____ தமிழ்ல பேசறேன்.",
+   "answer": "இனிமே",
+   "en": "From now on I'll speak Tamil.",
+   "gloss": "from now on (written இனிமேல்)"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "நேத்து ____ தூங்குனீங்களா?",
+   "answer": "நல்லா",
+   "en": "Did you sleep well last night?",
+   "gloss": "well, nicely (written நன்றாக)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "____ என்ன ஆச்சு?",
+   "answer": "அப்புறம்",
+   "en": "Then what happened?",
+   "gloss": "later; then, after that"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "என்ன ____, சொல்லுங்க.",
+   "answer": "விஷயம்",
+   "en": "What's up? Tell me.",
+   "gloss": "matter, thing; news"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "____ இப்போ எப்படி இருக்கு?",
+   "answer": "உடம்பு",
+   "en": "How's your health now?",
+   "gloss": "body; health"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "நாங்க ____ கும்பிட போறோம்.",
+   "answer": "சாமி",
+   "en": "We're going to pray.",
+   "gloss": "god, deity"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "நேத்து ____ லேட்டா தூங்கினேன்.",
+   "answer": "ராத்திரி",
+   "en": "I went to bed late last night.",
+   "gloss": "night (written இரவு)"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "ஒண்ணும் ____ இல்ல.",
+   "answer": "பிரச்சனை",
+   "en": "No problem at all.",
+   "gloss": "problem, trouble"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "இந்த ____ மெரினா போகுமா?",
+   "answer": "பஸ்",
+   "en": "Does this bus go to Marina?",
+   "gloss": "bus (written பேருந்து)"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "____ லேட்டா வருது.",
+   "answer": "ரயில்",
+   "en": "The train is running late.",
+   "gloss": "train"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "____ எவ்ளோ ஆகும்?",
+   "answer": "இதுக்கு",
+   "en": "How much will this cost?",
+   "gloss": "for this, to this (written இதற்கு)"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "உங்க ____ எது?",
+   "answer": "ஊரு",
+   "en": "Where's your hometown?",
+   "gloss": "town; hometown (written ஊர்)"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "நான் ____ வந்திருக்கேன்.",
+   "answer": "தனியா",
+   "en": "I came on my own.",
+   "gloss": "alone, on one's own (written தனியாக)"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "காலைல ____ மணிக்கு எழுந்திருப்பேன்.",
+   "answer": "ஏழு",
+   "en": "I get up at seven in the morning.",
+   "gloss": "seven"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "அடுத்த ____ ஊருக்கு போறேன்.",
+   "answer": "வாரம்",
+   "en": "I'm going home next week.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "சென்னைய பாக்கணும்னு ரொம்ப ____.",
+   "answer": "ஆசை",
+   "en": "I always wanted to see Chennai.",
+   "gloss": "wish, desire"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "சர்க்கரை ____, தேங்க்ஸ்.",
+   "answer": "வேணாம்",
+   "en": "No sugar, thanks.",
+   "gloss": "don't want, no need (written வேண்டாம்)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "நல்லா இருக்கு, ____?",
+   "answer": "இல்லையா",
+   "en": "It's nice, isn't it?",
+   "gloss": "isn't it?, right?"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "எனக்கு முதுகு ____.",
+   "answer": "வலி",
+   "en": "I have back pain.",
+   "gloss": "pain, ache"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "என் ____ காலேஜ் படிக்கறான்.",
+   "answer": "தம்பி",
+   "en": "My younger brother is in college.",
+   "gloss": "younger brother; to a young man"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "____ பீச்சுக்கு போலாம்.",
+   "answer": "சாயங்காலம்",
+   "en": "Let's go to the beach in the evening.",
+   "gloss": "evening (written மாலை)"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "அவரு இன்னும் ____ சொல்லல.",
+   "answer": "பதில்",
+   "en": "He hasn't answered yet.",
+   "gloss": "answer, reply"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "எனக்கு ____ கலர் வேணும்.",
+   "answer": "கருப்பு",
+   "en": "I want it in black.",
+   "gloss": "black"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "நாளைக்கு ____ மேட்ச் இருக்கு.",
+   "answer": "கிரிக்கெட்",
+   "en": "There's a cricket match tomorrow.",
+   "gloss": "cricket"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "____ சட்டை இருக்கா?",
+   "answer": "வெள்ளை",
+   "en": "Do you have a white shirt?",
+   "gloss": "white"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "மதுரைக்கு டிக்கெட் ____?",
+   "answer": "எவ்ளோ",
+   "en": "How much is a ticket to Madurai?",
+   "gloss": "how much (written எவ்வளவு)"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "நான் ____ சாப்பிட்டேன்.",
+   "answer": "ஏற்கனவே",
+   "en": "I've already eaten.",
+   "gloss": "already"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "அந்த ____ பை என்னோடது.",
+   "answer": "மஞ்சள்",
+   "en": "That yellow bag is mine.",
+   "gloss": "yellow; turmeric"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "____ நிமிஷம் ஆகும்.",
+   "answer": "அஞ்சு",
+   "en": "It'll take five minutes.",
+   "gloss": "five (written ஐந்து)"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "____ போட்டு போங்க.",
+   "answer": "மீட்டர்",
+   "en": "Go by the meter, please.",
+   "gloss": "meter (in an auto)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "சாரி, என் ____ தான்.",
+   "answer": "தப்பு",
+   "en": "Sorry, my mistake.",
+   "gloss": "mistake; wrong (written தவறு)"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "அவரு ____ லேட்.",
+   "answer": "எப்பவும்",
+   "en": "He's always late.",
+   "gloss": "always (written எப்போதும்)"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "____ மணிக்கு ரயில்.",
+   "answer": "எட்டு",
+   "en": "The train is at eight.",
+   "gloss": "eight"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "அவருக்கு ரொம்ப ____.",
+   "answer": "கோபம்",
+   "en": "He's very angry.",
+   "gloss": "anger"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "என் ____ ரொம்ப நல்லவரு.",
+   "answer": "பாஸ்",
+   "en": "My boss is really nice.",
+   "gloss": "boss"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "இவன் என் ____.",
+   "answer": "ஃப்ரெண்ட்",
+   "en": "This is my friend.",
+   "gloss": "friend (written நண்பர், நண்பன்)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "என் ____ எரியுது.",
+   "answer": "கண்ணு",
+   "en": "My eyes are burning.",
+   "gloss": "eye (written கண்)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "இந்த வீடு ரொம்ப ____.",
+   "answer": "பழசு",
+   "en": "This house is very old.",
+   "gloss": "old, an old thing (written பழைய)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "உங்க பேரு ____ இருக்கு.",
+   "answer": "ஞாபகம்",
+   "en": "I remember your name.",
+   "gloss": "memory; remembering"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "உங்க பையனுக்கு என்ன ____?",
+   "answer": "வயசு",
+   "en": "How old is your son?",
+   "gloss": "age (written வயது)"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "____ ரூபா ஆகும்.",
+   "answer": "நூறு",
+   "en": "It'll be a hundred rupees.",
+   "gloss": "hundred"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ உங்க டீ.",
+   "answer": "இதோ",
+   "en": "Here's your tea.",
+   "gloss": "here it is, here you go"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "ஒரு ____ கேக்கலாமா?",
+   "answer": "கேள்வி",
+   "en": "Can I ask a question?",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "எனக்கு காபி ____.",
+   "answer": "பிடிக்கும்",
+   "en": "I like coffee.",
+   "gloss": "like (from piDi; enakku piDikkum, I like)"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "____ நல்ல மழை.",
+   "answer": "நேத்து",
+   "en": "It rained hard yesterday.",
+   "gloss": "yesterday (written நேற்று)"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "இது ____ பை.",
+   "answer": "என்னோட",
+   "en": "This is my bag.",
+   "gloss": "my, mine (written என்னுடைய)"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "____ ஹெல்ப் பண்ணுங்க!",
+   "answer": "யாராவது",
+   "en": "Someone help!",
+   "gloss": "someone, anyone"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "____ தான் கேட்டேன்.",
+   "answer": "சும்மா",
+   "en": "I was just asking.",
+   "gloss": "just, for no reason; for free"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "உங்கள பாத்தது ரொம்ப ____.",
+   "answer": "சந்தோஷம்",
+   "en": "So glad to have met you.",
+   "gloss": "happiness; glad (written மகிழ்ச்சி)"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "உங்க ____ குடுங்க.",
+   "answer": "நம்பர்",
+   "en": "Give me your number.",
+   "gloss": "number; phone number"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "____ இப்போ தொறந்திருக்கா?",
+   "answer": "கடை",
+   "en": "Is the shop open now?",
+   "gloss": "shop"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "எனக்கு ____ பிடிக்காது.",
+   "answer": "பொய்",
+   "en": "I don't like lies.",
+   "gloss": "lie"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "நான் வரல, ____ உடம்பு சரியில்ல.",
+   "answer": "ஏன்னா",
+   "en": "I didn't come because I was unwell.",
+   "gloss": "because (written ஏனென்றால்)"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "இங்க ____ குழம்பு ஃபேமஸ்.",
+   "answer": "மீன்",
+   "en": "The fish curry here is famous.",
+   "gloss": "fish"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "____ கலர் உங்களுக்கு நல்லா இருக்கும்.",
+   "answer": "பச்சை",
+   "en": "Green will look good on you.",
+   "gloss": "green"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "என் ____ டாக்டர்.",
+   "answer": "அண்ணன்",
+   "en": "My older brother is a doctor.",
+   "gloss": "older brother (talking about him)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "அதோட ____ புரியல.",
+   "answer": "அர்த்தம்",
+   "en": "I don't get what it means.",
+   "gloss": "meaning"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "இந்த ____ காலைல சாப்பிடணும்.",
+   "answer": "மருந்து",
+   "en": "Take this medicine in the morning.",
+   "gloss": "medicine"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "____ ஒரு தடவ சொல்லுங்க.",
+   "answer": "மறுபடியும்",
+   "en": "Say it one more time.",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "ஒண்ணும் ____ வேணாம்.",
+   "answer": "கவலை",
+   "en": "Don't worry at all.",
+   "gloss": "worry"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "நீங்க ____ சொன்னீங்க.",
+   "answer": "சரியா",
+   "en": "You said it right.",
+   "gloss": "properly, correctly; OK?"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "எனக்கு ஒரு ____.",
+   "answer": "சந்தேகம்",
+   "en": "I have a question.",
+   "gloss": "doubt; a question"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "____ எப்போ வரும்?",
+   "answer": "சம்பளம்",
+   "en": "When does the salary come in?",
+   "gloss": "salary, pay"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "எனக்கு நாய்னா ____.",
+   "answer": "பயம்",
+   "en": "I'm scared of dogs.",
+   "gloss": "fear"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "____, ரெண்டு தோசை குடுங்க.",
+   "answer": "அக்கா",
+   "en": "Akka, two dosas please.",
+   "gloss": "older sister; polite to a woman"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____ கொஞ்சம் கம்மியா இருக்கு.",
+   "answer": "உப்பு",
+   "en": "It needs a little more salt.",
+   "gloss": "salt"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "இந்த கார் பத்து ____.",
+   "answer": "லட்சம்",
+   "en": "This car costs ten lakh.",
+   "gloss": "lakh, one hundred thousand"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "ஒரு ____ பண்ண முடியுமா?",
+   "answer": "ஹெல்ப்",
+   "en": "Could you do me a favor?",
+   "gloss": "help (written உதவி)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "____ ரொம்ப வெயில்.",
+   "answer": "வெளிய",
+   "en": "It's very hot outside.",
+   "gloss": "outside, out (written வெளியே)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____ மட்டும் குடுங்க.",
+   "answer": "பாதி",
+   "en": "Just give me half.",
+   "gloss": "half"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "ரெண்டு ____, சர்க்கரை கம்மியா.",
+   "answer": "டீ",
+   "en": "Two teas, less sugar.",
+   "gloss": "tea (written தேநீர்)"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "இது ஏன் ____ காரம்?",
+   "answer": "இவ்ளோ",
+   "en": "Why is this so spicy?",
+   "gloss": "this much, so much (written இவ்வளவு)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "என்கிட்ட ____ இல்ல.",
+   "answer": "காசு",
+   "en": "I don't have any money.",
+   "gloss": "money; coin (written பணம்)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "சாரி, எனக்கு ____.",
+   "answer": "தெரியல",
+   "en": "Sorry, I don't know.",
+   "gloss": "don't know (written தெரியவில்லை)"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "____, எப்படி இருக்கீங்க?",
+   "answer": "மாமா",
+   "en": "Uncle, how are you?",
+   "gloss": "uncle (mother's brother); polite to an older man"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "____, எப்படி இருக்கீங்க?",
+   "answer": "வணக்கம்",
+   "en": "Hello, how are you?",
+   "gloss": "hello (respectful); also goodbye"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "ரஜினி தான் பெரிய ____.",
+   "answer": "ஹீரோ",
+   "en": "Rajini is the biggest star.",
+   "gloss": "hero, male film star"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "நேத்து தான் சென்னைக்கு ____.",
+   "answer": "வந்தேன்",
+   "en": "I only got to Chennai yesterday.",
+   "gloss": "I came (from vaa, come)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "கடல் ____ நல்லா இருக்கு.",
+   "answer": "காத்து",
+   "en": "The sea breeze feels nice.",
+   "gloss": "wind, breeze (written காற்று)"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "____ கிலோ தக்காளி குடுங்க.",
+   "answer": "அரை",
+   "en": "Half a kilo of tomatoes, please.",
+   "gloss": "half (before a measure)"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "____ எத்தனை மணிக்கு தொறக்கும்?",
+   "answer": "பேங்க்",
+   "en": "What time does the bank open?",
+   "gloss": "bank (written வங்கி)"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "அந்த ____ புடவை எவ்ளோ?",
+   "answer": "சிவப்பு",
+   "en": "How much is that red sari?",
+   "gloss": "red"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "நான் ஹோட்டல்ல ____.",
+   "answer": "இருக்கேன்",
+   "en": "I'm at the hotel.",
+   "gloss": "I am (from iru, to be)"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "அம்மா வீட்டுல ____.",
+   "answer": "இருக்காங்க",
+   "en": "Mom is at home.",
+   "gloss": "they are; he or she is (respectful)"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "____ தூரம் இல்ல.",
+   "answer": "அவ்ளோ",
+   "en": "It's not that far.",
+   "gloss": "that much, so (written அவ்வளவு)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "ஒரு கிலோ ____ எவ்ளோ?",
+   "answer": "அரிசி",
+   "en": "How much is a kilo of rice?",
+   "gloss": "rice (uncooked)"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "இது ____ வார்த்தையா?",
+   "answer": "கெட்ட",
+   "en": "Is this a bad word?",
+   "gloss": "bad (before a noun)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "உங்க ____ என்ன படிக்கறான்?",
+   "answer": "பையன்",
+   "en": "What is your son studying?",
+   "gloss": "boy; son"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "பஸ் ____ வரும்?",
+   "answer": "எப்போ",
+   "en": "When will the bus come?",
+   "gloss": "when (written எப்போது)"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "இந்த ____ நல்லா இருக்கு.",
+   "answer": "கலர்",
+   "en": "This color looks nice.",
+   "gloss": "color (written நிறம்)"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "டீ ரொம்ப ____.",
+   "answer": "சூடு",
+   "en": "The tea is very hot.",
+   "gloss": "heat; hot"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "அம்மாவுக்கு ____ வாங்கலாம்.",
+   "answer": "பூ",
+   "en": "Let's buy flowers for Mom.",
+   "gloss": "flower"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "ஸ்டேஷன் இங்க இருந்து எவ்ளோ ____?",
+   "answer": "தூரம்",
+   "en": "How far is the station from here?",
+   "gloss": "distance; far"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "____ ஒரு கதை சொன்னாங்க.",
+   "answer": "பாட்டி",
+   "en": "Grandma told a story.",
+   "gloss": "grandmother"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "____ இல்லாம ஒரு காபி.",
+   "answer": "சர்க்கரை",
+   "en": "One coffee without sugar.",
+   "gloss": "sugar"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "அந்த ____ கடிக்குமா?",
+   "answer": "நாய்",
+   "en": "Does that dog bite?",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "நான் ____, போலாமா?",
+   "answer": "ரெடி",
+   "en": "I'm ready, shall we go?",
+   "gloss": "ready (written தயார்)"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "நாளைக்கு ____ வரேன்.",
+   "answer": "கண்டிப்பா",
+   "en": "I'll definitely come tomorrow.",
+   "gloss": "definitely, for sure (written கண்டிப்பாக)"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "____ தினமும் நடப்பாரு.",
+   "answer": "தாத்தா",
+   "en": "Grandpa walks every day.",
+   "gloss": "grandfather"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "____ எங்க வாங்கணும்?",
+   "answer": "டிக்கெட்",
+   "en": "Where do I buy a ticket?",
+   "gloss": "ticket (written பயணச்சீட்டு)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "என்ன ____ இருக்கு?",
+   "answer": "பழம்",
+   "en": "What fruit do you have?",
+   "gloss": "fruit"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "உங்க ____ எங்க?",
+   "answer": "வீட்டுக்காரர்",
+   "en": "Where's your husband?",
+   "gloss": "husband (polite; written கணவர்)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "அப்புறம் ____, பை.",
+   "answer": "பாக்கலாம்",
+   "en": "See you later, bye.",
+   "gloss": "let's see; see you (from paaru)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "அந்த அண்ணா____ கேளுங்க.",
+   "answer": "கிட்ட",
+   "en": "Ask that man.",
+   "gloss": "near; to, with (a person)"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "____ வாங்க, பஸ் வந்துடுச்சு!",
+   "answer": "சீக்கிரம்",
+   "en": "Hurry, the bus is here!",
+   "gloss": "quickly, soon, early"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "ஒரு ____ எடுக்கலாமா?",
+   "answer": "ஃபோட்டோ",
+   "en": "Can I take a photo?",
+   "gloss": "photo (written புகைப்படம்)"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "இந்த நேரத்துல ____ ஜாஸ்தி.",
+   "answer": "ட்ராஃபிக்",
+   "en": "There's heavy traffic at this hour.",
+   "gloss": "traffic"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "____ வாங்க, உக்காருங்க.",
+   "answer": "உள்ள",
+   "en": "Come in and have a seat.",
+   "gloss": "inside, in (written உள்ளே)"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "எல்லாரும் ____ சாப்பிடலாம்.",
+   "answer": "ஒண்ணா",
+   "en": "Let's all eat together.",
+   "gloss": "together (written ஒன்றாக)"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "அடுத்த சிக்னல்ல ____ எடுங்க.",
+   "answer": "ரைட்",
+   "en": "Take a right at the next signal.",
+   "gloss": "right (written வலது)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "அந்த ____ யாரு?",
+   "answer": "ஆளு",
+   "en": "Who's that guy?",
+   "gloss": "person, guy (written ஆள்)"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "ரெண்டு ____ வெயிட் பண்ணுங்க.",
+   "answer": "நிமிஷம்",
+   "en": "Please wait two minutes.",
+   "gloss": "minute (written நிமிடம்)"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "உங்களுக்கு ____ சாப்பாடு எது?",
+   "answer": "பிடிச்ச",
+   "en": "What's your favorite food?",
+   "gloss": "favorite, that one likes (written பிடித்த)"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "ஒரு ____ தோசை குடுங்க.",
+   "answer": "முட்டை",
+   "en": "One egg dosa, please.",
+   "gloss": "egg"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "எனக்கு ____ வருது.",
+   "answer": "தூக்கம்",
+   "en": "I'm getting sleepy.",
+   "gloss": "sleep"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "எனக்கு ____ சரியில்ல.",
+   "answer": "வயிறு",
+   "en": "My stomach is upset.",
+   "gloss": "stomach"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "இந்த படம் ____!",
+   "answer": "செம",
+   "en": "This film is awesome!",
+   "gloss": "awesome; really (slang)"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "____ இல்ல, மெதுவா பண்ணுங்க.",
+   "answer": "அவசரம்",
+   "en": "No hurry, take your time.",
+   "gloss": "hurry, urgency"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "ஃபில்டர் ____ கிடைக்குமா?",
+   "answer": "காபி",
+   "en": "Can I get a filter coffee?",
+   "gloss": "coffee"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "____ ரூபா குடுங்க.",
+   "answer": "இருபது",
+   "en": "Give me twenty rupees.",
+   "gloss": "twenty"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "ஒரு ____ குடுங்க.",
+   "answer": "பை",
+   "en": "Could I have a bag?",
+   "gloss": "bag"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____ நாளைக்கு மழை வரலாம்.",
+   "answer": "ஒருவேளை",
+   "en": "Maybe it'll rain tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "இங்க ____ கிடைக்கல.",
+   "answer": "நெட்",
+   "en": "There's no signal here.",
+   "gloss": "internet, mobile data"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "நான் ____ போறேன்.",
+   "answer": "ஆஃபீஸ்",
+   "en": "I'm going to the office.",
+   "gloss": "office (written அலுவலகம்)"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "எனக்கு ரொம்ப ____.",
+   "answer": "பசி",
+   "en": "I'm really hungry.",
+   "gloss": "hunger"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "சூடா டீ ____?",
+   "answer": "இருக்கா",
+   "en": "Is there hot tea?",
+   "gloss": "is there?, do you have? (from iru)"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "ஒரு ____ எவ்ளோ?",
+   "answer": "தேங்காய்",
+   "en": "How much for one coconut?",
+   "gloss": "coconut"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "இந்த ____ எவ்ளோ?",
+   "answer": "சட்டை",
+   "en": "How much is this shirt?",
+   "gloss": "shirt"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "ஐயோ, என் பை ____!",
+   "answer": "போச்சு",
+   "en": "Oh no, my bag is gone!",
+   "gloss": "it's gone; it's lost (from pō)"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "____, சீக்கிரம் வா!",
+   "answer": "டேய்",
+   "en": "Hey, come quick!",
+   "gloss": "hey (to a male friend; rough)"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "____ கிலோ எவ்ளோ?",
+   "answer": "தக்காளி",
+   "en": "How much is a kilo of tomatoes?",
+   "gloss": "tomato"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "____ கலர் சட்டை குடுங்க.",
+   "answer": "நீல",
+   "en": "A blue shirt, please.",
+   "gloss": "blue (noun நீலம்)"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "இப்போ எனக்கு ____.",
+   "answer": "புரியுது",
+   "en": "Now I understand.",
+   "gloss": "understand (from puri; written புரிகிறது)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "நாளைக்கு எனக்கு ____.",
+   "answer": "லீவு",
+   "en": "I have tomorrow off.",
+   "gloss": "day off, holiday, leave"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "தமிழ் கொஞ்சம் ____.",
+   "answer": "கஷ்டம்",
+   "en": "Tamil is a bit hard.",
+   "gloss": "hard, difficult; hardship"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "ட்ராஃபிக் ரொம்ப ____.",
+   "answer": "மோசம்",
+   "en": "The traffic is awful.",
+   "gloss": "bad, awful"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "____, பஸ் போயிடுச்சு!",
+   "answer": "ஐயோ",
+   "en": "Oh no, the bus has gone!",
+   "gloss": "oh no!, oh dear"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "இப்போ ____ என்ன?",
+   "answer": "டைம்",
+   "en": "What's the time now?",
+   "gloss": "time (loanword, very common)"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "என் ____ வேல செய்யல.",
+   "answer": "கம்ப்யூட்டர்",
+   "en": "My computer isn't working.",
+   "gloss": "computer (written கணினி)"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "எனக்கு இந்த படம் ____.",
+   "answer": "பிடிக்கல",
+   "en": "I didn't like this film.",
+   "gloss": "don't like (written பிடிக்கவில்லை)"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "அவரு ரொம்ப ____ ஓட்டறாரு.",
+   "answer": "வேகமா",
+   "en": "He drives really fast.",
+   "gloss": "fast, quickly (written வேகமாக)"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "கொஞ்சம் ____ பேசுங்க.",
+   "answer": "சத்தமா",
+   "en": "Please speak a little louder.",
+   "gloss": "loudly"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "____, நாளைக்கு பாக்கலாம்.",
+   "answer": "ஓகே",
+   "en": "Okay, see you tomorrow.",
+   "gloss": "okay"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "காலைல ____ சாப்பிட்டேன்.",
+   "answer": "இட்லி",
+   "en": "I had idli this morning.",
+   "gloss": "idli, steamed rice cake"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "____ எவ்ளோ ஆச்சு?",
+   "answer": "பில்",
+   "en": "How much is the bill?",
+   "gloss": "bill, check"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "____ இல்லாம பண்ணுங்க.",
+   "answer": "வெங்காயம்",
+   "en": "Make it without onion.",
+   "gloss": "onion"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "குழந்தைக்கு ____ இருக்கு.",
+   "answer": "காய்ச்சல்",
+   "en": "The child has a fever.",
+   "gloss": "fever"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "____ பிரியாணி இருக்கா?",
+   "answer": "சிக்கன்",
+   "en": "Do you have chicken biryani?",
+   "gloss": "chicken, as food (written கோழி)"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "நான் கடைக்கு ____.",
+   "answer": "போறேன்",
+   "en": "I'm going to the shop.",
+   "gloss": "I'm going (from pō, go)"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "ரோடு ____ நிக்காதீங்க.",
+   "answer": "நடுவுல",
+   "en": "Don't stand in the middle of the road.",
+   "gloss": "in the middle, between (written நடுவில்)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "படம் இப்போ தான் ____.",
+   "answer": "முடிஞ்சுது",
+   "en": "The film just finished.",
+   "gloss": "it's finished, it's over (from muDi)"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "பக்கத்துல ____ இருக்கா?",
+   "answer": "ஹாஸ்பிடல்",
+   "en": "Is there a hospital nearby?",
+   "gloss": "hospital (written மருத்துவமனை)"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "____, ஒரு டிக்கெட் குடுங்க.",
+   "answer": "மேடம்",
+   "en": "Madam, one ticket please.",
+   "gloss": "madam, ma'am"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "எந்த ____ வருவீங்க?",
+   "answer": "கிழமை",
+   "en": "Which day will you come?",
+   "gloss": "day of the week"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "இங்க ____ ஃபேமஸ்.",
+   "answer": "பிரியாணி",
+   "en": "The biryani here is famous.",
+   "gloss": "biryani"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "டைம் ____, கிளம்பலாம்.",
+   "answer": "ஆச்சு",
+   "en": "It's time, let's go.",
+   "gloss": "happened; is done (from aagu)"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "என் ____ ராத்திரி பத்து மணிக்கு.",
+   "answer": "ஃப்ளைட்",
+   "en": "My flight is at ten at night.",
+   "gloss": "flight (written விமானம்)"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "____ ஃப்ரீயா இருக்கீங்களா?",
+   "answer": "சனிக்கிழமை",
+   "en": "Are you free on Saturday?",
+   "gloss": "Saturday"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "என் ____ சென்னைல இருக்கா.",
+   "answer": "தங்கச்சி",
+   "en": "My younger sister lives in Chennai.",
+   "gloss": "younger sister (written தங்கை)"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "அம்மாவுக்கு ஒரு ____ வாங்கணும்.",
+   "answer": "புடவை",
+   "en": "I need to buy a sari for my mom.",
+   "gloss": "sari (written சேலை)"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "இங்க விலை ____.",
+   "answer": "கம்மி",
+   "en": "Prices are low here.",
+   "gloss": "less, low; cheap (written குறைவு)"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "நான் ____ மட்டும் சாப்பிடுவேன்.",
+   "answer": "காய்கறி",
+   "en": "I only eat vegetables.",
+   "gloss": "vegetables"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "____ ஸ்கூலுக்கு போயிட்டாங்க.",
+   "answer": "பசங்க",
+   "en": "The kids have gone to school.",
+   "gloss": "kids; guys"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "சீக்கிரம் வாங்க, ____ பஸ் போயிடும்.",
+   "answer": "இல்லன்னா",
+   "en": "Hurry, or the bus will leave.",
+   "gloss": "otherwise, or else"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "____ நிமிஷத்துல வரேன்.",
+   "answer": "முப்பது",
+   "en": "I'll come in thirty minutes.",
+   "gloss": "thirty"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "ஒரு மசால் ____ குடுங்க.",
+   "answer": "தோசை",
+   "en": "One masala dosa, please.",
+   "gloss": "dosa, thin rice crepe"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "____ மணிக்கு ஆஃபீஸ்.",
+   "answer": "ஒம்பது",
+   "en": "Office starts at nine.",
+   "gloss": "nine (written ஒன்பது)"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "அவங்க நாளைக்கு வரேன்னு ____.",
+   "answer": "சொன்னாங்க",
+   "en": "She said she'd come tomorrow.",
+   "gloss": "they said; he or she said (from sollu)"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "____, தெரியாம பண்ணிட்டேன்.",
+   "answer": "சாரி",
+   "en": "Sorry, I didn't mean to.",
+   "gloss": "sorry"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "____ சாப்பிடுங்க, அவசரம் இல்ல.",
+   "answer": "மெதுவா",
+   "en": "Eat slowly, there's no hurry.",
+   "gloss": "slowly, gently (written மெதுவாக)"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "நீங்க இங்கயே ____.",
+   "answer": "இருங்க",
+   "en": "You stay right here.",
+   "gloss": "wait; stay (polite; from iru)"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "____ சாதம் இருக்கா?",
+   "answer": "தயிர்",
+   "en": "Do you have curd rice?",
+   "gloss": "yogurt, curd"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "____ ரொம்ப ஜாஸ்தி.",
+   "answer": "இனிப்பு",
+   "en": "It's far too sweet.",
+   "gloss": "sweet, sweetness"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "____ வீட்டுல இருப்பேன்.",
+   "answer": "மத்தியானம்",
+   "en": "I'll be home in the afternoon.",
+   "gloss": "afternoon, midday (written மதியம்)"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "நாம எப்போ ____?",
+   "answer": "போலாம்",
+   "en": "When shall we go?",
+   "gloss": "let's go; can go (from pō)"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "____ இல்ல, அண்ணா.",
+   "answer": "சில்லறை",
+   "en": "I don't have change, anna.",
+   "gloss": "change, small money"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "____ கார்டு எங்க வாங்கலாம்?",
+   "answer": "சிம்",
+   "en": "Where can I buy a SIM card?",
+   "gloss": "SIM card"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____, கொஞ்சம் ஹெல்ப் பண்ணுங்க.",
+   "answer": "ப்ளீஸ்",
+   "en": "Please, help me a little.",
+   "gloss": "please (loanword; Tamil softens with -nga)"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "____, அப்புறம் பண்ணலாம்.",
+   "answer": "பரவாயில்ல",
+   "en": "Never mind, we can do it later.",
+   "gloss": "it's OK, never mind (written பரவாயில்லை)"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "நானும் உங்க கூட ____.",
+   "answer": "வரேன்",
+   "en": "I'll come with you too.",
+   "gloss": "I'm coming; bye, see you (from vaa)"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "இன்னிக்கு என்ன ____?",
+   "answer": "குழம்பு",
+   "en": "What curry is there today?",
+   "gloss": "kuzhambu, thick curry sauce"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "ரெண்டு ____ பார்சல்.",
+   "answer": "வடை",
+   "en": "Two vadas to take away.",
+   "gloss": "vada, fried lentil doughnut"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "என் சாவிய ____.",
+   "answer": "காணோம்",
+   "en": "I can't find my key.",
+   "gloss": "is missing, can't be found"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "____ அந்த பக்கம்.",
+   "answer": "பாத்ரூம்",
+   "en": "The bathroom is that way.",
+   "gloss": "bathroom, toilet (sign கழிப்பறை)"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "____ எனக்கு லீவு.",
+   "answer": "ஞாயித்துக்கிழமை",
+   "en": "I'm off on Sunday.",
+   "gloss": "Sunday (written ஞாயிற்றுக்கிழமை)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "____? எனக்கு தெரியாது.",
+   "answer": "அப்படியா",
+   "en": "Really? I didn't know.",
+   "gloss": "really?, is that so?"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "கோயிலுக்கு ____ ஒரு ஹோட்டல் இருக்கு.",
+   "answer": "எதிர்ல",
+   "en": "There's a restaurant across from the temple.",
+   "gloss": "opposite, across from (written எதிரில்)"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "இன்னும் கொஞ்சம் ____ போடுங்க.",
+   "answer": "சாம்பார்",
+   "en": "A little more sambar, please.",
+   "gloss": "sambar, lentil and vegetable stew"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "இந்த ____ எங்க இருக்கு?",
+   "answer": "அட்ரஸ்",
+   "en": "Where is this address?",
+   "gloss": "address (written முகவரி)"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "வந்ததும் ____ பண்ணுங்க.",
+   "answer": "மெசேஜ்",
+   "en": "Text me when you get there.",
+   "gloss": "text message"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "____ கோயிலுக்கு போவாங்க.",
+   "answer": "வெள்ளிக்கிழமை",
+   "en": "They go to the temple on Fridays.",
+   "gloss": "Friday"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "ஒரு ____ தண்ணி குடுங்க.",
+   "answer": "டம்ளர்",
+   "en": "A glass of water, please.",
+   "gloss": "tumbler, steel cup"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "இன்னிக்கு ____ அனுப்பறேன்.",
+   "answer": "மெயில்",
+   "en": "I'll send an email today.",
+   "gloss": "email"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "____ தண்ணி இருக்கா?",
+   "answer": "பாட்டில்",
+   "en": "Do you have bottled water?",
+   "gloss": "bottle"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "____, யாரு பேசறது?",
+   "answer": "ஹலோ",
+   "en": "Hello, who's speaking?",
+   "gloss": "hello (on the phone)"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "கொஞ்சம் ____ போடுங்க.",
+   "answer": "சாதம்",
+   "en": "A little rice, please.",
+   "gloss": "cooked rice"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "ஒரு லெமன் ____ குடுங்க.",
+   "answer": "ஜூஸ்",
+   "en": "One lemon juice, please.",
+   "gloss": "juice"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "நான் ____ சாப்பிட மாட்டேன்.",
+   "answer": "கறி",
+   "en": "I don't eat meat.",
+   "gloss": "meat; curry"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "____ ஆகாதீங்க, எல்லாம் சரியாயிடும்.",
+   "answer": "டென்ஷன்",
+   "en": "Don't stress, it'll all work out.",
+   "gloss": "stress, tension"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "எனக்கு ____ பிடிச்சிருக்கு.",
+   "answer": "சளி",
+   "en": "I've caught a cold.",
+   "gloss": "a cold"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "எனக்கு ____ சாதம் பிடிக்கும்.",
+   "answer": "ரசம்",
+   "en": "I like rasam with rice.",
+   "gloss": "rasam, thin peppery soup"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "ஒரு ____ பால் குடுங்க.",
+   "answer": "பாக்கெட்",
+   "en": "One packet of milk, please.",
+   "gloss": "packet; pocket"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "சாரி, எனக்கு ____.",
+   "answer": "புரியல",
+   "en": "Sorry, I don't understand.",
+   "gloss": "don't understand (written புரியவில்லை)"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "____ அண்ணா, இங்க நிறுத்துங்க.",
+   "answer": "ட்ரைவர்",
+   "en": "Driver anna, stop here please.",
+   "gloss": "driver (written ஓட்டுநர்)"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "ரூம் ____ எங்க?",
+   "answer": "சாவி",
+   "en": "Where's the room key?",
+   "gloss": "key"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "____ போய் லெஃப்ட் எடுங்க.",
+   "answer": "நேரா",
+   "en": "Go straight, then take a left.",
+   "gloss": "straight (written நேராக)"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "இங்கயே ____ பண்றேன்.",
+   "answer": "வெயிட்",
+   "en": "I'll wait right here.",
+   "gloss": "wait (வெயிட் பண்ணு, to wait)"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "பெரிய ____ இருக்கா?",
+   "answer": "சைஸ்",
+   "en": "Do you have a bigger size?",
+   "gloss": "size"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "____ ரூபா ஜாஸ்தி.",
+   "answer": "அம்பது",
+   "en": "Fifty rupees is too much.",
+   "gloss": "fifty (written ஐம்பது)"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "உங்களுக்கு ____ வேணுமா?",
+   "answer": "கவர்",
+   "en": "Do you need a bag?",
+   "gloss": "plastic bag; envelope (cover)"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "____ போடுங்க, இருட்டா இருக்கு.",
+   "answer": "லைட்",
+   "en": "Turn on the light, it's dark.",
+   "gloss": "light"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "____ கம்மியா போடுங்க.",
+   "answer": "மசாலா",
+   "en": "Go easy on the masala.",
+   "gloss": "masala, spice mix"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "____ எங்க இருக்கு?",
+   "answer": "சோப்பு",
+   "en": "Where's the soap?",
+   "gloss": "soap"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "ரொம்ப லேட் ____.",
+   "answer": "ஆயிடுச்சு",
+   "en": "It's gotten really late.",
+   "gloss": "has become, is done (from aagu)"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____ இன்னும் கொஞ்சம் குடுங்க.",
+   "answer": "சட்னி",
+   "en": "A bit more chutney, please.",
+   "gloss": "chutney"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "____ இங்க இருந்து பக்கம் தான்.",
+   "answer": "பீச்",
+   "en": "The beach is close to here.",
+   "gloss": "beach"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "இத எப்படி ____ பண்றது?",
+   "answer": "யூஸ்",
+   "en": "How do I use this?",
+   "gloss": "use (யூஸ் பண்ணு, to use)"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "இத ஒரு தடவ ____ பண்ணுங்க.",
+   "answer": "ட்ரை",
+   "en": "Give this a try.",
+   "gloss": "try (ட்ரை பண்ணு, to try)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "தீபாவளிக்கு ____ வாங்கணும்.",
+   "answer": "ஸ்வீட்",
+   "en": "I need to buy sweets for Diwali.",
+   "gloss": "sweets, dessert"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "வெயிலுக்கு ____ நல்லது.",
+   "answer": "இளநீர்",
+   "en": "Coconut water is good in the heat.",
+   "gloss": "tender coconut water"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "இந்த ____ ரொம்ப இனிப்பா இருக்கு.",
+   "answer": "மாம்பழம்",
+   "en": "This mango is very sweet.",
+   "gloss": "mango"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "இத ____ பண்ணுங்க.",
+   "answer": "பார்சல்",
+   "en": "Pack this to go, please.",
+   "gloss": "takeaway (parcel)"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "____, அம்மா வீட்டுல இல்ல.",
+   "answer": "ஆன்ட்டி",
+   "en": "Aunty, Mom isn't home.",
+   "gloss": "aunty; polite to an older woman"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "ராத்திரிக்கு ____ சாப்பிடலாம்.",
+   "answer": "பரோட்டா",
+   "en": "Let's have parotta for dinner.",
+   "gloss": "parotta, layered flatbread"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "நான் ____, எங்க இருக்கீங்க?",
+   "answer": "வந்துட்டேன்",
+   "en": "I'm here, where are you?",
+   "gloss": "I'm here, I've arrived (from vaa)"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "____? நம்பவே முடியல.",
+   "answer": "நிஜமா",
+   "en": "Really? I can't believe it.",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "நான் ____ கிளம்பறேன்.",
+   "answer": "வியாழக்கிழமை",
+   "en": "I'm leaving on Thursday.",
+   "gloss": "Thursday"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "நீங்க ____ சாப்பிடுவீங்களா?",
+   "answer": "அசைவம்",
+   "en": "Do you eat non-veg?",
+   "gloss": "non-vegetarian"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "காலைல ____ ஆச்சா?",
+   "answer": "டிஃபன்",
+   "en": "Have you had breakfast?",
+   "gloss": "tiffin, a light meal or breakfast"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "____ மீட் பண்ணலாம்.",
+   "answer": "புதன்கிழமை",
+   "en": "Let's meet on Wednesday.",
+   "gloss": "Wednesday"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "ஒரு டஜன் ____ குடுங்க.",
+   "answer": "வாழைப்பழம்",
+   "en": "A dozen bananas, please.",
+   "gloss": "banana"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____ கடை லீவு.",
+   "answer": "செவ்வாய்க்கிழமை",
+   "en": "The shop is closed on Tuesday.",
+   "gloss": "Tuesday"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____ எத்தனை மணிக்கு?",
+   "answer": "மீட்டிங்",
+   "en": "What time is the meeting?",
+   "gloss": "meeting"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "இது ரொம்ப ____.",
+   "answer": "ஈஸி",
+   "en": "This is really easy.",
+   "gloss": "easy (written சுலபம்)"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "____, லேட் ஆயிடுச்சு.",
+   "answer": "மன்னிச்சுக்கோங்க",
+   "en": "Forgive me, I'm late.",
+   "gloss": "please forgive me (formal மன்னிக்கவும்)"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "நீங்க சொன்னது ____.",
+   "answer": "கரெக்ட்",
+   "en": "What you said is right.",
+   "gloss": "correct, right"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "இங்க ரொம்ப ____.",
+   "answer": "வலிக்குது",
+   "en": "It really hurts here.",
+   "gloss": "it hurts (from vali)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "____, அப்புறம் பாக்கலாம்.",
+   "answer": "தேங்க்ஸ்",
+   "en": "Thanks, see you later.",
+   "gloss": "thanks (casual)"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "____ சூப்பரா இருக்கு!",
+   "answer": "டேஸ்ட்",
+   "en": "It tastes great!",
+   "gloss": "taste (loanword)"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "____ ஆஃபீஸ் இருக்கு.",
+   "answer": "திங்கக்கிழமை",
+   "en": "I have work on Monday.",
+   "gloss": "Monday (written திங்கட்கிழமை)"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "இது ரொம்ப ____.",
+   "answer": "ஜாஸ்தி",
+   "en": "This is way too much.",
+   "gloss": "too much, more (written அதிகம்)"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "ஏதாவது ____ இருக்கா?",
+   "answer": "ஆஃபர்",
+   "en": "Is there any discount?",
+   "gloss": "discount, deal (offer)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "____ போடலாமா, சார்?",
+   "answer": "ஃபேன்",
+   "en": "Shall I turn on the fan, sir?",
+   "gloss": "ceiling fan"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "நான் இப்போ கொஞ்சம் ____.",
+   "answer": "பிஸி",
+   "en": "I'm a bit busy right now.",
+   "gloss": "busy"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "நான் ____ போகணும்.",
+   "answer": "ஏர்போர்ட்",
+   "en": "I need to go to the airport.",
+   "gloss": "airport (written விமான நிலையம்)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "____ எப்படி போச்சு?",
+   "answer": "ட்ரிப்",
+   "en": "How did the trip go?",
+   "gloss": "trip"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "உங்ககிட்ட ____ இருக்கா?",
+   "answer": "சார்ஜர்",
+   "en": "Do you have a charger?",
+   "gloss": "charger"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "ஒரு ____ இட்லி குடுங்க.",
+   "answer": "ப்ளேட்",
+   "en": "One plate of idli, please.",
+   "gloss": "plate; a serving"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "குழந்தைக்கு ரொம்ப ____.",
+   "answer": "பசிக்குது",
+   "en": "The baby is very hungry.",
+   "gloss": "is hungry (from pasi; enakku pasikkudhu)"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "நீங்க நல்லா தமிழ் ____!",
+   "answer": "பேசறீங்க",
+   "en": "You speak Tamil well!",
+   "gloss": "you speak (polite; from pēsu)"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "____ ரொம்ப ஹெவியா இருக்கு.",
+   "answer": "லக்கேஜ்",
+   "en": "The luggage is really heavy.",
+   "gloss": "luggage"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "____ பாஸ்வேர்ட் என்ன?",
+   "answer": "வைஃபை",
+   "en": "What's the WiFi password?",
+   "gloss": "WiFi"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "இன்னிக்கு ரொம்ப ____.",
+   "answer": "டயர்டு",
+   "en": "I'm really tired today.",
+   "gloss": "tired"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "நீங்க காலைல ____?",
+   "answer": "சாப்பிட்டீங்களா",
+   "en": "Did you eat this morning?",
+   "gloss": "have you eaten? (from saappiDu)"
+  }
+ ]
+}

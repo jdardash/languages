@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,ஒரு,oru,num,"one, a (before a noun)",ஒரு காபி குடுங்க.,oru kaapi kuDunga.,"One coffee, please."
+2,இந்த,indha,adj,this (before a noun),இந்த சீட் ஃப்ரீயா?,indha seeT freeyaa?,Is this seat free?
+3,நான்,naan,pron,I,நான் நாளைக்கு வரேன்.,naan naaLaikku varēn.,I'll come tomorrow.
+4,வா,vaa,verb,come (vaa; to a friend; polite வாங்க),சீக்கிரம் இங்க வா.,seekkiram inga vaa.,Come here quick.
+5,தான்,thaan,part,"only, just; adds emphasis",இதுதான் என் வீடு.,idhudhaan en veeDu.,This is my house.
+6,இது,idhu,pron,this,இது என் ரூம்.,idhu en room.,This is my room.
+7,அந்த,andha,adj,that (before a noun),அந்த கடைல கேளுங்க.,andha kaDaila kēLunga.,Ask at that shop.
+8,என்,en,pron,my,என் அம்மா டீச்சர்.,en ammaa Teechar.,My mom is a teacher.
+9,அது,adhu,pron,"that, it",அது என்ன கடை?,adhu enna kaDai?,What shop is that?
+10,இருக்கும்,irukkum,verb,"will be, should be (from iru)",நாளைக்கு மழை இருக்கும்.,naaLaikku mazhai irukkum.,It'll rain tomorrow.
+11,அவர்,avar,pron,"he, she (respectful)",அவர் என் ஃப்ரெண்ட்.,avar en freND.,He's my friend.
+12,என்ன,enna,pron,what,இன்னிக்கு என்ன சாப்பாடு?,innikku enna saappaaDu?,What's on the menu today?
+13,மட்டும்,maTTum,adv,only,ஒரு டீ மட்டும் போதும்.,oru Tee maTTum pōdhum.,Just one tea is enough.
+14,எனக்கு,enakku,pron,"to me, for me",எனக்கு ஒரு டீ.,enakku oru Tee.,A tea for me.
+15,எந்த,endha,adj,which,எந்த ஊருக்கு போறீங்க?,endha oorukku pōreenga?,Which town are you going to?
+16,கூட,kooDa,prep,"with; also, even",என் கூட வாங்க.,en kooDa vaanga.,Come with me.
+17,படம்,paDam,noun,"film, movie; picture",இந்த வாரம் புது படம் வருது.,indha vaaram pudhu paDam varudhu.,A new film comes out this week.
+18,நாள்,naaL,noun,day,எத்தனை நாள் இருப்பீங்க?,etthanai naaL iruppeenga?,How many days will you stay?
+19,அவன்,avan,pron,he (familiar),அவன் என் தம்பி.,avan en thambi.,He's my younger brother.
+20,நல்ல,nalla,adj,good (before a noun),இங்க நல்ல ஹோட்டல் இருக்கா?,inga nalla hōTTal irukkaa?,Is there a good restaurant here?
+21,போ,pō,verb,go (pō; polite போங்க),நீ முன்னாடி போ.,nee munnaaDi pō.,You go ahead (to a friend).
+22,இன்னும்,innum,adv,"still, yet; more",இன்னும் பத்து நிமிஷம்.,innum patthu nimisham.,Ten more minutes.
+23,பெரிய,periya,adj,"big, large",இது ரொம்ப பெரிய கோயில்.,idhu romba periya kōyil.,This is a very big temple.
+24,எப்படி,eppaDi,adv,how,இத எப்படி சாப்பிடணும்?,idha eppaDi saappiDaNum?,How do I eat this?
+25,முடியாது,muDiyaadhu,verb,"can't, not possible (from muDi)",இன்னிக்கு என்னால முடியாது.,innikku ennaala muDiyaadhu.,I can't today.
+26,எல்லாம்,ellaam,pron,"all, everything","எல்லாம் ரெடி, போலாம்.","ellaam reDi, pōlaam.","Everything's ready, let's go."
+27,இல்ல,illa,part,"no; is not, there isn't (written இல்லை)","இல்ல, எனக்கு வேணாம்.","illa, enakku vēNaam.","No, I don't want it."
+28,வேணும்,vēNum,verb,"want, need (written வேண்டும்)",எனக்கு ஒரு டிக்கெட் வேணும்.,enakku oru TikkeT vēNum.,I need a ticket.
+29,பேர்,pēr,noun,"people, when counting",நாங்க நாலு பேர்.,naanga naalu pēr.,There are four of us.
+30,ஒரே,orē,adj,same; just one,நாங்க ஒரே ஊரு.,naanga orē ooru.,We're from the same town.
+31,முடியும்,muDiyum,verb,"can, be able (from muDi)",நாளைக்கு வர முடியும்.,naaLaikku vara muDiyum.,I can come tomorrow.
+32,ஏன்,ēn,adv,why,ஏன் இவ்ளோ லேட்?,ēn ivLō lēT?,Why so late?
+33,மணி,maNi,noun,"hour, o'clock",மணி அஞ்சு ஆச்சு.,maNi anju aachu.,It's five o'clock.
+34,சொல்லு,sollu,verb,"say, tell (sollu; polite சொல்லுங்க)","சொல்லுங்க, என்ன வேணும்?","sollunga, enna vēNum?","Yes, what do you need?"
+35,ஆனா,aanaa,conj,but (written ஆனால்),"நல்லா இருக்கு, ஆனா காரம்.","nallaa irukku, aanaa kaaram.","It's good, but spicy."
+36,பண்ணு,paNNu,verb,"do, make (paNNu; written செய்)",இத எப்படி பண்ணுவாங்க?,idha eppaDi paNNuvaanga?,How do they make this?
+37,நீ,nee,pron,"you (to close friends, children)",நீ எப்போ வருவ?,nee eppō varuva?,When will you come?
+38,இப்படி,ippaDi,adv,"like this, this way",இத இப்படி பண்ணுங்க.,idha ippaDi paNNunga.,Do it like this.
+39,சரி,sari,interj,"OK, right, correct","சரி, நாளைக்கு போலாம்.","sari, naaLaikku pōlaam.","OK, let's go tomorrow."
+40,இருக்கு,irukku,verb,"is, there is; has (from iru, to be)",இங்க வைஃபை இருக்கு.,inga vaifai irukku.,There's WiFi here.
+41,மக்கள்,makkaL,noun,people,இங்க மக்கள் ரொம்ப நல்லவங்க.,inga makkaL romba nallavanga.,People here are really kind.
+42,இருந்து,irundhu,prep,from (a place or time),நான் கலிஃபோர்னியால இருந்து வரேன்.,naan kalifōrniyaala irundhu varēn.,I'm from California.
+43,இடம்,iDam,noun,"place, spot; room, space",உக்கார இடம் இருக்கா?,ukkaara iDam irukkaa?,Is there room to sit?
+44,முதல்,mudhal,adj,first,இது என் முதல் தடவ.,idhu en mudhal thaDava.,This is my first time.
+45,இன்னிக்கு,innikku,adv,today (written இன்று),இன்னிக்கு ரொம்ப வெயில்.,innikku romba veyil.,It's very hot today.
+46,ரெண்டு,reNDu,num,two (written இரண்டு),ரெண்டு டிக்கெட் குடுங்க.,reNDu TikkeT kuDunga.,"Two tickets, please."
+47,கொஞ்சம்,konjam,adv,"a little, a bit; softens a request",கொஞ்சம் வெயிட் பண்ணுங்க.,konjam veyiT paNNunga.,Please wait a bit.
+48,நம்ம,namma,pron,"our, including you (written நம்)",இது நம்ம ஊரு.,idhu namma ooru.,This is our town.
+49,சில,sila,adj,"some, a few",சில பேர் வரல.,sila pēr varala.,A few people didn't come.
+50,பாரு,paaru,verb,"look, see; watch (paaru; polite பாருங்க)","இங்க பாருங்க, இது தான்.","inga paarunga, idhu thaan.","Look here, this is it."
+51,பத்தி,patthi,prep,about (written பற்றி),சென்னை பத்தி சொல்லுங்க.,chennai patthi sollunga.,Tell me about Chennai.
+52,நேரம்,nēram,noun,time,"நேரம் ஆயிடுச்சு, கிளம்பணும்.","nēram aayiDuchu, kiLambaNum.","It's getting late, I need to go."
+53,போடு,pōDu,verb,"put, serve; switch on (pōDu)","ஃபேன் போடுங்க, ப்ளீஸ்.","fēn pōDunga, pLees.","Turn on the fan, please."
+54,உங்க,unga,pron,your (polite; written உங்கள்),உங்க வீடு எங்க இருக்கு?,unga veeDu enga irukku?,Where's your house?
+55,நாம,naama,pron,"we, including you (written நாம்)",நாம ஒண்ணா போலாம்.,naama oNNaa pōlaam.,Let's go together.
+56,நீங்க,neenga,pron,you (polite or plural; written நீங்கள்),நீங்க எங்க போறீங்க?,neenga enga pōreenga?,Where are you going?
+57,காலை,kaalai,noun,morning,காலைல ஆறு மணிக்கு எழுந்தேன்.,kaalaila aaru maNikku ezhundhēn.,I got up at six this morning.
+58,தமிழ்,thamizh,noun,Tamil,தமிழ் ரொம்ப அழகான மொழி.,thamizh romba azhagaana mozhi.,Tamil is a beautiful language.
+59,அப்படி,appaDi,adv,"like that, that way","அப்படி சொல்லாதீங்க, ப்ளீஸ்.","appaDi sollaadheenga, pLees.",Please don't say that.
+60,மாதிரி,maadhiri,prep,"like, similar to",இது இட்லி மாதிரி இருக்கு.,idhu iTli maadhiri irukku.,This looks like idli.
+61,தெரியும்,theriyum,verb,know; can be seen (from theri),எனக்கு வழி தெரியும்.,enakku vazhi theriyum.,I know the way.
+62,வீடு,veeDu,noun,"house, home",என் வீடு பக்கத்துல தான்.,en veeDu pakkatthula thaan.,My house is just nearby.
+63,புதுசு,pudhusu,adj,"new, a new thing (written புதிய)",இந்த ஃபோன் புதுசு.,indha fōn pudhusu.,This phone is new.
+64,பணம்,paNam,noun,money,பணம் எங்க கட்டணும்?,paNam enga kaTTaNum?,Where do I pay?
+65,அவங்க,avanga,pron,they; she (respectful) (written அவர்கள்),அவங்க இன்னும் வரல.,avanga innum varala.,They haven't come yet.
+66,உங்களுக்கு,ungaLukku,pron,"to you, for you (polite)",உங்களுக்கு என்ன வேணும்?,ungaLukku enna vēNum?,What would you like?
+67,ஆகும்,aagum,verb,"will be, will take (time, money) (from aagu)",அரை மணி நேரம் ஆகும்.,arai maNi nēram aagum.,It'll take half an hour.
+68,சின்ன,sinna,adj,"small, little (written சிறிய)",ஒரு சின்ன பிரச்சனை.,oru sinna pirachanai.,A small problem.
+69,நிறைய,niraiya,adv,"a lot, many",இங்க நிறைய கோயில் இருக்கு.,inga niraiya kōyil irukku.,There are lots of temples here.
+70,ஆமா,aamaa,interj,"yes (written ஆம், ஆமாம்)","ஆமா, நான் தான்.","aamaa, naan thaan.","Yes, it's me."
+71,குழந்தை,kuzhandhai,noun,"child, baby",குழந்தை நல்லா தூங்குது.,kuzhandhai nallaa thoongudhu.,The baby is sleeping soundly.
+72,கிடைக்கும்,kiDaikkum,verb,"is available, can get (from kiDai)",டிக்கெட் எங்க கிடைக்கும்?,TikkeT enga kiDaikkum?,Where can I get tickets?
+73,அம்மா,ammaa,noun,"mother; ma'am, to an older woman",என் அம்மா நல்லா சமைப்பாங்க.,en ammaa nallaa samaippaanga.,My mom is a good cook.
+74,உண்மை,uNmai,noun,truth,நான் உண்மையா சொல்றேன்.,naan uNmaiyaa solrēn.,I'm telling the truth.
+75,நன்றி,nandri,interj,thank you,"ரொம்ப நன்றி, அண்ணா.","romba nandri, aNNaa.","Thank you so much, anna."
+76,போதும்,pōdhum,verb,is enough (from pōdhu),"இது போதும், தேங்க்ஸ்.","idhu pōdhum, thēnks.","That's enough, thanks."
+77,வை,vai,verb,"put, keep, place (vai)",பைய இங்க வைங்க.,paiya inga vainga.,Put the bag here.
+78,திரும்ப,thirumba,adv,again; back (written மீண்டும்),திரும்ப எப்போ வருவீங்க?,thirumba eppō varuveenga?,When will you come back?
+79,இங்க,inga,adv,here (written இங்கே),இங்க ரொம்ப கூட்டம்.,inga romba kooTTam.,It's very crowded here.
+80,ஆயிரம்,aayiram,num,thousand,மொத்தம் ஆயிரம் ரூபா ஆச்சு.,mottham aayiram roobaa aachu.,It came to a thousand rupees in all.
+81,படி,paDi,verb,"study, read (paDi)",நீங்க என்ன படிச்சீங்க?,neenga enna paDicheenga?,What did you study?
+82,வழி,vazhi,noun,"way, path",ஸ்டேஷனுக்கு இது தான் வழியா?,sTēshanukku idhu thaan vazhiyaa?,Is this the way to the station?
+83,விலை,vilai,noun,price,இதோட விலை என்ன?,idhōDa vilai enna?,What's the price of this?
+84,கை,kai,noun,"hand, arm",நீங்க கைல சாப்பிடுவீங்களா?,neenga kaila saappiDuveengaLaa?,Do you eat with your hand?
+85,உன்,un,pron,your (familiar),உன் நம்பர் குடு.,un nambar kuDu.,Give me your number.
+86,காதல்,kaadhal,noun,love (romantic),இது ஒரு காதல் படம்.,idhu oru kaadhal paDam.,This is a love story.
+87,கதை,kadhai,noun,story,இந்த படத்தோட கதை என்ன?,indha paDatthōDa kadhai enna?,What's this film about?
+88,யாரும்,yaarum,pron,"nobody, with a negative",வீட்டுல யாரும் இல்ல.,veeTTula yaarum illa.,Nobody's home.
+89,இருந்துச்சு,irundhuchu,verb,was (from iru; written இருந்தது),படம் நல்லா இருந்துச்சு.,paDam nallaa irundhuchu.,The film was good.
+90,அதனால,adhanaala,conj,"so, because of that (written அதனால்)","மழை பெஞ்சுது, அதனால லேட்.","mazhai penjudhu, adhanaala lēT.","It rained, so I'm late."
+91,அப்படியே,appaDiyē,adv,just like that; as it is,அப்படியே நேரா போங்க.,appaDiyē nēraa pōnga.,Just keep going straight.
+92,வேல,vēla,noun,"work, job (written வேலை)",இன்னிக்கு வேல முடிஞ்சுதா?,innikku vēla muDinjudhaa?,Are you done with work for today?
+93,இப்போ,ippō,adv,now (written இப்போது),இப்போ நேரம் இல்ல.,ippō nēram illa.,I don't have time now.
+94,கேளு,kēLu,verb,ask; listen (kēLu; polite கேளுங்க),இந்த பாட்ட கேளுங்க.,indha paaTTa kēLunga.,Listen to this song.
+95,ரூபா,roobaa,noun,rupee (written ரூபாய்),இது அம்பது ரூபா தான்.,idhu ambadhu roobaa thaan.,This is only fifty rupees.
+96,பொண்ணு,poNNu,noun,girl; daughter (written பெண்),அவங்க பொண்ணு அமெரிக்கால இருக்கா.,avanga poNNu amerikkaala irukkaa.,Their daughter lives in America.
+97,தண்ணி,thaNNi,noun,water (written தண்ணீர்),ஒரு பாட்டில் தண்ணி குடுங்க.,oru paaTTil thaNNi kuDunga.,"A bottle of water, please."
+98,உடனே,uDanē,adv,"right away, immediately",நான் உடனே வரேன்.,naan uDanē varēn.,I'm coming right away.
+99,ஒண்ணு,oNNu,num,one (written ஒன்று),ஒண்ணு மட்டும் குடுங்க.,oNNu maTTum kuDunga.,Just give me one.
+100,மூணு,mooNu,num,three (written மூன்று),மூணு நாள் இங்க இருப்பேன்.,mooNu naaL inga iruppēn.,I'll be here three days.
+101,அதிகம்,adhigam,adv,"more, a lot",இங்க வெயில் அதிகம்.,inga veyil adhigam.,The heat is strong here.
+102,நட,naDa,verb,walk (naDa); also happen,கொஞ்சம் நடந்து போலாமா?,konjam naDandhu pōlaamaa?,Shall we walk a bit?
+103,பக்கம்,pakkam,noun,"side, direction; near",இந்த பக்கம் வாங்க.,indha pakkam vaanga.,Come this way.
+104,ரொம்ப,romba,adv,"very, a lot",இது ரொம்ப நல்லா இருக்கு.,idhu romba nallaa irukku.,This is really good.
+105,மொழி,mozhi,noun,language,உங்களுக்கு எத்தனை மொழி தெரியும்?,ungaLukku etthanai mozhi theriyum?,How many languages do you know?
+106,எடு,eDu,verb,"take, pick up (eDu)",இதுல ஒண்ணு எடுத்துக்கோங்க.,idhula oNNu eDutthukkōnga.,Take one of these.
+107,கூட்டம்,kooTTam,noun,crowd; meeting,பஸ்ல ரொம்ப கூட்டம்.,basla romba kooTTam.,The bus is really crowded.
+108,தடவ,thaDava,noun,"time, occasion (written தடவை)",இன்னொரு தடவ வாங்க.,innoru thaDava vaanga.,Come again some time.
+109,எத்தனை,etthanai,adj,how many,எத்தனை பேர் வராங்க?,etthanai pēr varaanga?,How many people are coming?
+110,குடு,kuDu,verb,give (kuDu; polite குடுங்க; written கொடு),அந்த பைய குடுங்க.,andha paiya kuDunga.,Hand me that bag.
+111,கோயில்,kōyil,noun,temple (also spelled கோவில்),இந்த கோயில் ரொம்ப பழசு.,indha kōyil romba pazhasu.,This temple is very old.
+112,முன்னாடி,munnaaDi,adv,before; in front (written முன்),சாப்பிடறதுக்கு முன்னாடி கை கழுவுங்க.,saappiDaradhukku munnaaDi kai kazhuvunga.,Wash your hands before eating.
+113,மேல,mēla,adv,"up, above, on top (written மேலே)",பை டேபிள் மேல இருக்கு.,pai TēbiL mēla irukku.,The bag is on the table.
+114,நல்லது,nalladhu,noun,a good thing; good,அது உடம்புக்கு நல்லது.,adhu uDambukku nalladhu.,That's good for your health.
+115,மழை,mazhai,noun,rain,மழை வர மாதிரி இருக்கு.,mazhai vara maadhiri irukku.,It looks like rain.
+116,பின்னாடி,pinnaaDi,adv,behind; after (written பின்),கடை கோயில் பின்னாடி இருக்கு.,kaDai kōyil pinnaaDi irukku.,The shop is behind the temple.
+117,வேற,vēra,adj,"other, another, else (written வேறு)",வேற ஏதாவது வேணுமா?,vēra ēdhaavadhu vēNumaa?,Do you need anything else?
+118,பேசு,pēsu,verb,"speak, talk (pēsu; polite பேசுங்க)",என் கூட தமிழ்லயே பேசுங்க.,en kooDa thamizhlayē pēsunga.,Speak to me only in Tamil.
+119,அவ,ava,pron,she (familiar; written அவள்),அவ ரொம்ப நல்ல பொண்ணு.,ava romba nalla poNNu.,She's a really nice girl.
+120,டாக்டர்,DaakTar,noun,doctor (written மருத்துவர்),டாக்டர் எப்போ வருவாரு?,DaakTar eppō varuvaaru?,When will the doctor come?
+121,எங்க,enga,adv,where (written எங்கே); also our,ஸ்டேஷன் எங்க இருக்கு?,sTēshan enga irukku?,Where's the station?
+122,அவருக்கு,avarukku,pron,"to him, to her (respectful)",அவருக்கு தமிழ் தெரியும்.,avarukku thamizh theriyum.,He knows Tamil.
+123,ஆறு,aaru,num,six,கடை ஆறு மணிக்கு மூடுவாங்க.,kaDai aaru maNikku mooDuvaanga.,The shop closes at six.
+124,எல்லாரும்,ellaarum,pron,everyone (written எல்லோரும்),"எல்லாரும் வந்தாச்சா, போலாமா?","ellaarum vandhaachaa, pōlaamaa?",Is everyone here? Shall we go?
+125,அப்பா,appaa,noun,father,அப்பா வீட்டுல இருக்காரு.,appaa veeTTula irukkaaru.,Dad is at home.
+126,பத்து,patthu,num,ten,பத்து ரூபா தான்.,patthu roobaa thaan.,It's only ten rupees.
+127,பேரு,pēru,noun,name (written பெயர்),அவங்க பேரு மீனா.,avanga pēru meenaa.,Her name is Meena.
+128,அங்க,anga,adv,there (written அங்கே),அங்க ஒரு கோயில் இருக்கு.,anga oru kōyil irukku.,There's a temple over there.
+129,சார்,saar,noun,sir,"சார், ஒரு சந்தேகம்.","saar, oru sandhēgam.","Sir, I have a question."
+130,ஏதாவது,ēdhaavadhu,pron,"something, anything","ஏதாவது சாப்பிடறீங்களா, சார்?","ēdhaavadhu saappiDareengaLaa, saar?","Will you have something to eat, sir?"
+131,பயணம்,payaNam,noun,"journey, trip",பயணம் எப்படி இருந்துச்சு?,payaNam eppaDi irundhuchu?,How was the trip?
+132,பக்கத்துல,pakkatthula,adv,"nearby, next to (written அருகில்)",பக்கத்துல மெடிக்கல் ஷாப் இருக்கா?,pakkatthula meDikkal shaap irukkaa?,Is there a pharmacy nearby?
+133,மாசம்,maasam,noun,month (written மாதம்),ஒரு மாசம் இங்க இருப்பேன்.,oru maasam inga iruppēn.,I'll be here for a month.
+134,மனைவி,manaivi,noun,wife,அவரோட மனைவி டீச்சர்.,avarōDa manaivi Teechar.,His wife is a teacher.
+135,பால்,paal,noun,milk,பால் இல்லாம ஒரு டீ.,paal illaama oru Tee.,One tea without milk.
+136,விடு,viDu,verb,"leave, let go; drop off (viDu)",என்ன ஸ்டேஷன்ல விடுங்க.,enna sTēshanla viDunga.,Drop me at the station.
+137,யாரு,yaaru,pron,who (written யார்),அங்க நிக்கறது யாரு?,anga nikkaradhu yaaru?,Who's that standing there?
+138,வரைக்கும்,varaikkum,prep,"until, up to, as far as (written வரை)",ஸ்டேஷன் வரைக்கும் போகணும்.,sTēshan varaikkum pōgaNum.,I need to go as far as the station.
+139,வாங்க,vaanga,verb,come (polite); welcome; also 'to buy',"வாங்க சார், எப்படி இருக்கீங்க?","vaanga saar, eppaDi irukkeenga?","Welcome, sir, how are you?"
+140,நாலு,naalu,num,four (written நான்கு),நாலு மணிக்கு வாங்க.,naalu maNikku vaanga.,Come at four o'clock.
+141,கல்யாணம்,kalyaaNam,noun,"wedding, marriage (written திருமணம்)",உங்களுக்கு கல்யாணம் ஆயிடுச்சா?,ungaLukku kalyaaNam aayiDuchaa?,Are you married?
+142,இன்னொரு,innoru,adj,"another, one more",இன்னொரு டீ குடுங்க.,innoru Tee kuDunga.,"One more tea, please."
+143,தெரியாது,theriyaadhu,verb,don't know; can't (a skill) (from theri),எனக்கு நீச்சல் தெரியாது.,enakku neechal theriyaadhu.,I can't swim.
+144,அழகா,azhagaa,adv,"beautifully, nicely (written அழகாக)",சென்னை ரொம்ப அழகா இருக்கு.,chennai romba azhagaa irukku.,Chennai is really beautiful.
+145,கடைசி,kaDaisi,adj,last,இதுதான் கடைசி பஸ்ஸா?,idhudhaan kaDaisi bassaa?,Is this the last bus?
+146,கால்,kaal,noun,"leg, foot; quarter; phone call",கால் ரொம்ப வலிக்குது.,kaal romba valikkudhu.,My leg really hurts.
+147,கீழ,keezha,adv,"down, below (written கீழே)",ஃபோன் கீழ விழுந்துடுச்சு.,fōn keezha vizhundhuDuchu.,The phone fell down.
+148,குடும்பம்,kuDumbam,noun,family,உங்க குடும்பம் எப்படி இருக்கு?,unga kuDumbam eppaDi irukku?,How's your family?
+149,தலை,thalai,noun,head,எனக்கு தலை சுத்துது.,enakku thalai sutthudhu.,I feel dizzy.
+150,நாங்க,naanga,pron,"we, not including you (written நாங்கள்)",நாங்க நாளைக்கு கிளம்பறோம்.,naanga naaLaikku kiLambarōm.,We're leaving tomorrow.
+151,ஒண்ணும்,oNNum,pron,"nothing, with a negative (written ஒன்றும்)",எனக்கு ஒண்ணும் வேணாம்.,enakku oNNum vēNaam.,I don't need anything.
+152,முக்கியம்,mukkiyam,adj,important,இது ரொம்ப முக்கியம்.,idhu romba mukkiyam.,This is really important.
+153,முதல்ல,mudhalla,adv,"first, at first (written முதலில்)","முதல்ல சாப்பிடலாம், அப்புறம் போலாம்.","mudhalla saappiDalaam, appuram pōlaam.","Let's eat first, then go."
+154,உனக்கு,unakku,pron,"to you, for you (familiar)",உனக்கு இப்போ பசிக்குதா?,unakku ippō pasikkudhaa?,Are you hungry now?
+155,கிலோ,kilō,noun,kilo,ஒரு கிலோ எவ்ளோ?,oru kilō evLō?,How much for a kilo?
+156,வருஷம்,varusham,noun,"year (written ஆண்டு, வருடம்)",போன வருஷம் வந்தேன்.,pōna varusham vandhēn.,I came last year.
+157,பாட்டு,paaTTu,noun,song (written பாடல்),இந்த பாட்டு எனக்கு ரொம்ப பிடிக்கும்.,indha paaTTu enakku romba piDikkum.,I love this song.
+158,சூப்பர்,sooppar,adj,"super, great",உங்க தமிழ் சூப்பர்!,unga thamizh sooppar!,Your Tamil is great!
+159,ரெண்டாவது,reNDaavadhu,adj,second (written இரண்டாவது),ரெண்டாவது தெருவுல இருக்கு.,reNDaavadhu theruvula irukku.,It's on the second street.
+160,எது,edhu,pron,which one,உங்க பை எது?,unga pai edhu?,Which one is your bag?
+161,அண்ணா,aNNaa,noun,older brother; polite to a man,"அண்ணா, இது எவ்ளோ?","aNNaa, idhu evLō?","Anna, how much is this?"
+162,கார்,kaar,noun,car,உங்க கார் எங்க இருக்கு?,unga kaar enga irukku?,Where's your car?
+163,கடல்,kaDal,noun,sea,கடல் ரொம்ப அழகா இருக்கு.,kaDal romba azhagaa irukku.,The sea is really beautiful.
+164,நாளைக்கு,naaLaikku,adv,tomorrow (written நாளை),நாளைக்கு மீட் பண்ணலாமா?,naaLaikku meeT paNNalaamaa?,Shall we meet tomorrow?
+165,அதுக்கு,adhukku,pron,"for that, to that (written அதற்கு)",அதுக்கு என்ன பண்ணலாம்?,adhukku enna paNNalaam?,What can we do about that?
+166,அப்போ,appō,adv,"then; so, in that case (written அப்போது)",அப்போ நாளைக்கு பாக்கலாம்.,appō naaLaikku paakkalaam.,So let's meet tomorrow.
+167,சாப்பாடு,saappaaDu,noun,"food, meal (written உணவு)","சாப்பாடு ரெடியா, அம்மா?","saappaaDu reDiyaa, ammaa?","Is the food ready, Mom?"
+168,அன்பு,anbu,noun,"love, affection, kindness",அன்பு தான் முக்கியம்.,anbu thaan mukkiyam.,Love is what matters.
+169,இனிமே,inimē,adv,from now on (written இனிமேல்),இனிமே தமிழ்ல பேசறேன்.,inimē thamizhla pēsarēn.,From now on I'll speak Tamil.
+170,நல்லா,nallaa,adv,"well, nicely (written நன்றாக)",நேத்து நல்லா தூங்குனீங்களா?,nētthu nallaa thoonguneengaLaa?,Did you sleep well last night?
+171,அப்புறம்,appuram,adv,"later; then, after that",அப்புறம் என்ன ஆச்சு?,appuram enna aachu?,Then what happened?
+172,விஷயம்,vishayam,noun,"matter, thing; news","என்ன விஷயம், சொல்லுங்க.","enna vishayam, sollunga.",What's up? Tell me.
+173,உடம்பு,uDambu,noun,body; health,உடம்பு இப்போ எப்படி இருக்கு?,uDambu ippō eppaDi irukku?,How's your health now?
+174,சாமி,saami,noun,"god, deity",நாங்க சாமி கும்பிட போறோம்.,naanga saami kumbiDa pōrōm.,We're going to pray.
+175,ராத்திரி,raatthiri,noun,night (written இரவு),நேத்து ராத்திரி லேட்டா தூங்கினேன்.,nētthu raatthiri lēTTaa thoonginēn.,I went to bed late last night.
+176,பிரச்சனை,pirachanai,noun,"problem, trouble",ஒண்ணும் பிரச்சனை இல்ல.,oNNum pirachanai illa.,No problem at all.
+177,பஸ்,bas,noun,bus (written பேருந்து),இந்த பஸ் மெரினா போகுமா?,indha bas merinaa pōgumaa?,Does this bus go to Marina?
+178,ரயில்,rayil,noun,train,ரயில் லேட்டா வருது.,rayil lēTTaa varudhu.,The train is running late.
+179,இதுக்கு,idhukku,pron,"for this, to this (written இதற்கு)",இதுக்கு எவ்ளோ ஆகும்?,idhukku evLō aagum?,How much will this cost?
+180,ஊரு,ooru,noun,town; hometown (written ஊர்),உங்க ஊரு எது?,unga ooru edhu?,Where's your hometown?
+181,தனியா,thaniyaa,adv,"alone, on one's own (written தனியாக)",நான் தனியா வந்திருக்கேன்.,naan thaniyaa vandhirukkēn.,I came on my own.
+182,ஏழு,ēzhu,num,seven,காலைல ஏழு மணிக்கு எழுந்திருப்பேன்.,kaalaila ēzhu maNikku ezhundhiruppēn.,I get up at seven in the morning.
+183,வாரம்,vaaram,noun,week,அடுத்த வாரம் ஊருக்கு போறேன்.,aDuttha vaaram oorukku pōrēn.,I'm going home next week.
+184,ஆசை,aasai,noun,"wish, desire",சென்னைய பாக்கணும்னு ரொம்ப ஆசை.,chennaiya paakkaNumnu romba aasai.,I always wanted to see Chennai.
+185,வேணாம்,vēNaam,verb,"don't want, no need (written வேண்டாம்)","சர்க்கரை வேணாம், தேங்க்ஸ்.","sarkkarai vēNaam, thēnks.","No sugar, thanks."
+186,இல்லையா,illaiyaa,part,"isn't it?, right?","நல்லா இருக்கு, இல்லையா?","nallaa irukku, illaiyaa?","It's nice, isn't it?"
+187,வலி,vali,noun,"pain, ache",எனக்கு முதுகு வலி.,enakku mudhugu vali.,I have back pain.
+188,டிவி,Tivi,noun,TV,டிவில என்ன போடறாங்க?,Tivila enna pōDaraanga?,What's on TV?
+189,தம்பி,thambi,noun,younger brother; to a young man,என் தம்பி காலேஜ் படிக்கறான்.,en thambi kaalēj paDikkaraan.,My younger brother is in college.
+190,சாயங்காலம்,saayangaalam,noun,evening (written மாலை),சாயங்காலம் பீச்சுக்கு போலாம்.,saayangaalam beechukku pōlaam.,Let's go to the beach in the evening.
+191,பதில்,padhil,noun,"answer, reply",அவரு இன்னும் பதில் சொல்லல.,avaru innum padhil sollala.,He hasn't answered yet.
+192,கருப்பு,karuppu,adj,black,எனக்கு கருப்பு கலர் வேணும்.,enakku karuppu kalar vēNum.,I want it in black.
+193,கிரிக்கெட்,kirikkeT,noun,cricket,நாளைக்கு கிரிக்கெட் மேட்ச் இருக்கு.,naaLaikku kirikkeT mēTch irukku.,There's a cricket match tomorrow.
+194,வெள்ளை,veLLai,adj,white,வெள்ளை சட்டை இருக்கா?,veLLai saTTai irukkaa?,Do you have a white shirt?
+195,எவ்ளோ,evLō,adv,how much (written எவ்வளவு),மதுரைக்கு டிக்கெட் எவ்ளோ?,madhuraikku TikkeT evLō?,How much is a ticket to Madurai?
+196,கட்டு,kaTTu,verb,pay; tie; build (kaTTu),பணம் இங்க கட்டுங்க.,paNam inga kaTTunga.,Pay here.
+197,காட்டு,kaaTTu,verb,show (kaaTTu),அந்த சட்டைய காட்டுங்க.,andha saTTaiya kaaTTunga.,Show me that shirt.
+198,ஸ்கூல்,skool,noun,school (written பள்ளி),பசங்க ஸ்கூல்ல இருக்காங்க.,pasanga skoolla irukkaanga.,The kids are at school.
+199,சாப்பிடு,saappiDu,verb,eat (saappiDu; polite சாப்பிடுங்க),"வாங்க, உக்காந்து சாப்பிடுங்க.","vaanga, ukkaandhu saappiDunga.","Come, sit down and eat."
+200,ஏற்கனவே,ērkanavē,adv,already,நான் ஏற்கனவே சாப்பிட்டேன்.,naan ērkanavē saappiTTēn.,I've already eaten.
+201,மஞ்சள்,manjaL,adj,yellow; turmeric,அந்த மஞ்சள் பை என்னோடது.,andha manjaL pai ennōDadhu.,That yellow bag is mine.
+202,வாங்கு,vaangu,verb,buy; get (vaangu),"இத வாங்குங்க, நல்லா இருக்கும்.","idha vaangunga, nallaa irukkum.","Buy this one, it's good."
+203,அஞ்சு,anju,num,five (written ஐந்து),அஞ்சு நிமிஷம் ஆகும்.,anju nimisham aagum.,It'll take five minutes.
+204,எழுது,ezhudhu,verb,write (ezhudhu),உங்க பேர இங்க எழுதுங்க.,unga pēra inga ezhudhunga.,Write your name here.
+205,மீட்டர்,meeTTar,noun,meter (in an auto),மீட்டர் போட்டு போங்க.,meeTTar pōTTu pōnga.,"Go by the meter, please."
+206,தப்பு,thappu,noun,mistake; wrong (written தவறு),"சாரி, என் தப்பு தான்.","saari, en thappu thaan.","Sorry, my mistake."
+207,எப்பவும்,eppavum,adv,always (written எப்போதும்),அவரு எப்பவும் லேட்.,avaru eppavum lēT.,He's always late.
+208,எட்டு,eTTu,num,eight,எட்டு மணிக்கு ரயில்.,eTTu maNikku rayil.,The train is at eight.
+209,கோபம்,kōbam,noun,anger,அவருக்கு ரொம்ப கோபம்.,avarukku romba kōbam.,He's very angry.
+210,பாஸ்,baas,noun,boss,என் பாஸ் ரொம்ப நல்லவரு.,en baas romba nallavaru.,My boss is really nice.
+211,ஃப்ரெண்ட்,freND,noun,"friend (written நண்பர், நண்பன்)",இவன் என் ஃப்ரெண்ட்.,ivan en freND.,This is my friend.
+212,கண்ணு,kaNNu,noun,eye (written கண்),என் கண்ணு எரியுது.,en kaNNu eriyudhu.,My eyes are burning.
+213,பழசு,pazhasu,adj,"old, an old thing (written பழைய)",இந்த வீடு ரொம்ப பழசு.,indha veeDu romba pazhasu.,This house is very old.
+214,ஞாபகம்,nyaabagam,noun,memory; remembering,உங்க பேரு ஞாபகம் இருக்கு.,unga pēru nyaabagam irukku.,I remember your name.
+215,வயசு,vayasu,noun,age (written வயது),உங்க பையனுக்கு என்ன வயசு?,unga paiyanukku enna vayasu?,How old is your son?
+216,நூறு,nooru,num,hundred,நூறு ரூபா ஆகும்.,nooru roobaa aagum.,It'll be a hundred rupees.
+217,இதோ,idhō,interj,"here it is, here you go",இதோ உங்க டீ.,idhō unga Tee.,Here's your tea.
+218,கேள்வி,kēLvi,noun,question,ஒரு கேள்வி கேக்கலாமா?,oru kēLvi kēkkalaamaa?,Can I ask a question?
+219,பிடிக்கும்,piDikkum,verb,"like (from piDi; enakku piDikkum, I like)",எனக்கு காபி பிடிக்கும்.,enakku kaapi piDikkum.,I like coffee.
+220,நேத்து,nētthu,adv,yesterday (written நேற்று),நேத்து நல்ல மழை.,nētthu nalla mazhai.,It rained hard yesterday.
+221,என்னோட,ennōDa,pron,"my, mine (written என்னுடைய)",இது என்னோட பை.,idhu ennōDa pai.,This is my bag.
+222,யாராவது,yaaraavadhu,pron,"someone, anyone",யாராவது ஹெல்ப் பண்ணுங்க!,yaaraavadhu help paNNunga!,Someone help!
+223,சும்மா,summaa,adv,"just, for no reason; for free",சும்மா தான் கேட்டேன்.,summaa thaan kēTTēn.,I was just asking.
+224,வார்த்தை,vaartthai,noun,word,இந்த வார்த்தைக்கு என்ன அர்த்தம்?,indha vaartthaikku enna arttham?,What does this word mean?
+225,சந்தோஷம்,sandhōsham,noun,happiness; glad (written மகிழ்ச்சி),உங்கள பாத்தது ரொம்ப சந்தோஷம்.,ungaLa paatthadhu romba sandhōsham.,So glad to have met you.
+226,நம்பர்,nambar,noun,number; phone number,உங்க நம்பர் குடுங்க.,unga nambar kuDunga.,Give me your number.
+227,கடை,kaDai,noun,shop,கடை இப்போ தொறந்திருக்கா?,kaDai ippō thorandhirukkaa?,Is the shop open now?
+228,பொய்,poy,noun,lie,எனக்கு பொய் பிடிக்காது.,enakku poy piDikkaadhu.,I don't like lies.
+229,ஏன்னா,ēnnaa,conj,because (written ஏனென்றால்),"நான் வரல, ஏன்னா உடம்பு சரியில்ல.","naan varala, ēnnaa uDambu sariyilla.",I didn't come because I was unwell.
+230,மீன்,meen,noun,fish,இங்க மீன் குழம்பு ஃபேமஸ்.,inga meen kuzhambu fēmas.,The fish curry here is famous.
+231,பச்சை,pachai,adj,green,பச்சை கலர் உங்களுக்கு நல்லா இருக்கும்.,pachai kalar ungaLukku nallaa irukkum.,Green will look good on you.
+232,அண்ணன்,aNNan,noun,older brother (talking about him),என் அண்ணன் டாக்டர்.,en aNNan DaakTar.,My older brother is a doctor.
+233,அர்த்தம்,arttham,noun,meaning,அதோட அர்த்தம் புரியல.,adhōDa arttham puriyala.,I don't get what it means.
+234,காலேஜ்,kaalēj,noun,college (written கல்லூரி),நான் காலேஜ்ல கம்ப்யூட்டர் படிச்சேன்.,naan kaalējla kampyooTTar paDichēn.,I studied computers in college.
+235,மருந்து,marundhu,noun,medicine,இந்த மருந்து காலைல சாப்பிடணும்.,indha marundhu kaalaila saappiDaNum.,Take this medicine in the morning.
+236,மறுபடியும்,marubaDiyum,adv,again,மறுபடியும் ஒரு தடவ சொல்லுங்க.,marubaDiyum oru thaDava sollunga.,Say it one more time.
+237,கவலை,kavalai,noun,worry,ஒண்ணும் கவலை வேணாம்.,oNNum kavalai vēNaam.,Don't worry at all.
+238,சரியா,sariyaa,adv,"properly, correctly; OK?",நீங்க சரியா சொன்னீங்க.,neenga sariyaa sonneenga.,You said it right.
+239,நினை,ninai,verb,think (ninai),நான் அப்படி நினைக்கல.,naan appaDi ninaikkala.,I didn't think so.
+240,சந்தேகம்,sandhēgam,noun,doubt; a question,எனக்கு ஒரு சந்தேகம்.,enakku oru sandhēgam.,I have a question.
+241,குடி,kuDi,verb,drink (kuDi; polite குடிங்க),கொஞ்சம் தண்ணி குடிங்க.,konjam thaNNi kuDinga.,Drink some water.
+242,சம்பளம்,sambaLam,noun,"salary, pay",சம்பளம் எப்போ வரும்?,sambaLam eppō varum?,When does the salary come in?
+243,பயம்,bayam,noun,fear,எனக்கு நாய்னா பயம்.,enakku naaynaa bayam.,I'm scared of dogs.
+244,அக்கா,akkaa,noun,older sister; polite to a woman,"அக்கா, ரெண்டு தோசை குடுங்க.","akkaa, reNDu thōsai kuDunga.","Akka, two dosas please."
+245,உப்பு,uppu,noun,salt,உப்பு கொஞ்சம் கம்மியா இருக்கு.,uppu konjam kammiyaa irukku.,It needs a little more salt.
+246,லட்சம்,laTcham,num,"lakh, one hundred thousand",இந்த கார் பத்து லட்சம்.,indha kaar patthu laTcham.,This car costs ten lakh.
+247,ஹெல்ப்,help,noun,help (written உதவி),ஒரு ஹெல்ப் பண்ண முடியுமா?,oru help paNNa muDiyumaa?,Could you do me a favor?
+248,ஃபோன்,fōn,noun,phone (written தொலைபேசி),என் ஃபோன்ல சார்ஜ் இல்ல.,en fōnla chaarj illa.,My phone's battery is dead.
+249,வெளிய,veLiya,adv,"outside, out (written வெளியே)",வெளிய ரொம்ப வெயில்.,veLiya romba veyil.,It's very hot outside.
+250,கம்பெனி,kambeni,noun,company (written நிறுவனம்),நீங்க எந்த கம்பெனில வேல பாக்கறீங்க?,neenga endha kambenila vēla paakkareenga?,Which company do you work for?
+251,பாதி,paadhi,noun,half,பாதி மட்டும் குடுங்க.,paadhi maTTum kuDunga.,Just give me half.
+252,டீ,Tee,noun,tea (written தேநீர்),"ரெண்டு டீ, சர்க்கரை கம்மியா.","reNDu Tee, sarkkarai kammiyaa.","Two teas, less sugar."
+253,இங்கிலீஷ்,ingileesh,noun,English,அத இங்கிலீஷ்ல சொல்லுங்க.,adha ingileeshla sollunga.,Say that in English.
+254,விளையாடு,viLaiyaaDu,verb,play (viLaiyaaDu),நீங்க கிரிக்கெட் விளையாடுவீங்களா?,neenga kirikkeT viLaiyaaDuveengaLaa?,Do you play cricket?
+255,இவ்ளோ,ivLō,adv,"this much, so much (written இவ்வளவு)",இது ஏன் இவ்ளோ காரம்?,idhu ēn ivLō kaaram?,Why is this so spicy?
+256,தேடு,thēDu,verb,"search, look for (thēDu)",எல்லா இடத்துலயும் தேடுனேன்.,ellaa iDatthulayum thēDunēn.,I looked everywhere.
+257,ரோடு,rōDu,noun,road (written சாலை),இந்த ரோடுல நேரா போங்க.,indha rōDula nēraa pōnga.,Go straight down this road.
+258,காசு,kaasu,noun,money; coin (written பணம்),என்கிட்ட காசு இல்ல.,enkiTTa kaasu illa.,I don't have any money.
+259,தெரியல,theriyala,verb,don't know (written தெரியவில்லை),"சாரி, எனக்கு தெரியல.","saari, enakku theriyala.","Sorry, I don't know."
+260,மாமா,maamaa,noun,uncle (mother's brother); polite to an older man,"மாமா, எப்படி இருக்கீங்க?","maamaa, eppaDi irukkeenga?","Uncle, how are you?"
+261,மாத்து,maatthu,verb,change (maatthu; written மாற்று),"என் ரூம மாத்துங்க, ப்ளீஸ்.","en rooma maatthunga, pLees.",Please change my room.
+262,வணக்கம்,vaNakkam,interj,hello (respectful); also goodbye,"வணக்கம், எப்படி இருக்கீங்க?","vaNakkam, eppaDi irukkeenga?","Hello, how are you?"
+263,ஹீரோ,heerō,noun,"hero, male film star",ரஜினி தான் பெரிய ஹீரோ.,rajini thaan periya heerō.,Rajini is the biggest star.
+264,வந்தேன்,vandhēn,verb,"I came (from vaa, come)",நேத்து தான் சென்னைக்கு வந்தேன்.,nētthu thaan chennaikku vandhēn.,I only got to Chennai yesterday.
+265,காத்து,kaatthu,noun,"wind, breeze (written காற்று)",கடல் காத்து நல்லா இருக்கு.,kaDal kaatthu nallaa irukku.,The sea breeze feels nice.
+266,அரை,arai,adj,half (before a measure),அரை கிலோ தக்காளி குடுங்க.,arai kilō thakkaaLi kuDunga.,"Half a kilo of tomatoes, please."
+267,பேங்க்,bēnk,noun,bank (written வங்கி),பேங்க் எத்தனை மணிக்கு தொறக்கும்?,bēnk etthanai maNikku thorakkum?,What time does the bank open?
+268,வண்டி,vaNDi,noun,"vehicle; any car, bike or cart",வண்டிய எங்க நிறுத்தணும்?,vaNDiya enga nirutthaNum?,Where should I park?
+269,சிவப்பு,sivappu,adj,red,அந்த சிவப்பு புடவை எவ்ளோ?,andha sivappu puDavai evLō?,How much is that red sari?
+270,இருக்கேன்,irukkēn,verb,"I am (from iru, to be)",நான் ஹோட்டல்ல இருக்கேன்.,naan hōTTalla irukkēn.,I'm at the hotel.
+271,நில்லு,nillu,verb,"stand; stop, wait (nillu; written நில்)",கொஞ்சம் இங்க நில்லுங்க.,konjam inga nillunga.,Stand here for a moment.
+272,இருக்காங்க,irukkaanga,verb,they are; he or she is (respectful),அம்மா வீட்டுல இருக்காங்க.,ammaa veeTTula irukkaanga.,Mom is at home.
+273,அவ்ளோ,avLō,adv,"that much, so (written அவ்வளவு)",அவ்ளோ தூரம் இல்ல.,avLō thooram illa.,It's not that far.
+274,அரிசி,arisi,noun,rice (uncooked),ஒரு கிலோ அரிசி எவ்ளோ?,oru kilō arisi evLō?,How much is a kilo of rice?
+275,கெட்ட,keTTa,adj,bad (before a noun),இது கெட்ட வார்த்தையா?,idhu keTTa vaartthaiyaa?,Is this a bad word?
+276,பையன்,paiyan,noun,boy; son,உங்க பையன் என்ன படிக்கறான்?,unga paiyan enna paDikkaraan?,What is your son studying?
+277,எப்போ,eppō,adv,when (written எப்போது),பஸ் எப்போ வரும்?,bas eppō varum?,When will the bus come?
+278,கலர்,kalar,noun,color (written நிறம்),இந்த கலர் நல்லா இருக்கு.,indha kalar nallaa irukku.,This color looks nice.
+279,சூடு,sooDu,noun,heat; hot,டீ ரொம்ப சூடு.,Tee romba sooDu.,The tea is very hot.
+280,மற,mara,verb,forget (mara),"சாரி, நான் மறந்துட்டேன்.","saari, naan marandhuTTēn.","Sorry, I forgot."
+281,தெரு,theru,noun,street,அடுத்த தெருவுல திரும்புங்க.,aDuttha theruvula thirumbunga.,Turn at the next street.
+282,பூ,poo,noun,flower,அம்மாவுக்கு பூ வாங்கலாம்.,ammaavukku poo vaangalaam.,Let's buy flowers for Mom.
+283,தூரம்,thooram,noun,distance; far,ஸ்டேஷன் இங்க இருந்து எவ்ளோ தூரம்?,sTēshan inga irundhu evLō thooram?,How far is the station from here?
+284,தீபாவளி,dheebaavaLi,noun,Diwali,தீபாவளிக்கு என்ன பண்ணுவீங்க?,dheebaavaLikku enna paNNuveenga?,What do you do for Diwali?
+285,ஓடு,ōDu,verb,run (ōDu),"ஓடுங்க, பஸ் வருது!","ōDunga, bas varudhu!","Run, the bus is coming!"
+286,தங்கு,thangu,verb,"stay, put up (thangu)",இங்க ஒரு வாரம் தங்குவேன்.,inga oru vaaram thanguvēn.,I'll stay here a week.
+287,ஸ்டேஷன்,sTēshan,noun,station (written நிலையம்),ஸ்டேஷனுக்கு எப்படி போகணும்?,sTēshanukku eppaDi pōgaNum?,How do I get to the station?
+288,பாட்டி,paaTTi,noun,grandmother,பாட்டி ஒரு கதை சொன்னாங்க.,paaTTi oru kadhai sonnaanga.,Grandma told a story.
+289,சுத்தம்,suttham,adj,clean,ரூம் சுத்தமா இருக்கு.,room sutthamaa irukku.,The room is clean.
+290,சர்க்கரை,sarkkarai,noun,sugar,சர்க்கரை இல்லாம ஒரு காபி.,sarkkarai illaama oru kaapi.,One coffee without sugar.
+291,நாய்,naay,noun,dog,அந்த நாய் கடிக்குமா?,andha naay kaDikkumaa?,Does that dog bite?
+292,ஓட்டு,ōTTu,verb,"drive, ride (ōTTu)",கொஞ்சம் மெதுவா ஓட்டுங்க.,konjam medhuvaa ōTTunga.,"Drive a bit slower, please."
+293,ரெடி,reDi,adj,ready (written தயார்),"நான் ரெடி, போலாமா?","naan reDi, pōlaamaa?","I'm ready, shall we go?"
+294,கண்டிப்பா,kaNDippaa,adv,"definitely, for sure (written கண்டிப்பாக)",நாளைக்கு கண்டிப்பா வரேன்.,naaLaikku kaNDippaa varēn.,I'll definitely come tomorrow.
+295,தாத்தா,thaatthaa,noun,grandfather,தாத்தா தினமும் நடப்பாரு.,thaatthaa thinamum naDappaaru.,Grandpa walks every day.
+296,டிக்கெட்,TikkeT,noun,ticket (written பயணச்சீட்டு),டிக்கெட் எங்க வாங்கணும்?,TikkeT enga vaangaNum?,Where do I buy a ticket?
+297,பழம்,pazham,noun,fruit,என்ன பழம் இருக்கு?,enna pazham irukku?,What fruit do you have?
+298,வீட்டுக்காரர்,veeTTukkaarar,noun,husband (polite; written கணவர்),உங்க வீட்டுக்காரர் எங்க?,unga veeTTukkaarar enga?,Where's your husband?
+299,பாக்கலாம்,paakkalaam,verb,let's see; see you (from paaru),"அப்புறம் பாக்கலாம், பை.","appuram paakkalaam, pai.","See you later, bye."
+300,கிட்ட,kiTTa,prep,"near; to, with (a person)",அந்த அண்ணாகிட்ட கேளுங்க.,andha aNNaakiTTa kēLunga.,Ask that man.
+301,சீக்கிரம்,seekkiram,adv,"quickly, soon, early","சீக்கிரம் வாங்க, பஸ் வந்துடுச்சு!","seekkiram vaanga, bas vandhuDuchu!","Hurry, the bus is here!"
+302,ஆட்டோ,aaTTō,noun,auto-rickshaw,"ஆட்டோல போலாமா, இல்ல நடக்கலாமா?","aaTTōla pōlaamaa, illa naDakkalaamaa?","Shall we take an auto, or walk?"
+303,இலை,ilai,noun,leaf; banana leaf for meals,இலைல சாப்பாடு போடுவாங்க.,ilaila saappaaDu pōDuvaanga.,They serve meals on a banana leaf.
+304,திரும்பு,thirumbu,verb,turn; go back (thirumbu),அடுத்த தெருவுல ரைட்ல திரும்புங்க.,aDuttha theruvula raiTla thirumbunga.,Turn right at the next street.
+305,அனுப்பு,anuppu,verb,send (anuppu),அட்ரஸ மெசேஜ்ல அனுப்புங்க.,aDrasa mesējla anuppunga.,Text me the address.
+306,ஃபோட்டோ,fōTTō,noun,photo (written புகைப்படம்),ஒரு ஃபோட்டோ எடுக்கலாமா?,oru fōTTō eDukkalaamaa?,Can I take a photo?
+307,ட்ராஃபிக்,Traafik,noun,traffic,இந்த நேரத்துல ட்ராஃபிக் ஜாஸ்தி.,indha nēratthula Traafik jaasthi.,There's heavy traffic at this hour.
+308,உள்ள,uLLa,adv,"inside, in (written உள்ளே)","உள்ள வாங்க, உக்காருங்க.","uLLa vaanga, ukkaarunga.",Come in and have a seat.
+309,ஒண்ணா,oNNaa,adv,together (written ஒன்றாக),எல்லாரும் ஒண்ணா சாப்பிடலாம்.,ellaarum oNNaa saappiDalaam.,Let's all eat together.
+310,ரைட்,raiT,noun,right (written வலது),அடுத்த சிக்னல்ல ரைட் எடுங்க.,aDuttha siknalla raiT eDunga.,Take a right at the next signal.
+311,ஆளு,aaLu,noun,"person, guy (written ஆள்)",அந்த ஆளு யாரு?,andha aaLu yaaru?,Who's that guy?
+312,ஃப்ரீ,free,adj,"free (no cost, or not busy)",இந்த தண்ணி ஃப்ரீயா?,indha thaNNi freeyaa?,Is this water free?
+313,நிமிஷம்,nimisham,noun,minute (written நிமிடம்),ரெண்டு நிமிஷம் வெயிட் பண்ணுங்க.,reNDu nimisham veyiT paNNunga.,Please wait two minutes.
+314,பிடிச்ச,piDicha,adj,"favorite, that one likes (written பிடித்த)",உங்களுக்கு பிடிச்ச சாப்பாடு எது?,ungaLukku piDicha saappaaDu edhu?,What's your favorite food?
+315,முட்டை,muTTai,noun,egg,ஒரு முட்டை தோசை குடுங்க.,oru muTTai thōsai kuDunga.,"One egg dosa, please."
+316,தூக்கம்,thookkam,noun,sleep,எனக்கு தூக்கம் வருது.,enakku thookkam varudhu.,I'm getting sleepy.
+317,வயிறு,vayiru,noun,stomach,எனக்கு வயிறு சரியில்ல.,enakku vayiru sariyilla.,My stomach is upset.
+318,செம,sema,adv,awesome; really (slang),இந்த படம் செம!,indha paDam sema!,This film is awesome!
+319,ரூம்,room,noun,room (written அறை),ரூம்ல ஏசி இருக்கா?,roomla ēsi irukkaa?,Is there AC in the room?
+320,அவசரம்,avasaram,noun,"hurry, urgency","அவசரம் இல்ல, மெதுவா பண்ணுங்க.","avasaram illa, medhuvaa paNNunga.","No hurry, take your time."
+321,ஏறு,ēru,verb,"get on, climb (ēru)",சீக்கிரம் பஸ்ல ஏறுங்க!,seekkiram basla ērunga!,"Get on the bus, quick!"
+322,காபி,kaapi,noun,coffee,ஃபில்டர் காபி கிடைக்குமா?,filTar kaapi kiDaikkumaa?,Can I get a filter coffee?
+323,கார்டு,kaarDu,noun,"card (bank card, ID card)",கார்டுல பணம் கட்டலாமா?,kaarDula paNam kaTTalaamaa?,Can I pay by card?
+324,மூடு,mooDu,verb,"close, shut (mooDu)",கடை எப்போ மூடுவீங்க?,kaDai eppō mooDuveenga?,When do you close?
+325,இருபது,irubadhu,num,twenty,இருபது ரூபா குடுங்க.,irubadhu roobaa kuDunga.,Give me twenty rupees.
+326,மார்க்கெட்,maarkkeT,noun,market (written சந்தை),காய்கறி மார்க்கெட்ல வாங்கலாம்.,kaaykari maarkkeTla vaangalaam.,We can buy vegetables at the market.
+327,தொற,thora,verb,open (thora; written திற),ஜன்னல கொஞ்சம் தொறங்க.,jannala konjam thoranga.,Open the window a little.
+328,பை,pai,noun,bag,ஒரு பை குடுங்க.,oru pai kuDunga.,Could I have a bag?
+329,வெயில்,veyil,noun,sunshine; the heat,வெயில்ல ரொம்ப நேரம் நிக்காதீங்க.,veyilla romba nēram nikkaadheenga.,Don't stand in the sun too long.
+330,ஒருவேளை,oruvēLai,adv,"maybe, perhaps",ஒருவேளை நாளைக்கு மழை வரலாம்.,oruvēLai naaLaikku mazhai varalaam.,Maybe it'll rain tomorrow.
+331,குளிர்,kuLir,noun,cold (weather),ராத்திரி கொஞ்சம் குளிரா இருக்கு.,raatthiri konjam kuLiraa irukku.,It's a bit cold at night.
+332,நெட்,neT,noun,"internet, mobile data",இங்க நெட் கிடைக்கல.,inga neT kiDaikkala.,There's no signal here.
+333,ஆஃபீஸ்,aafees,noun,office (written அலுவலகம்),நான் ஆஃபீஸ் போறேன்.,naan aafees pōrēn.,I'm going to the office.
+334,பசி,pasi,noun,hunger,எனக்கு ரொம்ப பசி.,enakku romba pasi.,I'm really hungry.
+335,இருக்கா,irukkaa,verb,"is there?, do you have? (from iru)",சூடா டீ இருக்கா?,sooDaa Tee irukkaa?,Is there hot tea?
+336,தேங்காய்,thēngaay,noun,coconut,ஒரு தேங்காய் எவ்ளோ?,oru thēngaay evLō?,How much for one coconut?
+337,பொங்கல்,pongal,noun,pongal (rice and lentil dish); harvest festival,பொங்கலுக்கு ஊருக்கு போறேன்.,pongalukku oorukku pōrēn.,I'm going home for Pongal.
+338,சட்டை,saTTai,noun,shirt,இந்த சட்டை எவ்ளோ?,indha saTTai evLō?,How much is this shirt?
+339,போச்சு,pōchu,verb,it's gone; it's lost (from pō),"ஐயோ, என் பை போச்சு!","aiyō, en pai pōchu!","Oh no, my bag is gone!"
+340,டேய்,Dēy,interj,hey (to a male friend; rough),"டேய், சீக்கிரம் வா!","Dēy, seekkiram vaa!","Hey, come quick!"
+341,தக்காளி,thakkaaLi,noun,tomato,தக்காளி கிலோ எவ்ளோ?,thakkaaLi kilō evLō?,How much is a kilo of tomatoes?
+342,நீல,neela,adj,blue (noun நீலம்),நீல கலர் சட்டை குடுங்க.,neela kalar saTTai kuDunga.,"A blue shirt, please."
+343,ஆரம்பி,aarambi,verb,"start, begin (aarambi)",படம் எப்போ ஆரம்பிக்கும்?,paDam eppō aarambikkum?,When does the film start?
+344,இறங்கு,irangu,verb,"get off, get down (irangu)",பஸ்ல இருந்து மெதுவா இறங்குங்க.,basla irundhu medhuvaa irangunga.,Get off the bus carefully.
+345,புரியுது,puriyudhu,verb,understand (from puri; written புரிகிறது),இப்போ எனக்கு புரியுது.,ippō enakku puriyudhu.,Now I understand.
+346,லீவு,leevu,noun,"day off, holiday, leave",நாளைக்கு எனக்கு லீவு.,naaLaikku enakku leevu.,I have tomorrow off.
+347,பைக்,baik,noun,motorbike,என் பைக்ல போலாம்.,en baikla pōlaam.,Let's go on my bike.
+348,கஷ்டம்,kashTam,adj,"hard, difficult; hardship",தமிழ் கொஞ்சம் கஷ்டம்.,thamizh konjam kashTam.,Tamil is a bit hard.
+349,மோசம்,mōsam,adj,"bad, awful",ட்ராஃபிக் ரொம்ப மோசம்.,Traafik romba mōsam.,The traffic is awful.
+350,ஐயோ,aiyō,interj,"oh no!, oh dear","ஐயோ, பஸ் போயிடுச்சு!","aiyō, bas pōyiDuchu!","Oh no, the bus has gone!"
+351,டைம்,Taim,noun,"time (loanword, very common)",இப்போ டைம் என்ன?,ippō Taim enna?,What's the time now?
+352,கம்ப்யூட்டர்,kampyooTTar,noun,computer (written கணினி),என் கம்ப்யூட்டர் வேல செய்யல.,en kampyooTTar vēla seyyala.,My computer isn't working.
+353,பிடிக்கல,piDikkala,verb,don't like (written பிடிக்கவில்லை),எனக்கு இந்த படம் பிடிக்கல.,enakku indha paDam piDikkala.,I didn't like this film.
+354,துணி,thuNi,noun,"cloth, clothes",துணிக்கடை எங்க இருக்கு?,thuNikkaDai enga irukku?,Where's the clothes shop?
+355,வேகமா,vēgamaa,adv,"fast, quickly (written வேகமாக)",அவரு ரொம்ப வேகமா ஓட்டறாரு.,avaru romba vēgamaa ōTTaraaru.,He drives really fast.
+356,சத்தமா,satthamaa,adv,loudly,கொஞ்சம் சத்தமா பேசுங்க.,konjam satthamaa pēsunga.,Please speak a little louder.
+357,ஓகே,ōkē,interj,okay,"ஓகே, நாளைக்கு பாக்கலாம்.","ōkē, naaLaikku paakkalaam.","Okay, see you tomorrow."
+358,இட்லி,iTli,noun,"idli, steamed rice cake",காலைல இட்லி சாப்பிட்டேன்.,kaalaila iTli saappiTTēn.,I had idli this morning.
+359,பில்,bil,noun,"bill, check",பில் எவ்ளோ ஆச்சு?,bil evLō aachu?,How much is the bill?
+360,வெங்காயம்,vengaayam,noun,onion,வெங்காயம் இல்லாம பண்ணுங்க.,vengaayam illaama paNNunga.,Make it without onion.
+361,காய்ச்சல்,kaaychal,noun,fever,குழந்தைக்கு காய்ச்சல் இருக்கு.,kuzhandhaikku kaaychal irukku.,The child has a fever.
+362,நிறுத்து,nirutthu,verb,stop (a vehicle or an action) (nirutthu),"அண்ணா, ஓரமா நிறுத்துங்க.","aNNaa, ōramaa nirutthunga.","Anna, pull over to the side."
+363,கத்துக்கோ,katthukkō,verb,learn (katthukkō; written கற்றுக்கொள்),"தமிழ் கத்துக்கோங்க, ஈஸி தான்.","thamizh katthukkōnga, eesi thaan.","Learn Tamil, it's easy!"
+364,சிக்கன்,chikkan,noun,"chicken, as food (written கோழி)",சிக்கன் பிரியாணி இருக்கா?,chikkan biriyaaNi irukkaa?,Do you have chicken biryani?
+365,கூப்பிடு,kooppiDu,verb,call (someone) (kooppiDu),ஒரு ஆட்டோ கூப்பிடுங்க.,oru aaTTō kooppiDunga.,Please call an auto.
+366,போறேன்,pōrēn,verb,"I'm going (from pō, go)",நான் கடைக்கு போறேன்.,naan kaDaikku pōrēn.,I'm going to the shop.
+367,சீட்,seeT,noun,seat,இந்த சீட்ல யாராவது இருக்காங்களா?,indha seeTla yaaraavadhu irukkaangaLaa?,Is anyone sitting here?
+368,சிரி,siri,verb,"laugh, smile (siri)",நீங்க ஏன் சிரிக்கறீங்க?,neenga ēn sirikkareenga?,Why are you laughing?
+369,ஹோட்டல்,hōTTal,noun,restaurant; hotel (sign உணவகம்),இந்த ஹோட்டல்ல சாப்பாடு நல்லா இருக்கும்.,indha hōTTalla saappaaDu nallaa irukkum.,The food at this restaurant is good.
+370,சமை,samai,verb,cook (samai),இன்னிக்கு யாரு சமைக்கறாங்க?,innikku yaaru samaikkaraanga?,Who's cooking today?
+371,நடுவுல,naDuvula,adv,"in the middle, between (written நடுவில்)",ரோடு நடுவுல நிக்காதீங்க.,rōDu naDuvula nikkaadheenga.,Don't stand in the middle of the road.
+372,லெஃப்ட்,lefT,noun,left (written இடது),லெஃப்ட்ல ஒரு கடை இருக்கு.,lefTla oru kaDai irukku.,There's a shop on the left.
+373,முடிஞ்சுது,muDinjudhu,verb,"it's finished, it's over (from muDi)",படம் இப்போ தான் முடிஞ்சுது.,paDam ippō thaan muDinjudhu.,The film just finished.
+374,ஹாஸ்பிடல்,haaspiTal,noun,hospital (written மருத்துவமனை),பக்கத்துல ஹாஸ்பிடல் இருக்கா?,pakkatthula haaspiTal irukkaa?,Is there a hospital nearby?
+375,மேடம்,mēDam,noun,"madam, ma'am","மேடம், ஒரு டிக்கெட் குடுங்க.","mēDam, oru TikkeT kuDunga.","Madam, one ticket please."
+376,கிழமை,kizhamai,noun,day of the week,எந்த கிழமை வருவீங்க?,endha kizhamai varuveenga?,Which day will you come?
+377,பிரியாணி,biriyaaNi,noun,biryani,இங்க பிரியாணி ஃபேமஸ்.,inga biriyaaNi fēmas.,The biryani here is famous.
+378,ஆச்சு,aachu,verb,happened; is done (from aagu),"டைம் ஆச்சு, கிளம்பலாம்.","Taim aachu, kiLambalaam.","It's time, let's go."
+379,ஃப்ளைட்,fLaiT,noun,flight (written விமானம்),என் ஃப்ளைட் ராத்திரி பத்து மணிக்கு.,en fLaiT raatthiri patthu maNikku.,My flight is at ten at night.
+380,சனிக்கிழமை,sanikkizhamai,noun,Saturday,சனிக்கிழமை ஃப்ரீயா இருக்கீங்களா?,sanikkizhamai freeyaa irukkeengaLaa?,Are you free on Saturday?
+381,தங்கச்சி,thangachi,noun,younger sister (written தங்கை),என் தங்கச்சி சென்னைல இருக்கா.,en thangachi chennaila irukkaa.,My younger sister lives in Chennai.
+382,புடவை,puDavai,noun,sari (written சேலை),அம்மாவுக்கு ஒரு புடவை வாங்கணும்.,ammaavukku oru puDavai vaangaNum.,I need to buy a sari for my mom.
+383,கம்மி,kammi,adj,"less, low; cheap (written குறைவு)",இங்க விலை கம்மி.,inga vilai kammi.,Prices are low here.
+384,காய்கறி,kaaykari,noun,vegetables,நான் காய்கறி மட்டும் சாப்பிடுவேன்.,naan kaaykari maTTum saappiDuvēn.,I only eat vegetables.
+385,கதவு,kadhavu,noun,door,கதவ கொஞ்சம் மூடுங்க.,kadhava konjam mooDunga.,Please close the door.
+386,பசங்க,pasanga,noun,kids; guys,பசங்க ஸ்கூலுக்கு போயிட்டாங்க.,pasanga skoolukku pōyiTTaanga.,The kids have gone to school.
+387,இல்லன்னா,illannaa,conj,"otherwise, or else","சீக்கிரம் வாங்க, இல்லன்னா பஸ் போயிடும்.","seekkiram vaanga, illannaa bas pōyiDum.","Hurry, or the bus will leave."
+388,முப்பது,muppadhu,num,thirty,முப்பது நிமிஷத்துல வரேன்.,muppadhu nimishatthula varēn.,I'll come in thirty minutes.
+389,தோசை,thōsai,noun,"dosa, thin rice crepe",ஒரு மசால் தோசை குடுங்க.,oru masaal thōsai kuDunga.,"One masala dosa, please."
+390,ஒம்பது,ombadhu,num,nine (written ஒன்பது),ஒம்பது மணிக்கு ஆஃபீஸ்.,ombadhu maNikku aafees.,Office starts at nine.
+391,சொன்னாங்க,sonnaanga,verb,they said; he or she said (from sollu),அவங்க நாளைக்கு வரேன்னு சொன்னாங்க.,avanga naaLaikku varēnnu sonnaanga.,She said she'd come tomorrow.
+392,சாரி,saari,interj,sorry,"சாரி, தெரியாம பண்ணிட்டேன்.","saari, theriyaama paNNiTTēn.","Sorry, I didn't mean to."
+393,மெதுவா,medhuvaa,adv,"slowly, gently (written மெதுவாக)","மெதுவா சாப்பிடுங்க, அவசரம் இல்ல.","medhuvaa saappiDunga, avasaram illa.","Eat slowly, there's no hurry."
+394,ருசி,rusi,noun,"taste, flavor (written சுவை)",இந்த சாம்பார் ருசியா இருக்கு.,indha saambaar rusiyaa irukku.,This sambar is tasty.
+395,இருங்க,irunga,verb,wait; stay (polite; from iru),நீங்க இங்கயே இருங்க.,neenga ingayē irunga.,You stay right here.
+396,தயிர்,thayir,noun,"yogurt, curd",தயிர் சாதம் இருக்கா?,thayir saadham irukkaa?,Do you have curd rice?
+397,இனிப்பு,inippu,noun,"sweet, sweetness",இனிப்பு ரொம்ப ஜாஸ்தி.,inippu romba jaasthi.,It's far too sweet.
+398,மத்தியானம்,matthiyaanam,noun,"afternoon, midday (written மதியம்)",மத்தியானம் வீட்டுல இருப்பேன்.,matthiyaanam veeTTula iruppēn.,I'll be home in the afternoon.
+399,தூங்கு,thoongu,verb,sleep (thoongu),"தூங்குங்க, நாளைக்கு பேசலாம்.","thoongunga, naaLaikku pēsalaam.","Go to sleep, we'll talk tomorrow."
+400,போலாம்,pōlaam,verb,let's go; can go (from pō),நாம எப்போ போலாம்?,naama eppō pōlaam?,When shall we go?
+401,சில்லறை,sillarai,noun,"change, small money","சில்லறை இல்ல, அண்ணா.","sillarai illa, aNNaa.","I don't have change, anna."
+402,சிம்,sim,noun,SIM card,சிம் கார்டு எங்க வாங்கலாம்?,sim kaarDu enga vaangalaam?,Where can I buy a SIM card?
+403,ப்ளீஸ்,pLees,interj,please (loanword; Tamil softens with -nga),"ப்ளீஸ், கொஞ்சம் ஹெல்ப் பண்ணுங்க.","pLees, konjam help paNNunga.","Please, help me a little."
+404,பரவாயில்ல,paravaayilla,interj,"it's OK, never mind (written பரவாயில்லை)","பரவாயில்ல, அப்புறம் பண்ணலாம்.","paravaayilla, appuram paNNalaam.","Never mind, we can do it later."
+405,வரேன்,varēn,verb,"I'm coming; bye, see you (from vaa)",நானும் உங்க கூட வரேன்.,naanum unga kooDa varēn.,I'll come with you too.
+406,குழம்பு,kuzhambu,noun,"kuzhambu, thick curry sauce",இன்னிக்கு என்ன குழம்பு?,innikku enna kuzhambu?,What curry is there today?
+407,வடை,vaDai,noun,"vada, fried lentil doughnut",ரெண்டு வடை பார்சல்.,reNDu vaDai paarsal.,Two vadas to take away.
+408,அழு,azhu,verb,cry (azhu),குழந்தை ஏன் அழுவுது?,kuzhandhai ēn azhuvudhu?,Why is the baby crying?
+409,காணோம்,kaaNōm,verb,"is missing, can't be found",என் சாவிய காணோம்.,en saaviya kaaNōm.,I can't find my key.
+410,பாத்ரூம்,baathroom,noun,"bathroom, toilet (sign கழிப்பறை)",பாத்ரூம் அந்த பக்கம்.,baathroom andha pakkam.,The bathroom is that way.
+411,ஞாயித்துக்கிழமை,nyaayitthukkizhamai,noun,Sunday (written ஞாயிற்றுக்கிழமை),ஞாயித்துக்கிழமை எனக்கு லீவு.,nyaayitthukkizhamai enakku leevu.,I'm off on Sunday.
+412,அப்படியா,appaDiyaa,interj,"really?, is that so?",அப்படியா? எனக்கு தெரியாது.,appaDiyaa? enakku theriyaadhu.,Really? I didn't know.
+413,கிளம்பு,kiLambu,verb,"leave, set off (kiLambu)","சீக்கிரம் கிளம்புங்க, ட்ராஃபிக் இருக்கும்.","seekkiram kiLambunga, Traafik irukkum.","Leave early, there'll be traffic."
+414,எதிர்ல,edhirla,adv,"opposite, across from (written எதிரில்)",கோயிலுக்கு எதிர்ல ஒரு ஹோட்டல் இருக்கு.,kōyilukku edhirla oru hōTTal irukku.,There's a restaurant across from the temple.
+415,சாம்பார்,saambaar,noun,"sambar, lentil and vegetable stew",இன்னும் கொஞ்சம் சாம்பார் போடுங்க.,innum konjam saambaar pōDunga.,"A little more sambar, please."
+416,அட்ரஸ்,aDras,noun,address (written முகவரி),இந்த அட்ரஸ் எங்க இருக்கு?,indha aDras enga irukku?,Where is this address?
+417,மெசேஜ்,mesēj,noun,text message,வந்ததும் மெசேஜ் பண்ணுங்க.,vandhadhum mesēj paNNunga.,Text me when you get there.
+418,வெள்ளிக்கிழமை,veLLikkizhamai,noun,Friday,வெள்ளிக்கிழமை கோயிலுக்கு போவாங்க.,veLLikkizhamai kōyilukku pōvaanga.,They go to the temple on Fridays.
+419,டம்ளர்,TamLar,noun,"tumbler, steel cup",ஒரு டம்ளர் தண்ணி குடுங்க.,oru TamLar thaNNi kuDunga.,"A glass of water, please."
+420,மெயில்,meyil,noun,email,இன்னிக்கு மெயில் அனுப்பறேன்.,innikku meyil anupparēn.,I'll send an email today.
+421,பாட்டில்,paaTTil,noun,bottle,பாட்டில் தண்ணி இருக்கா?,paaTTil thaNNi irukkaa?,Do you have bottled water?
+422,ஹலோ,halō,interj,hello (on the phone),"ஹலோ, யாரு பேசறது?","halō, yaaru pēsaradhu?","Hello, who's speaking?"
+423,சிக்னல்,siknal,noun,traffic light,சிக்னல்ல லெஃப்ட் எடுங்க.,siknalla lefT eDunga.,Turn left at the signal.
+424,செருப்பு,seruppu,noun,"sandals, footwear",செருப்ப வெளிய விடுங்க.,seruppa veLiya viDunga.,Leave your sandals outside.
+425,சாதம்,saadham,noun,cooked rice,கொஞ்சம் சாதம் போடுங்க.,konjam saadham pōDunga.,"A little rice, please."
+426,ஜூஸ்,joos,noun,juice,ஒரு லெமன் ஜூஸ் குடுங்க.,oru leman joos kuDunga.,"One lemon juice, please."
+427,ஜாலி,jaali,adj,"fun, cheerful",ட்ரிப் ரொம்ப ஜாலியா இருந்துச்சு.,Trip romba jaaliyaa irundhuchu.,The trip was really fun.
+428,கறி,kari,noun,meat; curry,நான் கறி சாப்பிட மாட்டேன்.,naan kari saappiDa maaTTēn.,I don't eat meat.
+429,சைவம்,saivam,noun,vegetarian,இந்த ஹோட்டல் சைவமா?,indha hōTTal saivamaa?,Is this restaurant vegetarian?
+430,டென்ஷன்,Tenshan,noun,"stress, tension","டென்ஷன் ஆகாதீங்க, எல்லாம் சரியாயிடும்.","Tenshan aagaadheenga, ellaam sariyaayiDum.","Don't stress, it'll all work out."
+431,சளி,saLi,noun,a cold,எனக்கு சளி பிடிச்சிருக்கு.,enakku saLi piDichirukku.,I've caught a cold.
+432,ரசம்,rasam,noun,"rasam, thin peppery soup",எனக்கு ரசம் சாதம் பிடிக்கும்.,enakku rasam saadham piDikkum.,I like rasam with rice.
+433,பாக்கெட்,paakkeT,noun,packet; pocket,ஒரு பாக்கெட் பால் குடுங்க.,oru paakkeT paal kuDunga.,"One packet of milk, please."
+434,புரியல,puriyala,verb,don't understand (written புரியவில்லை),"சாரி, எனக்கு புரியல.","saari, enakku puriyala.","Sorry, I don't understand."
+435,ட்ரைவர்,Draivar,noun,driver (written ஓட்டுநர்),"ட்ரைவர் அண்ணா, இங்க நிறுத்துங்க.","Draivar aNNaa, inga nirutthunga.","Driver anna, stop here please."
+436,சாவி,saavi,noun,key,ரூம் சாவி எங்க?,room saavi enga?,Where's the room key?
+437,நேரா,nēraa,adv,straight (written நேராக),நேரா போய் லெஃப்ட் எடுங்க.,nēraa pōy lefT eDunga.,"Go straight, then take a left."
+438,வெயிட்,veyiT,noun,"wait (வெயிட் பண்ணு, to wait)",இங்கயே வெயிட் பண்றேன்.,ingayē veyiT paNrēn.,I'll wait right here.
+439,சைஸ்,sais,noun,size,பெரிய சைஸ் இருக்கா?,periya sais irukkaa?,Do you have a bigger size?
+440,அழுக்கு,azhukku,adj,dirty; dirt,இந்த டம்ளர் அழுக்கா இருக்கு.,indha TamLar azhukkaa irukku.,This tumbler is dirty.
+441,ஏசி,ēsi,noun,air conditioning,ஏசிய கொஞ்சம் கம்மி பண்ணுங்க.,ēsiya konjam kammi paNNunga.,Turn the AC down a bit.
+442,அம்பது,ambadhu,num,fifty (written ஐம்பது),அம்பது ரூபா ஜாஸ்தி.,ambadhu roobaa jaasthi.,Fifty rupees is too much.
+443,கவர்,kavar,noun,plastic bag; envelope (cover),உங்களுக்கு கவர் வேணுமா?,ungaLukku kavar vēNumaa?,Do you need a bag?
+444,லைட்,laiT,noun,light,"லைட் போடுங்க, இருட்டா இருக்கு.","laiT pōDunga, iruTTaa irukku.","Turn on the light, it's dark."
+445,காரம்,kaaram,noun,spicy heat; spicy,ரொம்ப காரமா இருக்கு!,romba kaaramaa irukku!,It's really spicy!
+446,மசாலா,masaalaa,noun,"masala, spice mix",மசாலா கம்மியா போடுங்க.,masaalaa kammiyaa pōDunga.,Go easy on the masala.
+447,பாஸ்போர்ட்,paaspōrT,noun,passport,என் பாஸ்போர்ட்ட காணோம்!,en paaspōrTTa kaaNōm!,My passport is missing!
+448,வாட்ஸ்அப்,vaaTsap,noun,WhatsApp,வாட்ஸ்அப்ல ஃபோட்டோ அனுப்புங்க.,vaaTsapla fōTTō anuppunga.,Send the photo on WhatsApp.
+449,லேட்,lēT,adj,late,பஸ் லேட்டா வந்துச்சு.,bas lēTTaa vandhuchu.,The bus came late.
+450,சோப்பு,sōppu,noun,soap,சோப்பு எங்க இருக்கு?,sōppu enga irukku?,Where's the soap?
+451,கழுவு,kazhuvu,verb,wash (kazhuvu),"கை கழுவுங்க, சாப்பிடலாம்.","kai kazhuvunga, saappiDalaam.","Wash your hands, let's eat."
+452,ஆயிடுச்சு,aayiDuchu,verb,"has become, is done (from aagu)",ரொம்ப லேட் ஆயிடுச்சு.,romba lēT aayiDuchu.,It's gotten really late.
+453,சட்னி,chaTni,noun,chutney,சட்னி இன்னும் கொஞ்சம் குடுங்க.,chaTni innum konjam kuDunga.,"A bit more chutney, please."
+454,பீச்,beech,noun,beach,பீச் இங்க இருந்து பக்கம் தான்.,beech inga irundhu pakkam thaan.,The beach is close to here.
+455,யூஸ்,yoos,noun,"use (யூஸ் பண்ணு, to use)",இத எப்படி யூஸ் பண்றது?,idha eppaDi yoos paNradhu?,How do I use this?
+456,ட்ரை,Trai,noun,"try (ட்ரை பண்ணு, to try)",இத ஒரு தடவ ட்ரை பண்ணுங்க.,idha oru thaDava Trai paNNunga.,Give this a try.
+457,ஸ்வீட்,sweeT,noun,"sweets, dessert",தீபாவளிக்கு ஸ்வீட் வாங்கணும்.,dheebaavaLikku sweeT vaangaNum.,I need to buy sweets for Diwali.
+458,இளநீர்,iLaneer,noun,tender coconut water,வெயிலுக்கு இளநீர் நல்லது.,veyilukku iLaneer nalladhu.,Coconut water is good in the heat.
+459,மாம்பழம்,maambazham,noun,mango,இந்த மாம்பழம் ரொம்ப இனிப்பா இருக்கு.,indha maambazham romba inippaa irukku.,This mango is very sweet.
+460,பார்சல்,paarsal,noun,takeaway (parcel),இத பார்சல் பண்ணுங்க.,idha paarsal paNNunga.,"Pack this to go, please."
+461,ஆன்ட்டி,aanTTi,noun,aunty; polite to an older woman,"ஆன்ட்டி, அம்மா வீட்டுல இல்ல.","aanTTi, ammaa veeTTula illa.","Aunty, Mom isn't home."
+462,பரோட்டா,parōTTaa,noun,"parotta, layered flatbread",ராத்திரிக்கு பரோட்டா சாப்பிடலாம்.,raatthirikku parōTTaa saappiDalaam.,Let's have parotta for dinner.
+463,வந்துட்டேன்,vandhuTTēn,verb,"I'm here, I've arrived (from vaa)","நான் வந்துட்டேன், எங்க இருக்கீங்க?","naan vandhuTTēn, enga irukkeenga?","I'm here, where are you?"
+464,நிஜமா,nijamaa,adv,"really, truly",நிஜமா? நம்பவே முடியல.,nijamaa? nambavē muDiyala.,Really? I can't believe it.
+465,வியாழக்கிழமை,viyaazhakkizhamai,noun,Thursday,நான் வியாழக்கிழமை கிளம்பறேன்.,naan viyaazhakkizhamai kiLambarēn.,I'm leaving on Thursday.
+466,அசைவம்,asaivam,noun,non-vegetarian,நீங்க அசைவம் சாப்பிடுவீங்களா?,neenga asaivam saappiDuveengaLaa?,Do you eat non-veg?
+467,டிஃபன்,Tifan,noun,"tiffin, a light meal or breakfast",காலைல டிஃபன் ஆச்சா?,kaalaila Tifan aachaa?,Have you had breakfast?
+468,புதன்கிழமை,pudhankizhamai,noun,Wednesday,புதன்கிழமை மீட் பண்ணலாம்.,pudhankizhamai meeT paNNalaam.,Let's meet on Wednesday.
+469,வாழைப்பழம்,vaazhaippazham,noun,banana,ஒரு டஜன் வாழைப்பழம் குடுங்க.,oru Dajan vaazhaippazham kuDunga.,"A dozen bananas, please."
+470,ஸ்டாப்,sTaap,noun,"bus stop, stop",அடுத்த ஸ்டாப்ல இறங்கணும்.,aDuttha sTaapla irangaNum.,I need to get off at the next stop.
+471,செவ்வாய்க்கிழமை,sevvaaykkizhamai,noun,Tuesday,செவ்வாய்க்கிழமை கடை லீவு.,sevvaaykkizhamai kaDai leevu.,The shop is closed on Tuesday.
+472,மீட்டிங்,meeTTing,noun,meeting,மீட்டிங் எத்தனை மணிக்கு?,meeTTing etthanai maNikku?,What time is the meeting?
+473,ஈஸி,eesi,adj,easy (written சுலபம்),இது ரொம்ப ஈஸி.,idhu romba eesi.,This is really easy.
+474,மன்னிச்சுக்கோங்க,mannichukkōnga,verb,please forgive me (formal மன்னிக்கவும்),"மன்னிச்சுக்கோங்க, லேட் ஆயிடுச்சு.","mannichukkōnga, lēT aayiDuchu.","Forgive me, I'm late."
+475,கரெக்ட்,karekT,adj,"correct, right",நீங்க சொன்னது கரெக்ட்.,neenga sonnadhu karekT.,What you said is right.
+476,மேப்,mēp,noun,map,மேப்ல கொஞ்சம் காட்டுங்க.,mēpla konjam kaaTTunga.,"Show me on the map, please."
+477,வலிக்குது,valikkudhu,verb,it hurts (from vali),இங்க ரொம்ப வலிக்குது.,inga romba valikkudhu.,It really hurts here.
+478,டீக்கடை,TeekkaDai,noun,tea stall,அந்த டீக்கடைல நல்ல கூட்டம்.,andha TeekkaDaila nalla kooTTam.,That tea stall is really busy.
+479,தேங்க்ஸ்,thēnks,interj,thanks (casual),"தேங்க்ஸ், அப்புறம் பாக்கலாம்.","thēnks, appuram paakkalaam.","Thanks, see you later."
+480,டேஸ்ட்,TēsT,noun,taste (loanword),டேஸ்ட் சூப்பரா இருக்கு!,TēsT soopparaa irukku!,It tastes great!
+481,திங்கக்கிழமை,thingakkizhamai,noun,Monday (written திங்கட்கிழமை),திங்கக்கிழமை ஆஃபீஸ் இருக்கு.,thingakkizhamai aafees irukku.,I have work on Monday.
+482,குளி,kuLi,verb,"bathe, shower (kuLi)",நான் குளிச்சிட்டு வரேன்.,naan kuLichiTTu varēn.,I'll shower and come.
+483,ஜாஸ்தி,jaasthi,adj,"too much, more (written அதிகம்)",இது ரொம்ப ஜாஸ்தி.,idhu romba jaasthi.,This is way too much.
+484,ஆஃபர்,aafar,noun,"discount, deal (offer)",ஏதாவது ஆஃபர் இருக்கா?,ēdhaavadhu aafar irukkaa?,Is there any discount?
+485,ஃபேன்,fēn,noun,ceiling fan,"ஃபேன் போடலாமா, சார்?","fēn pōDalaamaa, saar?","Shall I turn on the fan, sir?"
+486,பிஸி,bisi,adj,busy,நான் இப்போ கொஞ்சம் பிஸி.,naan ippō konjam bisi.,I'm a bit busy right now.
+487,ஏர்போர்ட்,ērpōrT,noun,airport (written விமான நிலையம்),நான் ஏர்போர்ட் போகணும்.,naan ērpōrT pōgaNum.,I need to go to the airport.
+488,பொறு,poru,verb,"wait, hold on (poru)","கொஞ்சம் பொறுங்க, வரேன்.","konjam porunga, varēn.","Hold on a moment, I'm coming."
+489,ட்ரிப்,Trip,noun,trip,ட்ரிப் எப்படி போச்சு?,Trip eppaDi pōchu?,How did the trip go?
+490,சார்ஜர்,chaarjar,noun,charger,உங்ககிட்ட சார்ஜர் இருக்கா?,ungakiTTa chaarjar irukkaa?,Do you have a charger?
+491,உக்காரு,ukkaaru,verb,sit (ukkaaru; polite உக்காருங்க),உள்ள வந்து உக்காருங்க.,uLLa vandhu ukkaarunga.,Come in and sit down.
+492,ப்ளேட்,pLēT,noun,plate; a serving,ஒரு ப்ளேட் இட்லி குடுங்க.,oru pLēT iTli kuDunga.,"One plate of idli, please."
+493,பசிக்குது,pasikkudhu,verb,is hungry (from pasi; enakku pasikkudhu),குழந்தைக்கு ரொம்ப பசிக்குது.,kuzhandhaikku romba pasikkudhu.,The baby is very hungry.
+494,பாத்துக்கோ,paatthukkō,verb,"take care of, look after (from paaru)",குழந்தைய கொஞ்சம் பாத்துக்கோங்க.,kuzhandhaiya konjam paatthukkōnga.,Please watch the baby a moment.
+495,பேசறீங்க,pēsareenga,verb,you speak (polite; from pēsu),நீங்க நல்லா தமிழ் பேசறீங்க!,neenga nallaa thamizh pēsareenga!,You speak Tamil well!
+496,லக்கேஜ்,lakkēj,noun,luggage,லக்கேஜ் ரொம்ப ஹெவியா இருக்கு.,lakkēj romba heviyaa irukku.,The luggage is really heavy.
+497,வைஃபை,vaifai,noun,WiFi,வைஃபை பாஸ்வேர்ட் என்ன?,vaifai paasvērT enna?,What's the WiFi password?
+498,டயர்டு,TayarDu,adj,tired,இன்னிக்கு ரொம்ப டயர்டு.,innikku romba TayarDu.,I'm really tired today.
+499,புழுக்கம்,puzhukkam,noun,"humid, stuffy heat",இன்னிக்கு ரொம்ப புழுக்கமா இருக்கு.,innikku romba puzhukkamaa irukku.,It's really humid today.
+500,சாப்பிட்டீங்களா,saappiTTeengaLaa,verb,have you eaten? (from saappiDu),நீங்க காலைல சாப்பிட்டீங்களா?,neenga kaalaila saappiTTeengaLaa?,Did you eat this morning?

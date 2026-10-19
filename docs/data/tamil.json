@@ -1,0 +1,1227 @@
+{
+ "language": "tamil",
+ "label": "Tamil",
+ "bcp47": "ta-IN",
+ "resources": [
+  {
+   "label": "Tamil Language in Context - film-clip dialogues in spoken and written Tamil",
+   "url": "http://learn.tamilnlp.com",
+   "kind": "video"
+  },
+  {
+   "label": "Open University Beginners' Tamil taster - about 4 hours, Creative Commons",
+   "url": "https://www.open.edu/openlearn/languages/beginners-tamil-taster-course/content-section-overview",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Colloquial Tamil - Annamalai and Asher (Routledge)",
+  "free": "Tamil Language in Context (UPenn, free)"
+ },
+ "fsiHours": 1760,
+ "target": "A2",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello!",
+   "target": "வணக்கம்!",
+   "topic": "greetings",
+   "roman": "vaNakkam!",
+   "audio": "audio/tamil/t-1.mp3",
+   "promptAudio": "audio/tamil/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "How are you?",
+   "target": "நல்லா இருக்கீங்களா?",
+   "topic": "greetings",
+   "roman": "nallaa irukkeengaLaa?",
+   "audio": "audio/tamil/t-2.mp3",
+   "promptAudio": "audio/tamil/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "I'm fine. And you?",
+   "target": "நல்லா இருக்கேன். நீங்க?",
+   "topic": "greetings",
+   "roman": "nallaa irukkēn. neenga?",
+   "audio": "audio/tamil/t-3.mp3",
+   "promptAudio": "audio/tamil/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "What's your name?",
+   "target": "உங்க பேரு என்ன?",
+   "topic": "greetings",
+   "roman": "unga pēru enna?",
+   "audio": "audio/tamil/t-4.mp3",
+   "promptAudio": "audio/tamil/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "My name is Josh.",
+   "target": "என் பேரு ஜோஷ்.",
+   "topic": "greetings",
+   "roman": "en pēru jōsh.",
+   "audio": "audio/tamil/t-5.mp3",
+   "promptAudio": "audio/tamil/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "Nice to meet you.",
+   "target": "உங்கள பாத்ததுல ரொம்ப சந்தோஷம்.",
+   "topic": "greetings",
+   "roman": "ungaLa paatthadhula romba sandhōsham.",
+   "audio": "audio/tamil/t-6.mp3",
+   "promptAudio": "audio/tamil/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Where are you from?",
+   "target": "நீங்க எந்த ஊரு?",
+   "topic": "greetings",
+   "roman": "neenga endha ooru?",
+   "ask": true,
+   "audio": "audio/tamil/t-7.mp3",
+   "promptAudio": "audio/tamil/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Have you eaten? (a common greeting)",
+   "target": "சாப்பிட்டீங்களா?",
+   "topic": "greetings",
+   "roman": "saappiTTeengaLaa?",
+   "audio": "audio/tamil/t-8.mp3",
+   "promptAudio": "audio/tamil/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "What are you up to?",
+   "target": "என்ன பண்றீங்க?",
+   "topic": "greetings",
+   "roman": "enna paNreenga?",
+   "ask": true,
+   "audio": "audio/tamil/t-9.mp3",
+   "promptAudio": "audio/tamil/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "OK, I'll be off. Bye! (lit. I'll go and come back)",
+   "target": "சரி, போயிட்டு வரேன்.",
+   "topic": "greetings",
+   "roman": "sari, pōyiTTu varēn.",
+   "audio": "audio/tamil/t-10.mp3",
+   "promptAudio": "audio/tamil/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak a little slowly.",
+   "target": "கொஞ்சம் மெதுவா பேசுங்க.",
+   "topic": "learning",
+   "roman": "konjam medhuvaa pēsunga.",
+   "audio": "audio/tamil/t-11.mp3",
+   "promptAudio": "audio/tamil/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Please say it one more time.",
+   "target": "இன்னொரு தடவ சொல்லுங்க.",
+   "topic": "learning",
+   "roman": "innoru thaDava sollunga.",
+   "audio": "audio/tamil/t-12.mp3",
+   "promptAudio": "audio/tamil/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "I don't understand.",
+   "target": "எனக்கு புரியல.",
+   "topic": "learning",
+   "roman": "enakku puriyala.",
+   "audio": "audio/tamil/t-13.mp3",
+   "promptAudio": "audio/tamil/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "What does this mean?",
+   "target": "இதுக்கு என்ன அர்த்தம்?",
+   "topic": "learning",
+   "roman": "idhukku enna arttham?",
+   "ask": true,
+   "audio": "audio/tamil/t-14.mp3",
+   "promptAudio": "audio/tamil/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "How do you say this in Tamil?",
+   "target": "இத தமிழ்ல எப்படி சொல்றது?",
+   "topic": "learning",
+   "roman": "idha thamizhla eppaDi solradhu?",
+   "ask": true,
+   "audio": "audio/tamil/t-15.mp3",
+   "promptAudio": "audio/tamil/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I'm learning Tamil so I can talk with you.",
+   "target": "உங்ககிட்ட பேசத்தான் தமிழ் கத்துக்கறேன்.",
+   "topic": "learning",
+   "roman": "ungakiTTa pēsatthaan thamizh katthukkarēn.",
+   "audio": "audio/tamil/t-16.mp3",
+   "promptAudio": "audio/tamil/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I only know a little Tamil.",
+   "target": "எனக்கு கொஞ்சம் தான் தமிழ் தெரியும்.",
+   "topic": "learning",
+   "roman": "enakku konjam thaan thamizh theriyum.",
+   "audio": "audio/tamil/t-17.mp3",
+   "promptAudio": "audio/tamil/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Do you speak English?",
+   "target": "உங்களுக்கு இங்கிலீஷ் தெரியுமா?",
+   "topic": "learning",
+   "roman": "ungaLukku ingileesh theriyumaa?",
+   "audio": "audio/tamil/t-18.mp3",
+   "promptAudio": "audio/tamil/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Correct me if I say it wrong.",
+   "target": "நான் தப்பா சொன்னா திருத்துங்க.",
+   "topic": "learning",
+   "roman": "naan thappaa sonnaa thirutthunga.",
+   "audio": "audio/tamil/t-19.mp3",
+   "promptAudio": "audio/tamil/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "Did I say that right?",
+   "target": "நான் சரியா சொன்னேனா?",
+   "topic": "learning",
+   "roman": "naan sariyaa sonnēnaa?",
+   "audio": "audio/tamil/t-20.mp3",
+   "promptAudio": "audio/tamil/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from America.",
+   "target": "நான் அமெரிக்கால இருந்து வரேன்.",
+   "topic": "about-me",
+   "roman": "naan amerikkaala irundhu varēn.",
+   "audio": "audio/tamil/t-21.mp3",
+   "promptAudio": "audio/tamil/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I live in California.",
+   "target": "நான் கலிஃபோர்னியால இருக்கேன்.",
+   "topic": "about-me",
+   "roman": "naan kalifōrniyaala irukkēn.",
+   "audio": "audio/tamil/t-22.mp3",
+   "promptAudio": "audio/tamil/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I work in software.",
+   "target": "நான் சாஃப்ட்வேர்ல வேல பாக்கறேன்.",
+   "topic": "about-me",
+   "roman": "naan saafTvērla vēla paakkarēn.",
+   "audio": "audio/tamil/t-23.mp3",
+   "promptAudio": "audio/tamil/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "This is my first time in Chennai.",
+   "target": "சென்னைக்கு இதுதான் முதல் தடவ.",
+   "topic": "about-me",
+   "roman": "chennaikku idhudhaan mudhal thaDava.",
+   "audio": "audio/tamil/t-24.mp3",
+   "promptAudio": "audio/tamil/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I came here to look around.",
+   "target": "நான் இங்க சுத்திப் பாக்க வந்திருக்கேன்.",
+   "topic": "about-me",
+   "roman": "naan inga sutthip paakka vandhirukkēn.",
+   "audio": "audio/tamil/t-25.mp3",
+   "promptAudio": "audio/tamil/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I'll be here for two weeks.",
+   "target": "ரெண்டு வாரம் இங்க இருப்பேன்.",
+   "topic": "about-me",
+   "roman": "reNDu vaaram inga iruppēn.",
+   "audio": "audio/tamil/t-26.mp3",
+   "promptAudio": "audio/tamil/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I really like Tamil food.",
+   "target": "எனக்கு தமிழ் சாப்பாடு ரொம்ப பிடிக்கும்.",
+   "topic": "about-me",
+   "roman": "enakku thamizh saappaaDu romba piDikkum.",
+   "audio": "audio/tamil/t-27.mp3",
+   "promptAudio": "audio/tamil/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "I'm not married yet.",
+   "target": "எனக்கு இன்னும் கல்யாணம் ஆகல.",
+   "topic": "about-me",
+   "roman": "enakku innum kalyaaNam aagala.",
+   "audio": "audio/tamil/t-28.mp3",
+   "promptAudio": "audio/tamil/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "Where do you live?",
+   "target": "நீங்க எங்க இருக்கீங்க?",
+   "topic": "about-me",
+   "roman": "neenga enga irukkeenga?",
+   "ask": true,
+   "audio": "audio/tamil/t-29.mp3",
+   "promptAudio": "audio/tamil/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "How many kids do you have?",
+   "target": "உங்களுக்கு எத்தனை குழந்தைங்க?",
+   "topic": "about-me",
+   "roman": "ungaLukku etthanai kuzhandhainga?",
+   "ask": true,
+   "audio": "audio/tamil/t-30.mp3",
+   "promptAudio": "audio/tamil/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "What's good here?",
+   "target": "இங்க என்ன நல்லா இருக்கும்?",
+   "topic": "food",
+   "roman": "inga enna nallaa irukkum?",
+   "ask": true,
+   "audio": "audio/tamil/t-31.mp3",
+   "promptAudio": "audio/tamil/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "Two idlis, please.",
+   "target": "ரெண்டு இட்லி குடுங்க.",
+   "topic": "food",
+   "roman": "reNDu iTli kuDunga.",
+   "audio": "audio/tamil/t-32.mp3",
+   "promptAudio": "audio/tamil/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "Make it less spicy, please.",
+   "target": "காரம் கம்மியா போடுங்க.",
+   "topic": "food",
+   "roman": "kaaram kammiyaa pōDunga.",
+   "audio": "audio/tamil/t-33.mp3",
+   "promptAudio": "audio/tamil/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Is there meat in this?",
+   "target": "இதுல கறி இருக்கா?",
+   "topic": "food",
+   "roman": "idhula kari irukkaa?",
+   "audio": "audio/tamil/t-34.mp3",
+   "promptAudio": "audio/tamil/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "Some water, please.",
+   "target": "கொஞ்சம் தண்ணி குடுங்க.",
+   "topic": "food",
+   "roman": "konjam thaNNi kuDunga.",
+   "audio": "audio/tamil/t-35.mp3",
+   "promptAudio": "audio/tamil/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "The food is great!",
+   "target": "சாப்பாடு சூப்பரா இருக்கு!",
+   "topic": "food",
+   "roman": "saappaaDu soopparaa irukku!",
+   "audio": "audio/tamil/t-36.mp3",
+   "promptAudio": "audio/tamil/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "That's enough, thank you. (when offered more)",
+   "target": "போதும், ரொம்ப நன்றி.",
+   "topic": "food",
+   "roman": "pōdhum, romba nandri.",
+   "audio": "audio/tamil/t-37.mp3",
+   "promptAudio": "audio/tamil/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "The bill, please.",
+   "target": "பில் குடுங்க.",
+   "topic": "food",
+   "roman": "bil kuDunga.",
+   "audio": "audio/tamil/t-38.mp3",
+   "promptAudio": "audio/tamil/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What food do you like?",
+   "target": "உங்களுக்கு என்ன சாப்பாடு பிடிக்கும்?",
+   "topic": "food",
+   "roman": "ungaLukku enna saappaaDu piDikkum?",
+   "ask": true,
+   "audio": "audio/tamil/t-39.mp3",
+   "promptAudio": "audio/tamil/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "What is this called?",
+   "target": "இதுக்கு என்ன பேரு?",
+   "topic": "food",
+   "roman": "idhukku enna pēru?",
+   "ask": true,
+   "audio": "audio/tamil/t-40.mp3",
+   "promptAudio": "audio/tamil/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Anna (to a man), where's the bus stand?",
+   "target": "அண்ணா, பஸ் ஸ்டாண்ட் எங்க இருக்கு?",
+   "topic": "directions",
+   "roman": "aNNaa, bas sTaaND enga irukku?",
+   "audio": "audio/tamil/t-41.mp3",
+   "promptAudio": "audio/tamil/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How do I get to Marina Beach?",
+   "target": "மெரினா பீச்சுக்கு எப்படி போகணும்?",
+   "topic": "directions",
+   "roman": "merinaa beechukku eppaDi pōgaNum?",
+   "ask": true,
+   "audio": "audio/tamil/t-42.mp3",
+   "promptAudio": "audio/tamil/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far?",
+   "target": "ரொம்ப தூரமா?",
+   "topic": "directions",
+   "roman": "romba thooramaa?",
+   "audio": "audio/tamil/t-43.mp3",
+   "promptAudio": "audio/tamil/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Can I walk there?",
+   "target": "நடந்து போகலாமா?",
+   "topic": "directions",
+   "roman": "naDandhu pōgalaamaa?",
+   "audio": "audio/tamil/t-44.mp3",
+   "promptAudio": "audio/tamil/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Go straight.",
+   "target": "நேரா போங்க.",
+   "topic": "directions",
+   "roman": "nēraa pōnga.",
+   "audio": "audio/tamil/t-45.mp3",
+   "promptAudio": "audio/tamil/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Turn left.",
+   "target": "லெஃப்ட்ல திரும்புங்க.",
+   "topic": "directions",
+   "roman": "lefTla thirumbunga.",
+   "audio": "audio/tamil/t-46.mp3",
+   "promptAudio": "audio/tamil/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "It's on the right.",
+   "target": "ரைட் பக்கம் இருக்கு.",
+   "topic": "directions",
+   "roman": "raiT pakkam irukku.",
+   "audio": "audio/tamil/t-47.mp3",
+   "promptAudio": "audio/tamil/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Where's the bathroom?",
+   "target": "பாத்ரூம் எங்க இருக்கு?",
+   "topic": "directions",
+   "roman": "baathroom enga irukku?",
+   "audio": "audio/tamil/t-48.mp3",
+   "promptAudio": "audio/tamil/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "What's a good restaurant near here?",
+   "target": "பக்கத்துல நல்ல ஹோட்டல் எது?",
+   "topic": "directions",
+   "roman": "pakkatthula nalla hōTTal edhu?",
+   "ask": true,
+   "audio": "audio/tamil/t-49.mp3",
+   "promptAudio": "audio/tamil/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "I don't know the way.",
+   "target": "எனக்கு வழி தெரியல.",
+   "topic": "directions",
+   "roman": "enakku vazhi theriyala.",
+   "audio": "audio/tamil/t-50.mp3",
+   "promptAudio": "audio/tamil/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "Akka (to a woman), how much is this?",
+   "target": "அக்கா, இது எவ்ளோ?",
+   "topic": "shopping",
+   "roman": "akkaa, idhu evLō?",
+   "audio": "audio/tamil/t-51.mp3",
+   "promptAudio": "audio/tamil/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive.",
+   "target": "விலை ரொம்ப ஜாஸ்தி.",
+   "topic": "shopping",
+   "roman": "vilai romba jaasthi.",
+   "audio": "audio/tamil/t-52.mp3",
+   "promptAudio": "audio/tamil/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Please bring the price down a little.",
+   "target": "கொஞ்சம் கம்மி பண்ணுங்க.",
+   "topic": "shopping",
+   "roman": "konjam kammi paNNunga.",
+   "audio": "audio/tamil/t-53.mp3",
+   "promptAudio": "audio/tamil/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "I'm just looking.",
+   "target": "சும்மா பாக்கறேன்.",
+   "topic": "shopping",
+   "roman": "summaa paakkarēn.",
+   "audio": "audio/tamil/t-54.mp3",
+   "promptAudio": "audio/tamil/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Which one is better?",
+   "target": "எது நல்லா இருக்கும்?",
+   "topic": "shopping",
+   "roman": "edhu nallaa irukkum?",
+   "ask": true,
+   "audio": "audio/tamil/t-55.mp3",
+   "promptAudio": "audio/tamil/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Do you have it in another color?",
+   "target": "வேற கலர் இருக்கா?",
+   "topic": "shopping",
+   "roman": "vēra kalar irukkaa?",
+   "audio": "audio/tamil/t-56.mp3",
+   "promptAudio": "audio/tamil/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "I'll take this one.",
+   "target": "இத எடுத்துக்கறேன்.",
+   "topic": "shopping",
+   "roman": "idha eDutthukkarēn.",
+   "audio": "audio/tamil/t-57.mp3",
+   "promptAudio": "audio/tamil/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Do you take cards?",
+   "target": "கார்டு எடுப்பீங்களா?",
+   "topic": "shopping",
+   "roman": "kaarDu eDuppeengaLaa?",
+   "audio": "audio/tamil/t-58.mp3",
+   "promptAudio": "audio/tamil/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Do you have change?",
+   "target": "சில்லறை இருக்கா?",
+   "topic": "shopping",
+   "roman": "sillarai irukkaa?",
+   "audio": "audio/tamil/t-59.mp3",
+   "promptAudio": "audio/tamil/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "I'll come back later.",
+   "target": "அப்புறம் வரேன்.",
+   "topic": "shopping",
+   "roman": "appuram varēn.",
+   "audio": "audio/tamil/t-60.mp3",
+   "promptAudio": "audio/tamil/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it now?",
+   "target": "இப்போ மணி என்ன?",
+   "topic": "time",
+   "roman": "ippō maNi enna?",
+   "audio": "audio/tamil/t-61.mp3",
+   "promptAudio": "audio/tamil/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's ten o'clock.",
+   "target": "இப்போ பத்து மணி.",
+   "topic": "time",
+   "roman": "ippō patthu maNi.",
+   "audio": "audio/tamil/t-62.mp3",
+   "promptAudio": "audio/tamil/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "How long will it take?",
+   "target": "எவ்ளோ நேரம் ஆகும்?",
+   "topic": "time",
+   "roman": "evLō nēram aagum?",
+   "ask": true,
+   "audio": "audio/tamil/t-63.mp3",
+   "promptAudio": "audio/tamil/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "What time does the shop open?",
+   "target": "கடை எத்தனை மணிக்கு தொறப்பாங்க?",
+   "topic": "time",
+   "roman": "kaDai etthanai maNikku thorappaanga?",
+   "audio": "audio/tamil/t-64.mp3",
+   "promptAudio": "audio/tamil/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "Wait a minute, please.",
+   "target": "ஒரு நிமிஷம் இருங்க.",
+   "topic": "time",
+   "roman": "oru nimisham irunga.",
+   "audio": "audio/tamil/t-65.mp3",
+   "promptAudio": "audio/tamil/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "I'll be there in five minutes.",
+   "target": "அஞ்சு நிமிஷத்துல வரேன்.",
+   "topic": "time",
+   "roman": "anju nimishatthula varēn.",
+   "audio": "audio/tamil/t-66.mp3",
+   "promptAudio": "audio/tamil/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "Sorry, I'm late.",
+   "target": "சாரி, லேட் ஆயிடுச்சு.",
+   "topic": "time",
+   "roman": "saari, lēT aayiDuchu.",
+   "audio": "audio/tamil/t-67.mp3",
+   "promptAudio": "audio/tamil/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "When are you free?",
+   "target": "நீங்க எப்போ ஃப்ரீயா இருப்பீங்க?",
+   "topic": "time",
+   "roman": "neenga eppō freeyaa iruppeenga?",
+   "ask": true,
+   "audio": "audio/tamil/t-68.mp3",
+   "promptAudio": "audio/tamil/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "What day is it today?",
+   "target": "இன்னிக்கு என்ன கிழமை?",
+   "topic": "time",
+   "roman": "innikku enna kizhamai?",
+   "audio": "audio/tamil/t-69.mp3",
+   "promptAudio": "audio/tamil/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "See you tomorrow.",
+   "target": "நாளைக்கு பாக்கலாம்.",
+   "topic": "time",
+   "roman": "naaLaikku paakkalaam.",
+   "audio": "audio/tamil/t-70.mp3",
+   "promptAudio": "audio/tamil/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing this evening?",
+   "target": "இன்னிக்கு சாயங்காலம் என்ன பண்றீங்க?",
+   "topic": "plans",
+   "roman": "innikku saayangaalam enna paNreenga?",
+   "ask": true,
+   "audio": "audio/tamil/t-71.mp3",
+   "promptAudio": "audio/tamil/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Shall we go for a coffee?",
+   "target": "காபி குடிக்க போலாமா?",
+   "topic": "plans",
+   "roman": "kaapi kuDikka pōlaamaa?",
+   "audio": "audio/tamil/t-72.mp3",
+   "promptAudio": "audio/tamil/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Let's go to the beach tomorrow.",
+   "target": "நாளைக்கு பீச்சுக்கு போலாம்.",
+   "topic": "plans",
+   "roman": "naaLaikku beechukku pōlaam.",
+   "audio": "audio/tamil/t-73.mp3",
+   "promptAudio": "audio/tamil/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Where shall we meet?",
+   "target": "எங்க மீட் பண்ணலாம்?",
+   "topic": "plans",
+   "roman": "enga meeT paNNalaam?",
+   "ask": true,
+   "audio": "audio/tamil/t-74.mp3",
+   "promptAudio": "audio/tamil/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "What's your number?",
+   "target": "உங்க நம்பர் என்ன?",
+   "topic": "plans",
+   "roman": "unga nambar enna?",
+   "audio": "audio/tamil/t-75.mp3",
+   "promptAudio": "audio/tamil/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I'll call you.",
+   "target": "நான் உங்களுக்கு கால் பண்றேன்.",
+   "topic": "plans",
+   "roman": "naan ungaLukku kaal paNrēn.",
+   "audio": "audio/tamil/t-76.mp3",
+   "promptAudio": "audio/tamil/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "I can't come today.",
+   "target": "இன்னிக்கு என்னால வர முடியாது.",
+   "topic": "plans",
+   "roman": "innikku ennaala vara muDiyaadhu.",
+   "audio": "audio/tamil/t-77.mp3",
+   "promptAudio": "audio/tamil/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Let's see next week.",
+   "target": "அடுத்த வாரம் பாக்கலாம்.",
+   "topic": "plans",
+   "roman": "aDuttha vaaram paakkalaam.",
+   "audio": "audio/tamil/t-78.mp3",
+   "promptAudio": "audio/tamil/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "What shall we do?",
+   "target": "என்ன பண்ணலாம்?",
+   "topic": "plans",
+   "roman": "enna paNNalaam?",
+   "ask": true,
+   "audio": "audio/tamil/t-79.mp3",
+   "promptAudio": "audio/tamil/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "OK, let's do that.",
+   "target": "சரி, அப்படியே பண்ணலாம்.",
+   "topic": "plans",
+   "roman": "sari, appaDiyē paNNalaam.",
+   "audio": "audio/tamil/t-80.mp3",
+   "promptAudio": "audio/tamil/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm tired.",
+   "target": "எனக்கு டயர்டா இருக்கு.",
+   "topic": "feelings",
+   "roman": "enakku TayarDaa irukku.",
+   "audio": "audio/tamil/t-81.mp3",
+   "promptAudio": "audio/tamil/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm hungry.",
+   "target": "எனக்கு பசிக்குது.",
+   "topic": "feelings",
+   "roman": "enakku pasikkudhu.",
+   "audio": "audio/tamil/t-82.mp3",
+   "promptAudio": "audio/tamil/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm really happy.",
+   "target": "எனக்கு ரொம்ப சந்தோஷமா இருக்கு.",
+   "topic": "feelings",
+   "roman": "enakku romba sandhōshamaa irukku.",
+   "audio": "audio/tamil/t-83.mp3",
+   "promptAudio": "audio/tamil/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I'm a little nervous.",
+   "target": "கொஞ்சம் டென்ஷனா இருக்கு.",
+   "topic": "feelings",
+   "roman": "konjam Tenshanaa irukku.",
+   "audio": "audio/tamil/t-84.mp3",
+   "promptAudio": "audio/tamil/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I don't feel well.",
+   "target": "உடம்பு சரியில்ல.",
+   "topic": "feelings",
+   "roman": "uDambu sariyilla.",
+   "audio": "audio/tamil/t-85.mp3",
+   "promptAudio": "audio/tamil/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I have a headache.",
+   "target": "தலை வலிக்குது.",
+   "topic": "feelings",
+   "roman": "thalai valikkudhu.",
+   "audio": "audio/tamil/t-86.mp3",
+   "promptAudio": "audio/tamil/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I need to see a doctor.",
+   "target": "நான் டாக்டர பாக்கணும்.",
+   "topic": "feelings",
+   "roman": "naan DaakTara paakkaNum.",
+   "audio": "audio/tamil/t-87.mp3",
+   "promptAudio": "audio/tamil/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "What happened?",
+   "target": "என்ன ஆச்சு?",
+   "topic": "feelings",
+   "roman": "enna aachu?",
+   "ask": true,
+   "audio": "audio/tamil/t-88.mp3",
+   "promptAudio": "audio/tamil/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "How are you feeling now?",
+   "target": "இப்போ எப்படி இருக்கு?",
+   "topic": "feelings",
+   "roman": "ippō eppaDi irukku?",
+   "ask": true,
+   "audio": "audio/tamil/t-89.mp3",
+   "promptAudio": "audio/tamil/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "It's OK, no problem.",
+   "target": "பரவாயில்ல, பிரச்சனை இல்ல.",
+   "topic": "feelings",
+   "roman": "paravaayilla, pirachanai illa.",
+   "audio": "audio/tamil/t-90.mp3",
+   "promptAudio": "audio/tamil/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "Where do you work?",
+   "target": "நீங்க எங்க வேல பாக்கறீங்க?",
+   "topic": "work",
+   "roman": "neenga enga vēla paakkareenga?",
+   "ask": true,
+   "audio": "audio/tamil/t-91.mp3",
+   "promptAudio": "audio/tamil/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "How long have you worked here?",
+   "target": "எவ்ளோ நாளா இங்க வேல பாக்கறீங்க?",
+   "topic": "work",
+   "roman": "evLō naaLaa inga vēla paakkareenga?",
+   "ask": true,
+   "audio": "audio/tamil/t-92.mp3",
+   "promptAudio": "audio/tamil/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "How's work going?",
+   "target": "வேல எப்படி போகுது?",
+   "topic": "work",
+   "roman": "vēla eppaDi pōgudhu?",
+   "ask": true,
+   "audio": "audio/tamil/t-93.mp3",
+   "promptAudio": "audio/tamil/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I work from home.",
+   "target": "நான் வீட்டுல இருந்தே வேல பாக்கறேன்.",
+   "topic": "work",
+   "roman": "naan veeTTula irundhē vēla paakkarēn.",
+   "audio": "audio/tamil/t-94.mp3",
+   "promptAudio": "audio/tamil/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I have a meeting today.",
+   "target": "இன்னிக்கு எனக்கு மீட்டிங் இருக்கு.",
+   "topic": "work",
+   "roman": "innikku enakku meeTTing irukku.",
+   "audio": "audio/tamil/t-95.mp3",
+   "promptAudio": "audio/tamil/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I'm very busy this week.",
+   "target": "இந்த வாரம் ரொம்ப பிஸி.",
+   "topic": "work",
+   "roman": "indha vaaram romba bisi.",
+   "audio": "audio/tamil/t-96.mp3",
+   "promptAudio": "audio/tamil/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "What time do you finish work?",
+   "target": "எத்தனை மணிக்கு வேல முடியும்?",
+   "topic": "work",
+   "roman": "etthanai maNikku vēla muDiyum?",
+   "audio": "audio/tamil/t-97.mp3",
+   "promptAudio": "audio/tamil/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I'm on leave today.",
+   "target": "இன்னிக்கு நான் லீவு.",
+   "topic": "work",
+   "roman": "innikku naan leevu.",
+   "audio": "audio/tamil/t-98.mp3",
+   "promptAudio": "audio/tamil/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I'm here for work.",
+   "target": "நான் வேல விஷயமா வந்திருக்கேன்.",
+   "topic": "work",
+   "roman": "naan vēla vishayamaa vandhirukkēn.",
+   "audio": "audio/tamil/t-99.mp3",
+   "promptAudio": "audio/tamil/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "Please send it on WhatsApp.",
+   "target": "வாட்ஸ்அப்ல அனுப்புங்க.",
+   "topic": "work",
+   "roman": "vaaTsapla anuppunga.",
+   "audio": "audio/tamil/t-100.mp3",
+   "promptAudio": "audio/tamil/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "Anna, will you go to T. Nagar? (to an auto driver)",
+   "target": "அண்ணா, டி. நகர் வருவீங்களா?",
+   "topic": "travel",
+   "roman": "aNNaa, Tee. nagar varuveengaLaa?",
+   "audio": "audio/tamil/t-101.mp3",
+   "promptAudio": "audio/tamil/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "Please put the meter on.",
+   "target": "மீட்டர் போடுங்க.",
+   "topic": "travel",
+   "roman": "meeTTar pōDunga.",
+   "audio": "audio/tamil/t-102.mp3",
+   "promptAudio": "audio/tamil/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "How much to the airport?",
+   "target": "ஏர்போர்ட்டுக்கு எவ்ளோ?",
+   "topic": "travel",
+   "roman": "ērpōrTTukku evLō?",
+   "audio": "audio/tamil/t-103.mp3",
+   "promptAudio": "audio/tamil/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Stop here, please.",
+   "target": "இங்க நிறுத்துங்க.",
+   "topic": "travel",
+   "roman": "inga nirutthunga.",
+   "audio": "audio/tamil/t-104.mp3",
+   "promptAudio": "audio/tamil/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Which bus goes to Central?",
+   "target": "சென்ட்ரலுக்கு எந்த பஸ் போகும்?",
+   "topic": "travel",
+   "roman": "senTralukku endha bas pōgum?",
+   "ask": true,
+   "audio": "audio/tamil/t-105.mp3",
+   "promptAudio": "audio/tamil/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "One ticket to Madurai.",
+   "target": "மதுரைக்கு ஒரு டிக்கெட்.",
+   "topic": "travel",
+   "roman": "madhuraikku oru TikkeT.",
+   "audio": "audio/tamil/t-106.mp3",
+   "promptAudio": "audio/tamil/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "What time does the train leave?",
+   "target": "ரயில் எத்தனை மணிக்கு கிளம்பும்?",
+   "topic": "travel",
+   "roman": "rayil etthanai maNikku kiLambum?",
+   "audio": "audio/tamil/t-107.mp3",
+   "promptAudio": "audio/tamil/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Where should I get off?",
+   "target": "நான் எங்க இறங்கணும்?",
+   "topic": "travel",
+   "roman": "naan enga irangaNum?",
+   "audio": "audio/tamil/t-108.mp3",
+   "promptAudio": "audio/tamil/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Tell me when my stop comes.",
+   "target": "ஸ்டாப் வந்தா சொல்லுங்க.",
+   "topic": "travel",
+   "roman": "sTaap vandhaa sollunga.",
+   "audio": "audio/tamil/t-109.mp3",
+   "promptAudio": "audio/tamil/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "What is there to see here?",
+   "target": "இங்க என்ன பாக்கலாம்?",
+   "topic": "travel",
+   "roman": "inga enna paakkalaam?",
+   "ask": true,
+   "audio": "audio/tamil/t-110.mp3",
+   "promptAudio": "audio/tamil/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "It's really hot today, isn't it?",
+   "target": "இன்னிக்கு ரொம்ப வெயில், இல்ல?",
+   "topic": "small-talk",
+   "roman": "innikku romba veyil, illa?",
+   "audio": "audio/tamil/t-111.mp3",
+   "promptAudio": "audio/tamil/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Do you watch cricket?",
+   "target": "நீங்க கிரிக்கெட் பாப்பீங்களா?",
+   "topic": "small-talk",
+   "roman": "neenga kirikkeT paappeengaLaa?",
+   "audio": "audio/tamil/t-112.mp3",
+   "promptAudio": "audio/tamil/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Who's your favorite hero (film star)?",
+   "target": "உங்களுக்கு பிடிச்ச ஹீரோ யாரு?",
+   "topic": "small-talk",
+   "roman": "ungaLukku piDicha heerō yaaru?",
+   "ask": true,
+   "audio": "audio/tamil/t-113.mp3",
+   "promptAudio": "audio/tamil/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Have you seen this film?",
+   "target": "இந்த படம் பாத்தீங்களா?",
+   "topic": "small-talk",
+   "roman": "indha paDam paattheengaLaa?",
+   "audio": "audio/tamil/t-114.mp3",
+   "promptAudio": "audio/tamil/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Which film should I watch?",
+   "target": "நான் எந்த படம் பாக்கலாம்?",
+   "topic": "small-talk",
+   "roman": "naan endha paDam paakkalaam?",
+   "ask": true,
+   "audio": "audio/tamil/t-115.mp3",
+   "promptAudio": "audio/tamil/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "(to a friend) How are you doing?",
+   "target": "எப்படி இருக்க?",
+   "topic": "small-talk",
+   "roman": "eppaDi irukka?",
+   "audio": "audio/tamil/t-116.mp3",
+   "promptAudio": "audio/tamil/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "(to a friend) What are you doing?",
+   "target": "என்ன பண்ற?",
+   "topic": "small-talk",
+   "roman": "enna paNra?",
+   "ask": true,
+   "audio": "audio/tamil/t-117.mp3",
+   "promptAudio": "audio/tamil/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "(to a friend) Come on, let's go!",
+   "target": "வா, போலாம்!",
+   "topic": "small-talk",
+   "roman": "vaa, pōlaam!",
+   "audio": "audio/tamil/t-118.mp3",
+   "promptAudio": "audio/tamil/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Really?",
+   "target": "அப்படியா?",
+   "topic": "small-talk",
+   "roman": "appaDiyaa?",
+   "audio": "audio/tamil/t-119.mp3",
+   "promptAudio": "audio/tamil/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Take care.",
+   "target": "உடம்ப பாத்துக்கோங்க.",
+   "topic": "small-talk",
+   "roman": "uDamba paatthukkōnga.",
+   "audio": "audio/tamil/t-120.mp3",
+   "promptAudio": "audio/tamil/e-120.mp3"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hello!,வணக்கம்!,vaNakkam!,0,,0,SEED
+2,greetings,How are you?,நல்லா இருக்கீங்களா?,nallaa irukkeengaLaa?,0,,0,SEED
+3,greetings,I'm fine. And you?,நல்லா இருக்கேன். நீங்க?,nallaa irukkēn. neenga?,0,,0,SEED
+4,greetings,What's your name?,உங்க பேரு என்ன?,unga pēru enna?,0,,0,SEED
+5,greetings,My name is Josh.,என் பேரு ஜோஷ்.,en pēru jōsh.,0,,0,SEED
+6,greetings,Nice to meet you.,உங்கள பாத்ததுல ரொம்ப சந்தோஷம்.,ungaLa paatthadhula romba sandhōsham.,0,,0,SEED
+7,greetings,Where are you from?,நீங்க எந்த ஊரு?,neenga endha ooru?,0,,0,ASK
+8,greetings,Have you eaten? (a common greeting),சாப்பிட்டீங்களா?,saappiTTeengaLaa?,0,,0,SEED
+9,greetings,What are you up to?,என்ன பண்றீங்க?,enna paNreenga?,0,,0,ASK
+10,greetings,"OK, I'll be off. Bye! (lit. I'll go and come back)","சரி, போயிட்டு வரேன்.","sari, pōyiTTu varēn.",0,,0,SEED
+11,learning,Please speak a little slowly.,கொஞ்சம் மெதுவா பேசுங்க.,konjam medhuvaa pēsunga.,0,,0,SEED
+12,learning,Please say it one more time.,இன்னொரு தடவ சொல்லுங்க.,innoru thaDava sollunga.,0,,0,SEED
+13,learning,I don't understand.,எனக்கு புரியல.,enakku puriyala.,0,,0,SEED
+14,learning,What does this mean?,இதுக்கு என்ன அர்த்தம்?,idhukku enna arttham?,0,,0,ASK
+15,learning,How do you say this in Tamil?,இத தமிழ்ல எப்படி சொல்றது?,idha thamizhla eppaDi solradhu?,0,,0,ASK
+16,learning,I'm learning Tamil so I can talk with you.,உங்ககிட்ட பேசத்தான் தமிழ் கத்துக்கறேன்.,ungakiTTa pēsatthaan thamizh katthukkarēn.,0,,0,SEED
+17,learning,I only know a little Tamil.,எனக்கு கொஞ்சம் தான் தமிழ் தெரியும்.,enakku konjam thaan thamizh theriyum.,0,,0,SEED
+18,learning,Do you speak English?,உங்களுக்கு இங்கிலீஷ் தெரியுமா?,ungaLukku ingileesh theriyumaa?,0,,0,SEED
+19,learning,Correct me if I say it wrong.,நான் தப்பா சொன்னா திருத்துங்க.,naan thappaa sonnaa thirutthunga.,0,,0,SEED
+20,learning,Did I say that right?,நான் சரியா சொன்னேனா?,naan sariyaa sonnēnaa?,0,,0,SEED
+21,about-me,I'm from America.,நான் அமெரிக்கால இருந்து வரேன்.,naan amerikkaala irundhu varēn.,0,,0,SEED
+22,about-me,I live in California.,நான் கலிஃபோர்னியால இருக்கேன்.,naan kalifōrniyaala irukkēn.,0,,0,SEED
+23,about-me,I work in software.,நான் சாஃப்ட்வேர்ல வேல பாக்கறேன்.,naan saafTvērla vēla paakkarēn.,0,,0,SEED
+24,about-me,This is my first time in Chennai.,சென்னைக்கு இதுதான் முதல் தடவ.,chennaikku idhudhaan mudhal thaDava.,0,,0,SEED
+25,about-me,I came here to look around.,நான் இங்க சுத்திப் பாக்க வந்திருக்கேன்.,naan inga sutthip paakka vandhirukkēn.,0,,0,SEED
+26,about-me,I'll be here for two weeks.,ரெண்டு வாரம் இங்க இருப்பேன்.,reNDu vaaram inga iruppēn.,0,,0,SEED
+27,about-me,I really like Tamil food.,எனக்கு தமிழ் சாப்பாடு ரொம்ப பிடிக்கும்.,enakku thamizh saappaaDu romba piDikkum.,0,,0,SEED
+28,about-me,I'm not married yet.,எனக்கு இன்னும் கல்யாணம் ஆகல.,enakku innum kalyaaNam aagala.,0,,0,SEED
+29,about-me,Where do you live?,நீங்க எங்க இருக்கீங்க?,neenga enga irukkeenga?,0,,0,ASK
+30,about-me,How many kids do you have?,உங்களுக்கு எத்தனை குழந்தைங்க?,ungaLukku etthanai kuzhandhainga?,0,,0,ASK
+31,food,What's good here?,இங்க என்ன நல்லா இருக்கும்?,inga enna nallaa irukkum?,0,,0,ASK
+32,food,"Two idlis, please.",ரெண்டு இட்லி குடுங்க.,reNDu iTli kuDunga.,0,,0,SEED
+33,food,"Make it less spicy, please.",காரம் கம்மியா போடுங்க.,kaaram kammiyaa pōDunga.,0,,0,SEED
+34,food,Is there meat in this?,இதுல கறி இருக்கா?,idhula kari irukkaa?,0,,0,SEED
+35,food,"Some water, please.",கொஞ்சம் தண்ணி குடுங்க.,konjam thaNNi kuDunga.,0,,0,"SEED; a sign or menu says குடிநீர் (kuDineer, drinking water)"
+36,food,The food is great!,சாப்பாடு சூப்பரா இருக்கு!,saappaaDu soopparaa irukku!,0,,0,SEED
+37,food,"That's enough, thank you. (when offered more)","போதும், ரொம்ப நன்றி.","pōdhum, romba nandri.",0,,0,SEED
+38,food,"The bill, please.",பில் குடுங்க.,bil kuDunga.,0,,0,SEED
+39,food,What food do you like?,உங்களுக்கு என்ன சாப்பாடு பிடிக்கும்?,ungaLukku enna saappaaDu piDikkum?,0,,0,ASK
+40,food,What is this called?,இதுக்கு என்ன பேரு?,idhukku enna pēru?,0,,0,ASK
+41,directions,"Anna (to a man), where's the bus stand?","அண்ணா, பஸ் ஸ்டாண்ட் எங்க இருக்கு?","aNNaa, bas sTaaND enga irukku?",0,,0,SEED; the sign says பேருந்து நிலையம் (pērundhu nilaiyam)
+42,directions,How do I get to Marina Beach?,மெரினா பீச்சுக்கு எப்படி போகணும்?,merinaa beechukku eppaDi pōgaNum?,0,,0,ASK
+43,directions,Is it far?,ரொம்ப தூரமா?,romba thooramaa?,0,,0,SEED
+44,directions,Can I walk there?,நடந்து போகலாமா?,naDandhu pōgalaamaa?,0,,0,SEED
+45,directions,Go straight.,நேரா போங்க.,nēraa pōnga.,0,,0,SEED
+46,directions,Turn left.,லெஃப்ட்ல திரும்புங்க.,lefTla thirumbunga.,0,,0,SEED; written Tamil says இடது பக்கம் (iDadhu pakkam)
+47,directions,It's on the right.,ரைட் பக்கம் இருக்கு.,raiT pakkam irukku.,0,,0,SEED; written Tamil says வலது பக்கம் (valadhu pakkam)
+48,directions,Where's the bathroom?,பாத்ரூம் எங்க இருக்கு?,baathroom enga irukku?,0,,0,SEED; the sign says கழிப்பறை (kazhipparai)
+49,directions,What's a good restaurant near here?,பக்கத்துல நல்ல ஹோட்டல் எது?,pakkatthula nalla hōTTal edhu?,0,,0,ASK
+50,directions,I don't know the way.,எனக்கு வழி தெரியல.,enakku vazhi theriyala.,0,,0,SEED
+51,shopping,"Akka (to a woman), how much is this?","அக்கா, இது எவ்ளோ?","akkaa, idhu evLō?",0,,0,SEED
+52,shopping,That's too expensive.,விலை ரொம்ப ஜாஸ்தி.,vilai romba jaasthi.,0,,0,SEED
+53,shopping,Please bring the price down a little.,கொஞ்சம் கம்மி பண்ணுங்க.,konjam kammi paNNunga.,0,,0,SEED
+54,shopping,I'm just looking.,சும்மா பாக்கறேன்.,summaa paakkarēn.,0,,0,SEED
+55,shopping,Which one is better?,எது நல்லா இருக்கும்?,edhu nallaa irukkum?,0,,0,ASK
+56,shopping,Do you have it in another color?,வேற கலர் இருக்கா?,vēra kalar irukkaa?,0,,0,SEED
+57,shopping,I'll take this one.,இத எடுத்துக்கறேன்.,idha eDutthukkarēn.,0,,0,SEED
+58,shopping,Do you take cards?,கார்டு எடுப்பீங்களா?,kaarDu eDuppeengaLaa?,0,,0,SEED
+59,shopping,Do you have change?,சில்லறை இருக்கா?,sillarai irukkaa?,0,,0,SEED
+60,shopping,I'll come back later.,அப்புறம் வரேன்.,appuram varēn.,0,,0,SEED
+61,time,What time is it now?,இப்போ மணி என்ன?,ippō maNi enna?,0,,0,SEED
+62,time,It's ten o'clock.,இப்போ பத்து மணி.,ippō patthu maNi.,0,,0,SEED
+63,time,How long will it take?,எவ்ளோ நேரம் ஆகும்?,evLō nēram aagum?,0,,0,ASK
+64,time,What time does the shop open?,கடை எத்தனை மணிக்கு தொறப்பாங்க?,kaDai etthanai maNikku thorappaanga?,0,,0,SEED
+65,time,"Wait a minute, please.",ஒரு நிமிஷம் இருங்க.,oru nimisham irunga.,0,,0,SEED
+66,time,I'll be there in five minutes.,அஞ்சு நிமிஷத்துல வரேன்.,anju nimishatthula varēn.,0,,0,SEED
+67,time,"Sorry, I'm late.","சாரி, லேட் ஆயிடுச்சு.","saari, lēT aayiDuchu.",0,,0,SEED
+68,time,When are you free?,நீங்க எப்போ ஃப்ரீயா இருப்பீங்க?,neenga eppō freeyaa iruppeenga?,0,,0,ASK
+69,time,What day is it today?,இன்னிக்கு என்ன கிழமை?,innikku enna kizhamai?,0,,0,SEED
+70,time,See you tomorrow.,நாளைக்கு பாக்கலாம்.,naaLaikku paakkalaam.,0,,0,SEED
+71,plans,What are you doing this evening?,இன்னிக்கு சாயங்காலம் என்ன பண்றீங்க?,innikku saayangaalam enna paNreenga?,0,,0,ASK
+72,plans,Shall we go for a coffee?,காபி குடிக்க போலாமா?,kaapi kuDikka pōlaamaa?,0,,0,SEED
+73,plans,Let's go to the beach tomorrow.,நாளைக்கு பீச்சுக்கு போலாம்.,naaLaikku beechukku pōlaam.,0,,0,SEED
+74,plans,Where shall we meet?,எங்க மீட் பண்ணலாம்?,enga meeT paNNalaam?,0,,0,ASK
+75,plans,What's your number?,உங்க நம்பர் என்ன?,unga nambar enna?,0,,0,SEED
+76,plans,I'll call you.,நான் உங்களுக்கு கால் பண்றேன்.,naan ungaLukku kaal paNrēn.,0,,0,SEED
+77,plans,I can't come today.,இன்னிக்கு என்னால வர முடியாது.,innikku ennaala vara muDiyaadhu.,0,,0,SEED
+78,plans,Let's see next week.,அடுத்த வாரம் பாக்கலாம்.,aDuttha vaaram paakkalaam.,0,,0,SEED
+79,plans,What shall we do?,என்ன பண்ணலாம்?,enna paNNalaam?,0,,0,ASK
+80,plans,"OK, let's do that.","சரி, அப்படியே பண்ணலாம்.","sari, appaDiyē paNNalaam.",0,,0,SEED
+81,feelings,I'm tired.,எனக்கு டயர்டா இருக்கு.,enakku TayarDaa irukku.,0,,0,SEED
+82,feelings,I'm hungry.,எனக்கு பசிக்குது.,enakku pasikkudhu.,0,,0,SEED
+83,feelings,I'm really happy.,எனக்கு ரொம்ப சந்தோஷமா இருக்கு.,enakku romba sandhōshamaa irukku.,0,,0,SEED
+84,feelings,I'm a little nervous.,கொஞ்சம் டென்ஷனா இருக்கு.,konjam Tenshanaa irukku.,0,,0,SEED
+85,feelings,I don't feel well.,உடம்பு சரியில்ல.,uDambu sariyilla.,0,,0,SEED
+86,feelings,I have a headache.,தலை வலிக்குது.,thalai valikkudhu.,0,,0,SEED
+87,feelings,I need to see a doctor.,நான் டாக்டர பாக்கணும்.,naan DaakTara paakkaNum.,0,,0,SEED
+88,feelings,What happened?,என்ன ஆச்சு?,enna aachu?,0,,0,ASK
+89,feelings,How are you feeling now?,இப்போ எப்படி இருக்கு?,ippō eppaDi irukku?,0,,0,ASK
+90,feelings,"It's OK, no problem.","பரவாயில்ல, பிரச்சனை இல்ல.","paravaayilla, pirachanai illa.",0,,0,SEED
+91,work,Where do you work?,நீங்க எங்க வேல பாக்கறீங்க?,neenga enga vēla paakkareenga?,0,,0,ASK
+92,work,How long have you worked here?,எவ்ளோ நாளா இங்க வேல பாக்கறீங்க?,evLō naaLaa inga vēla paakkareenga?,0,,0,ASK
+93,work,How's work going?,வேல எப்படி போகுது?,vēla eppaDi pōgudhu?,0,,0,ASK
+94,work,I work from home.,நான் வீட்டுல இருந்தே வேல பாக்கறேன்.,naan veeTTula irundhē vēla paakkarēn.,0,,0,SEED
+95,work,I have a meeting today.,இன்னிக்கு எனக்கு மீட்டிங் இருக்கு.,innikku enakku meeTTing irukku.,0,,0,SEED
+96,work,I'm very busy this week.,இந்த வாரம் ரொம்ப பிஸி.,indha vaaram romba bisi.,0,,0,SEED
+97,work,What time do you finish work?,எத்தனை மணிக்கு வேல முடியும்?,etthanai maNikku vēla muDiyum?,0,,0,SEED
+98,work,I'm on leave today.,இன்னிக்கு நான் லீவு.,innikku naan leevu.,0,,0,SEED
+99,work,I'm here for work.,நான் வேல விஷயமா வந்திருக்கேன்.,naan vēla vishayamaa vandhirukkēn.,0,,0,SEED
+100,work,Please send it on WhatsApp.,வாட்ஸ்அப்ல அனுப்புங்க.,vaaTsapla anuppunga.,0,,0,SEED
+101,travel,"Anna, will you go to T. Nagar? (to an auto driver)","அண்ணா, டி. நகர் வருவீங்களா?","aNNaa, Tee. nagar varuveengaLaa?",0,,0,SEED
+102,travel,Please put the meter on.,மீட்டர் போடுங்க.,meeTTar pōDunga.,0,,0,SEED
+103,travel,How much to the airport?,ஏர்போர்ட்டுக்கு எவ்ளோ?,ērpōrTTukku evLō?,0,,0,SEED; the sign says விமான நிலையம் (vimaana nilaiyam)
+104,travel,"Stop here, please.",இங்க நிறுத்துங்க.,inga nirutthunga.,0,,0,SEED
+105,travel,Which bus goes to Central?,சென்ட்ரலுக்கு எந்த பஸ் போகும்?,senTralukku endha bas pōgum?,0,,0,ASK
+106,travel,One ticket to Madurai.,மதுரைக்கு ஒரு டிக்கெட்.,madhuraikku oru TikkeT.,0,,0,SEED
+107,travel,What time does the train leave?,ரயில் எத்தனை மணிக்கு கிளம்பும்?,rayil etthanai maNikku kiLambum?,0,,0,SEED
+108,travel,Where should I get off?,நான் எங்க இறங்கணும்?,naan enga irangaNum?,0,,0,SEED
+109,travel,Tell me when my stop comes.,ஸ்டாப் வந்தா சொல்லுங்க.,sTaap vandhaa sollunga.,0,,0,SEED
+110,travel,What is there to see here?,இங்க என்ன பாக்கலாம்?,inga enna paakkalaam?,0,,0,ASK
+111,small-talk,"It's really hot today, isn't it?","இன்னிக்கு ரொம்ப வெயில், இல்ல?","innikku romba veyil, illa?",0,,0,SEED
+112,small-talk,Do you watch cricket?,நீங்க கிரிக்கெட் பாப்பீங்களா?,neenga kirikkeT paappeengaLaa?,0,,0,SEED
+113,small-talk,Who's your favorite hero (film star)?,உங்களுக்கு பிடிச்ச ஹீரோ யாரு?,ungaLukku piDicha heerō yaaru?,0,,0,ASK
+114,small-talk,Have you seen this film?,இந்த படம் பாத்தீங்களா?,indha paDam paattheengaLaa?,0,,0,SEED
+115,small-talk,Which film should I watch?,நான் எந்த படம் பாக்கலாம்?,naan endha paDam paakkalaam?,0,,0,ASK
+116,small-talk,(to a friend) How are you doing?,எப்படி இருக்க?,eppaDi irukka?,0,,0,SEED
+117,small-talk,(to a friend) What are you doing?,என்ன பண்ற?,enna paNra?,0,,0,ASK
+118,small-talk,"(to a friend) Come on, let's go!","வா, போலாம்!","vaa, pōlaam!",0,,0,SEED
+119,small-talk,Really?,அப்படியா?,appaDiyaa?,0,,0,SEED
+120,small-talk,Take care.,உடம்ப பாத்துக்கோங்க.,uDamba paatthukkōnga.,0,,0,SEED
