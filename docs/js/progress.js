@@ -4,7 +4,8 @@
 // languages:* key; there is deliberately no sync server.
 
 import { store, key, getSettings, loadJSON, storageWarning, markNav } from "./app.js";
-import { PHASES, todayKey } from "./plan.js";
+import { hoursBanked, minutesTotal } from "./familylib.js";
+import { PHASES, TARGETS, targetHours, todayKey } from "./plan.js";
 import { forecast } from "./stats.js";
 import { bandStats, NEW_PER_DAY } from "./deck.js";
 import { SYNC_META_KEY, syncNow } from "./sync.js";
@@ -49,6 +50,7 @@ async function init() {
     if (deck) renderVocab(deck, vSchedule);
     if (pairsData) renderPairs(pairsData, pairsStats);
     renderCheckpoints(store.get(key(lang, "checkpoints"), []));
+    renderHours(data, store.get(key(lang, "inputlog"), []), store.get(key(lang, "visitlog"), []));
     renderEngines(lang, inputMins);
   } catch (err) { $("stats").textContent = `Could not load data: ${err.message}`; }
 }
@@ -229,6 +231,28 @@ function renderCheckpoints(history) {
       (avg === null ? "no ratings" : `${avg.toFixed(1)} / 3`);
     $("checkpointList").append(li);
   }
+}
+
+// Logged input plus time spent in the language with family, against the hours
+// the language's target level takes (plan.js targetHours). Only what was
+// logged counts.
+function renderHours(data, inputlog, visitlog) {
+  const goal = targetHours(data.fsiHours, data.target);
+  if (!goal) return;
+  const level = TARGETS[data.target] ? data.target : "C1";
+  const hours = hoursBanked(inputlog, visitlog);
+  const pct = Math.min(100, (100 * hours) / goal);
+  $("hoursCard").hidden = false;
+  $("hoursValue").textContent = `${hours.toFixed(1)} of about ${goal.toLocaleString()} hours to ${level}`;
+  $("hoursFill").style.width = `${pct}%`;
+  $("hoursSub").textContent =
+    `${(minutesTotal(inputlog) / 60).toFixed(1)} h of logged listening, video and reading, plus ` +
+    `${(minutesTotal(visitlog) / 60).toFixed(1)} h in ${data.label} with family. ` +
+    `The goal for ${data.label} is ${level} (${TARGETS[level].means}). ` +
+    (level === "C1"
+      ? "The total is the FSI estimate for about C1 (class plus self-study); B2 comes at about three quarters of it. "
+      : `The total is the FSI estimate for about C1 (class plus self-study), scaled to ${level} by Cambridge's guided-hours ratios. `) +
+    "Course lessons and drills are not in this number unless you log them on Input.";
 }
 
 function renderEngines(lang, inputMins) {

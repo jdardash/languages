@@ -13,6 +13,30 @@ export const PHASES = [
     desc: "Reviews only, long intervals, zero new cards, one conversation a month. Skills parked high are nearly free to keep." },
 ];
 
+// Not every language has to reach C1. A target level scales the FSI
+// class-plus-study estimate, which is for about C1, by Cambridge's guided
+// learning hours (B1 350-400, B2 500-600, C1 700-800); A2 takes about a quarter.
+export const TARGETS = {
+  C1: { share: 1, means: "at ease on any everyday topic, with family or at work" },
+  B2: { share: 0.75, means: "real conversations with strangers, with some gaps" },
+  B1: { share: 0.5, means: "get by: travel, small talk, explain what you need" },
+  A2: { share: 0.25, means: "survival: greetings, numbers, shops, directions" },
+};
+
+export function targetHours(fsiHours, level) {
+  if (!fsiHours) return 0;
+  return Math.round(fsiHours * (TARGETS[level] ?? TARGETS.C1).share);
+}
+
+// The phase-2 self-check for leaving active study, worded for the language's
+// own goal; null means use the generic one.
+export function parkCheck(level) {
+  const t = TARGETS[level];
+  if (!t) return null;
+  return `Self-check: the goal for this language is ${level} (${t.means}). Can you do that on ` +
+    "unprepared topics with a stranger? Then park it: reviews only, one conversation a month.";
+}
+
 const DAY_MS = 86_400_000;
 
 export function todayKey(now) {
@@ -74,6 +98,8 @@ const CHECKLISTS = {
   ],
 };
 
-export function checklist(plan) {
-  return CHECKLISTS[plan.phase] ?? CHECKLISTS[1];
+// A language can ship its own list for a phase (no minimal pairs for Farsi,
+// say); every other phase falls back to the shared lists.
+export function checklist(plan, own) {
+  return own?.[plan.phase] ?? CHECKLISTS[plan.phase] ?? CHECKLISTS[1];
 }

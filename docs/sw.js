@@ -7,12 +7,14 @@ const CACHE = "languages-v1";
 const SHELL = [
   "index.html", "drill.html", "vocab.html", "cloze.html", "conj.html",
   "pairs.html", "shadow.html", "reader.html", "input.html", "capture.html",
-  "method.html", "progress.html", "css/site.css",
+  "method.html", "progress.html", "family.html", "css/site.css",
   "js/app.js", "js/scheduler.js", "js/dictation.js", "js/readerlib.js",
   "js/plan.js", "js/deck.js", "js/stats.js",
   "js/today.js", "js/drill.js", "js/vocab.js", "js/cloze.js", "js/conj.js",
   "js/pairs.js", "js/shadow.js", "js/reader.js", "js/input.js",
   "js/capture.js", "js/method.js", "js/progress.js",
+  "js/family.js", "js/familylib.js", "js/review.js", "js/checkpoint.js", "js/sync.js",
+  "js/doclinks.js",
   "data/manifest.json",
 ];
 

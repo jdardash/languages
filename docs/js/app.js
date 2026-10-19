@@ -29,9 +29,22 @@ export const store = {
 
 export function key(lang, kind) { return `languages:${lang}:${kind}:v1`; }
 
-const DEFAULTS = { language: "spanish", rate: 1, drillLimit: 25, shadowIndex: 0, showEnglish: true, drillMode: "recall", listenFirst: false };
+const DEFAULTS = { language: "spanish", rate: 1, drillLimit: 25, shadowIndex: 0, showEnglish: true, drillMode: "recall", listenFirst: false, showRoman: true };
 export function getSettings() { return { ...DEFAULTS, ...store.get(SETTINGS_KEY, {}) }; }
 export function saveSettings(patch) { store.set(SETTINGS_KEY, { ...getSettings(), ...patch }); }
+
+// Romanization under target text, for a script the learner cannot read yet.
+// Appended inside the target element so it shows and hides with it; its own
+// dir keeps Latin letters left to right under right-to-left script.
+export function appendRoman(el, roman) {
+  if (!roman || !getSettings().showRoman) return;
+  const span = document.createElement("span");
+  span.className = "roman";
+  span.dir = "ltr";
+  span.lang = "und-Latn";
+  span.textContent = roman;
+  el.append(span);
+}
 
 export async function loadJSON(url) {
   const res = await fetch(url);

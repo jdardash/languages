@@ -3,13 +3,16 @@
 // manifest; the open document tracks the URL hash so documents are linkable.
 
 import { loadJSON, markNav } from "./app.js";
+import { resolveDocLink } from "./doclinks.js";
 
 const $ = id => document.getElementById(id);
 markNav();
+let docs = [];
 
 async function init() {
   try {
     const manifest = await loadJSON("data/manifest.json");
+    docs = manifest.methodDocs;
     for (const d of manifest.methodDocs) {
       const a = document.createElement("a");
       a.href = `#${d.file}`;
@@ -38,6 +41,11 @@ async function open(file) {
     const res = await fetch(file);
     if (!res.ok) throw new Error(`${file} -> HTTP ${res.status}`);
     $("doc").innerHTML = window.marked.parse(await res.text());
+    for (const a of $("doc").querySelectorAll("a[href]")) {
+      const route = resolveDocLink(a.getAttribute("href"), docs);
+      if (route) a.setAttribute("href", route);
+    }
+    window.scrollTo(0, 0);
   } catch (err) { $("doc").textContent = `Could not load ${file}: ${err.message}`; }
 }
 

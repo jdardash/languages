@@ -2,10 +2,6 @@
  "language": "spanish",
  "label": "Spanish",
  "bcp47": "es-419",
- "book": {
-  "title": "Complete Spanish Step-by-Step - Bregstein",
-  "free": "Language Transfer Complete Spanish (free audio course)"
- },
  "resources": [
   {
    "label": "Dreaming Spanish - graded comprehensible input, 7,000+ videos",
@@ -28,6 +24,12 @@
    "kind": "tutor"
   }
  ],
+ "book": {
+  "title": "Complete Spanish Step-by-Step - Bregstein",
+  "free": "Language Transfer Complete Spanish (free audio course)"
+ },
+ "fsiHours": 1200,
+ "target": "C1",
  "sentences": [
   {
    "id": "s-1",

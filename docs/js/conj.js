@@ -25,7 +25,7 @@ async function init() {
     lang = settings.language;
     let data;
     try { data = await loadJSON(`data/conj-${lang}.json`); }
-    catch { $("status").textContent = `No conjugation deck for this language yet.`; return; }
+    catch { $("credit").hidden = true; $("status").textContent = `No conjugation deck for this language yet.`; return; }
     schedule = store.get(key(lang, "conj-schedule"), {});
     const now = Date.now();
 

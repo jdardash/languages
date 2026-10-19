@@ -1,3 +1,14 @@
+/* Persian script: Literata has no Arabic-script glyphs, so the browser falls
+   through to Vazirmatn (OFL-1.1, docs/fonts). unicode-range keeps the 111 KB
+   file off every page that shows no Persian. */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/Vazirmatn-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF;
+}
+
 /* Language-laboratory theme.
    Structural rule: target-language text renders in Literata (serif),
    English/UI in system sans, instrumentation (counters, stats, kbd,
@@ -24,7 +35,7 @@
   --counter-bg: #14161c;
   --counter-fg: #e9edf6;
   --counter-rule: #2e323c;
-  --serif: "Literata", Georgia, "Times New Roman", serif;
+  --serif: "Literata", "Vazirmatn", Georgia, "Times New Roman", serif;
   --sans: system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
   color-scheme: light dark;
@@ -185,6 +196,7 @@ button[aria-pressed="true"] {
 }
 
 label { display: inline-flex; align-items: center; gap: .4rem; }
+label.stack { display: flex; flex-direction: column; align-items: stretch; gap: .3rem; }
 select, input[type="number"] {
   font: inherit;
   min-height: 2.75rem;
@@ -435,3 +447,19 @@ main blockquote { border-left: 3px solid var(--accent); margin: .75rem 0; paddin
   color: var(--accent);
   font-weight: 600;
 }
+
+/* Romanization line under target text (appendRoman in js/app.js). */
+.roman {
+  display: block;
+  margin-top: .25rem;
+  font-size: .8em;
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* Family page phrase lists: target line, romanization, meaning. */
+.phrase-list { list-style: none; padding: 0; margin: 0 0 .75rem; }
+.phrase-list li { padding: .45rem .3rem; border-bottom: 1px solid var(--border); }
+.phrase-list .phrase-target { display: block; font-size: 1.15rem; }
+.phrase-list li.playable { cursor: pointer; }
+.phrase-list li.playable:hover, .phrase-list li.playable:focus-visible { background: var(--accent-soft); }

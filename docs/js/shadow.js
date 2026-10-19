@@ -2,7 +2,7 @@
 // pitch (preservesPitch); loop-one and auto-advance are mutually exclusive.
 // Play time credits itself to the input-hour log in whole minutes.
 
-import { store, key, getSettings, saveSettings, loadJSON, playAudio, markNav } from "./app.js";
+import { store, key, getSettings, saveSettings, loadJSON, playAudio, markNav, appendRoman } from "./app.js";
 import { createRecorder } from "./recorder.js";
 
 const $ = id => document.getElementById(id);
@@ -62,6 +62,7 @@ function render() {
   const s = clips[i];
   $("counter").textContent = `${i + 1} / ${clips.length} - ${s.topic}`;
   $("target").textContent = s.target;
+  appendRoman($("target"), s.roman);
   $("english").textContent = s.en;
   applyTextVisibility(false);
   rec.reset();

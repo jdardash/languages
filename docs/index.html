@@ -28,6 +28,7 @@
         <a href="reader.html">Reader</a>
         <a href="input.html">Input</a>
         <a href="capture.html">Capture</a>
+        <a href="family.html">Family</a>
         <a href="method.html">Method</a>
         <a href="progress.html">Progress</a>
       </nav>
@@ -52,6 +53,23 @@
         <p id="phaseLine" class="muted small"></p>
         <h2 id="phaseName"></h2>
         <p id="phaseDesc" class="muted small"></p>
+        <p id="weekGoal" class="small" hidden></p>
+        <p id="alsoActive" class="muted small" hidden></p>
+      </section>
+
+      <section class="card" id="reviewCard" hidden>
+        <h2>Weekly review</h2>
+        <p class="muted small">Ten minutes, once a week, Sunday if you can. Setting a goal, checking it and adjusting is the best-supported habit a learner can train. One measurable goal per language you are running, or declare a holiday week; never a vague middle.</p>
+        <div id="lastGoals" hidden>
+          <p class="small"><strong>Last week's goals</strong></p>
+          <ul id="lastGoalList" class="checkpoint-list"></ul>
+        </div>
+        <ul id="goalList" class="checkpoint-list"></ul>
+        <p><label class="stack">What worked last week? <input id="worked" style="font:inherit; padding:.3rem .5rem"></label></p>
+        <p>
+          <button class="primary" id="saveReview">Save this week's plan</button>
+          <button id="holidayWeek">Declare a holiday week</button>
+        </p>
       </section>
 
       <section class="card" id="advanceCard" hidden>
@@ -113,6 +131,7 @@
         <label class="gap-left">Session size
           <input id="limit" type="number" min="5" max="100" step="5" style="width:4.5rem">
         </label>
+        <label class="gap-left"><input id="showRoman" type="checkbox"> Romanization under non-Latin script</label>
       </p>
       <p class="muted small">One language per session - switching mid-session is deliberately not offered. Interleaving vocabulary across languages measures null-to-negative.</p>
     </section>

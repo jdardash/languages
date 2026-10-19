@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { STATEMENTS, RATINGS, checkpointDue, record, average } from "../docs/js/checkpoint.js";
+import { STATEMENTS, RATINGS, checkpointDue, record, average, statementsFor } from "../docs/js/checkpoint.js";
 
 const NOW = 1_800_000_000_000;
 const DAY_MS = 86_400_000;
@@ -40,4 +40,12 @@ test("record appends and returns a new array, input untouched", () => {
 test("average is the mean rating, null for empty ratings", () => {
   assert.equal(average({ ratings: { a: 1, b: 2, c: 3 } }), 2);
   assert.equal(average({ ratings: {} }), null);
+});
+
+test("statementsFor uses a language's own statements for a phase, defaults elsewhere", () => {
+  const own = { 0: [{ id: "p0-fa-kh", text: "I hear kh vs gh" }] };
+  assert.deepEqual(statementsFor(0, own).map(s => s.id), ["p0-fa-kh"]);
+  assert.deepEqual(statementsFor(1, own), STATEMENTS[1]);
+  assert.deepEqual(statementsFor(0), STATEMENTS[0]);
+  assert.deepEqual(statementsFor(9, own), []);
 });

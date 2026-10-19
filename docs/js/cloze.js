@@ -24,6 +24,7 @@ async function init() {
     let data;
     try { data = await loadJSON(`data/cloze-${lang}.json`); }
     catch { $("status").textContent = "No cloze deck for this language yet."; return; }
+    if (data.bcp47) for (const id of ["text", "typed", "feedback"]) $(id).lang = data.bcp47;
     schedule = store.get(key(lang, "cloze-schedule"), {});
     const vSchedule = store.get(key(lang, "vocab-schedule"), {});
     const now = Date.now();

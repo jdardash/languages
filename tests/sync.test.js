@@ -155,3 +155,20 @@ test("divergent same-day work on two devices loses nothing", () => {
   assert.equal(m[K("log")].length, 1);
   assert.equal(m[K("vocab-log")].length, 1);
 });
+
+test("family visit logs union by ts", () => {
+  const VK = "languages:tagalog:visitlog:v1";
+  const local = { [VK]: [{ ts: 5, mins: 20 }, { ts: 9, mins: 3 }] };
+  const remote = { [VK]: [{ ts: 7, mins: 10 }, { ts: 5, mins: 20 }] };
+  assert.deepEqual(mergeStates(local, remote)[VK].map(e => e.ts), [5, 7, 9]);
+});
+
+test("weekly reviews merge per week: both sides' weeks kept, local wins a clash", () => {
+  const RK = "languages:all:review:v1";
+  const m = mergeStates(
+    { [RK]: { "2026-W41": { ts: 1, worked: "phone" }, "2026-W42": { ts: 4, worked: "local" } } },
+    { [RK]: { "2026-W40": { ts: 0, worked: "laptop" }, "2026-W42": { ts: 5, worked: "remote" } } },
+  );
+  assert.deepEqual(Object.keys(m[RK]).sort(), ["2026-W40", "2026-W41", "2026-W42"]);
+  assert.equal(m[RK]["2026-W42"].worked, "local");
+});

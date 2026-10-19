@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family - Languages</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e40a6'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' fill='white' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#f5f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12141a" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&display=swap">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Languages</a>
+      <nav class="site-nav">
+        <a href="index.html">Today</a>
+        <a href="drill.html">Drill</a>
+        <a href="vocab.html">Vocab</a>
+        <a href="cloze.html">Cloze</a>
+        <a href="conj.html">Conjugate</a>
+        <a href="pairs.html">Pairs</a>
+        <a href="shadow.html">Shadow</a>
+        <a href="reader.html">Reader</a>
+        <a href="input.html">Input</a>
+        <a href="capture.html">Capture</a>
+        <a href="family.html" aria-current="page">Family</a>
+        <a href="method.html">Method</a>
+        <a href="progress.html">Progress</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1 id="heading">Family</h1>
+    <p class="muted">Your grandparents are the best teacher you have. Plan each visit here, keep the language rule handy, log the time you spend in the language with them, and turn what they say into drill cards.</p>
+
+    <section class="card" id="noTopics" hidden>
+      <p class="muted">No visit topics for this language yet; Farsi and Tagalog have them. Logging calls and saving phrases below still works.</p>
+    </section>
+
+    <section class="card" id="visitCard" hidden>
+      <h2>Next visit</h2>
+      <p>
+        <label>Topic <select id="topicSel" aria-label="Visit topic"></select></label>
+        <span id="topicMeta" class="muted small gap-left"></span>
+      </p>
+      <p id="activity"></p>
+      <h3>Say these</h3>
+      <ul id="sayList" class="phrase-list"></ul>
+      <h3>Ask these</h3>
+      <ul id="askList" class="phrase-list"></ul>
+      <p class="muted small">Tap a line to hear it. Say the first list out loud a few times in the week before. On the visit, ask one question and let them talk; record it on your phone if they are happy with that. Understanding most of the answer is the win, not replying perfectly.</p>
+      <audio id="player" preload="none"></audio>
+    </section>
+
+    <section class="card">
+      <h2>The language rule</h2>
+      <p class="muted small">Agree it once, in English, on a visit. Grandparents who speak English switch to it by reflex, out of kindness; the rule gives everyone permission to stay in the language anyway.</p>
+      <blockquote id="rule"></blockquote>
+      <p><button id="copyRule">Copy the rule</button></p>
+    </section>
+
+    <section class="card">
+      <h2>Log a visit, call or voice note</h2>
+      <p>
+        <label>Kind
+          <select id="kind">
+            <option value="visit">Visit</option>
+            <option value="call">Call</option>
+            <option value="voice">Voice note</option>
+          </select>
+        </label>
+        <label class="gap-left">Minutes in the language <input id="mins" type="number" min="0" max="600" step="5" value="15" style="width:4.5rem"></label>
+        <label class="gap-left">Topic <select id="logTopic"></select></label>
+      </p>
+      <p>
+        <input id="who" placeholder="with whom?" style="font:inherit; padding:.3rem .5rem">
+        <input id="note" placeholder="what happened?" style="font:inherit; padding:.3rem .5rem; margin-left:.5rem">
+        <button class="primary" id="addContact">Add</button>
+      </p>
+      <p class="muted" id="contactTotals"></p>
+      <ul id="contactList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Phrases they said</h2>
+      <p class="muted small">Write down what they actually say, the way they say it, even if it is not the textbook form. Each phrase becomes a card in the drill. Leave the meaning blank to ask about it next time.</p>
+      <p>
+        <input id="phraseTarget" placeholder="what they said" dir="auto" style="font:inherit; padding:.3rem .5rem; width:100%">
+      </p>
+      <p>
+        <input id="phraseRoman" placeholder="how it sounds (optional)" style="font:inherit; padding:.3rem .5rem">
+        <input id="phraseEn" placeholder="what it means" style="font:inherit; padding:.3rem .5rem; margin-left:.5rem">
+        <input id="phraseWho" placeholder="who said it" style="font:inherit; padding:.3rem .5rem; margin-left:.5rem; width:8rem">
+        <button class="primary" id="addPhrase">Save as a card</button>
+      </p>
+      <ul id="phraseList" class="phrase-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>When it gets hard</h2>
+      <ul>
+        <li><strong>They answer in English.</strong> Answer back in the language, even one word. Nobody has to stop the conversation to fix it.</li>
+        <li><strong>You freeze.</strong> Use a line from the "learning" topic: say it again, slower please, what does that mean. Those lines are the whole point of that topic.</li>
+        <li><strong>Someone laughs or corrects you.</strong> In most families that is affection and help. Write the correction under Phrases they said.</li>
+        <li><strong>You feel you should already know this.</strong> Most heritage learners feel that. It is a feeling about the past, not a forecast. Every visit in the language is more than last month.</li>
+        <li><strong>You missed a visit or a week.</strong> Nothing breaks. Take the next topic.</li>
+      </ul>
+    </section>
+  </main>
+  <script type="module" src="js/family.js"></script>
+</body>
+</html>

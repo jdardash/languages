@@ -59,6 +59,7 @@ function mergeKey(kind, local, remote) {
       return unionBy(local, remote, e => `${e.ts}:${e.id}`, LOG_CAP);
     case "inputlog":
     case "tutorlog":
+    case "visitlog":
     case "checkpoints":
       return unionBy(local, remote, e => e.ts);
     case "captured":
@@ -87,6 +88,9 @@ function mergeKey(kind, local, remote) {
     case "vocab-intro":
       if (local.day === remote.day) return local.count >= remote.count ? local : remote;
       return local.day > remote.day ? local : remote;
+    case "review":
+      // One entry per ISO week; weeks from either device survive.
+      return { ...remote, ...local };
     case "plan":
       if (remote.phase !== local.phase) return remote.phase > local.phase ? remote : local;
       return (local.phaseStarted ?? "") >= (remote.phaseStarted ?? "") ? local : remote;

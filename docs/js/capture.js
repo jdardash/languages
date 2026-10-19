@@ -119,7 +119,8 @@ function corrections() { return store.get(key(lang, "usercards"), []); }
 function renderCorrections() {
   const all = corrections();
   $("corrList").textContent = "";
-  for (const c of all.slice(-30).reverse()) {
+  // Family phrases share the usercards key but are managed on the Family page.
+  for (const c of all.filter(x => x.source !== "family").slice(-30).reverse()) {
     const li = document.createElement("li");
     li.append(`${c.attempt} -> `);
     const strong = document.createElement("strong");

@@ -35,6 +35,12 @@ export const STATEMENTS = {
   ],
 };
 
+// A language's own statements for a phase win (its sound contrasts are not
+// Spanish ones); the shared statements cover the rest.
+export function statementsFor(phase, own) {
+  return own?.[phase] ?? STATEMENTS[phase] ?? [];
+}
+
 export function checkpointDue(plan, history, now) {
   if (!plan) return false;
   const last = history.reduce((m, e) => Math.max(m, e.ts), 0);

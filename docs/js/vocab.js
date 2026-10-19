@@ -3,7 +3,7 @@
 // words capped per day. Audio prefers shipped clips, speechSynthesis as fallback.
 
 import { newCard, nextState, seedFrom, DAY_MS } from "./scheduler.js";
-import { store, key, getSettings, loadJSON, storageWarning, markNav, playAudio } from "./app.js";
+import { store, key, getSettings, loadJSON, storageWarning, markNav, playAudio, appendRoman } from "./app.js";
 import { pickSession, bandStats, NEW_PER_DAY } from "./deck.js";
 import { todayKey } from "./plan.js";
 
@@ -78,7 +78,7 @@ function synthesize(text) {
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = bcp47;
-    const voice = speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith("es"));
+    const voice = speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith(bcp47.split("-")[0].toLowerCase()));
     if (voice) u.voice = voice;
     speechSynthesis.speak(u);
   } catch { /* no speech synthesis available */ }
@@ -102,10 +102,13 @@ function show() {
   $("counter").textContent = `${queue.length} remaining${isNew ? " - new word" : ""}`;
   $("word").textContent = current.word;
   $("word").lang = bcp47;
+  appendRoman($("word"), current.roman);
   $("wordMeta").textContent = `rank ${current.rank} - ${current.pos}`;
   $("back").hidden = true;
   $("gloss").textContent = current.gloss;
   $("example").textContent = current.example;
+  $("example").lang = bcp47;
+  appendRoman($("example"), current.exampleRoman);
   $("exampleEn").textContent = current.exampleEn;
   $("grades").hidden = true;
   $("reveal").hidden = false;

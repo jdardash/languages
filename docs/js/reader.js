@@ -17,7 +17,7 @@ async function init() {
     lang = getSettings().language;
     let data;
     try { data = await loadJSON(`data/reader-${lang}.json`); }
-    catch { $("status").textContent = "No reader texts for this language yet."; return; }
+    catch { $("credit").hidden = true; $("status").textContent = "No reader texts for this language yet."; return; }
     passages = data.passages;
     try {
       const lib = await loadJSON(`data/library-${lang}.json`);

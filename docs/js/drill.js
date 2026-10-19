@@ -4,7 +4,7 @@
 
 import { newCard, nextState, isDue, isLeech, seedFrom } from "./scheduler.js";
 import { diffTokens, accuracy } from "./dictation.js";
-import { store, key, getSettings, saveSettings, loadJSON, playAudio, storageWarning, markNav } from "./app.js";
+import { store, key, getSettings, saveSettings, loadJSON, playAudio, storageWarning, markNav, appendRoman } from "./app.js";
 import { createRecorder } from "./recorder.js";
 
 const $ = id => document.getElementById(id);
@@ -81,6 +81,7 @@ function show() {
   updateBar();
   $("answer").hidden = true;
   $("answer").textContent = current.target;
+  appendRoman($("answer"), current.roman);
   $("diffOut").hidden = true;
   $("grades").hidden = true;
   $("recordRow").hidden = mode !== "speak";

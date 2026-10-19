@@ -4,16 +4,18 @@
 
 import { newCard, isDue } from "./scheduler.js";
 import { store, key, getSettings, saveSettings, loadJSON, storageWarning, markNav } from "./app.js";
-import { PHASES, newPlan, todayKey, dayNumber, weekNumber, tutorDue, phaseZeroDone, checklist } from "./plan.js";
+import { PHASES, newPlan, todayKey, dayNumber, weekNumber, tutorDue, phaseZeroDone, checklist, parkCheck } from "./plan.js";
 import { NEW_PER_DAY } from "./deck.js";
 import { SYNC_META_KEY, syncNow } from "./sync.js";
-import { STATEMENTS, RATINGS, checkpointDue, record } from "./checkpoint.js";
+import { RATINGS, checkpointDue, record, statementsFor } from "./checkpoint.js";
+import { weekKey, reviewDue, lastReview, saveReview, activeLangs } from "./review.js";
 
 const $ = id => document.getElementById(id);
 markNav();
 storageWarning($("main"));
 
-let lang, data, plan;
+let lang, data, plan, manifest;
+const REVIEW_KEY = key("all", "review");
 
 const ADVANCE_CHECKS = {
   0: "Self-check: can you reliably hear r vs rr, d vs r, n vs n-tilde, and where the stress falls? Above roughly 85% on every contrast in the pairs trainer means the fortnight has done its job.",
@@ -30,7 +32,7 @@ const CTA = {
 async function init() {
   try {
     const settings = getSettings();
-    const manifest = await loadJSON("data/manifest.json");
+    manifest = await loadJSON("data/manifest.json");
     for (const l of manifest.languages) {
       const opt = document.createElement("option");
       opt.value = l.id;
@@ -39,6 +41,7 @@ async function init() {
       $("langSel").append(opt);
     }
     $("limit").value = settings.drillLimit;
+    $("showRoman").checked = settings.showRoman;
     const entry = manifest.languages.find(l => l.id === settings.language) ?? manifest.languages[0];
     data = await loadJSON(entry.data);
     lang = data.language;
@@ -85,20 +88,25 @@ async function renderDashboard() {
 
   const ph = PHASES[plan.phase];
   $("phaseLine").textContent =
-    `${data.label} - phase ${plan.phase} of 3 - day ${dayNumber(plan.startDate, now)}, week ${weekNumber(plan.startDate, now)}`;
+    `${data.label}${data.target ? `, goal ${data.target}` : ""} - phase ${plan.phase} of 3 - day ${dayNumber(plan.startDate, now)}, week ${weekNumber(plan.startDate, now)}`;
   $("phaseName").textContent = ph.name;
   $("phaseDesc").textContent = ph.desc;
 
-  const check = ADVANCE_CHECKS[plan.phase];
+  // A language with its own sound system brings its own phase-0 self-check,
+  // and its target level sets the phase-2 one.
+  const check = (plan.phase === 0 && data.soundCheck) || (plan.phase === 2 && parkCheck(data.target)) ||
+    ADVANCE_CHECKS[plan.phase];
   $("advanceCard").hidden = !check || (plan.phase === 0 && !phaseZeroDone(plan, now));
   if (check) $("advanceCheck").textContent = check;
 
+  renderWeek(now);
+  renderAlsoActive(now);
   renderCheckin(now);
   renderChecklist(now);
   await renderQueues(now);
   renderTutor(now);
 
-  const cta = CTA[plan.phase];
+  const cta = data.cta?.[plan.phase] ?? CTA[plan.phase];
   $("ctaLink").href = cta.href;
   $("ctaBtn").textContent = cta.label;
   if (new Date(now).getHours() < 17) $("nudge").hidden = false;
@@ -109,7 +117,7 @@ async function renderDashboard() {
 // reads as an honest zero, not a flattering blank.
 function checkpointForm(listEl, phase) {
   listEl.textContent = "";
-  for (const s of STATEMENTS[phase] ?? []) {
+  for (const s of statementsFor(phase, data.statements)) {
     const li = document.createElement("li");
     const text = document.createElement("span");
     text.textContent = s.text;
@@ -132,7 +140,7 @@ function checkpointForm(listEl, phase) {
 
 function readRatings(listEl, phase) {
   const ratings = {};
-  for (const s of STATEMENTS[phase] ?? []) {
+  for (const s of statementsFor(phase, data.statements)) {
     const picked = listEl.querySelector(`input[name="${listEl.id}-${s.id}"]:checked`);
     ratings[s.id] = picked ? Number(picked.value) : 0;
   }
@@ -182,7 +190,7 @@ function renderChecklist(now) {
   const daylog = store.get(key(lang, "daylog"), {});
   const done = daylog[day] ?? {};
   $("checklist").textContent = "";
-  for (const item of checklist(plan)) {
+  for (const item of checklist(plan, data.checklists)) {
     const label = item.id === "grammar" && data.book
       ? `${item.label} (${data.book.title})` : item.label;
     const li = document.createElement("li");
@@ -262,6 +270,88 @@ $("logSession").addEventListener("click", () => {
   store.set(key(lang, "tutorlog"), sessions);
   renderTutor(Date.now());
 });
+
+// Weekly review across every language with a plan. Due until this ISO week
+// has an entry; once saved, this language's goal stays on the phase card.
+function renderWeek(now) {
+  const reviews = store.get(REVIEW_KEY, {});
+  const thisWeek = reviews[weekKey(now)];
+  const goal = thisWeek?.goals?.[lang];
+  $("weekGoal").hidden = !thisWeek;
+  $("weekGoal").textContent = thisWeek?.holiday ? "This week: a declared holiday. Enjoy it."
+    : goal ? `This week's goal: ${goal}` : "No goal set for this language this week.";
+  $("reviewCard").hidden = !reviewDue(reviews, now);
+  if ($("reviewCard").hidden) return;
+  const label = id => manifest.languages.find(l => l.id === id)?.label ?? id;
+  const lastGoals = Object.entries(lastReview(reviews, now)?.goals ?? {});
+  $("lastGoals").hidden = lastGoals.length === 0;
+  $("lastGoalList").textContent = "";
+  for (const [id, text] of lastGoals) {
+    const li = document.createElement("li");
+    const span = document.createElement("span");
+    span.textContent = `${label(id)}: ${text}`;
+    const ratings = document.createElement("span");
+    ratings.className = "ratings";
+    for (const r of ["done", "partly", "no"]) {
+      const lab = document.createElement("label");
+      const radio = document.createElement("input");
+      radio.type = "radio";
+      radio.name = `last-${id}`;
+      radio.value = r;
+      lab.append(radio, ` ${r}`);
+      ratings.append(lab);
+    }
+    li.append(span, ratings);
+    $("lastGoalList").append(li);
+  }
+  $("goalList").textContent = "";
+  for (const id of activeLangs(manifest.languages, l => store.get(key(l, "plan"), null))) {
+    const li = document.createElement("li");
+    const lab = document.createElement("label");
+    lab.className = "stack";
+    const input = document.createElement("input");
+    input.dataset.lang = id;
+    input.placeholder = "e.g. 5 course lessons and 2 voice notes";
+    input.style.cssText = "font:inherit; padding:.3rem .5rem";
+    lab.append(`${label(id)}, this week`, input);
+    li.append(lab);
+    $("goalList").append(li);
+  }
+}
+
+function saveWeek(holiday) {
+  const goals = {};
+  for (const input of $("goalList").querySelectorAll("input")) goals[input.dataset.lang] = input.value;
+  const results = {};
+  for (const radio of $("lastGoalList").querySelectorAll("input:checked")) {
+    results[radio.name.slice("last-".length)] = radio.value;
+  }
+  store.set(REVIEW_KEY, saveReview(store.get(REVIEW_KEY, {}), Date.now(),
+    { goals, results, worked: $("worked").value, holiday }));
+  renderWeek(Date.now());
+}
+$("saveReview").addEventListener("click", () => saveWeek(false));
+$("holidayWeek").addEventListener("click", () => saveWeek(true));
+
+// Other languages with a plan, with what is due there. Switching is a page
+// reload between sessions, never a mix inside one.
+function renderAlsoActive(now) {
+  const others = manifest.languages.filter(l => l.id !== lang && store.get(key(l.id, "plan"), null));
+  const line = $("alsoActive");
+  line.hidden = others.length === 0;
+  line.textContent = others.length ? "Also running: " : "";
+  for (const l of others) {
+    const due = ["schedule", "vocab-schedule"].reduce((n, kind) =>
+      n + Object.values(store.get(key(l.id, kind), {})).filter(c => isDue(c, now)).length, 0);
+    const b = document.createElement("button");
+    b.className = "small";
+    b.textContent = `${l.label}: ${due} due`;
+    b.addEventListener("click", () => { saveSettings({ language: l.id }); location.reload(); });
+    line.append(b, " ");
+  }
+}
+
+$("showRoman").addEventListener("change", e => saveSettings({ showRoman: e.target.checked }));
 
 $("langSel").addEventListener("change", e => {
   saveSettings({ language: e.target.value });

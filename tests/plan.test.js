@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   PHASES, newPlan, todayKey, dayNumber, weekNumber, tutorDue, phaseZeroDone, checklist,
+  TARGETS, targetHours, parkCheck,
 } from "../docs/js/plan.js";
 
 // Local-time construction so results are timezone-independent.
@@ -60,4 +61,42 @@ test("checklist per phase carries the right engines in order", () => {
 test("PHASES describes four phases with names", () => {
   assert.equal(PHASES.length, 4);
   assert.ok(PHASES.every(p => typeof p.name === "string" && typeof p.desc === "string"));
+});
+
+test("checklist takes a language's own list for a phase and the default elsewhere", () => {
+  const own = { 0: [{ id: "course", label: "Audio course lesson", href: "method.html" }] };
+  assert.deepEqual(checklist(newPlan(START), own).map(i => i.id), ["course"]);
+  assert.deepEqual(checklist({ ...newPlan(START), phase: 1 }, own).map(i => i.id),
+    ["grammar", "vocab", "drill", "input", "shadow"]);
+  assert.deepEqual(checklist(newPlan(START), undefined).map(i => i.id), ["pairs", "capture", "input"]);
+});
+
+test("targetHours scales the FSI estimate (about C1) by the target level", () => {
+  assert.equal(targetHours(1760, "C1"), 1760);
+  assert.equal(targetHours(1760, "B2"), 1320);
+  assert.equal(targetHours(3520, "B1"), 1760);
+  assert.equal(targetHours(1760, "A2"), 440);
+});
+
+test("targetHours treats a missing or unknown level as C1, and no estimate as none", () => {
+  assert.equal(targetHours(1200), 1200);
+  assert.equal(targetHours(1200, "Z9"), 1200);
+  assert.equal(targetHours(undefined, "B1"), 0);
+});
+
+test("each target level says in plain words what it lets you do", () => {
+  assert.deepEqual(Object.keys(TARGETS), ["C1", "B2", "B1", "A2"]);
+  for (const t of Object.values(TARGETS)) assert.ok(t.means.length > 10);
+});
+
+test("parkCheck asks whether the language's own target level is reached", () => {
+  const b1 = parkCheck("B1");
+  assert.match(b1, /B1/);
+  assert.ok(b1.includes(TARGETS.B1.means));
+  assert.match(parkCheck("A2"), /A2/);
+});
+
+test("parkCheck has nothing to say without a known target", () => {
+  assert.equal(parkCheck(undefined), null);
+  assert.equal(parkCheck("Z9"), null);
 });
