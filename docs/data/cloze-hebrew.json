@@ -1,0 +1,3294 @@
+{
+ "language": "hebrew",
+ "bcp47": "he-IL",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "____, תודה. אני בסדר.",
+   "answer": "לא",
+   "en": "No, thanks. I'm fine.",
+   "gloss": "no, not"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____ לומד עברית.",
+   "answer": "אני",
+   "en": "I'm learning Hebrew.",
+   "gloss": "I, me"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ לא מה שהזמנתי.",
+   "answer": "זה",
+   "en": "This isn't what I ordered.",
+   "gloss": "this, that, it"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "אני מכיר ____ העיר הזאת.",
+   "answer": "את",
+   "en": "I know this city.",
+   "gloss": "object marker (et); also you, fem. (at)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "____ ממש כיף אתמול.",
+   "answer": "היה",
+   "en": "Yesterday was really fun.",
+   "gloss": "was; will be (lihyot, to be)"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "____ רוצה קפה?",
+   "answer": "אתה",
+   "en": "Do you want coffee?",
+   "gloss": "you (masc. sing.)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "____ אתה עושה מחר?",
+   "answer": "מה",
+   "en": "What are you doing tomorrow?",
+   "gloss": "what"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "____ גר בתל אביב.",
+   "answer": "הוא",
+   "en": "He lives in Tel Aviv.",
+   "gloss": "he, it"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "הספר ____ השולחן.",
+   "answer": "על",
+   "en": "The book is on the table.",
+   "gloss": "on, about (alay, on me)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "אני שותה קפה ____ בוקר.",
+   "answer": "כל",
+   "en": "I drink coffee every morning.",
+   "gloss": "all, every; hakol, everything"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "זה נראה ____ טוב.",
+   "answer": "לי",
+   "en": "That looks good to me.",
+   "gloss": "to me, for me (yesh li, I have)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "אני לא ____.",
+   "answer": "יודע",
+   "en": "I don't know.",
+   "gloss": "know, knows (lada'at, to know)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "אתה ____ לעזור לי?",
+   "answer": "יכול",
+   "en": "Can you help me?",
+   "gloss": "can, be able to"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "זה הטלפון ____ אבא שלי.",
+   "answer": "של",
+   "en": "This is my dad's phone.",
+   "gloss": "of, belonging to"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____, אני רוצה עוד.",
+   "answer": "כן",
+   "en": "Yes, I want more.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "מה אתה רוצה ____ היום?",
+   "answer": "לעשות",
+   "en": "What do you want to do today?",
+   "gloss": "to do, make (ose, does)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "יש ____ זמן?",
+   "answer": "לך",
+   "en": "Do you have time?",
+   "gloss": "to you, for you (masc.; fem. lakh)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____ פה מסעדה טובה?",
+   "answer": "יש",
+   "en": "Is there a good restaurant here?",
+   "gloss": "there is, there are; have (yesh li)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ אחותי הקטנה.",
+   "answer": "היא",
+   "en": "She's my little sister.",
+   "gloss": "she, it"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "אני ____ מים, בבקשה.",
+   "answer": "רוצה",
+   "en": "I want water, please.",
+   "gloss": "want, wants (lirtsot, to want)"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "זה יקר, ____ זה שווה.",
+   "answer": "אבל",
+   "en": "It's expensive, but it's worth it.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "היה לי יום ____.",
+   "answer": "טוב",
+   "en": "I had a good day.",
+   "gloss": "good; well, okay"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "____ גרים ליד הים.",
+   "answer": "אנחנו",
+   "en": "We live near the sea.",
+   "gloss": "we"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "הוא ____ שהוא מגיע מאוחר.",
+   "answer": "אומר",
+   "en": "He says he'll be late.",
+   "gloss": "say, says; means (lomar, to say)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "זאת המשפחה ____.",
+   "answer": "שלי",
+   "en": "This is my family.",
+   "gloss": "my, mine"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "____ יש לך זמן, תתקשר.",
+   "answer": "אם",
+   "en": "If you have time, call.",
+   "gloss": "if"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____ אחותי, היא גרה פה.",
+   "answer": "זאת",
+   "en": "This is my sister, she lives here.",
+   "gloss": "this, that (fem.; also zo)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "הכל ____, תודה.",
+   "answer": "בסדר",
+   "en": "Everything's fine, thanks.",
+   "gloss": "okay, fine, all right"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "אני גר ____ חבר.",
+   "answer": "עם",
+   "en": "I live with a friend.",
+   "gloss": "with"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "____ גרים בירושלים.",
+   "answer": "הם",
+   "en": "They live in Jerusalem.",
+   "gloss": "they (fem. hen)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "____ מה עושים עכשיו?",
+   "answer": "אז",
+   "en": "So what do we do now?",
+   "gloss": "so, then"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "זה התיק ____?",
+   "answer": "שלך",
+   "en": "Is this your bag?",
+   "gloss": "your, yours (masc.; fem. shelakh)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "אני ____ שזה רעיון טוב.",
+   "answer": "חושב",
+   "en": "I think it's a good idea.",
+   "gloss": "think, thinks (lakhshov, to think)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "אני ____ ללכת עכשיו.",
+   "answer": "צריך",
+   "en": "I have to go now.",
+   "gloss": "need, needs; have to"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "רוצה ____ סרט הערב?",
+   "answer": "לראות",
+   "en": "Want to see a movie tonight?",
+   "gloss": "to see (ro'e, sees)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "אני ____ לים.",
+   "answer": "הולך",
+   "en": "I'm going to the beach.",
+   "gloss": "go, goes; walk (lalékhet, to go)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "____ תדבר כל כך מהר.",
+   "answer": "אל",
+   "en": "Don't talk so fast.",
+   "gloss": "don't (al); also to, toward (el)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "אני גר ____ כבר שנה.",
+   "answer": "כאן",
+   "en": "I've lived here for a year.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "אפשר לדבר ____ לאט?",
+   "answer": "יותר",
+   "en": "Can you speak more slowly?",
+   "gloss": "more"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "____ רגע, בבקשה.",
+   "answer": "רק",
+   "en": "Just a moment, please.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "אני לא מכיר ____.",
+   "answer": "אותו",
+   "en": "I don't know him.",
+   "gloss": "him, it; also same (oto davar)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "אפשר עוד קפה ____?",
+   "answer": "אחד",
+   "en": "Can I have one more coffee?",
+   "gloss": "one (fem. akhat)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "____ נלך לאכול.",
+   "answer": "בוא",
+   "en": "Let's go eat.",
+   "gloss": "come! let's (lavo, to come)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "ראיתי ____ אתמול בשוק.",
+   "answer": "אותך",
+   "en": "I saw you at the market yesterday.",
+   "gloss": "you, object (masc.; fem. otakh)"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "____ פה אף אחד.",
+   "answer": "אין",
+   "en": "There's nobody here.",
+   "gloss": "there isn't, there's no; don't have"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "יש עוד ____ אחד.",
+   "answer": "דבר",
+   "en": "There's one more thing.",
+   "gloss": "thing (pl. dvarim)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "הייתי ____ בשנה שעברה.",
+   "answer": "שם",
+   "en": "I was there last year.",
+   "gloss": "there; also name (shem)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "אני עסוק ____.",
+   "answer": "עכשיו",
+   "en": "I'm busy now.",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "אני כל ____ עייף.",
+   "answer": "כך",
+   "en": "I'm so tired.",
+   "gloss": "so, thus; kol kakh, so much"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "אתה זוכר ____?",
+   "answer": "אותי",
+   "en": "Do you remember me?",
+   "gloss": "me, object"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____ אתה לומד עברית?",
+   "answer": "למה",
+   "en": "Why are you learning Hebrew?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "זה טעים ____ אצל אמא.",
+   "answer": "כמו",
+   "en": "It's as tasty as at Mom's.",
+   "gloss": "like, as"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "רוצה לשתות ____?",
+   "answer": "משהו",
+   "en": "Want something to drink?",
+   "gloss": "something"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "קפה ____ תה?",
+   "answer": "או",
+   "en": "Coffee or tea?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "אין לי הרבה ____.",
+   "answer": "זמן",
+   "en": "I don't have much time.",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "זה הבית שגרתי ____.",
+   "answer": "בו",
+   "en": "This is the house I lived in.",
+   "gloss": "in him, in it (bi, in me)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "אפשר ____ איתך רגע?",
+   "answer": "לדבר",
+   "en": "Can I talk to you for a moment?",
+   "gloss": "to speak, talk (medaber, speaks)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____, מה שלומך?",
+   "answer": "היי",
+   "en": "Hi, how are you?",
+   "gloss": "hi"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "יש פה הרבה ____.",
+   "answer": "אנשים",
+   "en": "There are a lot of people here.",
+   "gloss": "people (sing. ish, man)"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ הגעת לפה?",
+   "answer": "איך",
+   "en": "How did you get here?",
+   "gloss": "how"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ לי שנייה.",
+   "answer": "תן",
+   "en": "Give me a second.",
+   "gloss": "give! (latet, to give)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "אתה צודק, זה ____.",
+   "answer": "נכון",
+   "en": "You're right, that's true.",
+   "gloss": "right, correct, true"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "מה ____? אתה בסדר?",
+   "answer": "קרה",
+   "en": "What happened? Are you okay?",
+   "gloss": "happened (ma kore, what's up)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "הוא ____ טוב שלי.",
+   "answer": "חבר",
+   "en": "He's a good friend of mine.",
+   "gloss": "friend; boyfriend (fem. khavera)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____ רוצה עוד קפה?",
+   "answer": "מי",
+   "en": "Who wants more coffee?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "____ רבה על הכל.",
+   "answer": "תודה",
+   "en": "Thanks so much for everything.",
+   "gloss": "thank you, thanks"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "אל תשכח ____ מטרייה.",
+   "answer": "לקחת",
+   "en": "Don't forget to take an umbrella.",
+   "gloss": "to take (lokéakh, takes)"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "תגיד ____ תודה ממני.",
+   "answer": "לו",
+   "en": "Tell him thanks from me.",
+   "gloss": "to him, for him"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "אין ____ מספיק כסף.",
+   "answer": "לנו",
+   "en": "We don't have enough money.",
+   "gloss": "to us, for us"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "הייתי פה ____, לפני שנים.",
+   "answer": "פעם",
+   "en": "I was here once, years ago.",
+   "gloss": "time, once (od pá'am, again)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____ מחר בערב?",
+   "answer": "אולי",
+   "en": "Maybe tomorrow evening?",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "____ אני רוצה.",
+   "answer": "גם",
+   "en": "I want some too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "יש לי ____ שאלות.",
+   "answer": "כמה",
+   "en": "I have a few questions.",
+   "gloss": "how much, how many; a few"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "אני לומד ____ לדבר עם אנשים.",
+   "answer": "כדי",
+   "en": "I study so I can talk with people.",
+   "gloss": "in order to, so that"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "זה ____ מושלם.",
+   "answer": "פשוט",
+   "en": "It's just perfect.",
+   "gloss": "simply, just; simple"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "אתה ____ עייף היום.",
+   "answer": "נראה",
+   "en": "You look tired today.",
+   "gloss": "looks, seems (lehera'ot)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "נתראה ביום ____.",
+   "answer": "שני",
+   "en": "See you on Monday.",
+   "gloss": "second; Monday (yom sheni); two (shney)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "אני אוהב ____ מאוד.",
+   "answer": "אותה",
+   "en": "I love her very much.",
+   "gloss": "her, it (object, fem.)"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "הוא גדול ____ בשנתיים.",
+   "answer": "ממני",
+   "en": "He's two years older than me.",
+   "gloss": "from me; than me (mimkha, from you)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "האוטובוס כבר ____?",
+   "answer": "הגיע",
+   "en": "Has the bus come yet?",
+   "gloss": "arrived (lehagía, to arrive, get to)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "אני ____ את הארץ הזאת.",
+   "answer": "אוהב",
+   "en": "I love this country.",
+   "gloss": "love, like (le'ehov, to love)"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "____ רוצים לבוא?",
+   "answer": "אתם",
+   "en": "Do you all want to come?",
+   "gloss": "you (plural; fem. aten)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "____? לא ידעתי.",
+   "answer": "באמת",
+   "en": "Really? I didn't know.",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "אני לא בא ____ אני חולה.",
+   "answer": "כי",
+   "en": "I'm not coming because I'm sick.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "אני ____ לך טובה.",
+   "answer": "חייב",
+   "en": "I owe you a favor.",
+   "gloss": "must, have to; owe"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "באיזה ____ נוח לך?",
+   "answer": "יום",
+   "en": "Which day works for you?",
+   "gloss": "day (pl. yamim)"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "אפשר שולחן ____?",
+   "answer": "אחר",
+   "en": "Can we have another table?",
+   "gloss": "other, another, different"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "____ שלי מורה.",
+   "answer": "אבא",
+   "en": "My dad is a teacher.",
+   "gloss": "dad, father"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "אפשר ____ מים?",
+   "answer": "עוד",
+   "en": "Can I have more water?",
+   "gloss": "more, another; still"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "____ מדבר פה אנגלית?",
+   "answer": "מישהו",
+   "en": "Does anyone here speak English?",
+   "gloss": "someone, somebody, anyone"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "אתה ____ מה הוא אומר?",
+   "answer": "מבין",
+   "en": "Do you understand what he's saying?",
+   "gloss": "understand, understands (lehavin)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "____ כבר פה?",
+   "answer": "כולם",
+   "en": "Is everyone here already?",
+   "gloss": "everyone, all of them"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "____ אכלת ארוחת בוקר?",
+   "answer": "כבר",
+   "en": "Did you already have breakfast?",
+   "gloss": "already"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "שמור על ____.",
+   "answer": "עצמך",
+   "en": "Take care of yourself.",
+   "gloss": "yourself (atsmi, myself)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "זה האוטו ____.",
+   "answer": "שלו",
+   "en": "That's his car.",
+   "gloss": "his, its"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "אפשר ____ לך?",
+   "answer": "לעזור",
+   "en": "Can I help you?",
+   "gloss": "to help (ozer, helps; ezra, help)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "היה טעים ____.",
+   "answer": "מאוד",
+   "en": "It was very tasty.",
+   "gloss": "very"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "בא לך ____ הערב?",
+   "answer": "לצאת",
+   "en": "Feel like going out tonight?",
+   "gloss": "to go out, leave (yotse, goes out)"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "אני מכיר ____ מהעבודה.",
+   "answer": "אותם",
+   "en": "I know them from work.",
+   "gloss": "them, object"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "מה רצית ____?",
+   "answer": "להגיד",
+   "en": "What did you want to say?",
+   "gloss": "to say, tell (tagid, say!)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "אני גר ____ ליד.",
+   "answer": "פה",
+   "en": "I live near here.",
+   "gloss": "here (also: mouth)"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "____ יודע מתי הוא יגיע.",
+   "answer": "אלוהים",
+   "en": "God knows when he'll get here.",
+   "gloss": "God (oy elohim, oh my God)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "יש לנו ____ ושתי בנות.",
+   "answer": "בן",
+   "en": "We have a son and two daughters.",
+   "gloss": "son; boy; age (ben 30, 30 years old)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "זה הבית ____.",
+   "answer": "שלנו",
+   "en": "This is our house.",
+   "gloss": "our, ours"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "הוא ____ נחמד.",
+   "answer": "בחור",
+   "en": "He's a nice guy.",
+   "gloss": "guy, young man (fem. bakhura)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "אני ____, לא שמעתי.",
+   "answer": "מצטער",
+   "en": "Sorry, I didn't hear you.",
+   "gloss": "sorry (lehitsta'er, to be sorry)"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "אני ____ לדבר עברית.",
+   "answer": "מנסה",
+   "en": "I'm trying to speak Hebrew.",
+   "gloss": "try, tries (lenasot, to try)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "חכה ____, בבקשה.",
+   "answer": "רגע",
+   "en": "Wait a moment, please.",
+   "gloss": "moment, second"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "יש פה ____ מקומות יפים.",
+   "answer": "הרבה",
+   "en": "There are lots of nice places here.",
+   "gloss": "a lot, much, many"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "____ שלי מבשלת מצוין.",
+   "answer": "אמא",
+   "en": "My mom is a great cook.",
+   "gloss": "mom, mother"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "הגעתי ____ שבוע.",
+   "answer": "לפני",
+   "en": "I arrived a week ago.",
+   "gloss": "before; ago"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "____ שזה מקום טוב.",
+   "answer": "שמעתי",
+   "en": "I heard it's a good place.",
+   "gloss": "I heard (lishmóa, to hear)"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "____ התחנה הכי קרובה?",
+   "answer": "איפה",
+   "en": "Where's the nearest station?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "אני ____ בבית קפה.",
+   "answer": "עובד",
+   "en": "I work at a café.",
+   "gloss": "work, works (la'avod); also worker"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "עוד קפה, ____.",
+   "answer": "בבקשה",
+   "en": "Another coffee, please.",
+   "gloss": "please; you're welcome; here you go"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "אני ____ בעבודה.",
+   "answer": "עדיין",
+   "en": "I'm still at work.",
+   "gloss": "still, yet"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "____ אחד לא ענה.",
+   "answer": "אף",
+   "en": "Nobody answered.",
+   "gloss": "no one (af ekhad), never (af pá'am)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "____, אנחנו מאחרים!",
+   "answer": "קדימה",
+   "en": "Come on, we're late!",
+   "gloss": "forward; come on!"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "אני פה ____ יום שישי.",
+   "answer": "עד",
+   "en": "I'm here until Friday.",
+   "gloss": "until, up to"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "קניתי טלפון ____.",
+   "answer": "חדש",
+   "en": "I bought a new phone.",
+   "gloss": "new (khadashot, news)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "____ טובה לכולם!",
+   "answer": "שנה",
+   "en": "Happy New Year, everyone!",
+   "gloss": "year (pl. shanim)"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "הסרט היה ____ טוב.",
+   "answer": "ממש",
+   "en": "The movie was really good.",
+   "gloss": "really, very; literally"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "הבית שלהם ממש ____.",
+   "answer": "גדול",
+   "en": "Their house is really big.",
+   "gloss": "big, large; great"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "אני מדבר ____ עברית.",
+   "answer": "קצת",
+   "en": "I speak a little Hebrew.",
+   "gloss": "a little, a bit"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "תגיד ____ שהתקשרתי.",
+   "answer": "לה",
+   "en": "Tell her I called.",
+   "gloss": "to her, for her"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "אני לא ____ שהבנתי.",
+   "answer": "בטוח",
+   "en": "I'm not sure I understood.",
+   "gloss": "sure; safe"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "____ לי, אני בא!",
+   "answer": "חכה",
+   "en": "Wait for me, I'm coming!",
+   "gloss": "wait! (lekhakot, to wait)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "____ יופי של יום!",
+   "answer": "איזה",
+   "en": "What a lovely day!",
+   "gloss": "which, what; what a"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "היא ____ מאוד חכמה.",
+   "answer": "אישה",
+   "en": "She's a very smart woman.",
+   "gloss": "woman; wife (ishti, my wife)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "____ האוטובוס שלנו.",
+   "answer": "הנה",
+   "en": "Here's our bus.",
+   "gloss": "here is, here are; look"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "אני ____ הרבה יותר טוב.",
+   "answer": "מרגיש",
+   "en": "I feel much better.",
+   "gloss": "feel, feels (lehargish, to feel)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "תודה ____ על הכל.",
+   "answer": "שוב",
+   "en": "Thanks again for everything.",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "אין ____ בעיה.",
+   "answer": "שום",
+   "en": "There's no problem at all.",
+   "gloss": "no, not any (shum davar, nothing)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "____ חם מאוד.",
+   "answer": "היום",
+   "en": "It's very hot today.",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____! זה מה שרציתי.",
+   "answer": "בדיוק",
+   "en": "Exactly! That's what I wanted.",
+   "gloss": "exactly, just"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "____, נעים להכיר.",
+   "answer": "שלום",
+   "en": "Hello, nice to meet you.",
+   "gloss": "hello, goodbye; peace (ma shlomkha, how are you)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "איך ____ למקום הזה?",
+   "answer": "קוראים",
+   "en": "What's this place called?",
+   "gloss": "they call; read (likro, to read, call)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "הוא ____ טוב.",
+   "answer": "אדם",
+   "en": "He's a good person.",
+   "gloss": "person, human being"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "אף פעם לא ראיתי דבר ____.",
+   "answer": "כזה",
+   "en": "I've never seen anything like it.",
+   "gloss": "such, like this, so"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "הוא ____ מאחר.",
+   "answer": "תמיד",
+   "en": "He's always late.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "נתראה ____ העבודה.",
+   "answer": "אחרי",
+   "en": "See you after work.",
+   "gloss": "after"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "אתה ____ את העיר?",
+   "answer": "מכיר",
+   "en": "Do you know the city?",
+   "gloss": "know (a person or place) (lehakir)"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "____ לקבל עוד מפית?",
+   "answer": "אפשר",
+   "en": "Could I get another napkin?",
+   "gloss": "possible; may I, can we"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ לא ידעתי.",
+   "answer": "אפילו",
+   "en": "I didn't even know.",
+   "gloss": "even"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "אני לא ____!",
+   "answer": "מאמין",
+   "en": "I can't believe it!",
+   "gloss": "believe, believes (leha'amin)"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "אפשר ____ לך משהו?",
+   "answer": "להביא",
+   "en": "Can I bring you something?",
+   "gloss": "to bring (mevi, brings)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "זה הכלב ____.",
+   "answer": "שלה",
+   "en": "That's her dog.",
+   "gloss": "her, hers"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "הקפה חם ____.",
+   "answer": "מדי",
+   "en": "The coffee is too hot.",
+   "gloss": "too (too much)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "תגיד ____ שאני בדרך.",
+   "answer": "להם",
+   "en": "Tell them I'm on my way.",
+   "gloss": "to them, for them"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "מה קורה, ____?",
+   "answer": "אחי",
+   "en": "What's up, bro?",
+   "gloss": "my brother; bro (akh, brother)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "אני ____ כדורגל עם חברים.",
+   "answer": "משחק",
+   "en": "I play soccer with friends.",
+   "gloss": "game, match; also plays (mesakhek)"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "אין לי ____ עליי.",
+   "answer": "כסף",
+   "en": "I don't have money on me.",
+   "gloss": "money; silver"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "אין ____, אני אעזור.",
+   "answer": "בעיה",
+   "en": "No problem, I'll help.",
+   "gloss": "problem"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "איחרתי ____ הפקקים.",
+   "answer": "בגלל",
+   "en": "I was late because of the traffic.",
+   "gloss": "because of"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "בוא נצא ____.",
+   "answer": "החוצה",
+   "en": "Let's go outside.",
+   "gloss": "out, outside (khuts, outside; except)"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "____, אני אשמח לעזור.",
+   "answer": "בטח",
+   "en": "Sure, I'd be glad to help.",
+   "gloss": "sure, of course"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "אתה ____? יוצאים!",
+   "answer": "מוכן",
+   "en": "Are you ready? We're leaving!",
+   "gloss": "ready; willing"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "____, נתראה שם.",
+   "answer": "אוקיי",
+   "en": "Okay, see you there.",
+   "gloss": "okay"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "אני בא ____.",
+   "answer": "איתך",
+   "en": "I'm coming with you.",
+   "gloss": "with you (masc.; fem. itakh)"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "איפה ____ המלון?",
+   "answer": "נמצא",
+   "en": "Where is the hotel?",
+   "gloss": "is located, is (somewhere)"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "אני לא ____ את השם שלו.",
+   "answer": "זוכר",
+   "en": "I don't remember his name.",
+   "gloss": "remember, remembers (lizkor)"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "יש להם ____ קטנה.",
+   "answer": "בת",
+   "en": "They have a little daughter.",
+   "gloss": "daughter; girl; age (bat 20)"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "הטיסה בעוד ____.",
+   "answer": "שעה",
+   "en": "The flight is in an hour.",
+   "gloss": "hour; o'clock, time"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "____ סוף הגענו!",
+   "answer": "סוף",
+   "en": "We finally made it!",
+   "gloss": "end (basof, in the end)"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "עברית זה לא כל כך ____.",
+   "answer": "קשה",
+   "en": "Hebrew isn't that hard.",
+   "gloss": "hard, difficult"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "המפתחות ____ התיק.",
+   "answer": "בתוך",
+   "en": "The keys are inside the bag.",
+   "gloss": "inside, in, within"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "אפשר ____ עוד לילה?",
+   "answer": "להישאר",
+   "en": "Can I stay one more night?",
+   "gloss": "to stay (nish'ar, stays)"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "הוא ____ הצוות.",
+   "answer": "ראש",
+   "en": "He's the head of the team.",
+   "gloss": "head; chief"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "תודה ____, זה מאוד נחמד.",
+   "answer": "רבה",
+   "en": "Thanks a lot, that's very kind.",
+   "gloss": "much, great (rav; toda raba)"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "____ טוב, איך ישנת?",
+   "answer": "בוקר",
+   "en": "Good morning, how did you sleep?",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "אני ____ בתור.",
+   "answer": "עומד",
+   "en": "I'm standing in line.",
+   "gloss": "stand, stands; about to (la'amod)"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "____ טוב לכולם.",
+   "answer": "ערב",
+   "en": "Good evening, everyone.",
+   "gloss": "evening (ha'érev, tonight)"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "אפשר ____ אותך משהו?",
+   "answer": "לשאול",
+   "en": "Can I ask you something?",
+   "gloss": "to ask (sho'el, asks)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "יש לכם בית ____.",
+   "answer": "יפה",
+   "en": "You have a beautiful home.",
+   "gloss": "beautiful, pretty, nice"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "____ מהחברים שלי פה.",
+   "answer": "חלק",
+   "en": "Some of my friends are here.",
+   "gloss": "part, piece, some"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "יש לנו ____ זמן.",
+   "answer": "מספיק",
+   "en": "We have enough time.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "אני ____ לשמוע.",
+   "answer": "שמח",
+   "en": "I'm glad to hear it.",
+   "gloss": "happy, glad (esmakh, I'd be glad)"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "תבוא לבקר ____.",
+   "answer": "אותנו",
+   "en": "Come visit us.",
+   "gloss": "us, object"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "לא קרה ____.",
+   "answer": "כלום",
+   "en": "Nothing happened.",
+   "gloss": "nothing"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "הוא ____ להגיע בשמונה.",
+   "answer": "אמור",
+   "en": "He's supposed to arrive at eight.",
+   "gloss": "supposed to"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "____, זה לא מצחיק.",
+   "answer": "תפסיק",
+   "en": "Stop it, that's not funny.",
+   "gloss": "stop! (lehafsik, to stop)"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "יש לי ____ גדולה.",
+   "answer": "משפחה",
+   "en": "I have a big family.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "זה היום ____ חם השנה.",
+   "answer": "הכי",
+   "en": "It's the hottest day of the year.",
+   "gloss": "most, the most"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "זה לא ____ בכלל.",
+   "answer": "רע",
+   "en": "That's not bad at all.",
+   "gloss": "bad"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "____, יש לי רעיון.",
+   "answer": "תקשיב",
+   "en": "Listen, I have an idea.",
+   "gloss": "listen! (lehakshiv, to listen)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "נתראה בשבוע ____.",
+   "answer": "הבא",
+   "en": "See you next week.",
+   "gloss": "next"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "אפשר ____ עם הכלב?",
+   "answer": "להיכנס",
+   "en": "Can I come in with the dog?",
+   "gloss": "to enter, come in (nikhnas)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "היה ערב ____, תודה.",
+   "answer": "נהדר",
+   "en": "It was a wonderful evening, thanks.",
+   "gloss": "wonderful, great"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "אני לא עייף ____.",
+   "answer": "בכלל",
+   "en": "I'm not tired at all.",
+   "gloss": "at all; in general"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "אני קורא ____ טוב.",
+   "answer": "ספר",
+   "en": "I'm reading a good book.",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ עושים את זה.",
+   "answer": "ככה",
+   "en": "This is how you do it.",
+   "gloss": "like this, so; so-so"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "קפה ____ סוכר, בבקשה.",
+   "answer": "בלי",
+   "en": "Coffee without sugar, please.",
+   "gloss": "without"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "יש לי ____ אחיות.",
+   "answer": "שלוש",
+   "en": "I have three sisters.",
+   "gloss": "three (masc. shlosha)"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "מה קרה ____?",
+   "answer": "לכם",
+   "en": "What happened to you guys?",
+   "gloss": "to you, for you (plural)"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "שים ____, יש מדרגה.",
+   "answer": "לב",
+   "en": "Watch out, there's a step.",
+   "gloss": "heart (sim lev, pay attention)"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "תבוא ____ לשוק?",
+   "answer": "איתי",
+   "en": "Will you come with me to the market?",
+   "gloss": "with me"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "____, אני מלא.",
+   "answer": "די",
+   "en": "That's enough, I'm full.",
+   "gloss": "enough; quite"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "קיבלתי את הכסף ____.",
+   "answer": "בחזרה",
+   "en": "I got the money back.",
+   "gloss": "back (returning)"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "____, מה הבעיה?",
+   "answer": "כאילו",
+   "en": "Like, what's the problem?",
+   "gloss": "like, as if (filler)"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "הבית ____ ליד הים.",
+   "answer": "שלהם",
+   "en": "Their house is by the sea.",
+   "gloss": "their, theirs"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "אני ____ שכן.",
+   "answer": "מניח",
+   "en": "I guess so.",
+   "gloss": "assume, suppose; put down (lehaníakh)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "אני ____ את התחנה.",
+   "answer": "מחפש",
+   "en": "I'm looking for the station.",
+   "gloss": "look for, search (lekhapes)"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "זאת ____ מאוד יפה.",
+   "answer": "עיר",
+   "en": "It's a very pretty city.",
+   "gloss": "city, town"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "המלון נמצא ____ הים לשוק.",
+   "answer": "בין",
+   "en": "The hotel is between the beach and the market.",
+   "gloss": "between, among"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "אני ____ פה שלא מדבר עברית.",
+   "answer": "היחיד",
+   "en": "I'm the only one here who doesn't speak Hebrew.",
+   "gloss": "the only (one)"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "אפשר ____ פה?",
+   "answer": "לשבת",
+   "en": "Can I sit here?",
+   "gloss": "to sit (yoshev, sits)"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "____ לך אם אני פותח חלון?",
+   "answer": "אכפת",
+   "en": "Do you mind if I open a window?",
+   "gloss": "care, mind (lo ikhpat li, I don't mind)"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "____, תרגיש בבית.",
+   "answer": "כמובן",
+   "en": "Of course, make yourself at home.",
+   "gloss": "of course"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "____ על הנוף הזה!",
+   "answer": "תסתכל",
+   "en": "Look at this view!",
+   "gloss": "look! (lehistakel, to look)"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "מה ____ הטלפון שלך?",
+   "answer": "מספר",
+   "en": "What's your phone number?",
+   "gloss": "number; also tells (mesaper)"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "בוקר טוב, ____!",
+   "answer": "מותק",
+   "en": "Good morning, sweetie!",
+   "gloss": "sweetie, honey"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "זה מאוד ____ לי.",
+   "answer": "חשוב",
+   "en": "This is very important to me.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "זה סיפור ____.",
+   "answer": "אמיתי",
+   "en": "It's a true story.",
+   "gloss": "real, genuine, true"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "____, איפה התחנה?",
+   "answer": "סליחה",
+   "en": "Excuse me, where's the station?",
+   "gloss": "excuse me, sorry"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "אפשר ____ לי מקום?",
+   "answer": "לשמור",
+   "en": "Can you save me a seat?",
+   "gloss": "to keep, guard, save (shomer)"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "מה בא לך ____?",
+   "answer": "לאכול",
+   "en": "What do you feel like eating?",
+   "gloss": "to eat (okhel, eats)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "____ לך לנסות את זה.",
+   "answer": "כדאי",
+   "en": "You should try this.",
+   "gloss": "worth it; should, it's a good idea"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "יש לי ____ קטנה.",
+   "answer": "שאלה",
+   "en": "I have a small question.",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "____, שכחת את התיק!",
+   "answer": "גברת",
+   "en": "Ma'am, you forgot your bag!",
+   "gloss": "lady, Mrs., ma'am"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "אפשר ____ פה?",
+   "answer": "לעצור",
+   "en": "Can you stop here?",
+   "gloss": "to stop (otser, stops)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "אל ____, אני אסתדר.",
+   "answer": "תדאג",
+   "en": "Don't worry, I'll manage.",
+   "gloss": "worry (al tid'ag, don't worry)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____ הבית מאוד נחמד.",
+   "answer": "בעל",
+   "en": "The landlord is very nice.",
+   "gloss": "husband; owner (bá'al habáyit, landlord)"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "אפשר ____ מחר?",
+   "answer": "להמשיך",
+   "en": "Can we continue tomorrow?",
+   "gloss": "to continue (tamshikh, go on!)"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "איפה ____ את התיק?",
+   "answer": "לשים",
+   "en": "Where should I put the bag?",
+   "gloss": "to put (sim, put!)"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "אני צריך ____ מתנה לאמא.",
+   "answer": "לקנות",
+   "en": "I need to buy a gift for Mom.",
+   "gloss": "to buy (kone, buys)"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "הוא מדבר ____ מדי.",
+   "answer": "מהר",
+   "en": "He talks too fast.",
+   "gloss": "fast, quickly"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "אני ____ שיהיה יפה מחר.",
+   "answer": "מקווה",
+   "en": "I hope the weather is nice tomorrow.",
+   "gloss": "hope, hopes (lekavot, to hope)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "יש לך ____?",
+   "answer": "מכונית",
+   "en": "Do you have a car?",
+   "gloss": "car (in speech often óto)"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "זה ____ ארוך.",
+   "answer": "סיפור",
+   "en": "It's a long story.",
+   "gloss": "story"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "אני ____ סליחה.",
+   "answer": "מבקש",
+   "en": "I apologize.",
+   "gloss": "ask for, request (levakesh)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "בוא נשב ____.",
+   "answer": "בפנים",
+   "en": "Let's sit inside.",
+   "gloss": "inside"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "הייתי רוצה ____ ליד הים.",
+   "answer": "לחיות",
+   "en": "I'd like to live by the sea.",
+   "gloss": "to live, be alive (khay, alive)"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "____ החנות נסגרת?",
+   "answer": "מתי",
+   "en": "When does the store close?",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "אין ____ לדאגה.",
+   "answer": "סיבה",
+   "en": "There's no reason to worry.",
+   "gloss": "reason"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "זה ____ טוב.",
+   "answer": "נשמע",
+   "en": "That sounds good.",
+   "gloss": "sounds, is heard (ma nishma, how's it going)"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "נתראה ____ בעבודה.",
+   "answer": "מחר",
+   "en": "See you tomorrow at work.",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "____ אתה נוסע?",
+   "answer": "לאן",
+   "en": "Where are you headed?",
+   "gloss": "where to"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "דיברתי ____ אתמול.",
+   "answer": "איתו",
+   "en": "I talked to him yesterday.",
+   "gloss": "with him"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "יש לך ____ לערב?",
+   "answer": "תוכנית",
+   "en": "Do you have plans for tonight?",
+   "gloss": "plan; program, show"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "זה קצת ____.",
+   "answer": "מוזר",
+   "en": "That's a bit weird.",
+   "gloss": "strange, weird"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "אני ____ היום.",
+   "answer": "חולה",
+   "en": "I'm sick today.",
+   "gloss": "sick, ill; patient"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "בכל ____, תודה על העזרה.",
+   "answer": "אופן",
+   "en": "Anyway, thanks for the help.",
+   "gloss": "way, manner (bekhol ófen, anyway)"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "מה ____ מחר?",
+   "answer": "לגבי",
+   "en": "What about tomorrow?",
+   "gloss": "about, regarding"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "המבחן היה ____.",
+   "answer": "קל",
+   "en": "The test was easy.",
+   "gloss": "easy; light"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "מה ____ על המקום?",
+   "answer": "דעתך",
+   "en": "What do you think of the place?",
+   "gloss": "your opinion (ma da'atkha, what do you think)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "אין לי ____ היום.",
+   "answer": "כוח",
+   "en": "I have no energy today.",
+   "gloss": "strength, energy (eyn li kóakh, I'm worn out)"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "אני לא ____ לפתוח את הדלת.",
+   "answer": "מצליח",
+   "en": "I can't get the door open.",
+   "gloss": "succeed, manage (lehatslíakh)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "יש לה ____ יפות.",
+   "answer": "עיניים",
+   "en": "She has beautiful eyes.",
+   "gloss": "eyes (sing. áyin)"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "לא ____, זה לא חשוב.",
+   "answer": "משנה",
+   "en": "Never mind, it's not important.",
+   "gloss": "matters (lo meshane, never mind)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "הבית ____ ממש יפה.",
+   "answer": "שלכם",
+   "en": "Your house is really nice.",
+   "gloss": "your, yours (plural)"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "זה ____ לפה?",
+   "answer": "קרוב",
+   "en": "Is it close to here?",
+   "gloss": "close, near; relative"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "הקפה הזה ____ מדי.",
+   "answer": "חזק",
+   "en": "This coffee is too strong.",
+   "gloss": "strong; loud"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "אני הולך ____, לילה טוב.",
+   "answer": "לישון",
+   "en": "I'm going to bed, good night.",
+   "gloss": "to sleep (yashen, sleeps)"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "זה בניין ____ ויפה.",
+   "answer": "ישן",
+   "en": "It's an old, beautiful building.",
+   "gloss": "old (things); also sleeps (yashen)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "אפשר כוס ____?",
+   "answer": "מים",
+   "en": "Can I have a glass of water?",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "יש לו ____ מוכרות.",
+   "answer": "פנים",
+   "en": "His face looks familiar.",
+   "gloss": "face (bifnim, inside)"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "איזה ____ של קפה זה?",
+   "answer": "סוג",
+   "en": "What kind of coffee is this?",
+   "gloss": "kind, type (sug shel, kind of)"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "אני פה כבר ____.",
+   "answer": "חודש",
+   "en": "I've been here a month already.",
+   "gloss": "month"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "____ נאכל, אחר כך נלך.",
+   "answer": "קודם",
+   "en": "First we'll eat, then we'll go.",
+   "gloss": "first, before; earlier"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "____ טוב! מתי החתונה?",
+   "answer": "מזל",
+   "en": "Congratulations! When's the wedding?",
+   "gloss": "luck (mazal tov, congratulations)"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "סליחה, אתה יכול ____ קצת?",
+   "answer": "לזוז",
+   "en": "Excuse me, could you move over a bit?",
+   "gloss": "to move (zuz, move!)"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "אנחנו ____ שם.",
+   "answer": "כמעט",
+   "en": "We're almost there.",
+   "gloss": "almost"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "כמה ____ כרטיס?",
+   "answer": "עולה",
+   "en": "How much is a ticket?",
+   "gloss": "costs; goes up (la'alot, to go up)"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "____ שירד גשם מחר.",
+   "answer": "כנראה",
+   "en": "It'll probably rain tomorrow.",
+   "gloss": "probably, apparently"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "אתה ____ לגמרי.",
+   "answer": "צודק",
+   "en": "You're totally right.",
+   "gloss": "right (correct)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "אפשר לעשות ____ ביחד?",
+   "answer": "תמונה",
+   "en": "Can we take a picture together?",
+   "gloss": "picture, photo"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "____ מצוין, בוא נעשה את זה.",
+   "answer": "רעיון",
+   "en": "Great idea, let's do it.",
+   "gloss": "idea"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "רק ____, אני מסיים.",
+   "answer": "שנייה",
+   "en": "Just a sec, I'm finishing.",
+   "gloss": "second; a sec (rak shniya)"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "הקינוח היה טעים ____.",
+   "answer": "במיוחד",
+   "en": "The dessert was especially tasty.",
+   "gloss": "especially (miyukhad, special)"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "____ את הארנק בבית.",
+   "answer": "שכחתי",
+   "en": "I left my wallet at home.",
+   "gloss": "I forgot (lishkóakh, to forget)"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "אפשר ____ בשירותים?",
+   "answer": "להשתמש",
+   "en": "May I use the restroom?",
+   "gloss": "to use (mishtamesh, uses)"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "____ שאני בא!",
+   "answer": "ברור",
+   "en": "Of course I'm coming!",
+   "gloss": "clear; of course"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "אני נוסע ____.",
+   "answer": "לבד",
+   "en": "I'm traveling alone.",
+   "gloss": "alone, by oneself"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "מה אתה רוצה ____?",
+   "answer": "לשתות",
+   "en": "What would you like to drink?",
+   "gloss": "to drink (shote, drinks)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "כבר ____, אני הולך.",
+   "answer": "מאוחר",
+   "en": "It's late, I'm heading off.",
+   "gloss": "late"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "יש לנו ____ מעולה.",
+   "answer": "צוות",
+   "en": "We have a great team.",
+   "gloss": "team, staff"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "לא ראיתי אותו ____.",
+   "answer": "מאז",
+   "en": "I haven't seen him since.",
+   "gloss": "since"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "שכחתי מזה ____, סליחה.",
+   "answer": "לגמרי",
+   "en": "I totally forgot about it, sorry.",
+   "gloss": "completely, totally"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "יש ____ אצלי בשישי.",
+   "answer": "מסיבה",
+   "en": "There's a party at my place on Friday.",
+   "gloss": "party"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "זאת הייתה ____ ממבט ראשון.",
+   "answer": "אהבה",
+   "en": "It was love at first sight.",
+   "gloss": "love"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "אני צריך ____ בתחנה הבאה.",
+   "answer": "לרדת",
+   "en": "I need to get off at the next stop.",
+   "gloss": "to go down, get off (red, get down!)"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "אני עייף, ____ אני נשאר בבית.",
+   "answer": "לכן",
+   "en": "I'm tired, so I'm staying home.",
+   "gloss": "therefore, so"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "אני צריך ____ משהו.",
+   "answer": "לבדוק",
+   "en": "I need to check something.",
+   "gloss": "to check (bodek, checks)"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "יש לו ____ קטן בעיר.",
+   "answer": "עסק",
+   "en": "He has a small business in town.",
+   "gloss": "business (pl. asakim)"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "____, אז נתראה שם.",
+   "answer": "יופי",
+   "en": "Great, see you there then.",
+   "gloss": "beauty; great!"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "____, זה רעיון טוב.",
+   "answer": "בהחלט",
+   "en": "Definitely, that's a good idea.",
+   "gloss": "definitely, absolutely"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "אני ישן ____ חבר.",
+   "answer": "אצל",
+   "en": "I'm staying at a friend's place.",
+   "gloss": "at (someone's place) (etsli, at my place)"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "אני מגיע בשבע, ____ אחרי העבודה.",
+   "answer": "כלומר",
+   "en": "I'll come at seven, I mean after work.",
+   "gloss": "that is, I mean"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "אני רוצה ____ לך משהו.",
+   "answer": "להראות",
+   "en": "I want to show you something.",
+   "gloss": "to show (mar'e, shows)"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "____ הייתי בים.",
+   "answer": "אתמול",
+   "en": "Yesterday I was at the beach.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "____, אני מצטער לשמוע.",
+   "answer": "אוי",
+   "en": "Oh, I'm sorry to hear that.",
+   "gloss": "oh (dismay), oh no"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "זה לוקח ____ שעה.",
+   "answer": "לפחות",
+   "en": "It takes at least an hour.",
+   "gloss": "at least"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "הוא לא ____ לטלפון.",
+   "answer": "עונה",
+   "en": "He's not answering the phone.",
+   "gloss": "answer, answers (la'anot); also season (ona)"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "קר ____, קח מעיל.",
+   "answer": "בחוץ",
+   "en": "It's cold outside, take a coat.",
+   "gloss": "outside"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "זה לא כל כך ____.",
+   "answer": "גרוע",
+   "en": "It's not that bad.",
+   "gloss": "bad, terrible"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "החדר שלי ____.",
+   "answer": "למעלה",
+   "en": "My room is upstairs.",
+   "gloss": "up, upstairs"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "יש לי ____ גדולה.",
+   "answer": "אחות",
+   "en": "I have an older sister.",
+   "gloss": "sister; nurse"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "____, איזה נוף!",
+   "answer": "וואו",
+   "en": "Wow, what a view!",
+   "gloss": "wow"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "אני ____ רעב.",
+   "answer": "נורא",
+   "en": "I'm really hungry.",
+   "gloss": "terribly, really; terrible"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "אני מחכה לך ____.",
+   "answer": "למטה",
+   "en": "I'm waiting for you downstairs.",
+   "gloss": "down, downstairs"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "יש לך ____ יפה.",
+   "answer": "קול",
+   "en": "You have a beautiful voice.",
+   "gloss": "voice; sound"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "אין לי ____.",
+   "answer": "מושג",
+   "en": "I have no idea.",
+   "gloss": "idea, notion (eyn li musag, no idea)"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "אני עסוק ____.",
+   "answer": "כרגע",
+   "en": "I'm busy at the moment.",
+   "gloss": "right now, at the moment"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "הנוף פה ____.",
+   "answer": "מדהים",
+   "en": "The view here is amazing.",
+   "gloss": "amazing"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "זה לא קפה, ____ תה.",
+   "answer": "אלא",
+   "en": "It's not coffee, it's tea.",
+   "gloss": "but rather; except"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "פה הכל ____.",
+   "answer": "שונה",
+   "en": "Everything's different here.",
+   "gloss": "different"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "איפה אפשר ____ כרטיסים?",
+   "answer": "להשיג",
+   "en": "Where can I get tickets?",
+   "gloss": "to get, obtain, reach"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "____ אני מבשל בבית.",
+   "answer": "לפעמים",
+   "en": "Sometimes I cook at home.",
+   "gloss": "sometimes"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "איזה ____ חמוד!",
+   "answer": "תינוק",
+   "en": "What a cute baby!",
+   "gloss": "baby"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "אני הולך ____ לסרט.",
+   "answer": "איתה",
+   "en": "I'm going to a movie with her.",
+   "gloss": "with her"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "זאת ____ טובה ללמוד.",
+   "answer": "הזדמנות",
+   "en": "It's a good chance to learn.",
+   "gloss": "opportunity, chance"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "כמה צריך ____?",
+   "answer": "לשלם",
+   "en": "How much do I need to pay?",
+   "gloss": "to pay (meshalem, pays)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "____ לי הראש.",
+   "answer": "כואב",
+   "en": "I have a headache.",
+   "gloss": "hurts, aches (ke'ev, pain)"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "הוא ____ מאוד נחמד.",
+   "answer": "בנאדם",
+   "en": "He's a really nice person.",
+   "gloss": "person, human (colloquial)"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "אפשר לשכור ____ בשדה התעופה?",
+   "answer": "רכב",
+   "en": "Can I rent a car at the airport?",
+   "gloss": "vehicle, car"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "____ לי, לא שמתי לב.",
+   "answer": "סלח",
+   "en": "Forgive me, I didn't notice.",
+   "gloss": "forgive (slakh li, excuse me)"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "____ לי הכסף.",
+   "answer": "נגמר",
+   "en": "I ran out of money.",
+   "gloss": "ended, ran out (ligmor, to finish)"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "אני ____ להתקשר.",
+   "answer": "מבטיח",
+   "en": "I promise to call.",
+   "gloss": "promise, promises (lehavtíakh)"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "יש לך משהו ____ כאב ראש?",
+   "answer": "נגד",
+   "en": "Do you have something for a headache?",
+   "gloss": "against"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "כוס ____ אדום, בבקשה.",
+   "answer": "יין",
+   "en": "A glass of red wine, please.",
+   "gloss": "wine"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "אני חוזר ____.",
+   "answer": "מיד",
+   "en": "I'll be right back.",
+   "gloss": "immediately, right away"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "הילד שלי בן ____.",
+   "answer": "שש",
+   "en": "My kid is six.",
+   "gloss": "six (masc. shisha)"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "אתה ____ עליי?",
+   "answer": "צוחק",
+   "en": "Are you kidding me?",
+   "gloss": "laugh, laughs; joke (litskhok)"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "איפה אפשר לקבל ____?",
+   "answer": "מידע",
+   "en": "Where can I get information?",
+   "gloss": "information"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "יש לי ____ דקות הפסקה.",
+   "answer": "עשר",
+   "en": "I have a ten-minute break.",
+   "gloss": "ten (masc. asara)"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "____, אני צוחק.",
+   "answer": "סתם",
+   "en": "Just kidding.",
+   "gloss": "just, for no reason; kidding"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "אני ____, זה חשוב.",
+   "answer": "רציני",
+   "en": "I'm serious, it's important.",
+   "gloss": "serious"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "אפשר קצת ____, בבקשה?",
+   "answer": "שקט",
+   "en": "Can we have a little quiet, please?",
+   "gloss": "quiet, silence (beshéket, quietly)"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "אני ____ לחכות בתור.",
+   "answer": "שונא",
+   "en": "I hate waiting in line.",
+   "gloss": "hate, hates (lisno)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "הוא עדיין ____.",
+   "answer": "צעיר",
+   "en": "He's still young.",
+   "gloss": "young"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "אני משתדל לאכול ____ סוכר.",
+   "answer": "פחות",
+   "en": "I'm trying to eat less sugar.",
+   "gloss": "less, fewer"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "אני צריך ____ משהו בעבודה.",
+   "answer": "לסיים",
+   "en": "I need to finish something at work.",
+   "gloss": "to finish (mesayem, finishes)"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "עוד ____ אחד ואני הולך לישון.",
+   "answer": "פרק",
+   "en": "One more episode and I'm going to bed.",
+   "gloss": "chapter, episode"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "זה היה ממש ____!",
+   "answer": "מצחיק",
+   "en": "That was really funny!",
+   "gloss": "funny"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "____? מי מדבר?",
+   "answer": "הלו",
+   "en": "Hello? Who's speaking?",
+   "gloss": "hello (on the phone)"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "מזג האוויר ____ היום.",
+   "answer": "מושלם",
+   "en": "The weather is perfect today.",
+   "gloss": "perfect"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "יש ____ לגשם מחר.",
+   "answer": "סיכוי",
+   "en": "There's a chance of rain tomorrow.",
+   "gloss": "chance, likelihood"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "אני צריך ____.",
+   "answer": "רופא",
+   "en": "I need a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "____, מה קרה בסוף?",
+   "answer": "נו",
+   "en": "So, what happened in the end?",
+   "gloss": "well? come on; so?"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "סליחה, זאת הייתה ____.",
+   "answer": "טעות",
+   "en": "Sorry, that was a mistake.",
+   "gloss": "mistake"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "____, שיהיה לך יום טוב!",
+   "answer": "להתראות",
+   "en": "Bye, have a nice day!",
+   "gloss": "goodbye, see you"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "הייתה ____ ממש נעימה.",
+   "answer": "שיחה",
+   "en": "It was a really nice conversation.",
+   "gloss": "conversation; phone call"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "רק ____ אנשים יודעים.",
+   "answer": "מעט",
+   "en": "Only a few people know.",
+   "gloss": "a little, few (more formal than ktsat)"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "____, הכל יהיה בסדר.",
+   "answer": "תירגע",
+   "en": "Calm down, it'll be okay.",
+   "gloss": "calm down! (leheraga, to calm down)"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "אפשר ____ פה את התיק?",
+   "answer": "להשאיר",
+   "en": "Can I leave my bag here?",
+   "gloss": "to leave (something) (mash'ir)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "יש סופר ____ המלון?",
+   "answer": "ליד",
+   "en": "Is there a supermarket near the hotel?",
+   "gloss": "next to, near"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "באיזה ____ אתה גר?",
+   "answer": "רחוב",
+   "en": "Which street do you live on?",
+   "gloss": "street"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "יין ____ או אדום?",
+   "answer": "לבן",
+   "en": "White or red wine?",
+   "gloss": "white"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "זה לא ____.",
+   "answer": "קשור",
+   "en": "That's beside the point.",
+   "gloss": "connected, related; tied"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "היה לנו יום ____.",
+   "answer": "נפלא",
+   "en": "We had a wonderful day.",
+   "gloss": "wonderful"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "____ לי משהו.",
+   "answer": "חסר",
+   "en": "I'm missing something.",
+   "gloss": "missing, lacking"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "ישראל היא ____ קטנה.",
+   "answer": "מדינה",
+   "en": "Israel is a small country.",
+   "gloss": "country, state"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "____ האנשים פה מדברים אנגלית.",
+   "answer": "רוב",
+   "en": "Most people here speak English.",
+   "gloss": "most, majority (lerov, mostly)"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "אחרי היום הזה אני ____.",
+   "answer": "גמור",
+   "en": "After today I'm wiped out.",
+   "gloss": "finished; complete; worn out"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "אני צריך ____ את הספר.",
+   "answer": "להחזיר",
+   "en": "I need to return the book.",
+   "gloss": "to give back, return (makhzir)"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "____, נדבר אחר כך!",
+   "answer": "ביי",
+   "en": "Bye, talk later!",
+   "gloss": "bye"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "____ לעשן פה.",
+   "answer": "אסור",
+   "en": "No smoking here.",
+   "gloss": "forbidden, not allowed"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "היה ממש ____!",
+   "answer": "כיף",
+   "en": "It was really fun!",
+   "gloss": "fun"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "זה עולה ____ שקל.",
+   "answer": "מאה",
+   "en": "It costs a hundred shekels.",
+   "gloss": "hundred"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "בוא נשב לשתות ____.",
+   "answer": "קפה",
+   "en": "Let's sit down for coffee.",
+   "gloss": "coffee; café"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "אני מקווה לחזור ____.",
+   "answer": "בקרוב",
+   "en": "I hope to come back soon.",
+   "gloss": "soon"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "זה ____ את הכסף.",
+   "answer": "שווה",
+   "en": "It's worth the money.",
+   "gloss": "worth, worth it; equal"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "הבן שלך ממש ____!",
+   "answer": "גבוה",
+   "en": "Your son is really tall!",
+   "gloss": "tall, high"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "יש לך טלפון ____.",
+   "answer": "מגניב",
+   "en": "You have a cool phone.",
+   "gloss": "cool"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "אני מחפש ____ בתל אביב.",
+   "answer": "דירה",
+   "en": "I'm looking for an apartment in Tel Aviv.",
+   "gloss": "apartment"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "____ שמח לכל המשפחה!",
+   "answer": "חג",
+   "en": "Happy holiday to the whole family!",
+   "gloss": "holiday"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "אפשר חדר עם ____ זוגית?",
+   "answer": "מיטה",
+   "en": "Can I get a room with a double bed?",
+   "gloss": "bed"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "____, הרצפה רטובה!",
+   "answer": "זהירות",
+   "en": "Careful, the floor is wet!",
+   "gloss": "caution; careful!"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "איזה כלב ____!",
+   "answer": "חמוד",
+   "en": "What a cute dog!",
+   "gloss": "cute, sweet"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "____ המפה, זה ממש קרוב.",
+   "answer": "לפי",
+   "en": "According to the map, it's very close.",
+   "gloss": "according to"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "המפתח ____ לשטיח.",
+   "answer": "מתחת",
+   "en": "The key is under the rug.",
+   "gloss": "under, below"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "אני ____ מכלבים.",
+   "answer": "מפחד",
+   "en": "I'm afraid of dogs.",
+   "gloss": "afraid, fear (lefakhed, to fear)"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "אתה יכול ____ לי שוב?",
+   "answer": "להסביר",
+   "en": "Can you explain it to me again?",
+   "gloss": "to explain (masbir, explains)"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "הוא ילד מאוד ____.",
+   "answer": "חכם",
+   "en": "He's a very smart kid.",
+   "gloss": "smart, wise"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "אני עובד ____ מלצר.",
+   "answer": "בתור",
+   "en": "I work as a waiter.",
+   "gloss": "as (in the role of)"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "עוד ____, בוא נישאר.",
+   "answer": "מוקדם",
+   "en": "It's still early, let's stay.",
+   "gloss": "early"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "אני אוהב ____ בכדורגל.",
+   "answer": "לצפות",
+   "en": "I like watching soccer.",
+   "gloss": "to watch; to expect (tsofe, watches)"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "____ מאוד להכיר אותך.",
+   "answer": "נעים",
+   "en": "Very nice to meet you.",
+   "gloss": "pleasant, nice (na'im me'od, nice to meet you)"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "____, תודה! ואתה?",
+   "answer": "מעולה",
+   "en": "Great, thanks! And you?",
+   "gloss": "excellent, great"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "יצאנו ____ הגשם.",
+   "answer": "למרות",
+   "en": "We went out despite the rain.",
+   "gloss": "despite, although"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "זה לוקח ____ חצי שעה.",
+   "answer": "בערך",
+   "en": "It takes about half an hour.",
+   "gloss": "about, approximately"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "יש לה ____ ארוך.",
+   "answer": "שיער",
+   "en": "She has long hair.",
+   "gloss": "hair"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "הכלב שלנו כבר ____.",
+   "answer": "זקן",
+   "en": "Our dog is already old.",
+   "gloss": "old (people); old man"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "זה רעיון ____, אבל אני בעד.",
+   "answer": "משוגע",
+   "en": "It's a crazy idea, but I'm in.",
+   "gloss": "crazy"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "שבע בערב ____ לך?",
+   "answer": "מתאים",
+   "en": "Does seven in the evening work for you?",
+   "gloss": "suitable; suits, works for"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "הים לא ____ מהמלון.",
+   "answer": "רחוק",
+   "en": "The beach isn't far from the hotel.",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "הדירה שלנו ____ המכולת.",
+   "answer": "מעל",
+   "en": "Our apartment is above the grocery store.",
+   "gloss": "above, over"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "____ לשניים, בבקשה.",
+   "answer": "שולחן",
+   "en": "A table for two, please.",
+   "gloss": "table"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "שלחתי לך ____.",
+   "answer": "הודעה",
+   "en": "I sent you a message.",
+   "gloss": "message, notice"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "זה ממש ____, תמשיך.",
+   "answer": "מעניין",
+   "en": "That's really interesting, go on.",
+   "gloss": "interesting"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "____ אחר כך בקפה.",
+   "answer": "נתראה",
+   "en": "See you later at the café.",
+   "gloss": "see you (we'll see each other)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "אני נוסע ____ לצפון.",
+   "answer": "איתם",
+   "en": "I'm going up north with them.",
+   "gloss": "with them"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "היה יום ____.",
+   "answer": "ארוך",
+   "en": "It was a long day.",
+   "gloss": "long"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "____? אתה לא צוחק?",
+   "answer": "ברצינות",
+   "en": "Seriously? You're not kidding?",
+   "gloss": "seriously"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "הכל פה כל כך ____.",
+   "answer": "יקר",
+   "en": "Everything here is so expensive.",
+   "gloss": "expensive; dear"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "אני לא ____ לחום הזה.",
+   "answer": "רגיל",
+   "en": "I'm not used to this heat.",
+   "gloss": "regular, normal; used to"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____ לי, אפשר לפתוח חלון?",
+   "answer": "חם",
+   "en": "I'm hot, can we open a window?",
+   "gloss": "hot, warm"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "בוא לאכול ____.",
+   "answer": "איתנו",
+   "en": "Come eat with us.",
+   "gloss": "with us"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "יש פה ____ דברים לעשות.",
+   "answer": "אלף",
+   "en": "There are a thousand things to do here.",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "תמשיך ____ עד הרמזור.",
+   "answer": "ישר",
+   "en": "Keep going straight to the traffic light.",
+   "gloss": "straight; honest"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "____, אז נתראה בשבע.",
+   "answer": "מצוין",
+   "en": "Excellent, see you at seven then.",
+   "gloss": "excellent"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "יש לי הרבה ____ השבוע.",
+   "answer": "לחץ",
+   "en": "I'm under a lot of pressure this week.",
+   "gloss": "pressure, stress (belákhats, stressed)"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "____ שאתה לא בא.",
+   "answer": "חבל",
+   "en": "Too bad you're not coming.",
+   "gloss": "too bad, a pity"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "אפשר ____ את ההזמנה?",
+   "answer": "לשנות",
+   "en": "Can I change the reservation?",
+   "gloss": "to change (meshane, changes)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "יש פה ____ תיירים.",
+   "answer": "המון",
+   "en": "There are tons of tourists here.",
+   "gloss": "lots, a ton"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "אני ____ לראות אותך.",
+   "answer": "מצפה",
+   "en": "I'm looking forward to seeing you.",
+   "gloss": "expect, look forward to (letsapot)"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "אין ____, תודה.",
+   "answer": "צורך",
+   "en": "No need, thanks.",
+   "gloss": "need (eyn tsórekh, no need)"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "הם ____ חמוד.",
+   "answer": "זוג",
+   "en": "They're a cute couple.",
+   "gloss": "couple, pair"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "זה ____ לשחות פה?",
+   "answer": "מסוכן",
+   "en": "Is it dangerous to swim here?",
+   "gloss": "dangerous"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "אני ____ משהו, אחזור אליך.",
+   "answer": "באמצע",
+   "en": "I'm in the middle of something, I'll get back to you.",
+   "gloss": "in the middle"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "אתה יכול ____ עליי.",
+   "answer": "לסמוך",
+   "en": "You can count on me.",
+   "gloss": "to trust, count on (somekh)"
+  }
+ ]
+}

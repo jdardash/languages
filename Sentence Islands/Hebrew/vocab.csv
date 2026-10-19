@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,לא,lo,part,"no, not","לא, תודה. אני בסדר.","lo, toda. ani beséder.","No, thanks. I'm fine."
+2,אני,ani,pron,"I, me",אני לומד עברית.,ani lomed ivrit.,I'm learning Hebrew.
+3,זה,ze,pron,"this, that, it",זה לא מה שהזמנתי.,ze lo ma shehizmánti.,This isn't what I ordered.
+4,את,et,part,"object marker (et); also you, fem. (at)",אני מכיר את העיר הזאת.,ani makir et ha'ir hazot.,I know this city.
+5,היה,haya,verb,"was; will be (lihyot, to be)",היה ממש כיף אתמול.,haya mamash kef etmol.,Yesterday was really fun.
+6,אתה,ata,pron,you (masc. sing.),אתה רוצה קפה?,ata rotse kafe?,Do you want coffee?
+7,מה,ma,pron,what,מה אתה עושה מחר?,ma ata ose makhar?,What are you doing tomorrow?
+8,הוא,hu,pron,"he, it",הוא גר בתל אביב.,hu gar betel aviv.,He lives in Tel Aviv.
+9,על,al,prep,"on, about (alay, on me)",הספר על השולחן.,haséfer al hashulkhan.,The book is on the table.
+10,כל,kol,pron,"all, every; hakol, everything",אני שותה קפה כל בוקר.,ani shote kafe kol bóker.,I drink coffee every morning.
+11,לי,li,prep,"to me, for me (yesh li, I have)",זה נראה לי טוב.,ze nir'e li tov.,That looks good to me.
+12,יודע,yodéa,verb,"know, knows (lada'at, to know)",אני לא יודע.,ani lo yodéa.,I don't know.
+13,יכול,yakhol,verb,"can, be able to",אתה יכול לעזור לי?,ata yakhol la'azor li?,Can you help me?
+14,של,shel,prep,"of, belonging to",זה הטלפון של אבא שלי.,ze hatélefon shel ába sheli.,This is my dad's phone.
+15,כן,ken,part,yes,"כן, אני רוצה עוד.","ken, ani rotse od.","Yes, I want more."
+16,לעשות,la'asot,verb,"to do, make (ose, does)",מה אתה רוצה לעשות היום?,ma ata rotse la'asot hayom?,What do you want to do today?
+17,לך,lekha,prep,"to you, for you (masc.; fem. lakh)",יש לך זמן?,yesh lekha zman?,Do you have time?
+18,יש,yesh,part,"there is, there are; have (yesh li)",יש פה מסעדה טובה?,yesh po mis'ada tova?,Is there a good restaurant here?
+19,היא,hi,pron,"she, it",היא אחותי הקטנה.,hi akhoti haktana.,She's my little sister.
+20,רוצה,rotse,verb,"want, wants (lirtsot, to want)","אני רוצה מים, בבקשה.","ani rotse máyim, bevakasha.","I want water, please."
+21,אבל,aval,conj,but,"זה יקר, אבל זה שווה.","ze yakar, aval ze shave.","It's expensive, but it's worth it."
+22,טוב,tov,adj,"good; well, okay",היה לי יום טוב.,haya li yom tov.,I had a good day.
+23,אנחנו,anákhnu,pron,we,אנחנו גרים ליד הים.,anákhnu garim leyad hayam.,We live near the sea.
+24,אומר,omer,verb,"say, says; means (lomar, to say)",הוא אומר שהוא מגיע מאוחר.,hu omer shehu magía me'ukhar.,He says he'll be late.
+25,שלי,sheli,pron,"my, mine",זאת המשפחה שלי.,zot hamishpakha sheli.,This is my family.
+26,אם,im,conj,if,"אם יש לך זמן, תתקשר.","im yesh lekha zman, titkasher.","If you have time, call."
+27,זאת,zot,pron,"this, that (fem.; also zo)","זאת אחותי, היא גרה פה.","zot akhoti, hi gara po.","This is my sister, she lives here."
+28,בסדר,beséder,adv,"okay, fine, all right","הכל בסדר, תודה.","hakol beséder, toda.","Everything's fine, thanks."
+29,עם,im,prep,with,אני גר עם חבר.,ani gar im khaver.,I live with a friend.
+30,הם,hem,pron,they (fem. hen),הם גרים בירושלים.,hem garim birushaláyim.,They live in Jerusalem.
+31,אז,az,conj,"so, then",אז מה עושים עכשיו?,az ma osim akhshav?,So what do we do now?
+32,שלך,shelkha,pron,"your, yours (masc.; fem. shelakh)",זה התיק שלך?,ze hatik shelkha?,Is this your bag?
+33,חושב,khoshev,verb,"think, thinks (lakhshov, to think)",אני חושב שזה רעיון טוב.,ani khoshev sheze ra'ayon tov.,I think it's a good idea.
+34,צריך,tsarikh,verb,"need, needs; have to",אני צריך ללכת עכשיו.,ani tsarikh lalékhet akhshav.,I have to go now.
+35,לראות,lir'ot,verb,"to see (ro'e, sees)",רוצה לראות סרט הערב?,rotse lir'ot séret ha'érev?,Want to see a movie tonight?
+36,הולך,holekh,verb,"go, goes; walk (lalékhet, to go)",אני הולך לים.,ani holekh layam.,I'm going to the beach.
+37,אל,al,part,"don't (al); also to, toward (el)",אל תדבר כל כך מהר.,al tedaber kol kakh maher.,Don't talk so fast.
+38,כאן,kan,adv,here,אני גר כאן כבר שנה.,ani gar kan kvar shana.,I've lived here for a year.
+39,יותר,yoter,adv,more,אפשר לדבר יותר לאט?,efshar ledaber yoter le'at?,Can you speak more slowly?
+40,רק,rak,adv,"only, just","רק רגע, בבקשה.","rak réga, bevakasha.","Just a moment, please."
+41,אותו,oto,pron,"him, it; also same (oto davar)",אני לא מכיר אותו.,ani lo makir oto.,I don't know him.
+42,אחד,ekhad,num,one (fem. akhat),אפשר עוד קפה אחד?,efshar od kafe ekhad?,Can I have one more coffee?
+43,בוא,bo,verb,"come! let's (lavo, to come)",בוא נלך לאכול.,bo nelekh le'ekhol.,Let's go eat.
+44,אותך,otkha,pron,"you, object (masc.; fem. otakh)",ראיתי אותך אתמול בשוק.,ra'íti otkha etmol bashuk.,I saw you at the market yesterday.
+45,אין,eyn,part,"there isn't, there's no; don't have",אין פה אף אחד.,eyn po af ekhad.,There's nobody here.
+46,דבר,davar,noun,thing (pl. dvarim),יש עוד דבר אחד.,yesh od davar ekhad.,There's one more thing.
+47,שם,sham,adv,there; also name (shem),הייתי שם בשנה שעברה.,hayíti sham bashana she'avra.,I was there last year.
+48,עכשיו,akhshav,adv,now,אני עסוק עכשיו.,ani asuk akhshav.,I'm busy now.
+49,כך,kakh,adv,"so, thus; kol kakh, so much",אני כל כך עייף.,ani kol kakh ayef.,I'm so tired.
+50,אותי,oti,pron,"me, object",אתה זוכר אותי?,ata zokher oti?,Do you remember me?
+51,למה,láma,adv,why,למה אתה לומד עברית?,láma ata lomed ivrit?,Why are you learning Hebrew?
+52,כמו,kmo,prep,"like, as",זה טעים כמו אצל אמא.,ze ta'im kmo étsel íma.,It's as tasty as at Mom's.
+53,משהו,máshehu,pron,something,רוצה לשתות משהו?,rotse lishtot máshehu?,Want something to drink?
+54,או,o,conj,or,קפה או תה?,kafe o te?,Coffee or tea?
+55,זמן,zman,noun,time,אין לי הרבה זמן.,eyn li harbe zman.,I don't have much time.
+56,בו,bo,prep,"in him, in it (bi, in me)",זה הבית שגרתי בו.,ze habáyit shegárti bo.,This is the house I lived in.
+57,לדבר,ledaber,verb,"to speak, talk (medaber, speaks)",אפשר לדבר איתך רגע?,efshar ledaber itkha réga?,Can I talk to you for a moment?
+58,היי,hay,interj,hi,"היי, מה שלומך?","hay, ma shlomkha?","Hi, how are you?"
+59,אנשים,anashim,noun,"people (sing. ish, man)",יש פה הרבה אנשים.,yesh po harbe anashim.,There are a lot of people here.
+60,איך,eykh,adv,how,איך הגעת לפה?,eykh higáta lepo?,How did you get here?
+61,תן,ten,verb,"give! (latet, to give)",תן לי שנייה.,ten li shniya.,Give me a second.
+62,נכון,nakhon,adj,"right, correct, true","אתה צודק, זה נכון.","ata tsodek, ze nakhon.","You're right, that's true."
+63,בית,báyit,noun,"house, home (habáyta, home, homeward)",אני הולך הביתה.,ani holekh habáyta.,I'm going home.
+64,קרה,kara,verb,"happened (ma kore, what's up)",מה קרה? אתה בסדר?,ma kara? ata beséder?,What happened? Are you okay?
+65,חבר,khaver,noun,friend; boyfriend (fem. khavera),הוא חבר טוב שלי.,hu khaver tov sheli.,He's a good friend of mine.
+66,מי,mi,pron,who,מי רוצה עוד קפה?,mi rotse od kafe?,Who wants more coffee?
+67,תודה,toda,interj,"thank you, thanks",תודה רבה על הכל.,toda raba al hakol.,Thanks so much for everything.
+68,חיים,khayim,noun,life (always plural in form),ככה זה בחיים.,kákha ze bakhayim.,That's life.
+69,לקחת,lakákhat,verb,"to take (lokéakh, takes)",אל תשכח לקחת מטרייה.,al tishkakh lakákhat mitriya.,Don't forget to take an umbrella.
+70,לו,lo,prep,"to him, for him",תגיד לו תודה ממני.,tagid lo toda mimeni.,Tell him thanks from me.
+71,לנו,lánu,prep,"to us, for us",אין לנו מספיק כסף.,eyn lánu maspik késef.,We don't have enough money.
+72,פעם,pá'am,noun,"time, once (od pá'am, again)","הייתי פה פעם, לפני שנים.","hayíti po pá'am, lifney shanim.","I was here once, years ago."
+73,אולי,ulay,adv,"maybe, perhaps",אולי מחר בערב?,ulay makhar ba'érev?,Maybe tomorrow evening?
+74,גם,gam,adv,"also, too",גם אני רוצה.,gam ani rotse.,I want some too.
+75,כמה,káma,adv,"how much, how many; a few",יש לי כמה שאלות.,yesh li káma she'elot.,I have a few questions.
+76,כדי,kdey,conj,"in order to, so that",אני לומד כדי לדבר עם אנשים.,ani lomed kdey ledaber im anashim.,I study so I can talk with people.
+77,פשוט,pashut,adv,"simply, just; simple",זה פשוט מושלם.,ze pashut mushlam.,It's just perfect.
+78,נראה,nir'e,verb,"looks, seems (lehera'ot)",אתה נראה עייף היום.,ata nir'e ayef hayom.,You look tired today.
+79,שני,sheni,num,second; Monday (yom sheni); two (shney),נתראה ביום שני.,nitra'e beyom sheni.,See you on Monday.
+80,אותה,ota,pron,"her, it (object, fem.)",אני אוהב אותה מאוד.,ani ohev ota me'od.,I love her very much.
+81,ממני,mimeni,prep,"from me; than me (mimkha, from you)",הוא גדול ממני בשנתיים.,hu gadol mimeni bishnatáyim.,He's two years older than me.
+82,הגיע,higía,verb,"arrived (lehagía, to arrive, get to)",האוטובוס כבר הגיע?,ha'ótobus kvar higía?,Has the bus come yet?
+83,אוהב,ohev,verb,"love, like (le'ehov, to love)",אני אוהב את הארץ הזאת.,ani ohev et ha'árets hazot.,I love this country.
+84,אתם,atem,pron,you (plural; fem. aten),אתם רוצים לבוא?,atem rotsim lavo?,Do you all want to come?
+85,אלה,éle,pron,"these, those",האנשים האלה נחמדים.,ha'anashim ha'éle nekhmadim.,These people are nice.
+86,באמת,be'emet,adv,"really, truly",באמת? לא ידעתי.,be'emet? lo yadáti.,Really? I didn't know.
+87,כי,ki,conj,because,אני לא בא כי אני חולה.,ani lo ba ki ani khole.,I'm not coming because I'm sick.
+88,ילד,yéled,noun,"boy, child (pl. yeladim)",הילדים משחקים בפארק.,hayeladim mesakhakim bapark.,The kids are playing in the park.
+89,לקבל,lekabel,verb,"to get, receive (mekabel, gets)",קיבלתי את ההודעה שלך.,kibálti et hahoda'a shelkha.,I got your message.
+90,חייב,khayav,adj,"must, have to; owe",אני חייב לך טובה.,ani khayav lekha tova.,I owe you a favor.
+91,יום,yom,noun,day (pl. yamim),באיזה יום נוח לך?,be'éyze yom nóakh lekha?,Which day works for you?
+92,אחר,akher,adj,"other, another, different",אפשר שולחן אחר?,efshar shulkhan akher?,Can we have another table?
+93,אבא,ába,noun,"dad, father",אבא שלי מורה.,ába sheli more.,My dad is a teacher.
+94,עוד,od,adv,"more, another; still",אפשר עוד מים?,efshar od máyim?,Can I have more water?
+95,למצוא,limtso,verb,"to find (motse, finds)",אני לא מוצא את המפתחות.,ani lo motse et hamaftekhot.,I can't find the keys.
+96,מישהו,mishéhu,pron,"someone, somebody, anyone",מישהו מדבר פה אנגלית?,mishéhu medaber po anglit?,Does anyone here speak English?
+97,מבין,mevin,verb,"understand, understands (lehavin)",אתה מבין מה הוא אומר?,ata mevin ma hu omer?,Do you understand what he's saying?
+98,כולם,kulam,pron,"everyone, all of them",כולם כבר פה?,kulam kvar po?,Is everyone here already?
+99,כבר,kvar,adv,already,כבר אכלת ארוחת בוקר?,kvar akhálta arukhat bóker?,Did you already have breakfast?
+100,עצמך,atsmekha,pron,"yourself (atsmi, myself)",שמור על עצמך.,shmor al atsmekha.,Take care of yourself.
+101,שלו,shelo,pron,"his, its",זה האוטו שלו.,ze ha'óto shelo.,That's his car.
+102,לעזור,la'azor,verb,"to help (ozer, helps; ezra, help)",אפשר לעזור לך?,efshar la'azor lekha?,Can I help you?
+103,מקום,makom,noun,"place; seat, room",זה המקום האהוב עליי בעיר.,ze hamakom ha'ahuv alay ba'ir.,It's my favorite place in town.
+104,מאוד,me'od,adv,very,היה טעים מאוד.,haya ta'im me'od.,It was very tasty.
+105,לצאת,latset,verb,"to go out, leave (yotse, goes out)",בא לך לצאת הערב?,ba lekha latset ha'érev?,Feel like going out tonight?
+106,אותם,otam,pron,"them, object",אני מכיר אותם מהעבודה.,ani makir otam meha'avoda.,I know them from work.
+107,דרך,dérekh,noun,"way, road; via",זאת הדרך לתחנה?,zot hadérekh latakhana?,Is this the way to the station?
+108,להגיד,lehagid,verb,"to say, tell (tagid, say!)",מה רצית להגיד?,ma ratsíta lehagid?,What did you want to say?
+109,פה,po,adv,here (also: mouth),אני גר פה ליד.,ani gar po leyad.,I live near here.
+110,לחזור,lakhzor,verb,"to come back, return (khozer)",מתי אתה חוזר הביתה?,matay ata khozer habáyta?,When are you going back home?
+111,אלוהים,elohim,noun,"God (oy elohim, oh my God)",אלוהים יודע מתי הוא יגיע.,elohim yodéa matay hu yagía.,God knows when he'll get here.
+112,בן,ben,noun,"son; boy; age (ben 30, 30 years old)",יש לנו בן ושתי בנות.,yesh lánu ben ushtey banot.,We have a son and two daughters.
+113,שלנו,shelánu,pron,"our, ours",זה הבית שלנו.,ze habáyit shelánu.,This is our house.
+114,בחור,bakhur,noun,"guy, young man (fem. bakhura)",הוא בחור נחמד.,hu bakhur nekhmad.,He's a nice guy.
+115,בשביל,bishvil,prep,"for (bishvilkha, for you)",קניתי את זה בשבילך.,kaníti et ze bishvilkha.,I bought this for you.
+116,מצטער,mitsta'er,adj,"sorry (lehitsta'er, to be sorry)","אני מצטער, לא שמעתי.","ani mitsta'er, lo shamáti.","Sorry, I didn't hear you."
+117,מנסה,menase,verb,"try, tries (lenasot, to try)",אני מנסה לדבר עברית.,ani menase ledaber ivrit.,I'm trying to speak Hebrew.
+118,רגע,réga,noun,"moment, second","חכה רגע, בבקשה.","khake réga, bevakasha.","Wait a moment, please."
+119,הרבה,harbe,adv,"a lot, much, many",יש פה הרבה מקומות יפים.,yesh po harbe mekomot yafim.,There are lots of nice places here.
+120,אמא,íma,noun,"mom, mother",אמא שלי מבשלת מצוין.,íma sheli mevashélet metsuyan.,My mom is a great cook.
+121,לפני,lifney,prep,before; ago,הגעתי לפני שבוע.,higáti lifney shavúa.,I arrived a week ago.
+122,שמעתי,shamáti,verb,"I heard (lishmóa, to hear)",שמעתי שזה מקום טוב.,shamáti sheze makom tov.,I heard it's a good place.
+123,איפה,éyfo,adv,where,איפה התחנה הכי קרובה?,éyfo hatakhana hakhi krova?,Where's the nearest station?
+124,עובד,oved,verb,"work, works (la'avod); also worker",אני עובד בבית קפה.,ani oved beveyt kafe.,I work at a café.
+125,בבקשה,bevakasha,interj,please; you're welcome; here you go,"עוד קפה, בבקשה.","od kafe, bevakasha.","Another coffee, please."
+126,עדיין,adáyin,adv,"still, yet",אני עדיין בעבודה.,ani adáyin ba'avoda.,I'm still at work.
+127,אף,af,pron,"no one (af ekhad), never (af pá'am)",אף אחד לא ענה.,af ekhad lo ana.,Nobody answered.
+128,קדימה,kadíma,adv,forward; come on!,"קדימה, אנחנו מאחרים!","kadíma, anákhnu me'akharim!","Come on, we're late!"
+129,עד,ad,prep,"until, up to",אני פה עד יום שישי.,ani po ad yom shishi.,I'm here until Friday.
+130,חדש,khadash,adj,"new (khadashot, news)",קניתי טלפון חדש.,kaníti télefon khadash.,I bought a new phone.
+131,שנה,shana,noun,year (pl. shanim),שנה טובה לכולם!,shana tova lekulam!,"Happy New Year, everyone!"
+132,ממש,mamash,adv,"really, very; literally",הסרט היה ממש טוב.,haséret haya mamash tov.,The movie was really good.
+133,גדול,gadol,adj,"big, large; great",הבית שלהם ממש גדול.,habáyit shelahem mamash gadol.,Their house is really big.
+134,קצת,ktsat,adv,"a little, a bit",אני מדבר קצת עברית.,ani medaber ktsat ivrit.,I speak a little Hebrew.
+135,לה,la,prep,"to her, for her",תגיד לה שהתקשרתי.,tagid la shehitkashárti.,Tell her I called.
+136,בטוח,batúakh,adj,sure; safe,אני לא בטוח שהבנתי.,ani lo batúakh shehevánti.,I'm not sure I understood.
+137,לעבור,la'avor,verb,"to pass, cross; move (house)",אנחנו עוברים דירה בחודש הבא.,anákhnu ovrim dira bakhódesh haba.,We're moving next month.
+138,חכה,khake,verb,"wait! (lekhakot, to wait)","חכה לי, אני בא!","khake li, ani ba!","Wait for me, I'm coming!"
+139,איזה,éyze,pron,"which, what; what a",איזה יופי של יום!,éyze yófi shel yom!,What a lovely day!
+140,אישה,isha,noun,"woman; wife (ishti, my wife)",היא אישה מאוד חכמה.,hi isha me'od khakhama.,She's a very smart woman.
+141,לילה,láyla,noun,"night (haláyla, tonight)",הלילה אני יוצא עם חברים.,haláyla ani yotse im khaverim.,Tonight I'm going out with friends.
+142,הנה,hine,adv,"here is, here are; look",הנה האוטובוס שלנו.,hine ha'ótobus shelánu.,Here's our bus.
+143,יד,yad,noun,hand (pl. yadáyim),תשטוף ידיים לפני האוכל.,tishtof yadáyim lifney ha'ókhel.,Wash your hands before eating.
+144,מרגיש,margish,verb,"feel, feels (lehargish, to feel)",אני מרגיש הרבה יותר טוב.,ani margish harbe yoter tov.,I feel much better.
+145,מתכוון,mitkaven,verb,"mean, means; intend (lehitkaven)","לא התכוונתי, סליחה.","lo hitkavánti, slikha.","I didn't mean it, sorry."
+146,שוב,shuv,adv,again,תודה שוב על הכל.,toda shuv al hakol.,Thanks again for everything.
+147,שום,shum,pron,"no, not any (shum davar, nothing)",אין שום בעיה.,eyn shum ba'aya.,There's no problem at all.
+148,היום,hayom,adv,today,היום חם מאוד.,hayom kham me'od.,It's very hot today.
+149,עבודה,avoda,noun,"work, job",איך היה בעבודה?,eykh haya ba'avoda?,How was work?
+150,בדיוק,bediyuk,adv,"exactly, just",בדיוק! זה מה שרציתי.,bediyuk! ze ma sheratsíti.,Exactly! That's what I wanted.
+151,שלום,shalom,interj,"hello, goodbye; peace (ma shlomkha, how are you)","שלום, נעים להכיר.","shalom, na'im lehakir.","Hello, nice to meet you."
+152,קוראים,kor'im,verb,"they call; read (likro, to read, call)",איך קוראים למקום הזה?,eykh kor'im lamakom haze?,What's this place called?
+153,אדם,adam,noun,"person, human being",הוא אדם טוב.,hu adam tov.,He's a good person.
+154,כזה,kaze,adj,"such, like this, so",אף פעם לא ראיתי דבר כזה.,af pá'am lo ra'íti davar kaze.,I've never seen anything like it.
+155,להתחיל,lehatkhil,verb,"to start, begin (matkhil, starts)",מתי הסרט מתחיל?,matay haséret matkhil?,When does the movie start?
+156,קטן,katan,adj,"small, little",הדירה קטנה אבל נוחה.,hadira ktana aval nokha.,The apartment is small but comfortable.
+157,תמיד,tamid,adv,always,הוא תמיד מאחר.,hu tamid me'akher.,He's always late.
+158,אחרי,akharey,prep,after,נתראה אחרי העבודה.,nitra'e akharey ha'avoda.,See you after work.
+159,מכיר,makir,verb,know (a person or place) (lehakir),אתה מכיר את העיר?,ata makir et ha'ir?,Do you know the city?
+160,ראשון,rishon,num,first; Sunday (yom rishon),זה הביקור הראשון שלי.,ze habikur harishon sheli.,This is my first visit.
+161,אפשר,efshar,adv,"possible; may I, can we",אפשר לקבל עוד מפית?,efshar lekabel od mapit?,Could I get another napkin?
+162,לספר,lesaper,verb,"to tell (siper, told)",תספר לי מה קרה.,tesaper li ma kara.,Tell me what happened.
+163,אפילו,afílu,adv,even,אפילו לא ידעתי.,afílu lo yadáti.,I didn't even know.
+164,מאמין,ma'amin,verb,"believe, believes (leha'amin)",אני לא מאמין!,ani lo ma'amin!,I can't believe it!
+165,להביא,lehavi,verb,"to bring (mevi, brings)",אפשר להביא לך משהו?,efshar lehavi lekha máshehu?,Can I bring you something?
+166,שלה,shela,pron,"her, hers",זה הכלב שלה.,ze hakélev shela.,That's her dog.
+167,מדי,miday,adv,too (too much),הקפה חם מדי.,hakafe kham miday.,The coffee is too hot.
+168,להם,lahem,prep,"to them, for them",תגיד להם שאני בדרך.,tagid lahem she'ani badérekh.,Tell them I'm on my way.
+169,אחרון,akharon,adj,"last (la'akharona, recently)",זה האוטובוס האחרון?,ze ha'ótobus ha'akharon?,Is this the last bus?
+170,אחי,akhi,noun,"my brother; bro (akh, brother)","מה קורה, אחי?","ma kore, akhi?","What's up, bro?"
+171,משחק,miskhak,noun,"game, match; also plays (mesakhek)",אני משחק כדורגל עם חברים.,ani mesakhek kadurégel im khaverim.,I play soccer with friends.
+172,כסף,késef,noun,money; silver,אין לי כסף עליי.,eyn li késef alay.,I don't have money on me.
+173,בעיה,ba'aya,noun,problem,"אין בעיה, אני אעזור.","eyn ba'aya, ani e'ezor.","No problem, I'll help."
+174,בגלל,biglal,prep,because of,איחרתי בגלל הפקקים.,ikhárti biglal hapkakim.,I was late because of the traffic.
+175,החוצה,hakhútsa,adv,"out, outside (khuts, outside; except)",בוא נצא החוצה.,bo netse hakhútsa.,Let's go outside.
+176,בטח,betakh,adv,"sure, of course","בטח, אני אשמח לעזור.","betakh, ani esmakh la'azor.","Sure, I'd be glad to help."
+177,מוכן,mukhan,adj,ready; willing,אתה מוכן? יוצאים!,ata mukhan? yots'im!,Are you ready? We're leaving!
+178,עולם,olam,noun,"world (ba'olam, in the world)",יש לי חברים מכל העולם.,yesh li khaverim mikol ha'olam.,I have friends from all over the world.
+179,לעזוב,la'azov,verb,"to leave (ozev, leaves)",אני עוזב מחר בבוקר.,ani ozev makhar babóker.,I'm leaving tomorrow morning.
+180,אוקיי,okey,interj,okay,"אוקיי, נתראה שם.","okey, nitra'e sham.","Okay, see you there."
+181,איתך,itkha,prep,with you (masc.; fem. itakh),אני בא איתך.,ani ba itkha.,I'm coming with you.
+182,נמצא,nimtsa,verb,"is located, is (somewhere)",איפה נמצא המלון?,éyfo nimtsa hamalon?,Where is the hotel?
+183,זוכר,zokher,verb,"remember, remembers (lizkor)",אני לא זוכר את השם שלו.,ani lo zokher et hashem shelo.,I don't remember his name.
+184,בת,bat,noun,daughter; girl; age (bat 20),יש להם בת קטנה.,yesh lahem bat ktana.,They have a little daughter.
+185,שעה,sha'a,noun,"hour; o'clock, time",הטיסה בעוד שעה.,hatisa be'od sha'a.,The flight is in an hour.
+186,סוף,sof,noun,"end (basof, in the end)",סוף סוף הגענו!,sof sof higánu!,We finally made it!
+187,קשה,kashe,adj,"hard, difficult",עברית זה לא כל כך קשה.,ivrit ze lo kol kakh kashe.,Hebrew isn't that hard.
+188,בתוך,betokh,prep,"inside, in, within",המפתחות בתוך התיק.,hamaftekhot betokh hatik.,The keys are inside the bag.
+189,גבר,géver,noun,man (pl. gvarim),איפה השירותים לגברים?,éyfo hasherutim legvarim?,Where's the men's room?
+190,אוכל,ókhel,noun,food; also eats (okhel),האוכל הישראלי ממש טעים.,ha'ókhel hayisra'eli mamash ta'im.,Israeli food is really tasty.
+191,להישאר,lehisha'er,verb,"to stay (nish'ar, stays)",אפשר להישאר עוד לילה?,efshar lehisha'er od láyla?,Can I stay one more night?
+192,ראש,rosh,noun,head; chief,הוא ראש הצוות.,hu rosh hatsévet.,He's the head of the team.
+193,רבה,raba,adj,"much, great (rav; toda raba)","תודה רבה, זה מאוד נחמד.","toda raba, ze me'od nekhmad.","Thanks a lot, that's very kind."
+194,בוקר,bóker,noun,morning,"בוקר טוב, איך ישנת?","bóker tov, eykh yashánta?","Good morning, how did you sleep?"
+195,עומד,omed,verb,"stand, stands; about to (la'amod)",אני עומד בתור.,ani omed bator.,I'm standing in line.
+196,ערב,érev,noun,"evening (ha'érev, tonight)",ערב טוב לכולם.,érev tov lekulam.,"Good evening, everyone."
+197,לשאול,lish'ol,verb,"to ask (sho'el, asks)",אפשר לשאול אותך משהו?,efshar lish'ol otkha máshehu?,Can I ask you something?
+198,יפה,yafe,adj,"beautiful, pretty, nice",יש לכם בית יפה.,yesh lakhem báyit yafe.,You have a beautiful home.
+199,חלק,khélek,noun,"part, piece, some",חלק מהחברים שלי פה.,khélek mehakhaverim sheli po.,Some of my friends are here.
+200,מספיק,maspik,adv,enough,יש לנו מספיק זמן.,yesh lánu maspik zman.,We have enough time.
+201,שמח,saméakh,adj,"happy, glad (esmakh, I'd be glad)",אני שמח לשמוע.,ani saméakh lishmóa.,I'm glad to hear it.
+202,אותנו,otánu,pron,"us, object",תבוא לבקר אותנו.,tavo levaker otánu.,Come visit us.
+203,כלום,klum,pron,nothing,לא קרה כלום.,lo kara klum.,Nothing happened.
+204,אמור,amur,adj,supposed to,הוא אמור להגיע בשמונה.,hu amur lehagía bishmone.,He's supposed to arrive at eight.
+205,חדר,khéder,noun,room,החדר במלון ממש נקי.,hakhéder bamalon mamash naki.,The hotel room is really clean.
+206,תפסיק,tafsik,verb,"stop! (lehafsik, to stop)","תפסיק, זה לא מצחיק.","tafsik, ze lo matskhik.","Stop it, that's not funny."
+207,קשר,késher,noun,"connection, contact (bekésher le, about)",בוא נהיה בקשר.,bo nihye bekésher.,Let's stay in touch.
+208,משפחה,mishpakha,noun,family,יש לי משפחה גדולה.,yesh li mishpakha gdola.,I have a big family.
+209,הכי,hakhi,adv,"most, the most",זה היום הכי חם השנה.,ze hayom hakhi kham hashana.,It's the hottest day of the year.
+210,רע,ra,adj,bad,זה לא רע בכלל.,ze lo ra bikhlal.,That's not bad at all.
+211,תקשיב,takshiv,verb,"listen! (lehakshiv, to listen)","תקשיב, יש לי רעיון.","takshiv, yesh li ra'ayon.","Listen, I have an idea."
+212,הבא,haba,adj,next,נתראה בשבוע הבא.,nitra'e bashavúa haba.,See you next week.
+213,להיכנס,lehikanes,verb,"to enter, come in (nikhnas)",אפשר להיכנס עם הכלב?,efshar lehikanes im hakélev?,Can I come in with the dog?
+214,נהדר,nehedar,adj,"wonderful, great","היה ערב נהדר, תודה.","haya érev nehedar, toda.","It was a wonderful evening, thanks."
+215,בכלל,bikhlal,adv,at all; in general,אני לא עייף בכלל.,ani lo ayef bikhlal.,I'm not tired at all.
+216,ספר,séfer,noun,book,אני קורא ספר טוב.,ani kore séfer tov.,I'm reading a good book.
+217,ככה,kákha,adv,"like this, so; so-so",ככה עושים את זה.,kákha osim et ze.,This is how you do it.
+218,בלי,bli,prep,without,"קפה בלי סוכר, בבקשה.","kafe bli sukar, bevakasha.","Coffee without sugar, please."
+219,שבוע,shavúa,noun,week,אני פה לשבוע.,ani po leshavúa.,I'm here for a week.
+220,שלוש,shalosh,num,three (masc. shlosha),יש לי שלוש אחיות.,yesh li shalosh akhayot.,I have three sisters.
+221,לכם,lakhem,prep,"to you, for you (plural)",מה קרה לכם?,ma kara lakhem?,What happened to you guys?
+222,לב,lev,noun,"heart (sim lev, pay attention)","שים לב, יש מדרגה.","sim lev, yesh madrega.","Watch out, there's a step."
+223,איתי,iti,prep,with me,תבוא איתי לשוק?,tavo iti lashuk?,Will you come with me to the market?
+224,יחד,yákhad,adv,together (also beyákhad),בוא נאכל ביחד.,bo nokhal beyákhad.,Let's eat together.
+225,די,day,adv,enough; quite,"די, אני מלא.","day, ani male.","That's enough, I'm full."
+226,בחזרה,bakhazára,adv,back (returning),קיבלתי את הכסף בחזרה.,kibálti et hakésef bakhazára.,I got the money back.
+227,כאילו,ke'ílu,adv,"like, as if (filler)","כאילו, מה הבעיה?","ke'ílu, ma haba'aya?","Like, what's the problem?"
+228,נחמד,nekhmad,adj,"nice, kind",השכנים שלנו מאוד נחמדים.,hashkhenim shelánu me'od nekhmadim.,Our neighbors are very nice.
+229,להתקשר,lehitkasher,verb,"to call, phone (mitkasher)",אני אתקשר אליך מחר.,ani etkasher elékha makhar.,I'll call you tomorrow.
+230,אמת,emet,noun,"truth (ha'emet, honestly)","האמת, אני קצת עייף.","ha'emet, ani ktsat ayef.","Honestly, I'm a bit tired."
+231,שלהם,shelahem,pron,"their, theirs",הבית שלהם ליד הים.,habáyit shelahem leyad hayam.,Their house is by the sea.
+232,מניח,maníakh,verb,"assume, suppose; put down (lehaníakh)",אני מניח שכן.,ani maníakh sheken.,I guess so.
+233,עניין,inyan,noun,"matter, issue; interest",זה לא העניין.,ze lo ha'inyan.,That's not the point.
+234,מחפש,mekhapes,verb,"look for, search (lekhapes)",אני מחפש את התחנה.,ani mekhapes et hatakhana.,I'm looking for the station.
+235,מקרה,mikre,noun,"case, event (bemikre, by chance)",נפגשנו במקרה ברחוב.,nifgáshnu bemikre barekhov.,We met by chance on the street.
+236,דקה,daka,noun,minute (pl. dakot),אני מגיע בעוד חמש דקות.,ani magía be'od khamesh dakot.,I'll be there in five minutes.
+237,עיר,ir,noun,"city, town",זאת עיר מאוד יפה.,zot ir me'od yafa.,It's a very pretty city.
+238,בין,beyn,prep,"between, among",המלון נמצא בין הים לשוק.,hamalon nimtsa beyn hayam lashuk.,The hotel is between the beach and the market.
+239,היחיד,hayakhid,adj,the only (one),אני היחיד פה שלא מדבר עברית.,ani hayakhid po shelo medaber ivrit.,I'm the only one here who doesn't speak Hebrew.
+240,לשבת,lashévet,verb,"to sit (yoshev, sits)",אפשר לשבת פה?,efshar lashévet po?,Can I sit here?
+241,אכפת,ikhpat,adj,"care, mind (lo ikhpat li, I don't mind)",אכפת לך אם אני פותח חלון?,ikhpat lekha im ani potéakh khalon?,Do you mind if I open a window?
+242,כמובן,kamuvan,adv,of course,"כמובן, תרגיש בבית.","kamuvan, targish babáyit.","Of course, make yourself at home."
+243,תסתכל,tistakel,verb,"look! (lehistakel, to look)",תסתכל על הנוף הזה!,tistakel al hanof haze!,Look at this view!
+244,מספר,mispar,noun,number; also tells (mesaper),מה מספר הטלפון שלך?,ma mispar hatélefon shelkha?,What's your phone number?
+245,מותק,mótek,noun,"sweetie, honey","בוקר טוב, מותק!","bóker tov, mótek!","Good morning, sweetie!"
+246,חשוב,khashuv,adj,important,זה מאוד חשוב לי.,ze me'od khashuv li.,This is very important to me.
+247,אמיתי,amiti,adj,"real, genuine, true",זה סיפור אמיתי.,ze sipur amiti.,It's a true story.
+248,לגרום,ligrom,verb,"to cause, make (happen) (gorem)",זה גורם לי לחייך.,ze gorem li lekhayekh.,It makes me smile.
+249,סליחה,slikha,interj,"excuse me, sorry","סליחה, איפה התחנה?","slikha, éyfo hatakhana?","Excuse me, where's the station?"
+250,לשמור,lishmor,verb,"to keep, guard, save (shomer)",אפשר לשמור לי מקום?,efshar lishmor li makom?,Can you save me a seat?
+251,מצב,matsav,noun,"situation, state (ma hamatsav, how's it going)","אז מה המצב, אחי?","az ma hamatsav, akhi?","So how's it going, bro?"
+252,לפגוש,lifgosh,verb,"to meet (lehipagesh, to meet up)",בוא ניפגש מחר בבוקר.,bo nipagesh makhar babóker.,Let's meet tomorrow morning.
+253,לאכול,le'ekhol,verb,"to eat (okhel, eats)",מה בא לך לאכול?,ma ba lekha le'ekhol?,What do you feel like eating?
+254,כדאי,keday,adv,"worth it; should, it's a good idea",כדאי לך לנסות את זה.,keday lekha lenasot et ze.,You should try this.
+255,שאלה,she'ela,noun,question,יש לי שאלה קטנה.,yesh li she'ela ktana.,I have a small question.
+256,גברת,gvéret,noun,"lady, Mrs., ma'am","גברת, שכחת את התיק!","gvéret, shakhakht et hatik!","Ma'am, you forgot your bag!"
+257,לעצור,la'atsor,verb,"to stop (otser, stops)",אפשר לעצור פה?,efshar la'atsor po?,Can you stop here?
+258,תדאג,tid'ag,verb,"worry (al tid'ag, don't worry)","אל תדאג, אני אסתדר.","al tid'ag, ani estader.","Don't worry, I'll manage."
+259,בעל,bá'al,noun,"husband; owner (bá'al habáyit, landlord)",בעל הבית מאוד נחמד.,bá'al habáyit me'od nekhmad.,The landlord is very nice.
+260,להמשיך,lehamshikh,verb,"to continue (tamshikh, go on!)",אפשר להמשיך מחר?,efshar lehamshikh makhar?,Can we continue tomorrow?
+261,לשים,lasim,verb,"to put (sim, put!)",איפה לשים את התיק?,éyfo lasim et hatik?,Where should I put the bag?
+262,לקנות,liknot,verb,"to buy (kone, buys)",אני צריך לקנות מתנה לאמא.,ani tsarikh liknot matana le'íma.,I need to buy a gift for Mom.
+263,מהר,maher,adv,"fast, quickly",הוא מדבר מהר מדי.,hu medaber maher miday.,He talks too fast.
+264,מקווה,mekave,verb,"hope, hopes (lekavot, to hope)",אני מקווה שיהיה יפה מחר.,ani mekave sheyihye yafe makhar.,I hope the weather is nice tomorrow.
+265,מכונית,mekhonit,noun,car (in speech often óto),יש לך מכונית?,yesh lekha mekhonit?,Do you have a car?
+266,סיפור,sipur,noun,story,זה סיפור ארוך.,ze sipur arokh.,It's a long story.
+267,מבקש,mevakesh,verb,"ask for, request (levakesh)",אני מבקש סליחה.,ani mevakesh slikha.,I apologize.
+268,בפנים,bifnim,adv,inside,בוא נשב בפנים.,bo neshev bifnim.,Let's sit inside.
+269,לחיות,likhyot,verb,"to live, be alive (khay, alive)",הייתי רוצה לחיות ליד הים.,hayíti rotse likhyot leyad hayam.,I'd like to live by the sea.
+270,מתי,matay,adv,when,מתי החנות נסגרת?,matay hakhanut nisgéret?,When does the store close?
+271,סיבה,siba,noun,reason,אין סיבה לדאגה.,eyn siba lid'aga.,There's no reason to worry.
+272,נשמע,nishma,verb,"sounds, is heard (ma nishma, how's it going)",זה נשמע טוב.,ze nishma tov.,That sounds good.
+273,מחר,makhar,adv,tomorrow,נתראה מחר בעבודה.,nitra'e makhar ba'avoda.,See you tomorrow at work.
+274,ארוחה,arukha,noun,"meal (arukhat bóker, breakfast)",ארוחת הבוקר כלולה?,arukhat habóker klula?,Is breakfast included?
+275,לאן,le'an,adv,where to,לאן אתה נוסע?,le'an ata noséa?,Where are you headed?
+276,איתו,ito,prep,with him,דיברתי איתו אתמול.,dibárti ito etmol.,I talked to him yesterday.
+277,טלפון,télefon,noun,phone,אפשר להטעין פה את הטלפון?,efshar lehat'in po et hatélefon?,Can I charge my phone here?
+278,תוכנית,tokhnit,noun,"plan; program, show",יש לך תוכנית לערב?,yesh lekha tokhnit la'érev?,Do you have plans for tonight?
+279,מוזר,muzar,adj,"strange, weird",זה קצת מוזר.,ze ktsat muzar.,That's a bit weird.
+280,ללמוד,lilmod,verb,"to learn, study (lomed, learns)",כמה זמן אתה לומד עברית?,káma zman ata lomed ivrit?,How long have you studied Hebrew?
+281,חולה,khole,adj,"sick, ill; patient",אני חולה היום.,ani khole hayom.,I'm sick today.
+282,אופן,ófen,noun,"way, manner (bekhol ófen, anyway)","בכל אופן, תודה על העזרה.","bekhol ófen, toda al ha'ezra.","Anyway, thanks for the help."
+283,לגבי,legabey,prep,"about, regarding",מה לגבי מחר?,ma legabey makhar?,What about tomorrow?
+284,קל,kal,adj,easy; light,המבחן היה קל.,hamivkhan haya kal.,The test was easy.
+285,דעתך,da'atkha,noun,"your opinion (ma da'atkha, what do you think)",מה דעתך על המקום?,ma da'atkha al hamakom?,What do you think of the place?
+286,כוח,kóakh,noun,"strength, energy (eyn li kóakh, I'm worn out)",אין לי כוח היום.,eyn li kóakh hayom.,I have no energy today.
+287,מצליח,matslíakh,verb,"succeed, manage (lehatslíakh)",אני לא מצליח לפתוח את הדלת.,ani lo matslíakh liftóakh et hadélet.,I can't get the door open.
+288,עיניים,eynáyim,noun,eyes (sing. áyin),יש לה עיניים יפות.,yesh la eynáyim yafot.,She has beautiful eyes.
+289,משנה,meshane,verb,"matters (lo meshane, never mind)","לא משנה, זה לא חשוב.","lo meshane, ze lo khashuv.","Never mind, it's not important."
+290,שלכם,shelakhem,pron,"your, yours (plural)",הבית שלכם ממש יפה.,habáyit shelakhem mamash yafe.,Your house is really nice.
+291,מילה,mila,noun,word,לא הבנתי את המילה הזאת.,lo hevánti et hamila hazot.,I didn't understand that word.
+292,קרוב,karov,adj,"close, near; relative",זה קרוב לפה?,ze karov lepo?,Is it close to here?
+293,צד,tsad,noun,side,המסעדה בצד השני של הרחוב.,hamis'ada batsad hasheni shel harekhov.,The restaurant is on the other side of the street.
+294,לכתוב,likhtov,verb,"to write (kotev, writes)",תכתוב לי כשאתה מגיע.,tikhtov li keshe'ata magía.,Text me when you arrive.
+295,חזק,khazak,adj,strong; loud,הקפה הזה חזק מדי.,hakafe haze khazak miday.,This coffee is too strong.
+296,דלת,délet,noun,door,"תסגור את הדלת, בבקשה.","tisgor et hadélet, bevakasha.","Close the door, please."
+297,לישון,lishon,verb,"to sleep (yashen, sleeps)","אני הולך לישון, לילה טוב.","ani holekh lishon, láyla tov.","I'm going to bed, good night."
+298,ישן,yashan,adj,old (things); also sleeps (yashen),זה בניין ישן ויפה.,ze binyan yashan veyafe.,"It's an old, beautiful building."
+299,מים,máyim,noun,water,אפשר כוס מים?,efshar kos máyim?,Can I have a glass of water?
+300,פנים,panim,noun,"face (bifnim, inside)",יש לו פנים מוכרות.,yesh lo panim mukarot.,His face looks familiar.
+301,סוג,sug,noun,"kind, type (sug shel, kind of)",איזה סוג של קפה זה?,éyze sug shel kafe ze?,What kind of coffee is this?
+302,חודש,khódesh,noun,month,אני פה כבר חודש.,ani po kvar khódesh.,I've been here a month already.
+303,קודם,kódem,adv,"first, before; earlier","קודם נאכל, אחר כך נלך.","kódem nokhal, akhar kakh nelekh.","First we'll eat, then we'll go."
+304,מזל,mazal,noun,"luck (mazal tov, congratulations)",מזל טוב! מתי החתונה?,mazal tov! matay hakhatuna?,Congratulations! When's the wedding?
+305,לזוז,lazuz,verb,"to move (zuz, move!)","סליחה, אתה יכול לזוז קצת?","slikha, ata yakhol lazuz ktsat?","Excuse me, could you move over a bit?"
+306,לשלוח,lishlóakh,verb,"to send (sholéakh, sends)",אני אשלח לך את הכתובת.,ani eshlakh lekha et haktóvet.,I'll send you the address.
+307,כמעט,kim'at,adv,almost,אנחנו כמעט שם.,anákhnu kim'at sham.,We're almost there.
+308,עולה,ole,verb,"costs; goes up (la'alot, to go up)",כמה עולה כרטיס?,káma ole kartis?,How much is a ticket?
+309,כנראה,kenir'e,adv,"probably, apparently",כנראה שירד גשם מחר.,kenir'e sheyered géshem makhar.,It'll probably rain tomorrow.
+310,צודק,tsodek,adj,right (correct),אתה צודק לגמרי.,ata tsodek legamrey.,You're totally right.
+311,תמונה,tmuna,noun,"picture, photo",אפשר לעשות תמונה ביחד?,efshar la'asot tmuna beyákhad?,Can we take a picture together?
+312,רעיון,ra'ayon,noun,idea,"רעיון מצוין, בוא נעשה את זה.","ra'ayon metsuyan, bo na'ase et ze.","Great idea, let's do it."
+313,שנייה,shniya,noun,second; a sec (rak shniya),"רק שנייה, אני מסיים.","rak shniya, ani mesayem.","Just a sec, I'm finishing."
+314,במיוחד,bimyukhad,adv,"especially (miyukhad, special)",הקינוח היה טעים במיוחד.,hakinúakh haya ta'im bimyukhad.,The dessert was especially tasty.
+315,שכחתי,shakhákhti,verb,"I forgot (lishkóakh, to forget)",שכחתי את הארנק בבית.,shakhákhti et ha'arnak babáyit.,I left my wallet at home.
+316,להשתמש,lehishtamesh,verb,"to use (mishtamesh, uses)",אפשר להשתמש בשירותים?,efshar lehishtamesh basherutim?,May I use the restroom?
+317,ברור,barur,adj,clear; of course,ברור שאני בא!,barur she'ani ba!,Of course I'm coming!
+318,לנסוע,linsóa,verb,"to travel, drive, ride (noséa, travels)",אנחנו נוסעים לאילת בסוף השבוע.,anákhnu nos'im le'eylat besof hashavúa.,We're driving to Eilat this weekend.
+319,רגל,régel,noun,"leg, foot (berégel, on foot)",זה עשר דקות ברגל.,ze éser dakot berégel.,It's ten minutes on foot.
+320,חמש,khamesh,num,five (masc. khamisha),אני מסיים בחמש.,ani mesayem bekhamesh.,I finish at five.
+321,לבד,levad,adv,"alone, by oneself",אני נוסע לבד.,ani noséa levad.,I'm traveling alone.
+322,לשתות,lishtot,verb,"to drink (shote, drinks)",מה אתה רוצה לשתות?,ma ata rotse lishtot?,What would you like to drink?
+323,מאוחר,me'ukhar,adj,late,"כבר מאוחר, אני הולך.","kvar me'ukhar, ani holekh.","It's late, I'm heading off."
+324,כבוד,kavod,noun,"respect, honor (kol hakavod, well done)",כל הכבוד! עשית עבודה מצוינת.,kol hakavod! asíta avoda metsuyénet.,Well done! You did a great job.
+325,מלא,male,adj,full,המסעדה מלאה הערב.,hamis'ada mele'a ha'érev.,The restaurant is full tonight.
+326,צוות,tsévet,noun,"team, staff",יש לנו צוות מעולה.,yesh lánu tsévet me'ule.,We have a great team.
+327,מאז,me'az,prep,since,לא ראיתי אותו מאז.,lo ra'íti oto me'az.,I haven't seen him since.
+328,לגמרי,legamrey,adv,"completely, totally","שכחתי מזה לגמרי, סליחה.","shakhákhti mize legamrey, slikha.","I totally forgot about it, sorry."
+329,מסיבה,mesiba,noun,party,יש מסיבה אצלי בשישי.,yesh mesiba etsli beshishi.,There's a party at my place on Friday.
+330,אהבה,ahava,noun,love,זאת הייתה אהבה ממבט ראשון.,zot hayta ahava mimabat rishon.,It was love at first sight.
+331,לרדת,larédet,verb,"to go down, get off (red, get down!)",אני צריך לרדת בתחנה הבאה.,ani tsarikh larédet batakhana haba'a.,I need to get off at the next stop.
+332,לכן,lakhen,conj,"therefore, so","אני עייף, לכן אני נשאר בבית.","ani ayef, lakhen ani nish'ar babáyit.","I'm tired, so I'm staying home."
+333,לבדוק,livdok,verb,"to check (bodek, checks)",אני צריך לבדוק משהו.,ani tsarikh livdok máshehu.,I need to check something.
+334,עסק,ések,noun,business (pl. asakim),יש לו עסק קטן בעיר.,yesh lo ések katan ba'ir.,He has a small business in town.
+335,חצי,khétsi,noun,"half (vakhétsi, and a half)",ניפגש בשמונה וחצי.,nipagesh bishmone vakhétsi.,Let's meet at eight thirty.
+336,יופי,yófi,noun,beauty; great!,"יופי, אז נתראה שם.","yófi, az nitra'e sham.","Great, see you there then."
+337,בהחלט,behekhlet,adv,"definitely, absolutely","בהחלט, זה רעיון טוב.","behekhlet, ze ra'ayon tov.","Definitely, that's a good idea."
+338,אצל,étsel,prep,"at (someone's place) (etsli, at my place)",אני ישן אצל חבר.,ani yashen étsel khaver.,I'm staying at a friend's place.
+339,משרד,misrad,noun,office; ministry,אני במשרד עד חמש.,ani bamisrad ad khamesh.,I'm at the office until five.
+340,תיק,tik,noun,"bag; case, file",התיק שלי כבד מדי.,hatik sheli kaved miday.,My bag is too heavy.
+341,כלומר,klomar,adv,"that is, I mean","אני מגיע בשבע, כלומר אחרי העבודה.","ani magía beshéva, klomar akharey ha'avoda.","I'll come at seven, I mean after work."
+342,גר,gar,verb,"live, lives (lagur, to live somewhere)",הם גרים בדירה קטנה.,hem garim bedira ktana.,They live in a small apartment.
+343,להראות,lehar'ot,verb,"to show (mar'e, shows)",אני רוצה להראות לך משהו.,ani rotse lehar'ot lekha máshehu.,I want to show you something.
+344,אתמול,etmol,adv,yesterday,אתמול הייתי בים.,etmol hayíti bayam.,Yesterday I was at the beach.
+345,אוי,oy,interj,"oh (dismay), oh no","אוי, אני מצטער לשמוע.","oy, ani mitsta'er lishmóa.","Oh, I'm sorry to hear that."
+346,לפחות,lefakhot,adv,at least,זה לוקח לפחות שעה.,ze lokéakh lefakhot sha'a.,It takes at least an hour.
+347,לפתוח,liftóakh,verb,"to open (potéakh, opens)",מתי אתם פותחים מחר?,matay atem potkhim makhar?,When do you open tomorrow?
+348,עונה,one,verb,"answer, answers (la'anot); also season (ona)",הוא לא עונה לטלפון.,hu lo one latélefon.,He's not answering the phone.
+349,בחוץ,bakhuts,adv,outside,"קר בחוץ, קח מעיל.","kar bakhuts, kakh me'il.","It's cold outside, take a coat."
+350,גרוע,garúa,adj,"bad, terrible",זה לא כל כך גרוע.,ze lo kol kakh garúa.,It's not that bad.
+351,למעלה,lemá'la,adv,"up, upstairs",החדר שלי למעלה.,hakhéder sheli lemá'la.,My room is upstairs.
+352,אחות,akhot,noun,sister; nurse,יש לי אחות גדולה.,yesh li akhot gdola.,I have an older sister.
+353,וואו,wow,interj,wow,"וואו, איזה נוף!","wow, éyze nof!","Wow, what a view!"
+354,נורא,nora,adv,"terribly, really; terrible",אני נורא רעב.,ani nora ra'ev.,I'm really hungry.
+355,למטה,lemáta,adv,"down, downstairs",אני מחכה לך למטה.,ani mekhake lekha lemáta.,I'm waiting for you downstairs.
+356,קול,kol,noun,voice; sound,יש לך קול יפה.,yesh lekha kol yafe.,You have a beautiful voice.
+357,מושג,musag,noun,"idea, notion (eyn li musag, no idea)",אין לי מושג.,eyn li musag.,I have no idea.
+358,ים,yam,noun,sea; the beach (in speech),בוא נלך לים אחרי העבודה.,bo nelekh layam akharey ha'avoda.,Let's go to the beach after work.
+359,כרגע,karéga,adv,"right now, at the moment",אני עסוק כרגע.,ani asuk karéga.,I'm busy at the moment.
+360,מדהים,madhim,adj,amazing,הנוף פה מדהים.,hanof po madhim.,The view here is amazing.
+361,אלא,éla,conj,but rather; except,"זה לא קפה, אלא תה.","ze lo kafe, éla te.","It's not coffee, it's tea."
+362,ארבע,árba,num,four (masc. arba'a),אנחנו ארבעה אנשים.,anákhnu arba'a anashim.,There are four of us.
+363,שונה,shone,adj,different,פה הכל שונה.,po hakol shone.,Everything's different here.
+364,להשיג,lehasig,verb,"to get, obtain, reach",איפה אפשר להשיג כרטיסים?,éyfo efshar lehasig kartisim?,Where can I get tickets?
+365,לפעמים,lif'amim,adv,sometimes,לפעמים אני מבשל בבית.,lif'amim ani mevashel babáyit.,Sometimes I cook at home.
+366,תינוק,tinok,noun,baby,איזה תינוק חמוד!,éyze tinok khamud!,What a cute baby!
+367,מתוק,matok,adj,sweet; sweetie,העוגה הזאת מתוקה מדי.,ha'uga hazot metuka miday.,This cake is too sweet.
+368,איתה,ita,prep,with her,אני הולך איתה לסרט.,ani holekh ita leséret.,I'm going to a movie with her.
+369,הזדמנות,hizdamnut,noun,"opportunity, chance",זאת הזדמנות טובה ללמוד.,zot hizdamnut tova lilmod.,It's a good chance to learn.
+370,לטפל,letapel,verb,"to take care of, handle (metapel)",אני אטפל בזה.,ani etapel baze.,I'll take care of it.
+371,להחזיק,lehakhzik,verb,"to hold, keep (makhzik, holds)",תחזיק לי את זה רגע?,takhzik li et ze réga?,Can you hold this for a sec?
+372,לשלם,leshalem,verb,"to pay (meshalem, pays)",כמה צריך לשלם?,káma tsarikh leshalem?,How much do I need to pay?
+373,כואב,ko'ev,verb,"hurts, aches (ke'ev, pain)",כואב לי הראש.,ko'ev li harosh.,I have a headache.
+374,בנאדם,ben'adam,noun,"person, human (colloquial)",הוא בנאדם מאוד נחמד.,hu ben'adam me'od nekhmad.,He's a really nice person.
+375,רכב,rékhev,noun,"vehicle, car",אפשר לשכור רכב בשדה התעופה?,efshar liskor rékhev bisde hate'ufa?,Can I rent a car at the airport?
+376,סלח,slakh,verb,"forgive (slakh li, excuse me)","סלח לי, לא שמתי לב.","slakh li, lo sámti lev.","Forgive me, I didn't notice."
+377,נגמר,nigmar,verb,"ended, ran out (ligmor, to finish)",נגמר לי הכסף.,nigmar li hakésef.,I ran out of money.
+378,מבטיח,mavtíakh,verb,"promise, promises (lehavtíakh)",אני מבטיח להתקשר.,ani mavtíakh lehitkasher.,I promise to call.
+379,נגד,néged,prep,against,יש לך משהו נגד כאב ראש?,yesh lekha máshehu néged ke'ev rosh?,Do you have something for a headache?
+380,יין,yáyin,noun,wine,"כוס יין אדום, בבקשה.","kos yáyin adom, bevakasha.","A glass of red wine, please."
+381,מיד,miyad,adv,"immediately, right away",אני חוזר מיד.,ani khozer miyad.,I'll be right back.
+382,שש,shesh,num,six (masc. shisha),הילד שלי בן שש.,hayéled sheli ben shesh.,My kid is six.
+383,צוחק,tsokhek,verb,"laugh, laughs; joke (litskhok)",אתה צוחק עליי?,ata tsokhek alay?,Are you kidding me?
+384,מידע,meyda,noun,information,איפה אפשר לקבל מידע?,éyfo efshar lekabel meyda?,Where can I get information?
+385,עשר,éser,num,ten (masc. asara),יש לי עשר דקות הפסקה.,yesh li éser dakot hafsaka.,I have a ten-minute break.
+386,סתם,stam,adv,"just, for no reason; kidding","סתם, אני צוחק.","stam, ani tsokhek.",Just kidding.
+387,משפט,mishpat,noun,sentence; trial,אני לא מבין את המשפט הזה.,ani lo mevin et hamishpat haze.,I don't understand this sentence.
+388,סרט,séret,noun,"movie, film",ראית את הסרט הזה?,ra'íta et haséret haze?,Have you seen this movie?
+389,דוד,dod,noun,"uncle (fem. doda, aunt)",הדוד שלי גר בחיפה.,hadod sheli gar bekháyfa.,My uncle lives in Haifa.
+390,רציני,retsini,adj,serious,"אני רציני, זה חשוב.","ani retsini, ze khashuv.","I'm serious, it's important."
+391,שקט,shéket,noun,"quiet, silence (beshéket, quietly)","אפשר קצת שקט, בבקשה?","efshar ktsat shéket, bevakasha?","Can we have a little quiet, please?"
+392,שונא,sone,verb,"hate, hates (lisno)",אני שונא לחכות בתור.,ani sone lekhakot bator.,I hate waiting in line.
+393,צעיר,tsa'ir,adj,young,הוא עדיין צעיר.,hu adáyin tsa'ir.,He's still young.
+394,פחות,pakhot,adv,"less, fewer",אני משתדל לאכול פחות סוכר.,ani mishtadel le'ekhol pakhot sukar.,I'm trying to eat less sugar.
+395,צורה,tsura,noun,"shape, form; way (betsura, in a way)",תסביר את זה בצורה פשוטה.,tasbir et ze betsura pshuta.,Explain it simply.
+396,לסיים,lesayem,verb,"to finish (mesayem, finishes)",אני צריך לסיים משהו בעבודה.,ani tsarikh lesayem máshehu ba'avoda.,I need to finish something at work.
+397,פרק,pérek,noun,"chapter, episode",עוד פרק אחד ואני הולך לישון.,od pérek ekhad va'ani holekh lishon.,One more episode and I'm going to bed.
+398,מצחיק,matskhik,adj,funny,זה היה ממש מצחיק!,ze haya mamash matskhik!,That was really funny!
+399,הלו,hálo,interj,hello (on the phone),הלו? מי מדבר?,hálo? mi medaber?,Hello? Who's speaking?
+400,מטורף,metoraf,adj,"crazy, insane; amazing",המסיבה הייתה מטורפת!,hamesiba hayta metoréfet!,The party was crazy!
+401,מושלם,mushlam,adj,perfect,מזג האוויר מושלם היום.,mézeg ha'avir mushlam hayom.,The weather is perfect today.
+402,סיכוי,sikuy,noun,"chance, likelihood",יש סיכוי לגשם מחר.,yesh sikuy legéshem makhar.,There's a chance of rain tomorrow.
+403,גב,gav,noun,back (body),אני ישן על הגב.,ani yashen al hagav.,I sleep on my back.
+404,רופא,rofe,noun,doctor,אני צריך רופא.,ani tsarikh rofe.,I need a doctor.
+405,נו,nu,interj,well? come on; so?,"נו, מה קרה בסוף?","nu, ma kara basof?","So, what happened in the end?"
+406,טעות,ta'ut,noun,mistake,"סליחה, זאת הייתה טעות.","slikha, zot hayta ta'ut.","Sorry, that was a mistake."
+407,להתראות,lehitra'ot,interj,"goodbye, see you","להתראות, שיהיה לך יום טוב!","lehitra'ot, sheyihye lekha yom tov!","Bye, have a nice day!"
+408,שיחה,sikha,noun,conversation; phone call,הייתה שיחה ממש נעימה.,hayta sikha mamash ne'ima.,It was a really nice conversation.
+409,מעט,me'at,adv,"a little, few (more formal than ktsat)",רק מעט אנשים יודעים.,rak me'at anashim yod'im.,Only a few people know.
+410,תירגע,terága,verb,"calm down! (leheraga, to calm down)","תירגע, הכל יהיה בסדר.","terága, hakol yihye beséder.","Calm down, it'll be okay."
+411,להשאיר,lehash'ir,verb,to leave (something) (mash'ir),אפשר להשאיר פה את התיק?,efshar lehash'ir po et hatik?,Can I leave my bag here?
+412,ליד,leyad,prep,"next to, near",יש סופר ליד המלון?,yesh súper leyad hamalon?,Is there a supermarket near the hotel?
+413,רחוב,rekhov,noun,street,באיזה רחוב אתה גר?,be'éyze rekhov ata gar?,Which street do you live on?
+414,לבן,lavan,adj,white,יין לבן או אדום?,yáyin lavan o adom?,White or red wine?
+415,קשור,kashur,adj,"connected, related; tied",זה לא קשור.,ze lo kashur.,That's beside the point.
+416,נפלא,nifla,adj,wonderful,היה לנו יום נפלא.,haya lánu yom nifla.,We had a wonderful day.
+417,כלב,kélev,noun,dog,הכלב שלנו אוהב את הים.,hakélev shelánu ohev et hayam.,Our dog loves the beach.
+418,חסר,khaser,adj,"missing, lacking",חסר לי משהו.,khaser li máshehu.,I'm missing something.
+419,מדינה,medina,noun,"country, state",ישראל היא מדינה קטנה.,yisra'el hi medina ktana.,Israel is a small country.
+420,רוב,rov,noun,"most, majority (lerov, mostly)",רוב האנשים פה מדברים אנגלית.,rov ha'anashim po medabrim anglit.,Most people here speak English.
+421,גמור,gamur,adj,finished; complete; worn out,אחרי היום הזה אני גמור.,akharey hayom haze ani gamur.,After today I'm wiped out.
+422,להחזיר,lehakhzir,verb,"to give back, return (makhzir)",אני צריך להחזיר את הספר.,ani tsarikh lehakhzir et haséfer.,I need to return the book.
+423,ביי,bay,interj,bye,"ביי, נדבר אחר כך!","bay, nedaber akhar kakh!","Bye, talk later!"
+424,אסור,asur,adj,"forbidden, not allowed",אסור לעשן פה.,asur le'ashen po.,No smoking here.
+425,כיף,kef,noun,fun,היה ממש כיף!,haya mamash kef!,It was really fun!
+426,מאה,me'a,num,hundred,זה עולה מאה שקל.,ze ole me'a shékel.,It costs a hundred shekels.
+427,קפה,kafe,noun,coffee; café,בוא נשב לשתות קפה.,bo neshev lishtot kafe.,Let's sit down for coffee.
+428,בקרוב,bekarov,adv,soon,אני מקווה לחזור בקרוב.,ani mekave lakhzor bekarov.,I hope to come back soon.
+429,ארץ,érets,noun,"land, country (ba'árets, in Israel)",כמה זמן אתה בארץ?,káma zman ata ba'árets?,How long have you been in Israel?
+430,צהריים,tsohoráyim,noun,"noon, midday",מה אוכלים בצהריים?,ma okhlim batsohoráyim?,What are we having for lunch?
+431,להוריד,lehorid,verb,"to take off, take down; download","תוריד את הנעליים, בבקשה.","torid et hana'aláyim, bevakasha.","Take your shoes off, please."
+432,שווה,shave,adj,"worth, worth it; equal",זה שווה את הכסף.,ze shave et hakésef.,It's worth the money.
+433,שחור,shakhor,adj,black,יש לכם את זה בשחור?,yesh lakhem et ze beshakhor?,Do you have this in black?
+434,למכור,limkor,verb,"to sell (mokher, sells; seller)",הם מוכרים פה פירות טריים.,hem mokhrim po perot triyim.,They sell fresh fruit here.
+435,גבוה,gavóa,adj,"tall, high",הבן שלך ממש גבוה!,haben shelkha mamash gavóa!,Your son is really tall!
+436,מגניב,magniv,adj,cool,יש לך טלפון מגניב.,yesh lekha télefon magniv.,You have a cool phone.
+437,דירה,dira,noun,apartment,אני מחפש דירה בתל אביב.,ani mekhapes dira betel aviv.,I'm looking for an apartment in Tel Aviv.
+438,טיפש,tipesh,adj,"stupid, silly",זאת לא שאלה טיפשית.,zot lo she'ela tipshit.,That's not a stupid question.
+439,חג,khag,noun,holiday,חג שמח לכל המשפחה!,khag saméakh lekhol hamishpakha!,Happy holiday to the whole family!
+440,מיטה,mita,noun,bed,אפשר חדר עם מיטה זוגית?,efshar khéder im mita zugit?,Can I get a room with a double bed?
+441,אוויר,avir,noun,"air (mézeg avir, weather)",איך מזג האוויר אצלכם?,eykh mézeg ha'avir etslakhem?,How's the weather where you are?
+442,קטע,kéta,noun,"thing, bit, part (hakéta hu, the thing is)",הקטע הוא שאין לי זמן.,hakéta hu she'eyn li zman.,"The thing is, I don't have time."
+443,זהירות,zehirut,noun,caution; careful!,"זהירות, הרצפה רטובה!","zehirut, haritspa retuva!","Careful, the floor is wet!"
+444,גוף,guf,noun,body,הגוף שלי כואב אחרי הטיול.,haguf sheli ko'ev akharey hatiyul.,My body aches after the hike.
+445,נוח,nóakh,adj,"comfortable, convenient",המיטה ממש נוחה.,hamita mamash nokha.,The bed is really comfortable.
+446,חמוד,khamud,adj,"cute, sweet",איזה כלב חמוד!,éyze kélev khamud!,What a cute dog!
+447,לפי,lefi,prep,according to,"לפי המפה, זה ממש קרוב.","lefi hamapa, ze mamash karov.","According to the map, it's very close."
+448,מתחת,mitákhat,prep,"under, below",המפתח מתחת לשטיח.,hamaftéakh mitákhat lashatíakh.,The key is under the rug.
+449,מפחד,mefakhed,verb,"afraid, fear (lefakhed, to fear)",אני מפחד מכלבים.,ani mefakhed mikelavim.,I'm afraid of dogs.
+450,להסביר,lehasbir,verb,"to explain (masbir, explains)",אתה יכול להסביר לי שוב?,ata yakhol lehasbir li shuv?,Can you explain it to me again?
+451,הורים,horim,noun,parents,ההורים שלי גרים באמריקה.,hahorim sheli garim be'amérika.,My parents live in America.
+452,בוס,bos,noun,boss,הבוס שלי בחופש השבוע.,habos sheli bekhófesh hashavúa.,My boss is on vacation this week.
+453,פגישה,pgisha,noun,meeting; appointment,הפגישה נדחתה למחר.,hapgisha nidkhata lemakhar.,The meeting was moved to tomorrow.
+454,לגלות,legalot,verb,"to discover, find out",גיליתי מקום מעולה לחומוס.,gilíti makom me'ule lekhúmus.,I found a great hummus place.
+455,חכם,khakham,adj,"smart, wise",הוא ילד מאוד חכם.,hu yéled me'od khakham.,He's a very smart kid.
+456,מנהל,menahel,noun,"manager, director",אני רוצה לדבר עם המנהל.,ani rotse ledaber im hamenahel.,I'd like to speak to the manager.
+457,בתור,betor,prep,as (in the role of),אני עובד בתור מלצר.,ani oved betor meltsar.,I work as a waiter.
+458,מוקדם,mukdam,adj,early,"עוד מוקדם, בוא נישאר.","od mukdam, bo nisha'er.","It's still early, let's stay."
+459,להתחתן,lehitkhaten,verb,"to get married (nasuy, married)",הם מתחתנים בקיץ.,hem mitkhatnim bakáyits.,They're getting married in the summer.
+460,לצפות,litspot,verb,"to watch; to expect (tsofe, watches)",אני אוהב לצפות בכדורגל.,ani ohev litspot bekhadurégel.,I like watching soccer.
+461,נעים,na'im,adj,"pleasant, nice (na'im me'od, nice to meet you)",נעים מאוד להכיר אותך.,na'im me'od lehakir otkha.,Very nice to meet you.
+462,מעולה,me'ule,adj,"excellent, great","מעולה, תודה! ואתה?","me'ule, toda! ve'ata?","Great, thanks! And you?"
+463,למרות,lamrot,prep,"despite, although",יצאנו למרות הגשם.,yatsánu lamrot hagéshem.,We went out despite the rain.
+464,אזור,ezor,noun,"area, region",האזור הזה מאוד שקט.,ha'ezor haze me'od shaket.,This area is very quiet.
+465,בערך,be'érekh,adv,"about, approximately",זה לוקח בערך חצי שעה.,ze lokéakh be'érekh khatsi sha'a.,It takes about half an hour.
+466,מטרה,matara,noun,"goal, aim",מה המטרה שלך השנה?,ma hamatara shelkha hashana?,What's your goal this year?
+467,חנות,khanut,noun,"store, shop",החנות סגורה בשבת.,hakhanut sgura beshabat.,The store is closed on Saturday.
+468,שיער,sé'ar,noun,hair,יש לה שיער ארוך.,yesh la sé'ar arokh.,She has long hair.
+469,זקן,zaken,adj,old (people); old man,הכלב שלנו כבר זקן.,hakélev shelánu kvar zaken.,Our dog is already old.
+470,לאבד,le'abed,verb,"to lose (ibádti, I lost)",איבדתי את הכרטיס שלי.,ibádti et hakartis sheli.,I lost my ticket.
+471,משוגע,meshuga,adj,crazy,"זה רעיון משוגע, אבל אני בעד.","ze ra'ayon meshuga, aval ani be'ad.","It's a crazy idea, but I'm in."
+472,מתאים,mat'im,adj,"suitable; suits, works for",שבע בערב מתאים לך?,shéva ba'érev mat'im lekha?,Does seven in the evening work for you?
+473,רחוק,rakhok,adj,far,הים לא רחוק מהמלון.,hayam lo rakhok mehamalon.,The beach isn't far from the hotel.
+474,מעל,me'al,prep,"above, over",הדירה שלנו מעל המכולת.,hadira shelánu me'al hamakólet.,Our apartment is above the grocery store.
+475,שולחן,shulkhan,noun,table,"שולחן לשניים, בבקשה.","shulkhan lishnáyim, bevakasha.","A table for two, please."
+476,הודעה,hoda'a,noun,"message, notice",שלחתי לך הודעה.,shalákhti lekha hoda'a.,I sent you a message.
+477,מעניין,me'anyen,adj,interesting,"זה ממש מעניין, תמשיך.","ze mamash me'anyen, tamshikh.","That's really interesting, go on."
+478,נתראה,nitra'e,verb,see you (we'll see each other),נתראה אחר כך בקפה.,nitra'e akhar kakh bakafe.,See you later at the café.
+479,איתם,itam,prep,with them,אני נוסע איתם לצפון.,ani noséa itam latsafon.,I'm going up north with them.
+480,ארוך,arokh,adj,long,היה יום ארוך.,haya yom arokh.,It was a long day.
+481,ברצינות,birtsinut,adv,seriously,ברצינות? אתה לא צוחק?,birtsinut? ata lo tsokhek?,Seriously? You're not kidding?
+482,יקר,yakar,adj,expensive; dear,הכל פה כל כך יקר.,hakol po kol kakh yakar.,Everything here is so expensive.
+483,רגיל,ragil,adj,"regular, normal; used to",אני לא רגיל לחום הזה.,ani lo ragil lakhom haze.,I'm not used to this heat.
+484,חם,kham,adj,"hot, warm","חם לי, אפשר לפתוח חלון?","kham li, efshar liftóakh khalon?","I'm hot, can we open a window?"
+485,איתנו,itánu,prep,with us,בוא לאכול איתנו.,bo le'ekhol itánu.,Come eat with us.
+486,אלף,élef,num,thousand,יש פה אלף דברים לעשות.,yesh po élef dvarim la'asot.,There are a thousand things to do here.
+487,ישר,yashar,adv,straight; honest,תמשיך ישר עד הרמזור.,tamshikh yashar ad haramzor.,Keep going straight to the traffic light.
+488,להכין,lehakhin,verb,"to prepare, make (mekhin, makes)",אני מכין ארוחת ערב.,ani mekhin arukhat érev.,I'm making dinner.
+489,שיר,shir,noun,song; poem,אני אוהב את השיר הזה.,ani ohev et hashir haze.,I love this song.
+490,מצוין,metsuyan,adj,excellent,"מצוין, אז נתראה בשבע.","metsuyan, az nitra'e beshéva.","Excellent, see you at seven then."
+491,לחץ,lákhats,noun,"pressure, stress (belákhats, stressed)",יש לי הרבה לחץ השבוע.,yesh li harbe lákhats hashavúa.,I'm under a lot of pressure this week.
+492,חבל,khaval,adv,"too bad, a pity",חבל שאתה לא בא.,khaval she'ata lo ba.,Too bad you're not coming.
+493,לשנות,leshanot,verb,"to change (meshane, changes)",אפשר לשנות את ההזמנה?,efshar leshanot et hahazmana?,Can I change the reservation?
+494,המון,hamon,adv,"lots, a ton",יש פה המון תיירים.,yesh po hamon tayarim.,There are tons of tourists here.
+495,מצפה,metsape,verb,"expect, look forward to (letsapot)",אני מצפה לראות אותך.,ani metsape lir'ot otkha.,I'm looking forward to seeing you.
+496,צורך,tsórekh,noun,"need (eyn tsórekh, no need)","אין צורך, תודה.","eyn tsórekh, toda.","No need, thanks."
+497,זוג,zug,noun,"couple, pair",הם זוג חמוד.,hem zug khamud.,They're a cute couple.
+498,מסוכן,mesukan,adj,dangerous,זה מסוכן לשחות פה?,ze mesukan liskhot po?,Is it dangerous to swim here?
+499,באמצע,ba'emtsa,adv,in the middle,"אני באמצע משהו, אחזור אליך.","ani ba'emtsa máshehu, akhzor elékha.","I'm in the middle of something, I'll get back to you."
+500,לסמוך,lismokh,verb,"to trust, count on (somekh)",אתה יכול לסמוך עליי.,ata yakhol lismokh alay.,You can count on me.

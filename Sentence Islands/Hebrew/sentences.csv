@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Hi, how's it going?","היי, מה נשמע?","hay, ma nishma?",0,,0,SEED
+2,greetings,Good morning!,בוקר טוב!,bóker tov!,0,,0,SEED
+3,greetings,"I'm fine, thanks. And you?","בסדר, תודה. ואתה?","beséder, toda. ve'ata?",0,,0,SEED
+4,greetings,Nice to meet you.,נעים מאוד.,na'im me'od.,0,,0,SEED
+5,greetings,What's your name?,איך קוראים לך?,eykh kor'im lekha?,0,,0,SEED
+6,greetings,Where are you from?,מאיפה אתה?,me'éyfo ata?,0,,0,ASK
+7,greetings,What's new?,מה חדש?,ma khadash?,0,,0,ASK
+8,greetings,How was your weekend?,איך היה סוף השבוע?,eykh haya sof hashavúa?,0,,0,ASK
+9,greetings,"Bye, see you tomorrow.","ביי, נתראה מחר.","bay, nitra'e makhar.",0,,0,SEED
+10,greetings,Good night!,לילה טוב!,láyla tov!,0,,0,SEED
+11,learning,Please speak slowly.,"תדבר לאט, בבקשה.","tedaber le'at, bevakasha.",0,,0,SEED
+12,learning,Can you repeat that?,אתה יכול לחזור על זה?,ata yakhol lakhzor al ze?,0,,0,SEED
+13,learning,What does that mean?,מה זה אומר?,ma ze omer?,0,,0,SEED
+14,learning,How do you say this in Hebrew?,איך אומרים את זה בעברית?,eykh omrim et ze be'ivrit?,0,,0,SEED
+15,learning,I'm learning Hebrew so I can talk with you.,אני לומד עברית כדי לדבר איתך.,ani lomed ivrit kdey ledaber itkha.,0,,0,SEED
+16,learning,I don't understand.,אני לא מבין.,ani lo mevin.,0,,0,SEED
+17,learning,Can you write that down for me?,אתה יכול לכתוב לי את זה?,ata yakhol likhtov li et ze?,0,,0,SEED
+18,learning,Correct me if I'm wrong.,תתקן אותי אם אני טועה.,tetaken oti im ani to'e.,0,,0,SEED
+19,learning,"Speak Hebrew with me, please.","תדבר איתי עברית, בבקשה.","tedaber iti ivrit, bevakasha.",0,,0,SEED
+20,learning,How long did it take you to learn English?,כמה זמן לקח לך ללמוד אנגלית?,káma zman lakakh lekha lilmod anglit?,0,,0,ASK
+21,about-me,I'm from the United States.,אני מארצות הברית.,ani me'artsot habrit.,0,,0,SEED
+22,about-me,I live in a small town.,אני גר בעיר קטנה.,ani gar be'ir ktana.,0,,0,SEED
+23,about-me,I'm thirty years old.,אני בן שלושים.,ani ben shloshim.,0,,0,SEED
+24,about-me,I have a brother and a sister.,יש לי אח ואחות.,yesh li akh ve'akhot.,0,,0,SEED
+25,about-me,I have a dog.,יש לי כלב.,yesh li kélev.,0,,0,SEED
+26,about-me,I like to cook.,אני אוהב לבשל.,ani ohev levashel.,0,,0,SEED
+27,about-me,This is my first time in Israel.,זאת הפעם הראשונה שלי בישראל.,zot hapá'am harishona sheli beyisra'el.,0,,0,SEED
+28,about-me,Where do you live?,איפה אתה גר?,éyfo ata gar?,0,,0,ASK
+29,about-me,Do you have kids?,יש לך ילדים?,yesh lekha yeladim?,0,,0,ASK
+30,about-me,Tell me a little about yourself.,תספר לי קצת על עצמך.,tesaper li ktsat al atsmekha.,0,,0,ASK
+31,food,I'm hungry.,אני רעב.,ani ra'ev.,0,,0,SEED
+32,food,What do you recommend?,מה אתה ממליץ?,ma ata mamlits?,0,,0,ASK
+33,food,"Can I see the menu, please?","אפשר תפריט, בבקשה?","efshar tafrit, bevakasha?",0,,0,SEED
+34,food,"I'll have a latte, please.","אני אקח הפוך, בבקשה.","ani ekakh hafukh, bevakasha.",0,,0,SEED
+35,food,I don't eat meat.,אני לא אוכל בשר.,ani lo okhel basar.,0,,0,SEED
+36,food,This is really tasty!,זה ממש טעים!,ze mamash ta'im!,0,,0,SEED
+37,food,"Can we have the check, please?","אפשר את החשבון, בבקשה?","efshar et hakheshbon, bevakasha?",0,,0,SEED
+38,food,What's your favorite food?,מה האוכל האהוב עליך?,ma ha'ókhel ha'ahuv alékha?,0,,0,ASK
+39,food,Is there a good falafel place near here?,יש פה מקום טוב לפלאפל?,yesh po makom tov lefaláfel?,0,,0,ASK
+40,food,Is it spicy?,זה חריף?,ze kharif?,0,,0,SEED
+41,directions,"Excuse me, where's the restroom?","סליחה, איפה השירותים?","slikha, éyfo hasherutim?",0,,0,SEED
+42,directions,How do I get to the train station?,איך מגיעים לתחנת הרכבת?,eykh magi'im letakhanat harakévet?,0,,0,SEED
+43,directions,Is it far from here?,זה רחוק מפה?,ze rakhok mipo?,0,,0,SEED
+44,directions,"Go straight, then turn right.",תמשיך ישר ואז ימינה.,tamshikh yashar ve'az yemína.,0,,0,SEED
+45,directions,It's on the left.,זה בצד שמאל.,ze batsad smol.,0,,0,SEED
+46,directions,Can you show me on the map?,אתה יכול להראות לי במפה?,ata yakhol lehar'ot li bamapa?,0,,0,SEED
+47,directions,I'm lost.,הלכתי לאיבוד.,halákhti le'ibud.,0,,0,SEED
+48,directions,Which bus goes to the beach?,איזה אוטובוס מגיע לים?,éyze ótobus magía layam?,0,,0,SEED
+49,directions,Is there a pharmacy around here?,יש בית מרקחת באזור?,yesh beyt mirkákhat ba'ezor?,0,,0,SEED
+50,directions,Do you know this area well?,אתה מכיר טוב את האזור?,ata makir tov et ha'ezor?,0,,0,ASK
+51,shopping,How much does this cost?,כמה זה עולה?,káma ze ole?,0,,0,SEED
+52,shopping,That's too expensive.,זה יקר מדי.,ze yakar miday.,0,,0,SEED
+53,shopping,Do you have a smaller size?,יש לכם מידה יותר קטנה?,yesh lakhem mida yoter ktana?,0,,0,SEED
+54,shopping,"I'm just looking, thanks.","אני רק מסתכל, תודה.","ani rak mistakel, toda.",0,,0,SEED
+55,shopping,Can I pay by credit card?,אפשר לשלם באשראי?,efshar leshalem be'ashray?,0,,0,SEED
+56,shopping,I'll take it.,אני אקח את זה.,ani ekakh et ze.,0,,0,SEED
+57,shopping,What's a good gift to buy here?,מה כדאי לקנות פה כמתנה?,ma keday liknot po kematana?,0,,0,ASK
+58,shopping,Can I get a bag?,אפשר שקית?,efshar sakit?,0,,0,SEED
+59,shopping,Where do you like to shop?,איפה אתה אוהב לעשות קניות?,éyfo ata ohev la'asot kniyot?,0,,0,ASK
+60,shopping,Can I get a discount?,אפשר הנחה?,efshar hanakha?,0,,0,SEED
+61,time,What time is it?,מה השעה?,ma hasha'a?,0,,0,SEED
+62,time,It's three o'clock.,השעה שלוש.,hasha'a shalosh.,0,,0,SEED
+63,time,I'll be there in ten minutes.,אני אהיה שם בעוד עשר דקות.,ani ehye sham be'od éser dakot.,0,,0,SEED
+64,time,Sorry for being late.,סליחה על האיחור.,slikha al ha'ikhur.,0,,0,SEED
+65,time,What day is it today?,איזה יום היום?,éyze yom hayom?,0,,0,SEED
+66,time,The store opens at nine.,החנות נפתחת בתשע.,hakhanut niftákhat betésha.,0,,0,SEED
+67,time,I don't have time right now.,אין לי זמן עכשיו.,eyn li zman akhshav.,0,,0,SEED
+68,time,When are you free?,מתי אתה פנוי?,matay ata panuy?,0,,0,SEED
+69,time,What do you usually do on Saturday?,מה אתה עושה בדרך כלל בשבת?,ma ata ose bedérekh klal beshabat?,0,,0,ASK
+70,time,How long have you lived here?,כמה זמן אתה גר פה?,káma zman ata gar po?,0,,0,ASK
+71,plans,What are you doing tonight?,מה אתה עושה הערב?,ma ata ose ha'érev?,0,,0,ASK
+72,plans,Want to get coffee tomorrow?,רוצה לשבת על קפה מחר?,rotse lashévet al kafe makhar?,0,,0,SEED
+73,plans,Shall we meet at eight?,ניפגש בשמונה?,nipagesh bishmone?,0,,0,SEED
+74,plans,Tomorrow doesn't work for me.,מחר לא מתאים לי.,makhar lo mat'im li.,0,,0,SEED
+75,plans,Maybe next week.,אולי בשבוע הבא.,ulay bashavúa haba.,0,,0,SEED
+76,plans,I'd love to!,בשמחה!,besimkha!,0,,0,SEED
+77,plans,What are your plans for the weekend?,מה התוכניות שלך לסוף השבוע?,ma hatokhniyot shelkha lesof hashavúa?,0,,0,ASK
+78,plans,I'm going to visit friends.,אני הולך לבקר חברים.,ani holekh levaker khaverim.,0,,0,SEED
+79,plans,Keep me posted.,תעדכן אותי.,te'adken oti.,0,,0,SEED
+80,plans,Do you want to come with us?,רוצה לבוא איתנו?,rotse lavo itánu?,0,,0,SEED
+81,feelings,I'm tired.,אני עייף.,ani ayef.,0,,0,SEED
+82,feelings,I'm really happy today.,אני ממש שמח היום.,ani mamash saméakh hayom.,0,,0,SEED
+83,feelings,I'm a little stressed.,אני קצת בלחץ.,ani ktsat belákhats.,0,,0,SEED
+84,feelings,How are you feeling?,איך אתה מרגיש?,eykh ata margish?,0,,0,ASK
+85,feelings,Don't worry.,אל תדאג.,al tid'ag.,0,,0,SEED
+86,feelings,"It's okay, no problem.","זה בסדר, אין בעיה.","ze beséder, eyn ba'aya.",0,,0,SEED
+87,feelings,I miss home.,אני מתגעגע הביתה.,ani mitga'agéa habáyta.,0,,0,SEED
+88,feelings,What makes you happy?,מה משמח אותך?,ma mesaméakh otkha?,0,,0,ASK
+89,feelings,That's so annoying.,זה כל כך מעצבן.,ze kol kakh me'atsben.,0,,0,SEED
+90,feelings,So great that you came!,איזה כיף שבאת!,éyze kef shebáta!,0,,0,SEED
+91,work,What do you do for work?,במה אתה עובד?,bame ata oved?,0,,0,ASK
+92,work,I work in tech.,אני עובד בהייטק.,ani oved baháytek.,0,,0,SEED
+93,work,I have a meeting at ten.,יש לי פגישה בעשר.,yesh li pgisha be'éser.,0,,0,SEED
+94,work,I'm on my way to work.,אני בדרך לעבודה.,ani badérekh la'avoda.,0,,0,SEED
+95,work,Do you like your job?,אתה אוהב את העבודה שלך?,ata ohev et ha'avoda shelkha?,0,,0,ASK
+96,work,My boss is really nice.,הבוס שלי ממש נחמד.,habos sheli mamash nekhmad.,0,,0,SEED
+97,work,I have a lot of work this week.,יש לי הרבה עבודה השבוע.,yesh li harbe avoda hashavúa.,0,,0,SEED
+98,work,I'll send you an email.,אני אשלח לך מייל.,ani eshlakh lekha meyl.,0,,0,SEED
+99,work,What's a typical workday like for you?,איך נראה אצלך יום עבודה רגיל?,eykh nir'e etslekha yom avoda ragil?,0,,0,ASK
+100,work,I'm taking a day off tomorrow.,מחר אני לוקח יום חופש.,makhar ani lokéakh yom khófesh.,0,,0,SEED
+101,travel,I'm here on vacation.,אני פה בחופשה.,ani po bekhufsha.,0,,0,SEED
+102,travel,I have a reservation.,יש לי הזמנה.,yesh li hazmana.,0,,0,SEED
+103,travel,Where can I buy a ticket?,איפה אפשר לקנות כרטיס?,éyfo efshar liknot kartis?,0,,0,SEED
+104,travel,When does the next train leave?,מתי יוצאת הרכבת הבאה?,matay yotset harakévet haba'a?,0,,0,SEED
+105,travel,Is this seat free?,המקום הזה פנוי?,hamakom haze panuy?,0,,0,SEED
+106,travel,I'm staying for two weeks.,אני נשאר שבועיים.,ani nish'ar shvu'áyim.,0,,0,SEED
+107,travel,What's the most beautiful place in Israel?,מה המקום הכי יפה בארץ?,ma hamakom hakhi yafe ba'árets?,0,,0,ASK
+108,travel,What's worth seeing in Jerusalem?,מה כדאי לראות בירושלים?,ma keday lir'ot birushaláyim?,0,,0,ASK
+109,travel,My flight is at six in the morning.,הטיסה שלי בשש בבוקר.,hatisa sheli beshesh babóker.,0,,0,SEED
+110,travel,Have you ever been to America?,היית פעם באמריקה?,hayíta pá'am be'amérika?,0,,0,ASK
+111,small-talk,It's so hot today!,איזה חום היום!,éyze khom hayom!,0,,0,SEED
+112,small-talk,Is it always this hot here?,תמיד כל כך חם פה?,tamid kol kakh kham po?,0,,0,SEED
+113,small-talk,Did you see the game yesterday?,ראית את המשחק אתמול?,ra'íta et hamiskhak etmol?,0,,0,ASK
+114,small-talk,What kind of music do you like?,איזו מוזיקה אתה אוהב?,éyzo múzika ata ohev?,0,,0,ASK
+115,small-talk,I've heard a lot about Tel Aviv.,שמעתי הרבה על תל אביב.,shamáti harbe al tel aviv.,0,,0,SEED
+116,small-talk,Can you recommend a good series?,יש לך המלצה על סדרה טובה?,yesh lekha hamlatsa al sidra tova?,0,,0,ASK
+117,small-talk,That's interesting!,מעניין!,me'anyen!,0,,0,SEED
+118,small-talk,Seriously?,ברצינות?,birtsinut?,0,,0,SEED
+119,small-talk,Exactly!,בדיוק!,bediyuk!,0,,0,SEED
+120,small-talk,It was nice talking with you.,היה נעים לדבר איתך.,haya na'im ledaber itkha.,0,,0,SEED

@@ -1,0 +1,1229 @@
+{
+ "language": "hebrew",
+ "label": "Hebrew",
+ "bcp47": "he-IL",
+ "resources": [
+  {
+   "label": "Streetwise Hebrew - podcast on how Israelis really talk",
+   "url": "https://tlv1.fm/streetwisehebrew",
+   "kind": "listening"
+  },
+  {
+   "label": "FSI Hebrew Basic - public domain, with audio",
+   "url": "https://www.livelingua.com",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Hebrew from Scratch, Part 1",
+  "free": "FSI Hebrew Basic Course"
+ },
+ "dir": "rtl",
+ "fsiHours": 1760,
+ "target": "A2",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hi, how's it going?",
+   "target": "היי, מה נשמע?",
+   "topic": "greetings",
+   "roman": "hay, ma nishma?",
+   "audio": "audio/hebrew/t-1.mp3",
+   "promptAudio": "audio/hebrew/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Good morning!",
+   "target": "בוקר טוב!",
+   "topic": "greetings",
+   "roman": "bóker tov!",
+   "audio": "audio/hebrew/t-2.mp3",
+   "promptAudio": "audio/hebrew/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "I'm fine, thanks. And you?",
+   "target": "בסדר, תודה. ואתה?",
+   "topic": "greetings",
+   "roman": "beséder, toda. ve'ata?",
+   "audio": "audio/hebrew/t-3.mp3",
+   "promptAudio": "audio/hebrew/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Nice to meet you.",
+   "target": "נעים מאוד.",
+   "topic": "greetings",
+   "roman": "na'im me'od.",
+   "audio": "audio/hebrew/t-4.mp3",
+   "promptAudio": "audio/hebrew/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "What's your name?",
+   "target": "איך קוראים לך?",
+   "topic": "greetings",
+   "roman": "eykh kor'im lekha?",
+   "audio": "audio/hebrew/t-5.mp3",
+   "promptAudio": "audio/hebrew/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "Where are you from?",
+   "target": "מאיפה אתה?",
+   "topic": "greetings",
+   "roman": "me'éyfo ata?",
+   "ask": true,
+   "audio": "audio/hebrew/t-6.mp3",
+   "promptAudio": "audio/hebrew/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "What's new?",
+   "target": "מה חדש?",
+   "topic": "greetings",
+   "roman": "ma khadash?",
+   "ask": true,
+   "audio": "audio/hebrew/t-7.mp3",
+   "promptAudio": "audio/hebrew/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "How was your weekend?",
+   "target": "איך היה סוף השבוע?",
+   "topic": "greetings",
+   "roman": "eykh haya sof hashavúa?",
+   "ask": true,
+   "audio": "audio/hebrew/t-8.mp3",
+   "promptAudio": "audio/hebrew/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Bye, see you tomorrow.",
+   "target": "ביי, נתראה מחר.",
+   "topic": "greetings",
+   "roman": "bay, nitra'e makhar.",
+   "audio": "audio/hebrew/t-9.mp3",
+   "promptAudio": "audio/hebrew/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Good night!",
+   "target": "לילה טוב!",
+   "topic": "greetings",
+   "roman": "láyla tov!",
+   "audio": "audio/hebrew/t-10.mp3",
+   "promptAudio": "audio/hebrew/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak slowly.",
+   "target": "תדבר לאט, בבקשה.",
+   "topic": "learning",
+   "roman": "tedaber le'at, bevakasha.",
+   "audio": "audio/hebrew/t-11.mp3",
+   "promptAudio": "audio/hebrew/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Can you repeat that?",
+   "target": "אתה יכול לחזור על זה?",
+   "topic": "learning",
+   "roman": "ata yakhol lakhzor al ze?",
+   "audio": "audio/hebrew/t-12.mp3",
+   "promptAudio": "audio/hebrew/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does that mean?",
+   "target": "מה זה אומר?",
+   "topic": "learning",
+   "roman": "ma ze omer?",
+   "audio": "audio/hebrew/t-13.mp3",
+   "promptAudio": "audio/hebrew/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say this in Hebrew?",
+   "target": "איך אומרים את זה בעברית?",
+   "topic": "learning",
+   "roman": "eykh omrim et ze be'ivrit?",
+   "audio": "audio/hebrew/t-14.mp3",
+   "promptAudio": "audio/hebrew/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Hebrew so I can talk with you.",
+   "target": "אני לומד עברית כדי לדבר איתך.",
+   "topic": "learning",
+   "roman": "ani lomed ivrit kdey ledaber itkha.",
+   "audio": "audio/hebrew/t-15.mp3",
+   "promptAudio": "audio/hebrew/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I don't understand.",
+   "target": "אני לא מבין.",
+   "topic": "learning",
+   "roman": "ani lo mevin.",
+   "audio": "audio/hebrew/t-16.mp3",
+   "promptAudio": "audio/hebrew/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "Can you write that down for me?",
+   "target": "אתה יכול לכתוב לי את זה?",
+   "topic": "learning",
+   "roman": "ata yakhol likhtov li et ze?",
+   "audio": "audio/hebrew/t-17.mp3",
+   "promptAudio": "audio/hebrew/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Correct me if I'm wrong.",
+   "target": "תתקן אותי אם אני טועה.",
+   "topic": "learning",
+   "roman": "tetaken oti im ani to'e.",
+   "audio": "audio/hebrew/t-18.mp3",
+   "promptAudio": "audio/hebrew/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Speak Hebrew with me, please.",
+   "target": "תדבר איתי עברית, בבקשה.",
+   "topic": "learning",
+   "roman": "tedaber iti ivrit, bevakasha.",
+   "audio": "audio/hebrew/t-19.mp3",
+   "promptAudio": "audio/hebrew/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "How long did it take you to learn English?",
+   "target": "כמה זמן לקח לך ללמוד אנגלית?",
+   "topic": "learning",
+   "roman": "káma zman lakakh lekha lilmod anglit?",
+   "ask": true,
+   "audio": "audio/hebrew/t-20.mp3",
+   "promptAudio": "audio/hebrew/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from the United States.",
+   "target": "אני מארצות הברית.",
+   "topic": "about-me",
+   "roman": "ani me'artsot habrit.",
+   "audio": "audio/hebrew/t-21.mp3",
+   "promptAudio": "audio/hebrew/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I live in a small town.",
+   "target": "אני גר בעיר קטנה.",
+   "topic": "about-me",
+   "roman": "ani gar be'ir ktana.",
+   "audio": "audio/hebrew/t-22.mp3",
+   "promptAudio": "audio/hebrew/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I'm thirty years old.",
+   "target": "אני בן שלושים.",
+   "topic": "about-me",
+   "roman": "ani ben shloshim.",
+   "audio": "audio/hebrew/t-23.mp3",
+   "promptAudio": "audio/hebrew/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I have a brother and a sister.",
+   "target": "יש לי אח ואחות.",
+   "topic": "about-me",
+   "roman": "yesh li akh ve'akhot.",
+   "audio": "audio/hebrew/t-24.mp3",
+   "promptAudio": "audio/hebrew/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I have a dog.",
+   "target": "יש לי כלב.",
+   "topic": "about-me",
+   "roman": "yesh li kélev.",
+   "audio": "audio/hebrew/t-25.mp3",
+   "promptAudio": "audio/hebrew/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I like to cook.",
+   "target": "אני אוהב לבשל.",
+   "topic": "about-me",
+   "roman": "ani ohev levashel.",
+   "audio": "audio/hebrew/t-26.mp3",
+   "promptAudio": "audio/hebrew/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "This is my first time in Israel.",
+   "target": "זאת הפעם הראשונה שלי בישראל.",
+   "topic": "about-me",
+   "roman": "zot hapá'am harishona sheli beyisra'el.",
+   "audio": "audio/hebrew/t-27.mp3",
+   "promptAudio": "audio/hebrew/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Where do you live?",
+   "target": "איפה אתה גר?",
+   "topic": "about-me",
+   "roman": "éyfo ata gar?",
+   "ask": true,
+   "audio": "audio/hebrew/t-28.mp3",
+   "promptAudio": "audio/hebrew/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "Do you have kids?",
+   "target": "יש לך ילדים?",
+   "topic": "about-me",
+   "roman": "yesh lekha yeladim?",
+   "ask": true,
+   "audio": "audio/hebrew/t-29.mp3",
+   "promptAudio": "audio/hebrew/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "Tell me a little about yourself.",
+   "target": "תספר לי קצת על עצמך.",
+   "topic": "about-me",
+   "roman": "tesaper li ktsat al atsmekha.",
+   "ask": true,
+   "audio": "audio/hebrew/t-30.mp3",
+   "promptAudio": "audio/hebrew/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm hungry.",
+   "target": "אני רעב.",
+   "topic": "food",
+   "roman": "ani ra'ev.",
+   "audio": "audio/hebrew/t-31.mp3",
+   "promptAudio": "audio/hebrew/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "What do you recommend?",
+   "target": "מה אתה ממליץ?",
+   "topic": "food",
+   "roman": "ma ata mamlits?",
+   "ask": true,
+   "audio": "audio/hebrew/t-32.mp3",
+   "promptAudio": "audio/hebrew/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "Can I see the menu, please?",
+   "target": "אפשר תפריט, בבקשה?",
+   "topic": "food",
+   "roman": "efshar tafrit, bevakasha?",
+   "audio": "audio/hebrew/t-33.mp3",
+   "promptAudio": "audio/hebrew/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "I'll have a latte, please.",
+   "target": "אני אקח הפוך, בבקשה.",
+   "topic": "food",
+   "roman": "ani ekakh hafukh, bevakasha.",
+   "audio": "audio/hebrew/t-34.mp3",
+   "promptAudio": "audio/hebrew/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "I don't eat meat.",
+   "target": "אני לא אוכל בשר.",
+   "topic": "food",
+   "roman": "ani lo okhel basar.",
+   "audio": "audio/hebrew/t-35.mp3",
+   "promptAudio": "audio/hebrew/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "This is really tasty!",
+   "target": "זה ממש טעים!",
+   "topic": "food",
+   "roman": "ze mamash ta'im!",
+   "audio": "audio/hebrew/t-36.mp3",
+   "promptAudio": "audio/hebrew/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "Can we have the check, please?",
+   "target": "אפשר את החשבון, בבקשה?",
+   "topic": "food",
+   "roman": "efshar et hakheshbon, bevakasha?",
+   "audio": "audio/hebrew/t-37.mp3",
+   "promptAudio": "audio/hebrew/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "What's your favorite food?",
+   "target": "מה האוכל האהוב עליך?",
+   "topic": "food",
+   "roman": "ma ha'ókhel ha'ahuv alékha?",
+   "ask": true,
+   "audio": "audio/hebrew/t-38.mp3",
+   "promptAudio": "audio/hebrew/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "Is there a good falafel place near here?",
+   "target": "יש פה מקום טוב לפלאפל?",
+   "topic": "food",
+   "roman": "yesh po makom tov lefaláfel?",
+   "ask": true,
+   "audio": "audio/hebrew/t-39.mp3",
+   "promptAudio": "audio/hebrew/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "Is it spicy?",
+   "target": "זה חריף?",
+   "topic": "food",
+   "roman": "ze kharif?",
+   "audio": "audio/hebrew/t-40.mp3",
+   "promptAudio": "audio/hebrew/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where's the restroom?",
+   "target": "סליחה, איפה השירותים?",
+   "topic": "directions",
+   "roman": "slikha, éyfo hasherutim?",
+   "audio": "audio/hebrew/t-41.mp3",
+   "promptAudio": "audio/hebrew/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How do I get to the train station?",
+   "target": "איך מגיעים לתחנת הרכבת?",
+   "topic": "directions",
+   "roman": "eykh magi'im letakhanat harakévet?",
+   "audio": "audio/hebrew/t-42.mp3",
+   "promptAudio": "audio/hebrew/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "זה רחוק מפה?",
+   "topic": "directions",
+   "roman": "ze rakhok mipo?",
+   "audio": "audio/hebrew/t-43.mp3",
+   "promptAudio": "audio/hebrew/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Go straight, then turn right.",
+   "target": "תמשיך ישר ואז ימינה.",
+   "topic": "directions",
+   "roman": "tamshikh yashar ve'az yemína.",
+   "audio": "audio/hebrew/t-44.mp3",
+   "promptAudio": "audio/hebrew/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "It's on the left.",
+   "target": "זה בצד שמאל.",
+   "topic": "directions",
+   "roman": "ze batsad smol.",
+   "audio": "audio/hebrew/t-45.mp3",
+   "promptAudio": "audio/hebrew/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Can you show me on the map?",
+   "target": "אתה יכול להראות לי במפה?",
+   "topic": "directions",
+   "roman": "ata yakhol lehar'ot li bamapa?",
+   "audio": "audio/hebrew/t-46.mp3",
+   "promptAudio": "audio/hebrew/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "I'm lost.",
+   "target": "הלכתי לאיבוד.",
+   "topic": "directions",
+   "roman": "halákhti le'ibud.",
+   "audio": "audio/hebrew/t-47.mp3",
+   "promptAudio": "audio/hebrew/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Which bus goes to the beach?",
+   "target": "איזה אוטובוס מגיע לים?",
+   "topic": "directions",
+   "roman": "éyze ótobus magía layam?",
+   "audio": "audio/hebrew/t-48.mp3",
+   "promptAudio": "audio/hebrew/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Is there a pharmacy around here?",
+   "target": "יש בית מרקחת באזור?",
+   "topic": "directions",
+   "roman": "yesh beyt mirkákhat ba'ezor?",
+   "audio": "audio/hebrew/t-49.mp3",
+   "promptAudio": "audio/hebrew/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Do you know this area well?",
+   "target": "אתה מכיר טוב את האזור?",
+   "topic": "directions",
+   "roman": "ata makir tov et ha'ezor?",
+   "ask": true,
+   "audio": "audio/hebrew/t-50.mp3",
+   "promptAudio": "audio/hebrew/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much does this cost?",
+   "target": "כמה זה עולה?",
+   "topic": "shopping",
+   "roman": "káma ze ole?",
+   "audio": "audio/hebrew/t-51.mp3",
+   "promptAudio": "audio/hebrew/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive.",
+   "target": "זה יקר מדי.",
+   "topic": "shopping",
+   "roman": "ze yakar miday.",
+   "audio": "audio/hebrew/t-52.mp3",
+   "promptAudio": "audio/hebrew/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Do you have a smaller size?",
+   "target": "יש לכם מידה יותר קטנה?",
+   "topic": "shopping",
+   "roman": "yesh lakhem mida yoter ktana?",
+   "audio": "audio/hebrew/t-53.mp3",
+   "promptAudio": "audio/hebrew/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "I'm just looking, thanks.",
+   "target": "אני רק מסתכל, תודה.",
+   "topic": "shopping",
+   "roman": "ani rak mistakel, toda.",
+   "audio": "audio/hebrew/t-54.mp3",
+   "promptAudio": "audio/hebrew/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Can I pay by credit card?",
+   "target": "אפשר לשלם באשראי?",
+   "topic": "shopping",
+   "roman": "efshar leshalem be'ashray?",
+   "audio": "audio/hebrew/t-55.mp3",
+   "promptAudio": "audio/hebrew/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "I'll take it.",
+   "target": "אני אקח את זה.",
+   "topic": "shopping",
+   "roman": "ani ekakh et ze.",
+   "audio": "audio/hebrew/t-56.mp3",
+   "promptAudio": "audio/hebrew/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "What's a good gift to buy here?",
+   "target": "מה כדאי לקנות פה כמתנה?",
+   "topic": "shopping",
+   "roman": "ma keday liknot po kematana?",
+   "ask": true,
+   "audio": "audio/hebrew/t-57.mp3",
+   "promptAudio": "audio/hebrew/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Can I get a bag?",
+   "target": "אפשר שקית?",
+   "topic": "shopping",
+   "roman": "efshar sakit?",
+   "audio": "audio/hebrew/t-58.mp3",
+   "promptAudio": "audio/hebrew/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where do you like to shop?",
+   "target": "איפה אתה אוהב לעשות קניות?",
+   "topic": "shopping",
+   "roman": "éyfo ata ohev la'asot kniyot?",
+   "ask": true,
+   "audio": "audio/hebrew/t-59.mp3",
+   "promptAudio": "audio/hebrew/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Can I get a discount?",
+   "target": "אפשר הנחה?",
+   "topic": "shopping",
+   "roman": "efshar hanakha?",
+   "audio": "audio/hebrew/t-60.mp3",
+   "promptAudio": "audio/hebrew/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "מה השעה?",
+   "topic": "time",
+   "roman": "ma hasha'a?",
+   "audio": "audio/hebrew/t-61.mp3",
+   "promptAudio": "audio/hebrew/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three o'clock.",
+   "target": "השעה שלוש.",
+   "topic": "time",
+   "roman": "hasha'a shalosh.",
+   "audio": "audio/hebrew/t-62.mp3",
+   "promptAudio": "audio/hebrew/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "I'll be there in ten minutes.",
+   "target": "אני אהיה שם בעוד עשר דקות.",
+   "topic": "time",
+   "roman": "ani ehye sham be'od éser dakot.",
+   "audio": "audio/hebrew/t-63.mp3",
+   "promptAudio": "audio/hebrew/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Sorry for being late.",
+   "target": "סליחה על האיחור.",
+   "topic": "time",
+   "roman": "slikha al ha'ikhur.",
+   "audio": "audio/hebrew/t-64.mp3",
+   "promptAudio": "audio/hebrew/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "What day is it today?",
+   "target": "איזה יום היום?",
+   "topic": "time",
+   "roman": "éyze yom hayom?",
+   "audio": "audio/hebrew/t-65.mp3",
+   "promptAudio": "audio/hebrew/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "The store opens at nine.",
+   "target": "החנות נפתחת בתשע.",
+   "topic": "time",
+   "roman": "hakhanut niftákhat betésha.",
+   "audio": "audio/hebrew/t-66.mp3",
+   "promptAudio": "audio/hebrew/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "I don't have time right now.",
+   "target": "אין לי זמן עכשיו.",
+   "topic": "time",
+   "roman": "eyn li zman akhshav.",
+   "audio": "audio/hebrew/t-67.mp3",
+   "promptAudio": "audio/hebrew/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "When are you free?",
+   "target": "מתי אתה פנוי?",
+   "topic": "time",
+   "roman": "matay ata panuy?",
+   "audio": "audio/hebrew/t-68.mp3",
+   "promptAudio": "audio/hebrew/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "What do you usually do on Saturday?",
+   "target": "מה אתה עושה בדרך כלל בשבת?",
+   "topic": "time",
+   "roman": "ma ata ose bedérekh klal beshabat?",
+   "ask": true,
+   "audio": "audio/hebrew/t-69.mp3",
+   "promptAudio": "audio/hebrew/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "How long have you lived here?",
+   "target": "כמה זמן אתה גר פה?",
+   "topic": "time",
+   "roman": "káma zman ata gar po?",
+   "ask": true,
+   "audio": "audio/hebrew/t-70.mp3",
+   "promptAudio": "audio/hebrew/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing tonight?",
+   "target": "מה אתה עושה הערב?",
+   "topic": "plans",
+   "roman": "ma ata ose ha'érev?",
+   "ask": true,
+   "audio": "audio/hebrew/t-71.mp3",
+   "promptAudio": "audio/hebrew/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Want to get coffee tomorrow?",
+   "target": "רוצה לשבת על קפה מחר?",
+   "topic": "plans",
+   "roman": "rotse lashévet al kafe makhar?",
+   "audio": "audio/hebrew/t-72.mp3",
+   "promptAudio": "audio/hebrew/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Shall we meet at eight?",
+   "target": "ניפגש בשמונה?",
+   "topic": "plans",
+   "roman": "nipagesh bishmone?",
+   "audio": "audio/hebrew/t-73.mp3",
+   "promptAudio": "audio/hebrew/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Tomorrow doesn't work for me.",
+   "target": "מחר לא מתאים לי.",
+   "topic": "plans",
+   "roman": "makhar lo mat'im li.",
+   "audio": "audio/hebrew/t-74.mp3",
+   "promptAudio": "audio/hebrew/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Maybe next week.",
+   "target": "אולי בשבוע הבא.",
+   "topic": "plans",
+   "roman": "ulay bashavúa haba.",
+   "audio": "audio/hebrew/t-75.mp3",
+   "promptAudio": "audio/hebrew/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I'd love to!",
+   "target": "בשמחה!",
+   "topic": "plans",
+   "roman": "besimkha!",
+   "audio": "audio/hebrew/t-76.mp3",
+   "promptAudio": "audio/hebrew/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "What are your plans for the weekend?",
+   "target": "מה התוכניות שלך לסוף השבוע?",
+   "topic": "plans",
+   "roman": "ma hatokhniyot shelkha lesof hashavúa?",
+   "ask": true,
+   "audio": "audio/hebrew/t-77.mp3",
+   "promptAudio": "audio/hebrew/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "I'm going to visit friends.",
+   "target": "אני הולך לבקר חברים.",
+   "topic": "plans",
+   "roman": "ani holekh levaker khaverim.",
+   "audio": "audio/hebrew/t-78.mp3",
+   "promptAudio": "audio/hebrew/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Keep me posted.",
+   "target": "תעדכן אותי.",
+   "topic": "plans",
+   "roman": "te'adken oti.",
+   "audio": "audio/hebrew/t-79.mp3",
+   "promptAudio": "audio/hebrew/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Do you want to come with us?",
+   "target": "רוצה לבוא איתנו?",
+   "topic": "plans",
+   "roman": "rotse lavo itánu?",
+   "audio": "audio/hebrew/t-80.mp3",
+   "promptAudio": "audio/hebrew/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm tired.",
+   "target": "אני עייף.",
+   "topic": "feelings",
+   "roman": "ani ayef.",
+   "audio": "audio/hebrew/t-81.mp3",
+   "promptAudio": "audio/hebrew/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm really happy today.",
+   "target": "אני ממש שמח היום.",
+   "topic": "feelings",
+   "roman": "ani mamash saméakh hayom.",
+   "audio": "audio/hebrew/t-82.mp3",
+   "promptAudio": "audio/hebrew/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a little stressed.",
+   "target": "אני קצת בלחץ.",
+   "topic": "feelings",
+   "roman": "ani ktsat belákhats.",
+   "audio": "audio/hebrew/t-83.mp3",
+   "promptAudio": "audio/hebrew/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "How are you feeling?",
+   "target": "איך אתה מרגיש?",
+   "topic": "feelings",
+   "roman": "eykh ata margish?",
+   "ask": true,
+   "audio": "audio/hebrew/t-84.mp3",
+   "promptAudio": "audio/hebrew/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "Don't worry.",
+   "target": "אל תדאג.",
+   "topic": "feelings",
+   "roman": "al tid'ag.",
+   "audio": "audio/hebrew/t-85.mp3",
+   "promptAudio": "audio/hebrew/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "It's okay, no problem.",
+   "target": "זה בסדר, אין בעיה.",
+   "topic": "feelings",
+   "roman": "ze beséder, eyn ba'aya.",
+   "audio": "audio/hebrew/t-86.mp3",
+   "promptAudio": "audio/hebrew/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I miss home.",
+   "target": "אני מתגעגע הביתה.",
+   "topic": "feelings",
+   "roman": "ani mitga'agéa habáyta.",
+   "audio": "audio/hebrew/t-87.mp3",
+   "promptAudio": "audio/hebrew/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "What makes you happy?",
+   "target": "מה משמח אותך?",
+   "topic": "feelings",
+   "roman": "ma mesaméakh otkha?",
+   "ask": true,
+   "audio": "audio/hebrew/t-88.mp3",
+   "promptAudio": "audio/hebrew/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "That's so annoying.",
+   "target": "זה כל כך מעצבן.",
+   "topic": "feelings",
+   "roman": "ze kol kakh me'atsben.",
+   "audio": "audio/hebrew/t-89.mp3",
+   "promptAudio": "audio/hebrew/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "So great that you came!",
+   "target": "איזה כיף שבאת!",
+   "topic": "feelings",
+   "roman": "éyze kef shebáta!",
+   "audio": "audio/hebrew/t-90.mp3",
+   "promptAudio": "audio/hebrew/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "במה אתה עובד?",
+   "topic": "work",
+   "roman": "bame ata oved?",
+   "ask": true,
+   "audio": "audio/hebrew/t-91.mp3",
+   "promptAudio": "audio/hebrew/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work in tech.",
+   "target": "אני עובד בהייטק.",
+   "topic": "work",
+   "roman": "ani oved baháytek.",
+   "audio": "audio/hebrew/t-92.mp3",
+   "promptAudio": "audio/hebrew/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I have a meeting at ten.",
+   "target": "יש לי פגישה בעשר.",
+   "topic": "work",
+   "roman": "yesh li pgisha be'éser.",
+   "audio": "audio/hebrew/t-93.mp3",
+   "promptAudio": "audio/hebrew/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I'm on my way to work.",
+   "target": "אני בדרך לעבודה.",
+   "topic": "work",
+   "roman": "ani badérekh la'avoda.",
+   "audio": "audio/hebrew/t-94.mp3",
+   "promptAudio": "audio/hebrew/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "Do you like your job?",
+   "target": "אתה אוהב את העבודה שלך?",
+   "topic": "work",
+   "roman": "ata ohev et ha'avoda shelkha?",
+   "ask": true,
+   "audio": "audio/hebrew/t-95.mp3",
+   "promptAudio": "audio/hebrew/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "My boss is really nice.",
+   "target": "הבוס שלי ממש נחמד.",
+   "topic": "work",
+   "roman": "habos sheli mamash nekhmad.",
+   "audio": "audio/hebrew/t-96.mp3",
+   "promptAudio": "audio/hebrew/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "I have a lot of work this week.",
+   "target": "יש לי הרבה עבודה השבוע.",
+   "topic": "work",
+   "roman": "yesh li harbe avoda hashavúa.",
+   "audio": "audio/hebrew/t-97.mp3",
+   "promptAudio": "audio/hebrew/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I'll send you an email.",
+   "target": "אני אשלח לך מייל.",
+   "topic": "work",
+   "roman": "ani eshlakh lekha meyl.",
+   "audio": "audio/hebrew/t-98.mp3",
+   "promptAudio": "audio/hebrew/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "What's a typical workday like for you?",
+   "target": "איך נראה אצלך יום עבודה רגיל?",
+   "topic": "work",
+   "roman": "eykh nir'e etslekha yom avoda ragil?",
+   "ask": true,
+   "audio": "audio/hebrew/t-99.mp3",
+   "promptAudio": "audio/hebrew/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I'm taking a day off tomorrow.",
+   "target": "מחר אני לוקח יום חופש.",
+   "topic": "work",
+   "roman": "makhar ani lokéakh yom khófesh.",
+   "audio": "audio/hebrew/t-100.mp3",
+   "promptAudio": "audio/hebrew/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'm here on vacation.",
+   "target": "אני פה בחופשה.",
+   "topic": "travel",
+   "roman": "ani po bekhufsha.",
+   "audio": "audio/hebrew/t-101.mp3",
+   "promptAudio": "audio/hebrew/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "I have a reservation.",
+   "target": "יש לי הזמנה.",
+   "topic": "travel",
+   "roman": "yesh li hazmana.",
+   "audio": "audio/hebrew/t-102.mp3",
+   "promptAudio": "audio/hebrew/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Where can I buy a ticket?",
+   "target": "איפה אפשר לקנות כרטיס?",
+   "topic": "travel",
+   "roman": "éyfo efshar liknot kartis?",
+   "audio": "audio/hebrew/t-103.mp3",
+   "promptAudio": "audio/hebrew/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "When does the next train leave?",
+   "target": "מתי יוצאת הרכבת הבאה?",
+   "topic": "travel",
+   "roman": "matay yotset harakévet haba'a?",
+   "audio": "audio/hebrew/t-104.mp3",
+   "promptAudio": "audio/hebrew/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Is this seat free?",
+   "target": "המקום הזה פנוי?",
+   "topic": "travel",
+   "roman": "hamakom haze panuy?",
+   "audio": "audio/hebrew/t-105.mp3",
+   "promptAudio": "audio/hebrew/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "I'm staying for two weeks.",
+   "target": "אני נשאר שבועיים.",
+   "topic": "travel",
+   "roman": "ani nish'ar shvu'áyim.",
+   "audio": "audio/hebrew/t-106.mp3",
+   "promptAudio": "audio/hebrew/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "What's the most beautiful place in Israel?",
+   "target": "מה המקום הכי יפה בארץ?",
+   "topic": "travel",
+   "roman": "ma hamakom hakhi yafe ba'árets?",
+   "ask": true,
+   "audio": "audio/hebrew/t-107.mp3",
+   "promptAudio": "audio/hebrew/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "What's worth seeing in Jerusalem?",
+   "target": "מה כדאי לראות בירושלים?",
+   "topic": "travel",
+   "roman": "ma keday lir'ot birushaláyim?",
+   "ask": true,
+   "audio": "audio/hebrew/t-108.mp3",
+   "promptAudio": "audio/hebrew/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "My flight is at six in the morning.",
+   "target": "הטיסה שלי בשש בבוקר.",
+   "topic": "travel",
+   "roman": "hatisa sheli beshesh babóker.",
+   "audio": "audio/hebrew/t-109.mp3",
+   "promptAudio": "audio/hebrew/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Have you ever been to America?",
+   "target": "היית פעם באמריקה?",
+   "topic": "travel",
+   "roman": "hayíta pá'am be'amérika?",
+   "ask": true,
+   "audio": "audio/hebrew/t-110.mp3",
+   "promptAudio": "audio/hebrew/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "It's so hot today!",
+   "target": "איזה חום היום!",
+   "topic": "small-talk",
+   "roman": "éyze khom hayom!",
+   "audio": "audio/hebrew/t-111.mp3",
+   "promptAudio": "audio/hebrew/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Is it always this hot here?",
+   "target": "תמיד כל כך חם פה?",
+   "topic": "small-talk",
+   "roman": "tamid kol kakh kham po?",
+   "audio": "audio/hebrew/t-112.mp3",
+   "promptAudio": "audio/hebrew/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Did you see the game yesterday?",
+   "target": "ראית את המשחק אתמול?",
+   "topic": "small-talk",
+   "roman": "ra'íta et hamiskhak etmol?",
+   "ask": true,
+   "audio": "audio/hebrew/t-113.mp3",
+   "promptAudio": "audio/hebrew/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "What kind of music do you like?",
+   "target": "איזו מוזיקה אתה אוהב?",
+   "topic": "small-talk",
+   "roman": "éyzo múzika ata ohev?",
+   "ask": true,
+   "audio": "audio/hebrew/t-114.mp3",
+   "promptAudio": "audio/hebrew/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "I've heard a lot about Tel Aviv.",
+   "target": "שמעתי הרבה על תל אביב.",
+   "topic": "small-talk",
+   "roman": "shamáti harbe al tel aviv.",
+   "audio": "audio/hebrew/t-115.mp3",
+   "promptAudio": "audio/hebrew/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Can you recommend a good series?",
+   "target": "יש לך המלצה על סדרה טובה?",
+   "topic": "small-talk",
+   "roman": "yesh lekha hamlatsa al sidra tova?",
+   "ask": true,
+   "audio": "audio/hebrew/t-116.mp3",
+   "promptAudio": "audio/hebrew/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "That's interesting!",
+   "target": "מעניין!",
+   "topic": "small-talk",
+   "roman": "me'anyen!",
+   "audio": "audio/hebrew/t-117.mp3",
+   "promptAudio": "audio/hebrew/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Seriously?",
+   "target": "ברצינות?",
+   "topic": "small-talk",
+   "roman": "birtsinut?",
+   "audio": "audio/hebrew/t-118.mp3",
+   "promptAudio": "audio/hebrew/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Exactly!",
+   "target": "בדיוק!",
+   "topic": "small-talk",
+   "roman": "bediyuk!",
+   "audio": "audio/hebrew/t-119.mp3",
+   "promptAudio": "audio/hebrew/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "It was nice talking with you.",
+   "target": "היה נעים לדבר איתך.",
+   "topic": "small-talk",
+   "roman": "haya na'im ledaber itkha.",
+   "audio": "audio/hebrew/t-120.mp3",
+   "promptAudio": "audio/hebrew/e-120.mp3"
+  }
+ ]
+}
