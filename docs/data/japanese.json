@@ -1,0 +1,1228 @@
+{
+ "language": "japanese",
+ "label": "Japanese",
+ "bcp47": "ja-JP",
+ "resources": [
+  {
+   "label": "Irodori - the Japan Foundation's free course",
+   "url": "https://www.irodori.jpf.go.jp",
+   "kind": "listening"
+  },
+  {
+   "label": "Tae Kim's Guide to Japanese Grammar - free grammar spine",
+   "url": "https://guidetojapanese.org",
+   "kind": "reading"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Genki I (3rd ed.)",
+  "free": "Irodori (Japan Foundation, free)"
+ },
+ "fsiHours": 3520,
+ "target": "A2",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello.",
+   "target": "こんにちは。",
+   "topic": "greetings",
+   "roman": "konnichiwa.",
+   "audio": "audio/japanese/t-1.mp3",
+   "promptAudio": "audio/japanese/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Good morning.",
+   "target": "おはようございます。",
+   "topic": "greetings",
+   "roman": "ohayō gozaimasu.",
+   "audio": "audio/japanese/t-2.mp3",
+   "promptAudio": "audio/japanese/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "Good evening.",
+   "target": "こんばんは。",
+   "topic": "greetings",
+   "roman": "konbanwa.",
+   "audio": "audio/japanese/t-3.mp3",
+   "promptAudio": "audio/japanese/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Nice to meet you.",
+   "target": "はじめまして。",
+   "topic": "greetings",
+   "roman": "hajimemashite.",
+   "audio": "audio/japanese/t-4.mp3",
+   "promptAudio": "audio/japanese/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Pleased to meet you (said after your name).",
+   "target": "よろしくお願いします。",
+   "topic": "greetings",
+   "roman": "yoroshiku onegai shimasu.",
+   "audio": "audio/japanese/t-5.mp3",
+   "promptAudio": "audio/japanese/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "How are you?",
+   "target": "お元気ですか？",
+   "topic": "greetings",
+   "roman": "ogenki desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-6.mp3",
+   "promptAudio": "audio/japanese/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "I'm well, thanks for asking.",
+   "target": "おかげさまで、元気です。",
+   "topic": "greetings",
+   "roman": "okagesama de, genki desu.",
+   "audio": "audio/japanese/t-7.mp3",
+   "promptAudio": "audio/japanese/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "How have things been lately?",
+   "target": "最近どうですか？",
+   "topic": "greetings",
+   "roman": "saikin dō desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-8.mp3",
+   "promptAudio": "audio/japanese/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "It's been a long time.",
+   "target": "お久しぶりです。",
+   "topic": "greetings",
+   "roman": "ohisashiburi desu.",
+   "audio": "audio/japanese/t-9.mp3",
+   "promptAudio": "audio/japanese/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Well then, see you tomorrow.",
+   "target": "では、また明日。",
+   "topic": "greetings",
+   "roman": "dewa, mata ashita.",
+   "audio": "audio/japanese/t-10.mp3",
+   "promptAudio": "audio/japanese/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak a little more slowly.",
+   "target": "もう少しゆっくり話してください。",
+   "topic": "learning",
+   "roman": "mō sukoshi yukkuri hanashite kudasai.",
+   "audio": "audio/japanese/t-11.mp3",
+   "promptAudio": "audio/japanese/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Please say that once more.",
+   "target": "もう一度言ってください。",
+   "topic": "learning",
+   "roman": "mō ichido itte kudasai.",
+   "audio": "audio/japanese/t-12.mp3",
+   "promptAudio": "audio/japanese/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this word mean?",
+   "target": "この言葉はどういう意味ですか？",
+   "topic": "learning",
+   "roman": "kono kotoba wa dō iu imi desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-13.mp3",
+   "promptAudio": "audio/japanese/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say this in Japanese?",
+   "target": "これは日本語で何と言いますか？",
+   "topic": "learning",
+   "roman": "kore wa nihongo de nan to iimasu ka?",
+   "audio": "audio/japanese/t-14.mp3",
+   "promptAudio": "audio/japanese/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "How do you read this?",
+   "target": "これは何と読みますか？",
+   "topic": "learning",
+   "roman": "kore wa nan to yomimasu ka?",
+   "audio": "audio/japanese/t-15.mp3",
+   "promptAudio": "audio/japanese/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "Sorry, I didn't quite understand.",
+   "target": "すみません、よく分かりませんでした。",
+   "topic": "learning",
+   "roman": "sumimasen, yoku wakarimasen deshita.",
+   "audio": "audio/japanese/t-16.mp3",
+   "promptAudio": "audio/japanese/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I'm studying Japanese.",
+   "target": "日本語を勉強しています。",
+   "topic": "learning",
+   "roman": "nihongo o benkyō shite imasu.",
+   "audio": "audio/japanese/t-17.mp3",
+   "promptAudio": "audio/japanese/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I'm learning so I can talk with Japanese people.",
+   "target": "日本の人と話したくて、勉強しています。",
+   "topic": "learning",
+   "roman": "nihon no hito to hanashitakute, benkyō shite imasu.",
+   "audio": "audio/japanese/t-18.mp3",
+   "promptAudio": "audio/japanese/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Please correct me if I get it wrong.",
+   "target": "間違えたら、直してください。",
+   "topic": "learning",
+   "roman": "machigaetara, naoshite kudasai.",
+   "audio": "audio/japanese/t-19.mp3",
+   "promptAudio": "audio/japanese/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "How did you learn English?",
+   "target": "英語はどうやって勉強しましたか？",
+   "topic": "learning",
+   "roman": "eigo wa dō yatte benkyō shimashita ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-20.mp3",
+   "promptAudio": "audio/japanese/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from the US.",
+   "target": "アメリカから来ました。",
+   "topic": "about-me",
+   "roman": "amerika kara kimashita.",
+   "audio": "audio/japanese/t-21.mp3",
+   "promptAudio": "audio/japanese/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I like reading books.",
+   "target": "本を読むのが好きです。",
+   "topic": "about-me",
+   "roman": "hon o yomu no ga suki desu.",
+   "audio": "audio/japanese/t-22.mp3",
+   "promptAudio": "audio/japanese/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "This is my first time in Japan.",
+   "target": "日本は初めてです。",
+   "topic": "about-me",
+   "roman": "nihon wa hajimete desu.",
+   "audio": "audio/japanese/t-23.mp3",
+   "promptAudio": "audio/japanese/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "My hobby is cooking.",
+   "target": "趣味は料理です。",
+   "topic": "about-me",
+   "roman": "shumi wa ryōri desu.",
+   "audio": "audio/japanese/t-24.mp3",
+   "promptAudio": "audio/japanese/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I like hiking.",
+   "target": "ハイキングが好きです。",
+   "topic": "about-me",
+   "roman": "haikingu ga suki desu.",
+   "audio": "audio/japanese/t-25.mp3",
+   "promptAudio": "audio/japanese/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I love Japanese food.",
+   "target": "日本の食べ物が大好きです。",
+   "topic": "about-me",
+   "roman": "nihon no tabemono ga daisuki desu.",
+   "audio": "audio/japanese/t-26.mp3",
+   "promptAudio": "audio/japanese/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "My Japanese isn't good yet.",
+   "target": "日本語はまだ下手です。",
+   "topic": "about-me",
+   "roman": "nihongo wa mada heta desu.",
+   "audio": "audio/japanese/t-27.mp3",
+   "promptAudio": "audio/japanese/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Where are you from?",
+   "target": "ご出身はどちらですか？",
+   "topic": "about-me",
+   "roman": "goshusshin wa dochira desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-28.mp3",
+   "promptAudio": "audio/japanese/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "What are your hobbies?",
+   "target": "趣味は何ですか？",
+   "topic": "about-me",
+   "roman": "shumi wa nan desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-29.mp3",
+   "promptAudio": "audio/japanese/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "Do you have any brothers or sisters?",
+   "target": "ご兄弟はいますか？",
+   "topic": "about-me",
+   "roman": "gokyōdai wa imasu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-30.mp3",
+   "promptAudio": "audio/japanese/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "Thank you for the food (said before eating).",
+   "target": "いただきます。",
+   "topic": "food",
+   "roman": "itadakimasu.",
+   "audio": "audio/japanese/t-31.mp3",
+   "promptAudio": "audio/japanese/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "Thank you for the meal (said after eating).",
+   "target": "ごちそうさまでした。",
+   "topic": "food",
+   "roman": "gochisōsama deshita.",
+   "audio": "audio/japanese/t-32.mp3",
+   "promptAudio": "audio/japanese/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "This is really delicious.",
+   "target": "とてもおいしいです。",
+   "topic": "food",
+   "roman": "totemo oishii desu.",
+   "audio": "audio/japanese/t-33.mp3",
+   "promptAudio": "audio/japanese/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "What do you recommend?",
+   "target": "おすすめは何ですか？",
+   "topic": "food",
+   "roman": "osusume wa nan desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-34.mp3",
+   "promptAudio": "audio/japanese/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "What is this dish called?",
+   "target": "これは何という料理ですか？",
+   "topic": "food",
+   "roman": "kore wa nan to iu ryōri desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-35.mp3",
+   "promptAudio": "audio/japanese/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "I can't eat meat.",
+   "target": "肉は食べられません。",
+   "topic": "food",
+   "roman": "niku wa taberaremasen.",
+   "audio": "audio/japanese/t-36.mp3",
+   "promptAudio": "audio/japanese/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "Water, please.",
+   "target": "お水をください。",
+   "topic": "food",
+   "roman": "omizu o kudasai.",
+   "audio": "audio/japanese/t-37.mp3",
+   "promptAudio": "audio/japanese/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "The check, please.",
+   "target": "お会計をお願いします。",
+   "topic": "food",
+   "roman": "okaikei o onegai shimasu.",
+   "audio": "audio/japanese/t-38.mp3",
+   "promptAudio": "audio/japanese/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What Japanese food do you like?",
+   "target": "好きな日本料理は何ですか？",
+   "topic": "food",
+   "roman": "suki na nihon ryōri wa nan desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-39.mp3",
+   "promptAudio": "audio/japanese/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "How do you make it?",
+   "target": "どうやって作りますか？",
+   "topic": "food",
+   "roman": "dō yatte tsukurimasu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-40.mp3",
+   "promptAudio": "audio/japanese/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where is the station?",
+   "target": "すみません、駅はどこですか？",
+   "topic": "directions",
+   "roman": "sumimasen, eki wa doko desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-41.mp3",
+   "promptAudio": "audio/japanese/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Where is the restroom?",
+   "target": "トイレはどこですか？",
+   "topic": "directions",
+   "roman": "toire wa doko desu ka?",
+   "audio": "audio/japanese/t-42.mp3",
+   "promptAudio": "audio/japanese/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "ここから遠いですか？",
+   "topic": "directions",
+   "roman": "koko kara tōi desu ka?",
+   "audio": "audio/japanese/t-43.mp3",
+   "promptAudio": "audio/japanese/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "About how many minutes on foot?",
+   "target": "歩いて何分ぐらいですか？",
+   "topic": "directions",
+   "roman": "aruite nanpun gurai desu ka?",
+   "audio": "audio/japanese/t-44.mp3",
+   "promptAudio": "audio/japanese/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "How do I get there?",
+   "target": "どうやって行けばいいですか？",
+   "topic": "directions",
+   "roman": "dō yatte ikeba ii desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-45.mp3",
+   "promptAudio": "audio/japanese/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Is it straight ahead?",
+   "target": "まっすぐですか？",
+   "topic": "directions",
+   "roman": "massugu desu ka?",
+   "audio": "audio/japanese/t-46.mp3",
+   "promptAudio": "audio/japanese/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Turn right over there.",
+   "target": "あそこを右に曲がってください。",
+   "topic": "directions",
+   "roman": "asoko o migi ni magatte kudasai.",
+   "audio": "audio/japanese/t-47.mp3",
+   "promptAudio": "audio/japanese/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Could you show me on the map?",
+   "target": "地図で教えてもらえますか？",
+   "topic": "directions",
+   "roman": "chizu de oshiete moraemasu ka?",
+   "audio": "audio/japanese/t-48.mp3",
+   "promptAudio": "audio/japanese/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Does this train go to Shinjuku?",
+   "target": "この電車は新宿に行きますか？",
+   "topic": "directions",
+   "roman": "kono densha wa shinjuku ni ikimasu ka?",
+   "audio": "audio/japanese/t-49.mp3",
+   "promptAudio": "audio/japanese/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "I'm lost.",
+   "target": "道に迷いました。",
+   "topic": "directions",
+   "roman": "michi ni mayoimashita.",
+   "audio": "audio/japanese/t-50.mp3",
+   "promptAudio": "audio/japanese/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "これはいくらですか？",
+   "topic": "shopping",
+   "roman": "kore wa ikura desu ka?",
+   "audio": "audio/japanese/t-51.mp3",
+   "promptAudio": "audio/japanese/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "I'll take this one.",
+   "target": "これをください。",
+   "topic": "shopping",
+   "roman": "kore o kudasai.",
+   "audio": "audio/japanese/t-52.mp3",
+   "promptAudio": "audio/japanese/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "I'm just looking.",
+   "target": "見ているだけです。",
+   "topic": "shopping",
+   "roman": "mite iru dake desu.",
+   "audio": "audio/japanese/t-53.mp3",
+   "promptAudio": "audio/japanese/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Do you have a slightly bigger one?",
+   "target": "もう少し大きいのはありますか？",
+   "topic": "shopping",
+   "roman": "mō sukoshi ōkii no wa arimasu ka?",
+   "audio": "audio/japanese/t-54.mp3",
+   "promptAudio": "audio/japanese/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Can I try it on?",
+   "target": "試着してもいいですか？",
+   "topic": "shopping",
+   "roman": "shichaku shite mo ii desu ka?",
+   "audio": "audio/japanese/t-55.mp3",
+   "promptAudio": "audio/japanese/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Can I pay by card?",
+   "target": "カードで払えますか？",
+   "topic": "shopping",
+   "roman": "kādo de haraemasu ka?",
+   "audio": "audio/japanese/t-56.mp3",
+   "promptAudio": "audio/japanese/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "I don't need a bag.",
+   "target": "袋は要りません。",
+   "topic": "shopping",
+   "roman": "fukuro wa irimasen.",
+   "audio": "audio/japanese/t-57.mp3",
+   "promptAudio": "audio/japanese/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Which one do you recommend?",
+   "target": "どれがおすすめですか？",
+   "topic": "shopping",
+   "roman": "dore ga osusume desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-58.mp3",
+   "promptAudio": "audio/japanese/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Do you have it in another color?",
+   "target": "ほかの色はありますか？",
+   "topic": "shopping",
+   "roman": "hoka no iro wa arimasu ka?",
+   "audio": "audio/japanese/t-59.mp3",
+   "promptAudio": "audio/japanese/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "What's a popular souvenir in Japan?",
+   "target": "日本で人気のおみやげは何ですか？",
+   "topic": "shopping",
+   "roman": "nihon de ninki no omiyage wa nan desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-60.mp3",
+   "promptAudio": "audio/japanese/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it now?",
+   "target": "今何時ですか？",
+   "topic": "time",
+   "roman": "ima nanji desu ka?",
+   "audio": "audio/japanese/t-61.mp3",
+   "promptAudio": "audio/japanese/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "Let's meet at three.",
+   "target": "3時に会いましょう。",
+   "topic": "time",
+   "roman": "sanji ni aimashō.",
+   "audio": "audio/japanese/t-62.mp3",
+   "promptAudio": "audio/japanese/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time does it start?",
+   "target": "何時に始まりますか？",
+   "topic": "time",
+   "roman": "nanji ni hajimarimasu ka?",
+   "audio": "audio/japanese/t-63.mp3",
+   "promptAudio": "audio/japanese/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Until what time is the shop open?",
+   "target": "お店は何時までですか？",
+   "topic": "time",
+   "roman": "omise wa nanji made desu ka?",
+   "audio": "audio/japanese/t-64.mp3",
+   "promptAudio": "audio/japanese/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "What day of the week is it today?",
+   "target": "今日は何曜日ですか？",
+   "topic": "time",
+   "roman": "kyō wa nan'yōbi desu ka?",
+   "audio": "audio/japanese/t-65.mp3",
+   "promptAudio": "audio/japanese/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "When is your birthday?",
+   "target": "誕生日はいつですか？",
+   "topic": "time",
+   "roman": "tanjōbi wa itsu desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-66.mp3",
+   "promptAudio": "audio/japanese/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "I'll be a little late.",
+   "target": "少し遅れます。",
+   "topic": "time",
+   "roman": "sukoshi okuremasu.",
+   "audio": "audio/japanese/t-67.mp3",
+   "promptAudio": "audio/japanese/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "Sorry I'm late.",
+   "target": "すみません、遅くなりました。",
+   "topic": "time",
+   "roman": "sumimasen, osoku narimashita.",
+   "audio": "audio/japanese/t-68.mp3",
+   "promptAudio": "audio/japanese/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "I get up at seven every morning.",
+   "target": "毎朝7時に起きます。",
+   "topic": "time",
+   "roman": "maiasa shichiji ni okimasu.",
+   "audio": "audio/japanese/t-69.mp3",
+   "promptAudio": "audio/japanese/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "What time works for you?",
+   "target": "何時ごろが都合がいいですか？",
+   "topic": "time",
+   "roman": "nanji goro ga tsugō ga ii desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-70.mp3",
+   "promptAudio": "audio/japanese/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing this weekend?",
+   "target": "週末は何をしますか？",
+   "topic": "plans",
+   "roman": "shūmatsu wa nani o shimasu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-71.mp3",
+   "promptAudio": "audio/japanese/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Are you free tomorrow?",
+   "target": "明日は暇ですか？",
+   "topic": "plans",
+   "roman": "ashita wa hima desu ka?",
+   "audio": "audio/japanese/t-72.mp3",
+   "promptAudio": "audio/japanese/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Would you like to go together?",
+   "target": "一緒に行きませんか？",
+   "topic": "plans",
+   "roman": "issho ni ikimasen ka?",
+   "audio": "audio/japanese/t-73.mp3",
+   "promptAudio": "audio/japanese/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Sounds good, let's go.",
+   "target": "いいですね、行きましょう。",
+   "topic": "plans",
+   "roman": "ii desu ne, ikimashō.",
+   "audio": "audio/japanese/t-74.mp3",
+   "promptAudio": "audio/japanese/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Sorry, that day doesn't work for me.",
+   "target": "すみません、その日は都合が悪いです。",
+   "topic": "plans",
+   "roman": "sumimasen, sono hi wa tsugō ga warui desu.",
+   "audio": "audio/japanese/t-75.mp3",
+   "promptAudio": "audio/japanese/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "How about next Saturday?",
+   "target": "来週の土曜日はどうですか？",
+   "topic": "plans",
+   "roman": "raishū no doyōbi wa dō desu ka?",
+   "audio": "audio/japanese/t-76.mp3",
+   "promptAudio": "audio/japanese/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Where and what time shall we meet?",
+   "target": "どこで何時に会いましょうか？",
+   "topic": "plans",
+   "roman": "doko de nanji ni aimashō ka?",
+   "audio": "audio/japanese/t-77.mp3",
+   "promptAudio": "audio/japanese/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Are you going anywhere for summer vacation?",
+   "target": "夏休みはどこかに行きますか？",
+   "topic": "plans",
+   "roman": "natsuyasumi wa dokoka ni ikimasu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-78.mp3",
+   "promptAudio": "audio/japanese/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "I'm planning to go to Japan next year.",
+   "target": "来年、日本に行くつもりです。",
+   "topic": "plans",
+   "roman": "rainen, nihon ni iku tsumori desu.",
+   "audio": "audio/japanese/t-79.mp3",
+   "promptAudio": "audio/japanese/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "I'm looking forward to it.",
+   "target": "楽しみにしています。",
+   "topic": "plans",
+   "roman": "tanoshimi ni shite imasu.",
+   "audio": "audio/japanese/t-80.mp3",
+   "promptAudio": "audio/japanese/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm so happy.",
+   "target": "とてもうれしいです。",
+   "topic": "feelings",
+   "roman": "totemo ureshii desu.",
+   "audio": "audio/japanese/t-81.mp3",
+   "promptAudio": "audio/japanese/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm a little tired.",
+   "target": "ちょっと疲れました。",
+   "topic": "feelings",
+   "roman": "chotto tsukaremashita.",
+   "audio": "audio/japanese/t-82.mp3",
+   "promptAudio": "audio/japanese/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "That was fun.",
+   "target": "楽しかったです。",
+   "topic": "feelings",
+   "roman": "tanoshikatta desu.",
+   "audio": "audio/japanese/t-83.mp3",
+   "promptAudio": "audio/japanese/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Are you okay?",
+   "target": "大丈夫ですか？",
+   "topic": "feelings",
+   "roman": "daijōbu desu ka?",
+   "audio": "audio/japanese/t-84.mp3",
+   "promptAudio": "audio/japanese/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "Please don't worry.",
+   "target": "心配しないでください。",
+   "topic": "feelings",
+   "roman": "shinpai shinaide kudasai.",
+   "audio": "audio/japanese/t-85.mp3",
+   "promptAudio": "audio/japanese/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I was surprised.",
+   "target": "びっくりしました。",
+   "topic": "feelings",
+   "roman": "bikkuri shimashita.",
+   "audio": "audio/japanese/t-86.mp3",
+   "promptAudio": "audio/japanese/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "That's too bad.",
+   "target": "残念です。",
+   "topic": "feelings",
+   "roman": "zannen desu.",
+   "audio": "audio/japanese/t-87.mp3",
+   "promptAudio": "audio/japanese/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "I'm glad to hear that.",
+   "target": "よかったですね。",
+   "topic": "feelings",
+   "roman": "yokatta desu ne.",
+   "audio": "audio/japanese/t-88.mp3",
+   "promptAudio": "audio/japanese/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Has anything fun happened lately?",
+   "target": "最近、何か楽しいことはありましたか？",
+   "topic": "feelings",
+   "roman": "saikin, nanika tanoshii koto wa arimashita ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-89.mp3",
+   "promptAudio": "audio/japanese/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "How was your day?",
+   "target": "今日はどうでしたか？",
+   "topic": "feelings",
+   "roman": "kyō wa dō deshita ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-90.mp3",
+   "promptAudio": "audio/japanese/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "お仕事は何をされていますか？",
+   "topic": "work",
+   "roman": "oshigoto wa nani o sarete imasu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-91.mp3",
+   "promptAudio": "audio/japanese/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I'm an office worker.",
+   "target": "会社員です。",
+   "topic": "work",
+   "roman": "kaishain desu.",
+   "audio": "audio/japanese/t-92.mp3",
+   "promptAudio": "audio/japanese/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "Work was busy today.",
+   "target": "今日は仕事が忙しかったです。",
+   "topic": "work",
+   "roman": "kyō wa shigoto ga isogashikatta desu.",
+   "audio": "audio/japanese/t-93.mp3",
+   "promptAudio": "audio/japanese/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I'm off tomorrow.",
+   "target": "明日は休みです。",
+   "topic": "work",
+   "roman": "ashita wa yasumi desu.",
+   "audio": "audio/japanese/t-94.mp3",
+   "promptAudio": "audio/japanese/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "Thanks for your hard work (said to coworkers).",
+   "target": "お疲れさまです。",
+   "topic": "work",
+   "roman": "otsukaresama desu.",
+   "audio": "audio/japanese/t-95.mp3",
+   "promptAudio": "audio/japanese/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "Excuse me for leaving first (said leaving work).",
+   "target": "お先に失礼します。",
+   "topic": "work",
+   "roman": "osaki ni shitsurei shimasu.",
+   "audio": "audio/japanese/t-96.mp3",
+   "promptAudio": "audio/japanese/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "What time does the meeting start?",
+   "target": "会議は何時からですか？",
+   "topic": "work",
+   "roman": "kaigi wa nanji kara desu ka?",
+   "audio": "audio/japanese/t-97.mp3",
+   "promptAudio": "audio/japanese/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "What do you enjoy most about your job?",
+   "target": "仕事で一番楽しいことは何ですか？",
+   "topic": "work",
+   "roman": "shigoto de ichiban tanoshii koto wa nan desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-98.mp3",
+   "promptAudio": "audio/japanese/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "Could you help me a little?",
+   "target": "少し手伝ってもらえますか？",
+   "topic": "work",
+   "roman": "sukoshi tetsudatte moraemasu ka?",
+   "audio": "audio/japanese/t-99.mp3",
+   "promptAudio": "audio/japanese/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I'll send it by email.",
+   "target": "メールで送ります。",
+   "topic": "work",
+   "roman": "mēru de okurimasu.",
+   "audio": "audio/japanese/t-100.mp3",
+   "promptAudio": "audio/japanese/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'd like to check in, please.",
+   "target": "チェックインをお願いします。",
+   "topic": "travel",
+   "roman": "chekkuin o onegai shimasu.",
+   "audio": "audio/japanese/t-101.mp3",
+   "promptAudio": "audio/japanese/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "Could you hold my luggage?",
+   "target": "荷物を預かってもらえますか？",
+   "topic": "travel",
+   "roman": "nimotsu o azukatte moraemasu ka?",
+   "audio": "audio/japanese/t-102.mp3",
+   "promptAudio": "audio/japanese/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "How long does it take to the airport?",
+   "target": "空港までどのぐらいかかりますか？",
+   "topic": "travel",
+   "roman": "kūkō made dono gurai kakarimasu ka?",
+   "audio": "audio/japanese/t-103.mp3",
+   "promptAudio": "audio/japanese/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Are there any places you recommend around here?",
+   "target": "この近くにおすすめの場所はありますか？",
+   "topic": "travel",
+   "roman": "kono chikaku ni osusume no basho wa arimasu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-104.mp3",
+   "promptAudio": "audio/japanese/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Could you take a picture for me?",
+   "target": "写真を撮ってもらえますか？",
+   "topic": "travel",
+   "roman": "shashin o totte moraemasu ka?",
+   "audio": "audio/japanese/t-105.mp3",
+   "promptAudio": "audio/japanese/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Where can I buy a ticket?",
+   "target": "切符はどこで買えますか？",
+   "topic": "travel",
+   "roman": "kippu wa doko de kaemasu ka?",
+   "audio": "audio/japanese/t-106.mp3",
+   "promptAudio": "audio/japanese/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "Just one person.",
+   "target": "一人です。",
+   "topic": "travel",
+   "roman": "hitori desu.",
+   "audio": "audio/japanese/t-107.mp3",
+   "promptAudio": "audio/japanese/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Do you have an English menu?",
+   "target": "英語のメニューはありますか？",
+   "topic": "travel",
+   "roman": "eigo no menyū wa arimasu ka?",
+   "audio": "audio/japanese/t-108.mp3",
+   "promptAudio": "audio/japanese/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Where's your favorite place in Japan?",
+   "target": "日本でどこが一番好きですか？",
+   "topic": "travel",
+   "roman": "nihon de doko ga ichiban suki desu ka?",
+   "ask": true,
+   "audio": "audio/japanese/t-109.mp3",
+   "promptAudio": "audio/japanese/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "I'd like to come back again.",
+   "target": "また来たいです。",
+   "topic": "travel",
+   "roman": "mata kitai desu.",
+   "audio": "audio/japanese/t-110.mp3",
+   "promptAudio": "audio/japanese/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "It's hot today, huh?",
+   "target": "今日は暑いね。",
+   "topic": "small-talk",
+   "roman": "kyō wa atsui ne.",
+   "audio": "audio/japanese/t-111.mp3",
+   "promptAudio": "audio/japanese/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Nice weather, isn't it?",
+   "target": "いい天気だね。",
+   "topic": "small-talk",
+   "roman": "ii tenki da ne.",
+   "audio": "audio/japanese/t-112.mp3",
+   "promptAudio": "audio/japanese/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Have you been busy lately?",
+   "target": "最近、忙しい？",
+   "topic": "small-talk",
+   "roman": "saikin, isogashii?",
+   "ask": true,
+   "audio": "audio/japanese/t-113.mp3",
+   "promptAudio": "audio/japanese/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "What did you do on the weekend?",
+   "target": "週末、何してた？",
+   "topic": "small-talk",
+   "roman": "shūmatsu, nani shiteta?",
+   "ask": true,
+   "audio": "audio/japanese/t-114.mp3",
+   "promptAudio": "audio/japanese/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "That sounds nice!",
+   "target": "それ、いいね！",
+   "topic": "small-talk",
+   "roman": "sore, ii ne!",
+   "audio": "audio/japanese/t-115.mp3",
+   "promptAudio": "audio/japanese/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Really?",
+   "target": "本当に？",
+   "topic": "small-talk",
+   "roman": "hontō ni?",
+   "audio": "audio/japanese/t-116.mp3",
+   "promptAudio": "audio/japanese/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "Oh, I see.",
+   "target": "そうなんだ。",
+   "topic": "small-talk",
+   "roman": "sō na n da.",
+   "audio": "audio/japanese/t-117.mp3",
+   "promptAudio": "audio/japanese/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Did anything interesting happen?",
+   "target": "何か面白いことあった？",
+   "topic": "small-talk",
+   "roman": "nanika omoshiroi koto atta?",
+   "ask": true,
+   "audio": "audio/japanese/t-118.mp3",
+   "promptAudio": "audio/japanese/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Let's do it next time.",
+   "target": "また今度ね。",
+   "topic": "small-talk",
+   "roman": "mata kondo ne.",
+   "audio": "audio/japanese/t-119.mp3",
+   "promptAudio": "audio/japanese/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Okay, see you!",
+   "target": "じゃあ、またね。",
+   "topic": "small-talk",
+   "roman": "jā, mata ne.",
+   "audio": "audio/japanese/t-120.mp3",
+   "promptAudio": "audio/japanese/e-120.mp3"
+  }
+ ]
+}

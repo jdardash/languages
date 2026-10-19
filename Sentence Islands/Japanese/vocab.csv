@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,の,no,part,"of, 's (links nouns)",日本の車はいいです。,nihon no kuruma wa ii desu.,Japanese cars are good.
+2,に,ni,part,"to, at, in (place, time, target)",7時に起きます。,shichiji ni okimasu.,I get up at seven.
+3,は,wa,part,"topic marker, ""as for"" (said wa)",東京は大きいですね。,tōkyō wa ōkii desu ne.,"Tokyo is big, isn't it?"
+4,が,ga,part,"subject marker; also ""but""",日本語が好きです。,nihongo ga suki desu.,I like Japanese.
+5,を,o,part,object marker (said o),水を飲みます。,mizu o nomimasu.,I drink water.
+6,する,suru,verb,to do,週末はテニスをします。,shūmatsu wa tenisu o shimasu.,I play tennis on weekends.
+7,で,de,part,"at, in (where it happens); by, with",駅で会いましょう。,eki de aimashō.,Let's meet at the station.
+8,と,to,part,and (between nouns); with,友達と映画を見ました。,tomodachi to eiga o mimashita.,I saw a movie with a friend.
+9,ない,nai,adj,not; there isn't (plain negative),今日は時間がない。,kyō wa jikan ga nai.,I don't have time today.
+10,だ,da,verb,"is, am, are (plain form of desu)",明日は休みだ。,ashita wa yasumi da.,Tomorrow is a day off.
+11,も,mo,part,"also, too",私も行きます。,watashi mo ikimasu.,I'm going too.
+12,ます,masu,part,polite verb ending,毎朝コーヒーを飲みます。,maiasa kōhī o nomimasu.,I drink coffee every morning.
+13,か,ka,part,question marker at the end of a sentence,日本人ですか？,nihonjin desu ka?,Are you Japanese?
+14,です,desu,verb,"is, am, are (polite)",今日は暑いです。,kyō wa atsui desu.,It's hot today.
+15,から,kara,part,from; because,アメリカから来ました。,amerika kara kimashita.,I came from the US.
+16,よ,yo,part,"sentence ending: ""I'm telling you""",おいしいですよ。,oishii desu yo.,"It's delicious, you know."
+17,こと,koto,noun,"thing, matter (abstract)",大切なことを忘れました。,taisetsu na koto o wasuremashita.,I forgot something important.
+18,ある,aru,verb,"to be, exist (things); to have",近くに駅があります。,chikaku ni eki ga arimasu.,There's a station nearby.
+19,いる,iru,verb,"to be, exist (people, animals)",弟が一人います。,otōto ga hitori imasu.,I have one younger brother.
+20,ね,ne,part,"sentence ending: ""right?"", ""isn't it?""",いい天気ですね。,ii tenki desu ne.,"Nice weather, isn't it?"
+21,一,ichi,num,one (いち); 1 in times and prices,もう一度お願いします。,mō ichido onegai shimasu.,"One more time, please."
+22,なる,naru,verb,to become,もうすぐ夏になります。,mō sugu natsu ni narimasu.,It'll be summer soon.
+23,人,hito,noun,person (ひと),日本の人は親切ですね。,nihon no hito wa shinsetsu desu ne.,Japanese people are kind.
+24,いい,ii,adj,"good, nice (also よい)",ここはいい店ですね。,koko wa ii mise desu ne.,This is a nice place.
+25,二,ni,num,two (に); 2 in times and prices,2時に終わります。,niji ni owarimasu.,It ends at two.
+26,言う,iu,verb,to say (いう),先生は何と言いましたか？,sensei wa nan to iimashita ka?,What did the teacher say?
+27,行く,iku,verb,to go (いく),明日、京都に行きます。,"ashita, kyōto ni ikimasu.",I'm going to Kyoto tomorrow.
+28,できる,dekiru,verb,can do; to be ready,日本語が少しできます。,nihongo ga sukoshi dekimasu.,I can speak a little Japanese.
+29,日,hi,noun,day; sun (ひ),その日は暇です。,sono hi wa hima desu.,I'm free that day.
+30,三,san,num,three (さん); 3 in times and prices,3時に来てください。,sanji ni kite kudasai.,Please come at three.
+31,そう,sō,adv,"so, like that",私もそう思います。,watashi mo sō omoimasu.,I think so too.
+32,たい,tai,part,want to (after a verb stem),日本に行きたいです。,nihon ni ikitai desu.,I want to go to Japan.
+33,この,kono,pron,this (before a noun),この本は面白いです。,kono hon wa omoshiroi desu.,This book is interesting.
+34,って,tte,part,"casual quote marker: ""they say""",明日は雨だって。,ashita wa ame da tte.,They say it'll rain tomorrow.
+35,けど,kedo,conj,"but, although (casual)",高いけど、おいしいです。,"takai kedo, oishii desu.","It's pricey, but delicious."
+36,これ,kore,pron,this (thing near me),これは何ですか？,kore wa nan desu ka?,What is this?
+37,見る,miru,verb,"to see, look, watch (みる)",毎晩テレビを見ます。,maiban terebi o mimasu.,I watch TV every night.
+38,思う,omou,verb,to think (おもう),明日は晴れると思います。,ashita wa hareru to omoimasu.,I think it'll be sunny tomorrow.
+39,何,nani,pron,"what (なに, なん)",何を食べますか？,nani o tabemasu ka?,What will you have?
+40,年,toshi,noun,year; age (とし),今年はいい年でした。,kotoshi wa ii toshi deshita.,This was a good year.
+41,もの,mono,noun,thing (physical),何か冷たいものを飲みたいです。,nanika tsumetai mono o nomitai desu.,I want something cold to drink.
+42,その,sono,pron,"that (before a noun, near you)",そのかばんはいくらですか？,sono kaban wa ikura desu ka?,How much is that bag?
+43,やる,yaru,verb,to do (casual),宿題をやりました。,shukudai o yarimashita.,I did my homework.
+44,だけ,dake,part,"only, just",一つだけください。,hitotsu dake kudasai.,"Just one, please."
+45,まで,made,part,until; as far as,5時まで働きます。,goji made hatarakimasu.,I work until five.
+46,月,tsuki,noun,moon; month (つき),今日は月が明るいですね。,kyō wa tsuki ga akarui desu ne.,The moon is bright tonight.
+47,それ,sore,pron,that (thing near you),それは何ですか？,sore wa nan desu ka?,What's that?
+48,中,naka,noun,"inside, middle (なか)",かばんの中に何がありますか？,kaban no naka ni nani ga arimasu ka?,What's in the bag?
+49,私,watashi,pron,"I, me (わたし)",私はアメリカ人です。,watashi wa amerikajin desu.,I'm American.
+50,ため,tame,noun,for the sake of; because of,家族のために働いています。,kazoku no tame ni hataraite imasu.,I work for my family.
+51,でも,demo,conj,"but, however",でも、ちょっと高いです。,"demo, chotto takai desu.",But it's a little expensive.
+52,四,yon,num,"four (よん, し); 4 in counting",子供が4人います。,kodomo ga yonin imasu.,I have four children.
+53,今,ima,noun,now (いま),今、何時ですか？,"ima, nanji desu ka?",What time is it now?
+54,くれる,kureru,verb,to give (to me),友達が本をくれました。,tomodachi ga hon o kuremashita.,A friend gave me a book.
+55,へ,e,part,"to, toward (said e)",どこへ行きますか？,doko e ikimasu ka?,Where are you going?
+56,五,go,num,five (ご); 5 in times and prices,5分待ってください。,gofun matte kudasai.,Please wait five minutes.
+57,方,hō,noun,"side, direction; the one (ほう)",こっちの方がいいです。,kotchi no hō ga ii desu.,This one is better.
+58,さん,san,part,"Mr., Ms. (after a name)",田中さんは先生です。,tanaka-san wa sensei desu.,Mr. Tanaka is a teacher.
+59,ので,node,conj,"because, so (soft, polite)",雨なので、家にいます。,"ame na node, ie ni imasu.","It's raining, so I'm staying in."
+60,分かる,wakaru,verb,to understand (わかる),すみません、よく分かりません。,"sumimasen, yoku wakarimasen.","Sorry, I don't quite understand."
+61,来る,kuru,verb,to come (くる),友達が家に来ます。,tomodachi ga ie ni kimasu.,A friend is coming over.
+62,出る,deru,verb,"to go out, leave (でる)",8時に家を出ます。,hachiji ni ie o demasu.,I leave home at eight.
+63,日本,nihon,noun,Japan (にほん),日本で何をしたいですか？,nihon de nani o shitai desu ka?,What do you want to do in Japan?
+64,など,nado,part,"and so on, such as",すしやラーメンなどが好きです。,sushi ya rāmen nado ga suki desu.,"I like sushi, ramen and so on."
+65,自分,jibun,pron,oneself (じぶん),自分で作りました。,jibun de tsukurimashita.,I made it myself.
+66,かもしれない,kamo shirenai,adv,"might, maybe",明日は雨かもしれません。,ashita wa ame kamo shiremasen.,It might rain tomorrow.
+67,後,ato,noun,"after, later (あと)",仕事の後で飲みに行きませんか？,shigoto no ato de nomi ni ikimasen ka?,Want to get a drink after work?
+68,どう,dō,adv,"how, what about",日本はどうですか？,nihon wa dō desu ka?,How do you like Japan?
+69,より,yori,part,than,電車はバスより速いです。,densha wa basu yori hayai desu.,The train is faster than the bus.
+70,とか,toka,part,"things like, or (casual list)",週末は映画とか見ます。,shūmatsu wa eiga toka mimasu.,On weekends I watch movies and stuff.
+71,前,mae,noun,front; before (まえ),駅の前で会いましょう。,eki no mae de aimashō.,Let's meet in front of the station.
+72,気,ki,noun,"spirit, mood, attention (き)",気をつけてください。,ki o tsukete kudasai.,Please take care.
+73,時間,jikan,noun,"time, hours (じかん)",今、時間がありますか？,"ima, jikan ga arimasu ka?",Do you have time now?
+74,くらい,kurai,part,"about, around (amount)",1時間くらいかかります。,ichijikan kurai kakarimasu.,It takes about an hour.
+75,たち,tachi,part,plural for people (as in 私たち),私たちはアメリカから来ました。,watashitachi wa amerika kara kimashita.,We came from the US.
+76,目,me,noun,eye (め),目が痛いです。,me ga itai desu.,My eyes hurt.
+77,また,mata,adv,again; also,また来てください。,mata kite kudasai.,Please come again.
+78,もう,mō,adv,already; (any) more,もう昼ご飯を食べました。,mō hirugohan o tabemashita.,I already had lunch.
+79,ください,kudasai,verb,please give me; please do,メニューをください。,menyū o kudasai.,"The menu, please."
+80,知る,shiru,verb,"to know, find out (しる)",その店を知っていますか？,sono mise o shitte imasu ka?,Do you know that place?
+81,話,hanashi,noun,"talk, story (はなし)",その話は面白いですね。,sono hanashi wa omoshiroi desu ne.,That's an interesting story.
+82,使う,tsukau,verb,to use (つかう),このペンを使ってもいいですか？,kono pen o tsukatte mo ii desu ka?,May I use this pen?
+83,すぎる,sugiru,verb,too much (after a stem); to pass,昨日は食べすぎました。,kinō wa tabesugimashita.,I ate too much yesterday.
+84,八,hachi,num,eight (はち); 8 in times and prices,8時に起きました。,hachiji ni okimashita.,I got up at eight.
+85,持つ,motsu,verb,"to hold, have, carry (もつ)",荷物を持ちましょうか？,nimotsu o mochimashō ka?,Shall I carry your bags?
+86,多い,ōi,adj,"many, a lot (おおい)",東京は人が多いですね。,tōkyō wa hito ga ōi desu ne.,Tokyo has a lot of people.
+87,六,roku,num,six (ろく); 6 in times and prices,6時に晩ご飯を食べます。,rokuji ni bangohan o tabemasu.,I eat dinner at six.
+88,考える,kangaeru,verb,"to think about, consider (かんがえる)",少し考えさせてください。,sukoshi kangaesasete kudasai.,Let me think about it a bit.
+89,家,ie,noun,"house, home (いえ)",家で晩ご飯を食べます。,ie de bangohan o tabemasu.,I eat dinner at home.
+90,分,fun,noun,minute (ふん),あと5分で着きます。,ato gofun de tsukimasu.,I'll be there in five minutes.
+91,七,nana,num,"seven (なな, しち); 7 in times",7時に帰ります。,shichiji ni kaerimasu.,I'll be home at seven.
+92,円,en,noun,yen (えん),これは500円です。,kore wa gohyakuen desu.,This is 500 yen.
+93,ここ,koko,pron,here,ここに座ってもいいですか？,koko ni suwatte mo ii desu ka?,May I sit here?
+94,好き,suki,adj,liked; to like (すき),日本の音楽が好きです。,nihon no ongaku ga suki desu.,I like Japanese music.
+95,入る,hairu,verb,"to enter, go in (はいる)",この店に入りましょう。,kono mise ni hairimashō.,Let's go into this shop.
+96,他,hoka,noun,"other, else (ほか)",他に何かありますか？,hoka ni nanika arimasu ka?,Is there anything else?
+97,ところ,tokoro,noun,place; point (in time),静かなところが好きです。,shizuka na tokoro ga suki desu.,I like quiet places.
+98,みたい,mitai,adj,"seems like, like",雨みたいですね。,ame mitai desu ne.,It looks like rain.
+99,九,kyū,num,"nine (きゅう, く); 9 in times",9時に寝ます。,kuji ni nemasu.,I go to bed at nine.
+100,欲しい,hoshii,adj,to want (a thing) (ほしい),新しい靴が欲しいです。,atarashii kutsu ga hoshii desu.,I want new shoes.
+101,誰,dare,pron,who (だれ),これは誰のかばんですか？,kore wa dare no kaban desu ka?,Whose bag is this?
+102,上,ue,noun,"top, above, on (うえ)",机の上にあります。,tsukue no ue ni arimasu.,It's on the desk.
+103,回,kai,noun,times (counter) (かい),日本は2回目です。,nihon wa nikaime desu.,This is my second time in Japan.
+104,聞く,kiku,verb,"to hear, listen; to ask (きく)",音楽を聞くのが好きです。,ongaku o kiku no ga suki desu.,I like listening to music.
+105,ありがとう,arigatō,interj,thank you,手伝ってくれて、ありがとう。,"tetsudatte kurete, arigatō.",Thanks for helping me.
+106,感じ,kanji,noun,"feeling, impression (かんじ)",いい感じですね。,ii kanji desu ne.,That looks good.
+107,ちょっと,chotto,adv,a little; a bit (softens a no),ちょっと待ってください。,chotto matte kudasai.,Please wait a moment.
+108,あれ,are,pron,that (over there),あれは何ですか？,are wa nan desu ka?,What's that over there?
+109,必要,hitsuyō,adj,necessary (ひつよう),予約は必要ですか？,yoyaku wa hitsuyō desu ka?,Do I need a reservation?
+110,みんな,minna,pron,everyone,みんなで写真を撮りましょう。,minna de shashin o torimashō.,Let's all take a photo together.
+111,お金,okane,noun,money (おかね),お金がもうありません。,okane ga mō arimasen.,I'm out of money.
+112,そんな,sonna,adj,"that kind of, such",いえ、そんなことはありません。,"ie, sonna koto wa arimasen.","Oh no, not at all."
+113,万,man,num,ten thousand (まん),これは1万円です。,kore wa ichiman'en desu.,"This is 10,000 yen."
+114,あなた,anata,pron,you (often avoided; use the name),あなたはどう思いますか？,anata wa dō omoimasu ka?,What do you think?
+115,作る,tsukuru,verb,to make (つくる),母がケーキを作りました。,haha ga kēki o tsukurimashita.,My mom made a cake.
+116,ああ,ā,interj,"ah, oh",ああ、そうですか。,"ā, sō desu ka.","Oh, I see."
+117,本,hon,noun,book (ほん),この本を読みましたか？,kono hon o yomimashita ka?,Have you read this book?
+118,僕,boku,pron,"I, me (casual, used mostly by men)",僕も行きたいです。,boku mo ikitai desu.,I want to go too.
+119,取る,toru,verb,"to take, get, pass (とる)",その本を取ってください。,sono hon o totte kudasai.,Please pass me that book.
+120,もらう,morau,verb,"to receive, get",友達に手紙をもらいました。,tomodachi ni tegami o moraimashita.,I got a letter from a friend.
+121,よく,yoku,adv,often; well,よくここに来ます。,yoku koko ni kimasu.,I come here often.
+122,入れる,ireru,verb,to put in (いれる),コーヒーに砂糖を入れますか？,kōhī ni satō o iremasu ka?,Do you take sugar in your coffee?
+123,しか,shika,part,only (with a negative verb),1000円しかありません。,sen'en shika arimasen.,"I only have 1,000 yen."
+124,仕事,shigoto,noun,"work, job (しごと)",仕事は楽しいです。,shigoto wa tanoshii desu.,My job is fun.
+125,こんな,konna,adj,"this kind of, like this",こんな店は初めてです。,konna mise wa hajimete desu.,I've never seen a place like this.
+126,について,ni tsuite,part,"about, concerning",旅行について話しましょう。,ryokō ni tsuite hanashimashō.,Let's talk about the trip.
+127,同じ,onaji,adj,same (おなじ),私も同じものをください。,watashi mo onaji mono o kudasai.,I'll have the same.
+128,悪い,warui,adj,bad (わるい),今日は天気が悪いですね。,kyō wa tenki ga warui desu ne.,The weather is bad today.
+129,まだ,mada,adv,still; not yet,まだ食べていません。,mada tabete imasen.,I haven't eaten yet.
+130,時,toki,noun,"time, when (とき)",子供の時、よく泳ぎました。,"kodomo no toki, yoku oyogimashita.",I swam a lot as a kid.
+131,手,te,noun,hand (て),手を洗ってください。,te o aratte kudasai.,Please wash your hands.
+132,すごい,sugoi,adj,amazing; very,それはすごいですね！,sore wa sugoi desu ne!,That's amazing!
+133,買う,kau,verb,to buy (かう),駅でお弁当を買いました。,eki de obentō o kaimashita.,I bought a bento at the station.
+134,そして,soshite,conj,"and then, and also",そして、家に帰りました。,"soshite, ie ni kaerimashita.",And then I went home.
+135,やめる,yameru,verb,"to quit, stop",たばこをやめました。,tabako o yamemashita.,I quit smoking.
+136,出す,dasu,verb,"to take out, send, hand in (だす)",手紙を出しました。,tegami o dashimashita.,I mailed a letter.
+137,今日,kyō,noun,today (きょう),今日は何をしますか？,kyō wa nani o shimasu ka?,What are you doing today?
+138,こちら,kochira,pron,this way; this (polite),こちらへどうぞ。,kochira e dōzo.,"This way, please."
+139,国,kuni,noun,country (くに),どこの国から来ましたか？,doko no kuni kara kimashita ka?,Which country are you from?
+140,どこ,doko,pron,where,どこで降りますか？,doko de orimasu ka?,Where do I get off?
+141,食べる,taberu,verb,to eat (たべる),朝ご飯を食べましたか？,asagohan o tabemashita ka?,Did you have breakfast?
+142,本当に,hontō ni,adv,"really, truly (ほんとうに)",本当にありがとうございます。,hontō ni arigatō gozaimasu.,Thank you so much.
+143,見える,mieru,verb,"to be visible, can see (みえる)",ここから富士山が見えます。,koko kara fujisan ga miemasu.,You can see Mt. Fuji from here.
+144,車,kuruma,noun,car (くるま),車で行きましょう。,kuruma de ikimashō.,Let's go by car.
+145,終わる,owaru,verb,"to end, finish (おわる)",仕事は6時に終わります。,shigoto wa rokuji ni owarimasu.,Work ends at six.
+146,女,onna,noun,"woman, female (おんな)",あの女の人は誰ですか？,ano onna no hito wa dare desu ka?,Who is that woman?
+147,違う,chigau,verb,to be different; to be wrong (ちがう),すみません、それは違います。,"sumimasen, sore wa chigaimasu.","Sorry, that's not right."
+148,男,otoko,noun,"man, male (おとこ)",男の人が来ました。,otoko no hito ga kimashita.,A man came.
+149,あの,ano,pron,"that (over there); also ""um""",あの店はおいしいですよ。,ano mise wa oishii desu yo.,That place over there is good.
+150,間,aida,noun,between; during (あいだ),駅と銀行の間にあります。,eki to ginkō no aida ni arimasu.,It's between the station and the bank.
+151,なんか,nanka,part,something; kind of (casual),なんか、眠いです。,"nanka, nemui desu.",I'm kind of sleepy.
+152,書く,kaku,verb,to write (かく),母に手紙を書きました。,haha ni tegami o kakimashita.,I wrote a letter to my mom.
+153,子供,kodomo,noun,child (こども),子供が二人います。,kodomo ga futari imasu.,I have two children.
+154,次,tsugi,noun,next (つぎ),次の駅で降ります。,tsugi no eki de orimasu.,I'm getting off at the next station.
+155,飲む,nomu,verb,to drink (のむ),お茶を飲みませんか？,ocha o nomimasen ka?,Would you like some tea?
+156,高い,takai,adj,"expensive; tall, high (たかい)",ちょっと高いですね。,chotto takai desu ne.,It's a bit expensive.
+157,つける,tsukeru,verb,to turn on; to attach,電気をつけてもいいですか？,denki o tsukete mo ii desu ka?,May I turn on the light?
+158,置く,oku,verb,"to put, place (おく)",荷物はここに置いてください。,nimotsu wa koko ni oite kudasai.,Please put your bags here.
+159,いただく,itadaku,verb,to receive; to eat (humble),では、遠慮なくいただきます。,"dewa, enryo naku itadakimasu.","Well then, I'll gladly accept."
+160,歳,sai,noun,years old (さい),娘は5歳です。,musume wa gosai desu.,My daughter is five.
+161,すぐ,sugu,adv,"right away, soon",今すぐ行きます。,ima sugu ikimasu.,I'll be right there.
+162,早い,hayai,adj,early; fast (はやい),今日は早いですね。,kyō wa hayai desu ne.,You're early today.
+163,まあ,mā,interj,"well, I guess",まあ、いいですよ。,"mā, ii desu yo.","Well, that's fine."
+164,意味,imi,noun,meaning (いみ),意味が分かりません。,imi ga wakarimasen.,I don't understand what it means.
+165,そこ,soko,pron,there (near you),そこで待っていてください。,soko de matte ite kudasai.,Please wait there.
+166,一緒,issho,noun,together (いっしょ),一緒に食べませんか？,issho ni tabemasen ka?,Shall we eat together?
+167,彼,kare,pron,he; boyfriend (かれ),彼は私の友達です。,kare wa watashi no tomodachi desu.,He's my friend.
+168,読む,yomu,verb,to read (よむ),毎晩本を読みます。,maiban hon o yomimasu.,I read every night.
+169,頃,koro,noun,"around (a time); days (ころ, ごろ)",3時頃に着きます。,sanji goro ni tsukimasu.,I'll arrive around three.
+170,楽しい,tanoshii,adj,"fun, enjoyable (たのしい)",旅行は楽しかったです。,ryokō wa tanoshikatta desu.,The trip was fun.
+171,だめ,dame,adj,"no good, not allowed",ここで写真はだめです。,koko de shashin wa dame desu.,No photos here.
+172,ございます,gozaimasu,verb,"to be, have (very polite)",どうもありがとうございます。,dōmo arigatō gozaimasu.,Thank you very much.
+173,もっと,motto,adv,more,もっとゆっくりお願いします。,motto yukkuri onegai shimasu.,"Slower, please."
+174,店,mise,noun,"shop, restaurant (みせ)",この店は何時までですか？,kono mise wa nanji made desu ka?,How late is this place open?
+175,長い,nagai,adj,long (ながい),今日は長い一日でした。,kyō wa nagai ichinichi deshita.,Today was a long day.
+176,始める,hajimeru,verb,to begin (something) (はじめる),去年、日本語を始めました。,"kyonen, nihongo o hajimemashita.",I started Japanese last year.
+177,先,saki,noun,"ahead; earlier, first (さき)",お先にどうぞ。,osaki ni dōzo.,After you.
+178,写真,shashin,noun,photo (しゃしん),写真を撮ってもいいですか？,shashin o totte mo ii desu ka?,May I take a photo?
+179,顔,kao,noun,face (かお),朝、顔を洗います。,"asa, kao o araimasu.",I wash my face in the morning.
+180,かわいい,kawaii,adj,cute,この犬、かわいいですね。,"kono inu, kawaii desu ne.",This dog is so cute.
+181,お願い,onegai,noun,"request, favor (おねがい)",一つお願いがあります。,hitotsu onegai ga arimasu.,I have a favor to ask.
+182,会社,kaisha,noun,"company, office (かいしゃ)",会社まで電車で行きます。,kaisha made densha de ikimasu.,I take the train to work.
+183,最近,saikin,noun,"recently, these days (さいきん)",最近、忙しいです。,"saikin, isogashii desu.",I've been busy lately.
+184,やっぱり,yappari,adv,as expected; after all,やっぱり、これにします。,"yappari, kore ni shimasu.",I'll take this one after all.
+185,町,machi,noun,town (まち),静かな町ですね。,shizuka na machi desu ne.,It's a quiet town.
+186,十,jū,num,ten (じゅう); 10 in times and prices,十月に日本へ行きます。,jūgatsu ni nihon e ikimasu.,I'm going to Japan in October.
+187,少し,sukoshi,adv,a little (すこし),ここで少し休みましょう。,koko de sukoshi yasumimashō.,Let's rest here a little.
+188,頭,atama,noun,head (あたま),頭が痛いです。,atama ga itai desu.,I have a headache.
+189,あげる,ageru,verb,to give (to someone),妹にプレゼントをあげました。,imōto ni purezento o agemashita.,I gave my sister a present.
+190,かける,kakeru,verb,to make (a call); to wear (glasses),父はメガネをかけています。,chichi wa megane o kakete imasu.,My dad wears glasses.
+191,本当,hontō,noun,truth; real (ほんとう),それは本当ですか？,sore wa hontō desu ka?,Is that true?
+192,いつも,itsumo,adv,"always, usually",いつもありがとうございます。,itsumo arigatō gozaimasu.,"Thanks, as always."
+193,とても,totemo,adv,very,とても楽しかったです。,totemo tanoshikatta desu.,It was a lot of fun.
+194,会う,au,verb,to meet (あう),また来週会いましょう。,mata raishū aimashō.,Let's meet again next week.
+195,呼ぶ,yobu,verb,"to call, invite (よぶ)",タクシーを呼んでください。,takushī o yonde kudasai.,Please call a taxi.
+196,一つ,hitotsu,num,one (thing) (ひとつ),これを一つください。,kore o hitotsu kudasai.,"One of these, please."
+197,名前,namae,noun,name (なまえ),お名前は何ですか？,onamae wa nan desu ka?,What's your name?
+198,続ける,tsuzukeru,verb,to continue (つづける),日本語の勉強を続けます。,nihongo no benkyō o tsuzukemasu.,I'll keep studying Japanese.
+199,下,shita,noun,"under, below (した)",机の下にかばんがあります。,tsukue no shita ni kaban ga arimasu.,There's a bag under the desk.
+200,場所,basho,noun,place (ばしょ),ここはいい場所ですね。,koko wa ii basho desu ne.,This is a nice spot.
+201,最後,saigo,noun,"last, the end (さいご)",これが最後です。,kore ga saigo desu.,This is the last one.
+202,待つ,matsu,verb,to wait (まつ),駅で待っています。,eki de matte imasu.,I'll be waiting at the station.
+203,一番,ichiban,adv,"most, number one (いちばん)",これが一番好きです。,kore ga ichiban suki desu.,I like this one best.
+204,大丈夫,daijōbu,adj,"okay, all right (だいじょうぶ)",はい、大丈夫です。,"hai, daijōbu desu.","Yes, I'm okay."
+205,言葉,kotoba,noun,"word, language (ことば)",この言葉は知りません。,kono kotoba wa shirimasen.,I don't know this word.
+206,映画,eiga,noun,movie (えいが),日本の映画をよく見ます。,nihon no eiga o yoku mimasu.,I often watch Japanese movies.
+207,探す,sagasu,verb,to look for (さがす),駅を探しています。,eki o sagashite imasu.,I'm looking for the station.
+208,最初,saisho,noun,"first, beginning (さいしょ)",最初は難しかったです。,saisho wa muzukashikatta desu.,It was hard at first.
+209,変わる,kawaru,verb,to change (かわる),町が大きく変わりました。,machi ga ōkiku kawarimashita.,The town has changed a lot.
+210,面白い,omoshiroi,adj,"interesting, funny (おもしろい)",この映画は面白いです。,kono eiga wa omoshiroi desu.,This movie is good.
+211,体,karada,noun,body; health (からだ),体に気をつけてください。,karada ni ki o tsukete kudasai.,Take care of yourself.
+212,彼女,kanojo,pron,she; girlfriend (かのじょ),彼女は日本人です。,kanojo wa nihonjin desu.,She's Japanese.
+213,駅,eki,noun,station (えき),駅まで歩いて10分です。,eki made aruite juppun desu.,It's a ten-minute walk to the station.
+214,たくさん,takusan,adv,"a lot, many",たくさん食べてください。,takusan tabete kudasai.,Please eat a lot.
+215,強い,tsuyoi,adj,strong (つよい),今日は風が強いですね。,kyō wa kaze ga tsuyoi desu ne.,It's windy today.
+216,無理,muri,adj,impossible; too much (むり),無理しないでください。,muri shinaide kudasai.,Don't push yourself.
+217,水,mizu,noun,water (みず),水を買いたいです。,mizu o kaitai desu.,I want to buy some water.
+218,なぜ,naze,adv,why,なぜ日本に来たんですか？,naze nihon ni kita n desu ka?,Why did you come to Japan?
+219,教える,oshieru,verb,"to teach, tell (おしえる)",道を教えてください。,michi o oshiete kudasai.,Could you tell me the way?
+220,いろいろ,iroiro,adj,various,いろいろありがとうございました。,iroiro arigatō gozaimashita.,Thanks for everything.
+221,忘れる,wasureru,verb,to forget (わすれる),名前を忘れました。,namae o wasuremashita.,I forgot the name.
+222,普通,futsū,adj,"normal, usual (ふつう)",これは普通の値段ですか？,kore wa futsū no nedan desu ka?,Is this a normal price?
+223,起きる,okiru,verb,"to get up, wake up (おきる)",何時に起きますか？,nanji ni okimasu ka?,What time do you get up?
+224,間違える,machigaeru,verb,to make a mistake (まちがえる),すみません、番号を間違えました。,"sumimasen, bangō o machigaemashita.","Sorry, I got the number wrong."
+225,初めて,hajimete,adv,for the first time (はじめて),すしを初めて食べました。,sushi o hajimete tabemashita.,I had sushi for the first time.
+226,学校,gakkō,noun,school (がっこう),学校まで歩いて行きます。,gakkō made aruite ikimasu.,I walk to school.
+227,最高,saikō,adj,"the best, great (さいこう)",今日は最高の日でした。,kyō wa saikō no hi deshita.,Today was the best day.
+228,簡単,kantan,adj,"easy, simple (かんたん)",この料理は簡単です。,kono ryōri wa kantan desu.,This dish is easy.
+229,絶対,zettai,adv,"definitely, absolutely (ぜったい)",絶対にまた来ます。,zettai ni mata kimasu.,I'll definitely come again.
+230,はい,hai,interj,yes,はい、私が行きます。,"hai, watashi ga ikimasu.","Yes, I'll go."
+231,大きい,ōkii,adj,big (おおきい),大きい駅ですね。,ōkii eki desu ne.,What a big station.
+232,色,iro,noun,color (いろ),何色が好きですか？,nani iro ga suki desu ka?,What color do you like?
+233,先生,sensei,noun,teacher; doctor (せんせい),先生、質問があります。,"sensei, shitsumon ga arimasu.","Sensei, I have a question."
+234,気持ち,kimochi,noun,feeling (きもち),気持ちがいいですね。,kimochi ga ii desu ne.,This feels nice.
+235,新しい,atarashii,adj,new (あたらしい),新しい仕事はどうですか？,atarashii shigoto wa dō desu ka?,How's your new job?
+236,寝る,neru,verb,"to sleep, go to bed (ねる)",昨日は早く寝ました。,kinō wa hayaku nemashita.,I went to bed early last night.
+237,かかる,kakaru,verb,"to take (time, money)",空港まで1時間かかります。,kūkō made ichijikan kakarimasu.,It takes an hour to the airport.
+238,全部,zenbu,noun,"all, everything (ぜんぶ)",全部一人で食べました。,zenbu hitori de tabemashita.,I ate it all by myself.
+239,夜,yoru,noun,night (よる),夜は寒いです。,yoru wa samui desu.,It's cold at night.
+240,乗る,noru,verb,"to ride, get on (のる)",バスに乗りましょう。,basu ni norimashō.,Let's take the bus.
+241,道,michi,noun,"road, way (みち)",この道をまっすぐ行ってください。,kono michi o massugu itte kudasai.,Go straight along this road.
+242,どれ,dore,pron,which one,どれがいいですか？,dore ga ii desu ka?,Which one is good?
+243,たぶん,tabun,adv,"probably, maybe",たぶん大丈夫です。,tabun daijōbu desu.,It's probably fine.
+244,怖い,kowai,adj,scary; afraid (こわい),地震は怖いです。,jishin wa kowai desu.,Earthquakes are scary.
+245,テレビ,terebi,noun,TV,テレビはあまり見ません。,terebi wa amari mimasen.,I don't watch much TV.
+246,外,soto,noun,outside (そと),外は寒いですよ。,soto wa samui desu yo.,It's cold outside.
+247,結婚,kekkon,noun,marriage (けっこん),結婚していますか？,kekkon shite imasu ka?,Are you married?
+248,どの,dono,pron,which (before a noun),どのバスに乗りますか？,dono basu ni norimasu ka?,Which bus do I take?
+249,あまり,amari,adv,not very (with a negative),あまり時間がありません。,amari jikan ga arimasen.,I don't have much time.
+250,いえ,ie,interj,no (polite),いえ、大丈夫です。,"ie, daijōbu desu.","No, I'm fine."
+251,ずっと,zutto,adv,all along; by far,ずっと日本に来たかったです。,zutto nihon ni kitakatta desu.,I've always wanted to come to Japan.
+252,友達,tomodachi,noun,friend (ともだち),友達と一緒に来ました。,tomodachi to issho ni kimashita.,I came with a friend.
+253,話す,hanasu,verb,"to speak, talk (はなす)",日本語で話しましょう。,nihongo de hanashimashō.,Let's talk in Japanese.
+254,遊ぶ,asobu,verb,"to play, hang out (あそぶ)",週末、友達と遊びました。,"shūmatsu, tomodachi to asobimashita.",I hung out with friends on the weekend.
+255,帰る,kaeru,verb,to go home (かえる),そろそろ家に帰ります。,sorosoro ie ni kaerimasu.,I'll head home soon.
+256,変える,kaeru,verb,to change (something) (かえる),予約を変えたいです。,yoyaku o kaetai desu.,I'd like to change my reservation.
+257,もちろん,mochiron,adv,of course,もちろんいいですよ。,mochiron ii desu yo.,"Of course, that's fine."
+258,かなり,kanari,adv,"quite, fairly",今日はかなり暑いですね。,kyō wa kanari atsui desu ne.,It's pretty hot today.
+259,どんな,donna,adj,what kind of,どんな音楽が好きですか？,donna ongaku ga suki desu ka?,What kind of music do you like?
+260,がんばる,ganbaru,verb,"to try hard, hang in there",明日の試験、がんばってください。,"ashita no shiken, ganbatte kudasai.",Good luck on tomorrow's exam.
+261,どちら,dochira,pron,which; where (polite),どちらがいいですか？,dochira ga ii desu ka?,Which would you prefer?
+262,こう,kō,adv,"like this, this way",これはこう書きます。,kore wa kō kakimasu.,You write this one like this.
+263,大変,taihen,adj,"hard, tough; very (たいへん)",それは大変でしたね。,sore wa taihen deshita ne.,That must have been tough.
+264,特に,tokuni,adv,especially (とくに),特に何もしませんでした。,tokuni nani mo shimasen deshita.,I didn't do anything special.
+265,そういう,sō iu,adj,that kind of,そういう時もありますね。,sō iu toki mo arimasu ne.,That happens sometimes.
+266,なんで,nande,adv,why (casual),なんで遅れたんですか？,nande okureta n desu ka?,Why were you late?
+267,きれい,kirei,adj,pretty; clean,景色がきれいですね。,keshiki ga kirei desu ne.,The view is beautiful.
+268,ぜひ,zehi,adv,"by all means, definitely",ぜひ来てください。,zehi kite kudasai.,Please be sure to come.
+269,電話,denwa,noun,phone; phone call (でんわ),あとで電話します。,ato de denwa shimasu.,I'll call you later.
+270,選ぶ,erabu,verb,to choose (えらぶ),好きなものを選んでください。,suki na mono o erande kudasai.,Choose whatever you like.
+271,ちゃんと,chanto,adv,"properly, as you should",ちゃんと寝てください。,chanto nete kudasai.,Make sure you get some sleep.
+272,ニュース,nyūsu,noun,news,今日のニュースを見ましたか？,kyō no nyūsu o mimashita ka?,Did you see today's news?
+273,予定,yotei,noun,"plan, schedule (よてい)",週末は何か予定がありますか？,shūmatsu wa nanika yotei ga arimasu ka?,Do you have plans this weekend?
+274,明日,ashita,noun,tomorrow (あした),明日、また来ます。,"ashita, mata kimasu.",I'll come again tomorrow.
+275,紹介,shōkai,noun,introduction (しょうかい),友達を紹介します。,tomodachi o shōkai shimasu.,Let me introduce my friend.
+276,結構,kekkō,adv,"quite; ""no, thanks"" (けっこう)",いいえ、結構です。,"iie, kekkō desu.","No, thank you."
+277,うそ,uso,noun,"lie; ""no way!""",うそ！本当に？,uso! hontō ni?,No way! Really?
+278,いつ,itsu,pron,when,いつ日本に来ましたか？,itsu nihon ni kimashita ka?,When did you come to Japan?
+279,ごめんなさい,gomen nasai,interj,I'm sorry,遅れてごめんなさい。,okurete gomen nasai.,Sorry I'm late.
+280,これから,korekara,adv,from now on; now,これからよろしくお願いします。,korekara yoroshiku onegai shimasu.,I look forward to working with you.
+281,昔,mukashi,noun,"long ago, the old days (むかし)",昔、ここは海でした。,"mukashi, koko wa umi deshita.","Long ago, this was the sea."
+282,朝,asa,noun,morning (あさ),朝は何を食べますか？,asa wa nani o tabemasu ka?,What do you eat in the morning?
+283,ほとんど,hotondo,adv,"almost, mostly",ほとんど毎日歩きます。,hotondo mainichi arukimasu.,I walk almost every day.
+284,猫,neko,noun,cat (ねこ),猫が好きです。,neko ga suki desu.,I like cats.
+285,うん,un,interj,yeah (casual yes),うん、いいよ。,"un, ii yo.","Yeah, sure."
+286,家族,kazoku,noun,family (かぞく),家族は4人です。,kazoku wa yonin desu.,There are four of us in my family.
+287,部屋,heya,noun,room (へや),部屋はどこですか？,heya wa doko desu ka?,Where is the room?
+288,夏,natsu,noun,summer (なつ),夏は海に行きます。,natsu wa umi ni ikimasu.,In summer I go to the beach.
+289,英語,eigo,noun,English (えいご),英語を話せますか？,eigo o hanasemasu ka?,Can you speak English?
+290,決める,kimeru,verb,to decide (きめる),まだ決めていません。,mada kimete imasen.,I haven't decided yet.
+291,おいしい,oishii,adj,"delicious, tasty",このラーメンはおいしいです。,kono rāmen wa oishii desu.,This ramen is delicious.
+292,だから,dakara,conj,"so, that's why",だから、日本語を勉強しています。,"dakara, nihongo o benkyō shite imasu.",That's why I'm studying Japanese.
+293,大学,daigaku,noun,"university, college (だいがく)",大学で日本語を勉強しました。,daigaku de nihongo o benkyō shimashita.,I studied Japanese in college.
+294,質問,shitsumon,noun,question (しつもん),質問してもいいですか？,shitsumon shite mo ii desu ka?,May I ask a question?
+295,少ない,sukunai,adj,"few, little (すくない)",今日は人が少ないですね。,kyō wa hito ga sukunai desu ne.,There aren't many people today.
+296,足,ashi,noun,"foot, leg (あし)",足が痛いです。,ashi ga itai desu.,My feet hurt.
+297,連絡,renraku,noun,"contact, getting in touch (れんらく)",また連絡します。,mata renraku shimasu.,I'll be in touch.
+298,大事,daiji,adj,"important, precious (だいじ)",家族が一番大事です。,kazoku ga ichiban daiji desu.,Family matters most.
+299,毎日,mainichi,noun,every day (まいにち),毎日日本語を勉強しています。,mainichi nihongo o benkyō shite imasu.,I study Japanese every day.
+300,音楽,ongaku,noun,music (おんがく),音楽が大好きです。,ongaku ga daisuki desu.,I love music.
+301,うれしい,ureshii,adj,"happy, glad",会えてうれしいです。,aete ureshii desu.,I'm happy to see you.
+302,送る,okuru,verb,to send (おくる),写真を送ります。,shashin o okurimasu.,I'll send you the photos.
+303,見せる,miseru,verb,to show (みせる),メニューを見せてください。,menyū o misete kudasai.,Could I see the menu?
+304,病院,byōin,noun,"hospital, clinic (びょういん)",病院はどこですか？,byōin wa doko desu ka?,Where is the hospital?
+305,見つける,mitsukeru,verb,to find (みつける),いい店を見つけました。,ii mise o mitsukemashita.,I found a good place.
+306,難しい,muzukashii,adj,difficult (むずかしい),漢字は難しいです。,kanji wa muzukashii desu.,Kanji are hard.
+307,覚える,oboeru,verb,"to memorize, learn; to remember (おぼえる)",新しい言葉を覚えました。,atarashii kotoba o oboemashita.,I learned a new word.
+308,実は,jitsu wa,adv,"actually, to tell the truth (じつは)",実は、初めてです。,"jitsu wa, hajimete desu.","Actually, it's my first time."
+309,楽しみ,tanoshimi,noun,something to look forward to (たのしみ),旅行が楽しみです。,ryokō ga tanoshimi desu.,I'm looking forward to the trip.
+310,海外,kaigai,noun,"overseas, abroad (かいがい)",海外旅行が好きです。,kaigai ryokō ga suki desu.,I like traveling abroad.
+311,犬,inu,noun,dog (いぬ),毎朝、犬と散歩します。,"maiasa, inu to sanpo shimasu.",I walk my dog every morning.
+312,皆さん,minasan,pron,everyone (polite) (みなさん),皆さん、ありがとうございました。,"minasan, arigatō gozaimashita.","Thank you, everyone."
+313,母,haha,noun,(my) mother (はは),母は料理が上手です。,haha wa ryōri ga jōzu desu.,My mother is a good cook.
+314,海,umi,noun,"sea, ocean (うみ)",海がきれいですね。,umi ga kirei desu ne.,The sea is beautiful.
+315,週間,shūkan,noun,weeks (counter) (しゅうかん),2週間日本にいます。,nishūkan nihon ni imasu.,I'll be in Japan for two weeks.
+316,歌,uta,noun,song (うた),この歌を知っていますか？,kono uta o shitte imasu ka?,Do you know this song?
+317,学ぶ,manabu,verb,"to learn, study (まなぶ)",日本の文化を学びたいです。,nihon no bunka o manabitai desu.,I want to learn about Japanese culture.
+318,じゃあ,jā,conj,"well then, so (casual)",じゃあ、また明日。,"jā, mata ashita.","Okay, see you tomorrow."
+319,全然,zenzen,adv,(not) at all (ぜんぜん),日本語は全然分かりません。,nihongo wa zenzen wakarimasen.,I don't understand Japanese at all.
+320,千,sen,num,thousand (せん),千円札しかありません。,sen'en satsu shika arimasen.,"I only have a 1,000-yen bill."
+321,近く,chikaku,noun,nearby (ちかく),近くにコンビニはありますか？,chikaku ni konbini wa arimasu ka?,Is there a convenience store nearby?
+322,戻る,modoru,verb,"to go back, return (もどる)",すぐ戻りますね。,sugu modorimasu ne.,I'll be right back.
+323,足りる,tariru,verb,to be enough (たりる),お金が足りません。,okane ga tarimasen.,I don't have enough money.
+324,ええ,ē,interj,yes (soft),ええ、そうです。,"ē, sō desu.","Yes, that's right."
+325,メール,mēru,noun,email; text message,メールを読みました。,mēru o yomimashita.,I read your email.
+326,父,chichi,noun,(my) father (ちち),父は会社員です。,chichi wa kaishain desu.,My father works at a company.
+327,まず,mazu,adv,"first, first of all",まず、ホテルに行きます。,"mazu, hoteru ni ikimasu.","First, I'll go to the hotel."
+328,合う,au,verb,"to fit, suit, match (あう)",この服、私に合いますか？,"kono fuku, watashi ni aimasu ka?",Does this outfit suit me?
+329,今年,kotoshi,noun,this year (ことし),今年、日本に行きます。,"kotoshi, nihon ni ikimasu.",I'm going to Japan this year.
+330,心配,shinpai,noun,worry (しんぱい),ちょっと心配です。,chotto shinpai desu.,I'm a little worried.
+331,昨日,kinō,noun,yesterday (きのう),昨日は何をしましたか？,kinō wa nani o shimashita ka?,What did you do yesterday?
+332,生まれる,umareru,verb,to be born (うまれる),どこで生まれましたか？,doko de umaremashita ka?,Where were you born?
+333,興味,kyōmi,noun,interest (きょうみ),日本の歴史に興味があります。,nihon no rekishi ni kyōmi ga arimasu.,I'm interested in Japanese history.
+334,お酒,osake,noun,alcohol; sake (おさけ),お酒は飲みますか？,osake wa nomimasu ka?,Do you drink?
+335,始まる,hajimaru,verb,"to begin, start (はじまる)",映画は何時に始まりますか？,eiga wa nanji ni hajimarimasu ka?,What time does the movie start?
+336,売る,uru,verb,to sell (うる),切手はどこで売っていますか？,kitte wa doko de utte imasu ka?,Where do they sell stamps?
+337,バス,basu,noun,bus,バス停はどこですか？,basutei wa doko desu ka?,Where is the bus stop?
+338,元気,genki,adj,"well, energetic (げんき)",子供たちは元気です。,kodomotachi wa genki desu.,The kids are doing well.
+339,残念,zannen,adj,"too bad, a shame (ざんねん)",残念ですが、行けません。,"zannen desu ga, ikemasen.","Unfortunately, I can't go."
+340,百,hyaku,num,hundred (ひゃく),100円ショップに行きました。,hyakuen shoppu ni ikimashita.,I went to a 100-yen shop.
+341,運転,unten,noun,driving (うんてん),車の運転ができますか？,kuruma no unten ga dekimasu ka?,Can you drive?
+342,勉強,benkyō,noun,study (べんきょう),勉強は楽しいです。,benkyō wa tanoshii desu.,Studying is fun.
+343,服,fuku,noun,clothes (ふく),新しい服を買いました。,atarashii fuku o kaimashita.,I bought new clothes.
+344,遠い,tōi,adj,far (とおい),駅は遠いですか？,eki wa tōi desu ka?,Is the station far?
+345,払う,harau,verb,to pay (はらう),ここは私が払います。,koko wa watashi ga haraimasu.,I'll pay this time.
+346,嫌い,kirai,adj,disliked; to dislike (きらい),嫌いな食べ物はありますか？,kirai na tabemono wa arimasu ka?,Is there any food you don't like?
+347,つもり,tsumori,noun,"intention, plan",来年また来るつもりです。,rainen mata kuru tsumori desu.,I plan to come again next year.
+348,とりあえず,toriaezu,adv,"for now, to start with",とりあえずビールをください。,toriaezu bīru o kudasai.,"A beer to start, please."
+349,なかなか,nakanaka,adv,quite; (not) easily,バスがなかなか来ません。,basu ga nakanaka kimasen.,The bus just isn't coming.
+350,もし,moshi,adv,"if, in case",もし時間があれば、来てください。,"moshi jikan ga areba, kite kudasai.","If you have time, please come."
+351,安い,yasui,adj,cheap (やすい),この店は安いですね。,kono mise wa yasui desu ne.,This place is cheap.
+352,若い,wakai,adj,young (わかい),若く見えますね。,wakaku miemasu ne.,You look young.
+353,開ける,akeru,verb,to open (あける),窓を開けてもいいですか？,mado o akete mo ii desu ka?,May I open the window?
+354,こういう,kō iu,adj,this kind of,こういうのが好きです。,kō iu no ga suki desu.,I like this kind of thing.
+355,味,aji,noun,"taste, flavor (あじ)",どんな味ですか？,donna aji desu ka?,What does it taste like?
+356,気分,kibun,noun,"mood, feeling (きぶん)",今日は気分がいいです。,kyō wa kibun ga ii desu.,I feel good today.
+357,要る,iru,verb,to need (いる; often written in kana),袋は要りますか？,fukuro wa irimasu ka?,Do you need a bag?
+358,広い,hiroi,adj,"wide, spacious (ひろい)",広い部屋ですね。,hiroi heya desu ne.,What a spacious room.
+359,住む,sumu,verb,to live (in a place) (すむ),どこに住んでいますか？,doko ni sunde imasu ka?,Where do you live?
+360,歩く,aruku,verb,to walk (あるく),駅まで歩きましょう。,eki made arukimashō.,Let's walk to the station.
+361,痛い,itai,adj,painful; it hurts (いたい),お腹が痛いです。,onaka ga itai desu.,My stomach hurts.
+362,学生,gakusei,noun,student (がくせい),私は学生です。,watashi wa gakusei desu.,I'm a student.
+363,安心,anshin,noun,"relief, peace of mind (あんしん)",それを聞いて安心しました。,sore o kiite anshin shimashita.,That's a relief to hear.
+364,幸せ,shiawase,adj,happy (deeply) (しあわせ),今、とても幸せです。,"ima, totemo shiawase desu.",I'm very happy now.
+365,薬,kusuri,noun,medicine (くすり),薬を飲みましたか？,kusuri o nomimashita ka?,Did you take your medicine?
+366,笑う,warau,verb,"to laugh, smile (わらう)",みんなで笑いました。,minna de waraimashita.,We all laughed.
+367,右,migi,noun,right (みぎ),駅は右にあります。,eki wa migi ni arimasu.,The station is on the right.
+368,料理,ryōri,noun,cooking; dish (りょうり),日本料理を作ってみたいです。,nihon ryōri o tsukutte mitai desu.,I want to try making Japanese food.
+369,日本人,nihonjin,noun,Japanese person (にほんじん),日本人の友達がいます。,nihonjin no tomodachi ga imasu.,I have a Japanese friend.
+370,きっと,kitto,adv,"surely, I bet",きっと大丈夫ですよ。,kitto daijōbu desu yo.,I'm sure it'll be fine.
+371,大好き,daisuki,adj,"to love, really like (だいすき)",すしが大好きです。,sushi ga daisuki desu.,I love sushi.
+372,春,haru,noun,spring (はる),春に日本へ行きます。,haru ni nihon e ikimasu.,I'm going to Japan in spring.
+373,準備,junbi,noun,preparation (じゅんび),準備はできましたか？,junbi wa dekimashita ka?,Are you ready?
+374,働く,hataraku,verb,to work (はたらく),どこで働いていますか？,doko de hataraite imasu ka?,Where do you work?
+375,古い,furui,adj,old (things) (ふるい),このお寺は古いです。,kono otera wa furui desu.,This temple is old.
+376,今度,kondo,noun,next time; this coming (こんど),今度、一緒に行きましょう。,"kondo, issho ni ikimashō.",Let's go together next time.
+377,大切,taisetsu,adj,"important, precious (たいせつ)",これは大切な写真です。,kore wa taisetsu na shashin desu.,This is a precious photo.
+378,親,oya,noun,parent (おや),親と一緒に住んでいます。,oya to issho ni sunde imasu.,I live with my parents.
+379,予約,yoyaku,noun,reservation (よやく),予約はしていません。,yoyaku wa shite imasen.,I don't have a reservation.
+380,日本語,nihongo,noun,Japanese (language) (にほんご),日本語が上手になりたいです。,nihongo ga jōzu ni naritai desu.,I want to get good at Japanese.
+381,番号,bangō,noun,number (ばんごう),電話番号を教えてください。,denwa bangō o oshiete kudasai.,Can I have your phone number?
+382,近い,chikai,adj,"near, close (ちかい)",ホテルは駅から近いです。,hoteru wa eki kara chikai desu.,The hotel is close to the station.
+383,銀行,ginkō,noun,bank (ぎんこう),銀行は何時までですか？,ginkō wa nanji made desu ka?,How late is the bank open?
+384,小さい,chiisai,adj,small (ちいさい),小さいサイズはありますか？,chiisai saizu wa arimasu ka?,Do you have a small size?
+385,いっぱい,ippai,adv,full; a lot,お腹がいっぱいです。,onaka ga ippai desu.,I'm full.
+386,階,kai,noun,floor (counter) (かい),トイレは2階です。,toire wa nikai desu.,The restroom is on the second floor.
+387,例えば,tatoeba,adv,for example (たとえば),例えば、どんな料理ですか？,"tatoeba, donna ryōri desu ka?","For example, what kind of food?"
+388,どうぞ,dōzo,interj,"please, go ahead",どうぞ、座ってください。,"dōzo, suwatte kudasai.","Please, have a seat."
+389,スーパー,sūpā,noun,supermarket,スーパーで買い物をします。,sūpā de kaimono o shimasu.,I shop at the supermarket.
+390,肉,niku,noun,meat (にく),肉と魚、どちらが好きですか？,"niku to sakana, dochira ga suki desu ka?","Which do you prefer, meat or fish?"
+391,秋,aki,noun,"autumn, fall (あき)",秋の京都はきれいです。,aki no kyōto wa kirei desu.,Kyoto is beautiful in the fall.
+392,困る,komaru,verb,"to be in trouble, be stuck (こまる)",道が分からなくて、困っています。,"michi ga wakaranakute, komatte imasu.",I'm lost and don't know what to do.
+393,楽,raku,adj,"easy, comfortable (らく)",この仕事は楽です。,kono shigoto wa raku desu.,This job is easy.
+394,電車,densha,noun,train (でんしゃ),電車で行きます。,densha de ikimasu.,I'll go by train.
+395,ホテル,hoteru,noun,hotel,ホテルに荷物を置きました。,hoteru ni nimotsu o okimashita.,I left my bags at the hotel.
+396,素敵,suteki,adj,"lovely, wonderful (すてき)",素敵なお店ですね。,suteki na omise desu ne.,What a lovely shop.
+397,有名,yūmei,adj,famous (ゆうめい),この店は有名ですか？,kono mise wa yūmei desu ka?,Is this place famous?
+398,急ぐ,isogu,verb,to hurry (いそぐ),少し急いでください。,sukoshi isoide kudasai.,Please hurry a little.
+399,立つ,tatsu,verb,to stand (たつ),ここに立ってください。,koko ni tatte kudasai.,Please stand here.
+400,よろしく,yoroshiku,adv,regards; please treat me well,田中さんによろしく。,tanaka-san ni yoroshiku.,Say hi to Tanaka-san for me.
+401,ドル,doru,noun,dollar,ドルは使えますか？,doru wa tsukaemasu ka?,Can I use dollars?
+402,会議,kaigi,noun,meeting (かいぎ),今から会議です。,ima kara kaigi desu.,I have a meeting now.
+403,外国,gaikoku,noun,foreign country (がいこく),外国に住んだことがありますか？,gaikoku ni sunda koto ga arimasu ka?,Have you ever lived abroad?
+404,左,hidari,noun,left (ひだり),左に曲がってください。,hidari ni magatte kudasai.,Please turn left.
+405,雨,ame,noun,rain (あめ),明日は雨ですか？,ashita wa ame desu ka?,Will it rain tomorrow?
+406,食事,shokuji,noun,meal (しょくじ),一緒に食事しませんか？,issho ni shokuji shimasen ka?,Would you like to have a meal together?
+407,どういう,dō iu,adj,"what kind of, how",どういうことですか？,dō iu koto desu ka?,What do you mean?
+408,スマホ,sumaho,noun,smartphone,スマホで払えますか？,sumaho de haraemasu ka?,Can I pay with my phone?
+409,パン,pan,noun,bread,朝はパンを食べます。,asa wa pan o tabemasu.,I have bread in the morning.
+410,楽しむ,tanoshimu,verb,to enjoy (たのしむ),旅行を楽しんでください。,ryokō o tanoshinde kudasai.,Enjoy your trip.
+411,席,seki,noun,seat (せき),この席、いいですか？,"kono seki, ii desu ka?",Is this seat free?
+412,観光,kankō,noun,sightseeing (かんこう),観光で来ました。,kankō de kimashita.,I'm here for sightseeing.
+413,いくつ,ikutsu,adv,how many; how old,いくつ買いますか？,ikutsu kaimasu ka?,How many will you buy?
+414,旅行,ryokō,noun,"trip, travel (りょこう)",旅行はどうでしたか？,ryokō wa dō deshita ka?,How was your trip?
+415,趣味,shumi,noun,hobby (しゅみ),私の趣味は写真です。,watashi no shumi wa shashin desu.,My hobby is photography.
+416,おはよう,ohayō,interj,good morning (casual),おはよう！よく寝た？,ohayō! yoku neta?,Morning! Did you sleep well?
+417,おめでとう,omedetō,interj,congratulations,お誕生日おめでとうございます！,otanjōbi omedetō gozaimasu!,Happy birthday!
+418,コーヒー,kōhī,noun,coffee,コーヒーを一つお願いします。,kōhī o hitotsu onegai shimasu.,"One coffee, please."
+419,トイレ,toire,noun,"toilet, restroom",トイレを借りてもいいですか？,toire o karite mo ii desu ka?,May I use the restroom?
+420,失礼,shitsurei,noun,"rudeness; ""excuse me"" (しつれい)",では、失礼します。,"dewa, shitsurei shimasu.","Well, I'll be going now."
+421,優しい,yasashii,adj,"kind, gentle (やさしい)",みんな優しいです。,minna yasashii desu.,Everyone is kind.
+422,遅い,osoi,adj,late; slow (おそい),もう遅いですね。,mō osoi desu ne.,It's already late.
+423,おかげ,okage,noun,thanks to (you),先生のおかげです。,sensei no okage desu.,It's thanks to my teacher.
+424,練習,renshū,noun,practice (れんしゅう),毎日練習しています。,mainichi renshū shite imasu.,I practice every day.
+425,ちょうど,chōdo,adv,"exactly, just",ちょうどいいです。,chōdo ii desu.,It's just right.
+426,ゆっくり,yukkuri,adv,slowly; take your time,ゆっくりしてください。,yukkuri shite kudasai.,Please make yourself at home.
+427,会話,kaiwa,noun,conversation (かいわ),会話の練習をしたいです。,kaiwa no renshū o shitai desu.,I want to practice conversation.
+428,弟,otōto,noun,(my) younger brother (おとうと),弟は大学生です。,otōto wa daigakusei desu.,My younger brother is in college.
+429,横,yoko,noun,"side, next to (よこ)",駅の横にあります。,eki no yoko ni arimasu.,It's next to the station.
+430,いくら,ikura,adv,how much (price),一泊いくらですか？,ippaku ikura desu ka?,How much is it per night?
+431,普段,fudan,noun,"usually, normally (ふだん)",普段は何をしていますか？,fudan wa nani o shite imasu ka?,What do you usually do?
+432,びっくり,bikkuri,adv,surprised (びっくりする),大きい音にびっくりしました。,ōkii oto ni bikkuri shimashita.,The loud noise surprised me.
+433,兄,ani,noun,(my) older brother (あに),兄は東京に住んでいます。,ani wa tōkyō ni sunde imasu.,My older brother lives in Tokyo.
+434,冬,fuyu,noun,winter (ふゆ),冬は雪が多いです。,fuyu wa yuki ga ōi desu.,We get a lot of snow in winter.
+435,そろそろ,sorosoro,adv,soon; it's about time,そろそろ行きましょうか。,sorosoro ikimashō ka.,Shall we get going?
+436,なるほど,naruhodo,interj,"I see, that makes sense",なるほど、よく分かりました。,"naruhodo, yoku wakarimashita.","I see, that makes sense now."
+437,相談,sōdan,noun,"asking advice, talking over (そうだん)",ちょっと相談があります。,chotto sōdan ga arimasu.,Can I ask your advice on something?
+438,頼む,tanomu,verb,to ask (a favor); to order (たのむ),コーヒーを頼みました。,kōhī o tanomimashita.,I ordered a coffee.
+439,公園,kōen,noun,park (こうえん),公園を散歩しましょう。,kōen o sanpo shimashō.,Let's take a walk in the park.
+440,後ろ,ushiro,noun,"back, behind (うしろ)",後ろを見てください。,ushiro o mite kudasai.,Look behind you.
+441,いつか,itsuka,adv,someday,いつか日本に住みたいです。,itsuka nihon ni sumitai desu.,I want to live in Japan someday.
+442,さっき,sakki,adv,a moment ago,さっき駅に着きました。,sakki eki ni tsukimashita.,I just got to the station.
+443,ご飯,gohan,noun,cooked rice; meal (ごはん),ご飯を食べに行きましょう。,gohan o tabe ni ikimashō.,Let's go get something to eat.
+444,こんにちは,konnichiwa,interj,"hello, good afternoon",こんにちは、お元気ですか？,"konnichiwa, ogenki desu ka?","Hello, how are you?"
+445,しばらく,shibaraku,adv,a while,しばらく待ってください。,shibaraku matte kudasai.,Please wait a while.
+446,病気,byōki,noun,illness (びょうき),病気で休みました。,byōki de yasumimashita.,I was off sick.
+447,どうして,dōshite,adv,why,どうしてそう思いますか？,dōshite sō omoimasu ka?,Why do you think so?
+448,やっと,yatto,adv,"at last, finally",やっとホテルに着きました。,yatto hoteru ni tsukimashita.,We finally got to the hotel.
+449,休み,yasumi,noun,"day off, break, vacation (やすみ)",休みの日は何をしますか？,yasumi no hi wa nani o shimasu ka?,What do you do on your days off?
+450,値段,nedan,noun,price (ねだん),値段が高いですね。,nedan ga takai desu ne.,The price is high.
+451,別に,betsu ni,adv,(not) particularly (べつに),別に何もありません。,betsu ni nani mo arimasen.,Nothing in particular.
+452,週,shū,noun,week (しゅう),週に2回ジムに行きます。,shū ni nikai jimu ni ikimasu.,I go to the gym twice a week.
+453,ラーメン,rāmen,noun,ramen,ラーメンを食べに行きませんか？,rāmen o tabe ni ikimasen ka?,Want to go get ramen?
+454,午後,gogo,noun,"afternoon, p.m. (ごご)",午後3時に会いましょう。,gogo sanji ni aimashō.,Let's meet at 3 p.m.
+455,姉,ane,noun,(my) older sister (あね),姉が二人います。,ane ga futari imasu.,I have two older sisters.
+456,魚,sakana,noun,fish (さかな),魚が好きです。,sakana ga suki desu.,I like fish.
+457,案内,annai,noun,"guidance, showing around (あんない)",町を案内します。,machi o annai shimasu.,I'll show you around town.
+458,甘い,amai,adj,sweet (あまい),甘いものが好きです。,amai mono ga suki desu.,I like sweets.
+459,すみません,sumimasen,interj,excuse me; sorry; thank you,すみません、ちょっといいですか？,"sumimasen, chotto ii desu ka?","Excuse me, do you have a moment?"
+460,隣,tonari,noun,"next door, next to (となり)",隣に座ってもいいですか？,tonari ni suwatte mo ii desu ka?,May I sit next to you?
+461,便利,benri,adj,convenient (べんり),この駅は便利ですね。,kono eki wa benri desu ne.,This station is convenient.
+462,忙しい,isogashii,adj,busy (いそがしい),今週は忙しいです。,konshū wa isogashii desu.,I'm busy this week.
+463,もう少し,mō sukoshi,adv,a little more (もうすこし),もう少し安いのはありますか？,mō sukoshi yasui no wa arimasu ka?,Do you have something a bit cheaper?
+464,バイト,baito,noun,part-time job,学生の時、バイトをしていました。,"gakusei no toki, baito o shite imashita.",I had a part-time job as a student.
+465,ビール,bīru,noun,beer,ビールを二つください。,bīru o futatsu kudasai.,"Two beers, please."
+466,出身,shusshin,noun,"hometown, where you're from (しゅっしん)",アメリカ出身です。,amerika shusshin desu.,I'm from the US.
+467,約束,yakusoku,noun,promise; appointment (やくそく),明日、約束があります。,"ashita, yakusoku ga arimasu.",I have plans tomorrow.
+468,久しぶり,hisashiburi,adj,been a long time (ひさしぶり),久しぶりですね！,hisashiburi desu ne!,It's been a while!
+469,掃除,sōji,noun,cleaning (そうじ),週末に部屋を掃除しました。,shūmatsu ni heya o sōji shimashita.,I cleaned my room on the weekend.
+470,靴,kutsu,noun,shoes (くつ),ここで靴を脱いでください。,koko de kutsu o nuide kudasai.,Please take off your shoes here.
+471,短い,mijikai,adj,short (みじかい),休みが短いです。,yasumi ga mijikai desu.,My vacation is short.
+472,どうも,dōmo,interj,thanks; hi (casual),どうも、お久しぶりです。,"dōmo, ohisashiburi desu.","Hi, long time no see."
+473,お腹,onaka,noun,"stomach, belly (おなか)",お腹がすきました。,onaka ga sukimashita.,I'm hungry.
+474,得意,tokui,adj,good at (とくい),料理が得意です。,ryōri ga tokui desu.,I'm good at cooking.
+475,午前,gozen,noun,"morning, a.m. (ごぜん)",午前中は家にいます。,gozenchū wa ie ni imasu.,I'll be home in the morning.
+476,苦手,nigate,adj,bad at; not fond of (にがて),からいものが苦手です。,karai mono ga nigate desu.,I'm not good with spicy food.
+477,野菜,yasai,noun,vegetables (やさい),野菜をもっと食べたいです。,yasai o motto tabetai desu.,I want to eat more vegetables.
+478,悲しい,kanashii,adj,sad (かなしい),それは悲しいですね。,sore wa kanashii desu ne.,That's sad.
+479,注文,chūmon,noun,order (ちゅうもん),注文してもいいですか？,chūmon shite mo ii desu ka?,Can I order now?
+480,コンビニ,konbini,noun,convenience store,コンビニで買いました。,konbini de kaimashita.,I bought it at a convenience store.
+481,上手,jōzu,adj,"skilled, good at (じょうず)",日本語が上手ですね。,nihongo ga jōzu desu ne.,Your Japanese is good.
+482,去年,kyonen,noun,last year (きょねん),去年、日本に行きました。,"kyonen, nihon ni ikimashita.",I went to Japan last year.
+483,空港,kūkō,noun,airport (くうこう),空港までバスで行きます。,kūkō made basu de ikimasu.,I'll take the bus to the airport.
+484,上司,jōshi,noun,boss (じょうし),上司と話しました。,jōshi to hanashimashita.,I talked with my boss.
+485,都合,tsugō,noun,"convenience, schedule (つごう)",ご都合はどうですか？,gotsugō wa dō desu ka?,Does that work for you?
+486,寒い,samui,adj,cold (weather) (さむい),今日は寒いですね。,kyō wa samui desu ne.,It's cold today.
+487,天気,tenki,noun,weather (てんき),明日の天気はどうですか？,ashita no tenki wa dō desu ka?,What's the weather like tomorrow?
+488,暇,hima,adj,"free (time), not busy (ひま)",今、暇ですか？,"ima, hima desu ka?",Are you free now?
+489,両親,ryōshin,noun,parents (りょうしん),両親はアメリカにいます。,ryōshin wa amerika ni imasu.,My parents are in the US.
+490,今週,konshū,noun,this week (こんしゅう),今週の土曜日はどうですか？,konshū no doyōbi wa dō desu ka?,How about this Saturday?
+491,食べ物,tabemono,noun,food (たべもの),好きな食べ物は何ですか？,suki na tabemono wa nan desu ka?,What's your favorite food?
+492,荷物,nimotsu,noun,"luggage, bags (にもつ)",荷物が多いです。,nimotsu ga ōi desu.,I have a lot of luggage.
+493,買い物,kaimono,noun,shopping (かいもの),買い物に行きませんか？,kaimono ni ikimasen ka?,Want to go shopping?
+494,昼,hiru,noun,"noon, daytime (ひる)",昼ご飯を食べましたか？,hirugohan o tabemashita ka?,Have you had lunch?
+495,財布,saifu,noun,wallet (さいふ),財布をなくしました。,saifu o nakushimashita.,I lost my wallet.
+496,チケット,chiketto,noun,ticket,チケットを2枚ください。,chiketto o nimai kudasai.,"Two tickets, please."
+497,地図,chizu,noun,map (ちず),地図を見せてください。,chizu o misete kudasai.,Could you show me the map?
+498,お茶,ocha,noun,tea (おちゃ),お茶をどうぞ。,ocha o dōzo.,Here's some tea.
+499,来年,rainen,noun,next year (らいねん),来年また来ます。,rainen mata kimasu.,I'll come again next year.
+500,同僚,dōryō,noun,coworker (どうりょう),同僚と昼ご飯を食べます。,dōryō to hirugohan o tabemasu.,I have lunch with coworkers.

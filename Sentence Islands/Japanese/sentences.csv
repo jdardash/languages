@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hello.,こんにちは。,konnichiwa.,0,,0,SEED
+2,greetings,Good morning.,おはようございます。,ohayō gozaimasu.,0,,0,SEED
+3,greetings,Good evening.,こんばんは。,konbanwa.,0,,0,SEED
+4,greetings,Nice to meet you.,はじめまして。,hajimemashite.,0,,0,SEED
+5,greetings,Pleased to meet you (said after your name).,よろしくお願いします。,yoroshiku onegai shimasu.,0,,0,SEED
+6,greetings,How are you?,お元気ですか？,ogenki desu ka?,0,,0,ASK
+7,greetings,"I'm well, thanks for asking.",おかげさまで、元気です。,"okagesama de, genki desu.",0,,0,SEED
+8,greetings,How have things been lately?,最近どうですか？,saikin dō desu ka?,0,,0,ASK
+9,greetings,It's been a long time.,お久しぶりです。,ohisashiburi desu.,0,,0,SEED
+10,greetings,"Well then, see you tomorrow.",では、また明日。,"dewa, mata ashita.",0,,0,SEED
+11,learning,Please speak a little more slowly.,もう少しゆっくり話してください。,mō sukoshi yukkuri hanashite kudasai.,0,,0,SEED
+12,learning,Please say that once more.,もう一度言ってください。,mō ichido itte kudasai.,0,,0,SEED
+13,learning,What does this word mean?,この言葉はどういう意味ですか？,kono kotoba wa dō iu imi desu ka?,0,,0,ASK
+14,learning,How do you say this in Japanese?,これは日本語で何と言いますか？,kore wa nihongo de nan to iimasu ka?,0,,0,SEED
+15,learning,How do you read this?,これは何と読みますか？,kore wa nan to yomimasu ka?,0,,0,SEED
+16,learning,"Sorry, I didn't quite understand.",すみません、よく分かりませんでした。,"sumimasen, yoku wakarimasen deshita.",0,,0,SEED
+17,learning,I'm studying Japanese.,日本語を勉強しています。,nihongo o benkyō shite imasu.,0,,0,SEED
+18,learning,I'm learning so I can talk with Japanese people.,日本の人と話したくて、勉強しています。,"nihon no hito to hanashitakute, benkyō shite imasu.",0,,0,SEED
+19,learning,Please correct me if I get it wrong.,間違えたら、直してください。,"machigaetara, naoshite kudasai.",0,,0,SEED
+20,learning,How did you learn English?,英語はどうやって勉強しましたか？,eigo wa dō yatte benkyō shimashita ka?,0,,0,ASK
+21,about-me,I'm from the US.,アメリカから来ました。,amerika kara kimashita.,0,,0,SEED
+22,about-me,I like reading books.,本を読むのが好きです。,hon o yomu no ga suki desu.,0,,0,SEED
+23,about-me,This is my first time in Japan.,日本は初めてです。,nihon wa hajimete desu.,0,,0,SEED
+24,about-me,My hobby is cooking.,趣味は料理です。,shumi wa ryōri desu.,0,,0,SEED
+25,about-me,I like hiking.,ハイキングが好きです。,haikingu ga suki desu.,0,,0,SEED
+26,about-me,I love Japanese food.,日本の食べ物が大好きです。,nihon no tabemono ga daisuki desu.,0,,0,SEED
+27,about-me,My Japanese isn't good yet.,日本語はまだ下手です。,nihongo wa mada heta desu.,0,,0,SEED
+28,about-me,Where are you from?,ご出身はどちらですか？,goshusshin wa dochira desu ka?,0,,0,ASK
+29,about-me,What are your hobbies?,趣味は何ですか？,shumi wa nan desu ka?,0,,0,ASK
+30,about-me,Do you have any brothers or sisters?,ご兄弟はいますか？,gokyōdai wa imasu ka?,0,,0,ASK
+31,food,Thank you for the food (said before eating).,いただきます。,itadakimasu.,0,,0,SEED
+32,food,Thank you for the meal (said after eating).,ごちそうさまでした。,gochisōsama deshita.,0,,0,SEED
+33,food,This is really delicious.,とてもおいしいです。,totemo oishii desu.,0,,0,SEED
+34,food,What do you recommend?,おすすめは何ですか？,osusume wa nan desu ka?,0,,0,ASK
+35,food,What is this dish called?,これは何という料理ですか？,kore wa nan to iu ryōri desu ka?,0,,0,ASK
+36,food,I can't eat meat.,肉は食べられません。,niku wa taberaremasen.,0,,0,SEED
+37,food,"Water, please.",お水をください。,omizu o kudasai.,0,,0,SEED
+38,food,"The check, please.",お会計をお願いします。,okaikei o onegai shimasu.,0,,0,SEED
+39,food,What Japanese food do you like?,好きな日本料理は何ですか？,suki na nihon ryōri wa nan desu ka?,0,,0,ASK
+40,food,How do you make it?,どうやって作りますか？,dō yatte tsukurimasu ka?,0,,0,ASK
+41,directions,"Excuse me, where is the station?",すみません、駅はどこですか？,"sumimasen, eki wa doko desu ka?",0,,0,ASK
+42,directions,Where is the restroom?,トイレはどこですか？,toire wa doko desu ka?,0,,0,SEED
+43,directions,Is it far from here?,ここから遠いですか？,koko kara tōi desu ka?,0,,0,SEED
+44,directions,About how many minutes on foot?,歩いて何分ぐらいですか？,aruite nanpun gurai desu ka?,0,,0,SEED
+45,directions,How do I get there?,どうやって行けばいいですか？,dō yatte ikeba ii desu ka?,0,,0,ASK
+46,directions,Is it straight ahead?,まっすぐですか？,massugu desu ka?,0,,0,SEED
+47,directions,Turn right over there.,あそこを右に曲がってください。,asoko o migi ni magatte kudasai.,0,,0,SEED
+48,directions,Could you show me on the map?,地図で教えてもらえますか？,chizu de oshiete moraemasu ka?,0,,0,SEED
+49,directions,Does this train go to Shinjuku?,この電車は新宿に行きますか？,kono densha wa shinjuku ni ikimasu ka?,0,,0,SEED
+50,directions,I'm lost.,道に迷いました。,michi ni mayoimashita.,0,,0,SEED
+51,shopping,How much is this?,これはいくらですか？,kore wa ikura desu ka?,0,,0,SEED
+52,shopping,I'll take this one.,これをください。,kore o kudasai.,0,,0,SEED
+53,shopping,I'm just looking.,見ているだけです。,mite iru dake desu.,0,,0,SEED
+54,shopping,Do you have a slightly bigger one?,もう少し大きいのはありますか？,mō sukoshi ōkii no wa arimasu ka?,0,,0,SEED
+55,shopping,Can I try it on?,試着してもいいですか？,shichaku shite mo ii desu ka?,0,,0,SEED
+56,shopping,Can I pay by card?,カードで払えますか？,kādo de haraemasu ka?,0,,0,SEED
+57,shopping,I don't need a bag.,袋は要りません。,fukuro wa irimasen.,0,,0,SEED
+58,shopping,Which one do you recommend?,どれがおすすめですか？,dore ga osusume desu ka?,0,,0,ASK
+59,shopping,Do you have it in another color?,ほかの色はありますか？,hoka no iro wa arimasu ka?,0,,0,SEED
+60,shopping,What's a popular souvenir in Japan?,日本で人気のおみやげは何ですか？,nihon de ninki no omiyage wa nan desu ka?,0,,0,ASK
+61,time,What time is it now?,今何時ですか？,ima nanji desu ka?,0,,0,SEED
+62,time,Let's meet at three.,3時に会いましょう。,sanji ni aimashō.,0,,0,SEED
+63,time,What time does it start?,何時に始まりますか？,nanji ni hajimarimasu ka?,0,,0,SEED
+64,time,Until what time is the shop open?,お店は何時までですか？,omise wa nanji made desu ka?,0,,0,SEED
+65,time,What day of the week is it today?,今日は何曜日ですか？,kyō wa nan'yōbi desu ka?,0,,0,SEED
+66,time,When is your birthday?,誕生日はいつですか？,tanjōbi wa itsu desu ka?,0,,0,ASK
+67,time,I'll be a little late.,少し遅れます。,sukoshi okuremasu.,0,,0,SEED
+68,time,Sorry I'm late.,すみません、遅くなりました。,"sumimasen, osoku narimashita.",0,,0,SEED
+69,time,I get up at seven every morning.,毎朝7時に起きます。,maiasa shichiji ni okimasu.,0,,0,SEED
+70,time,What time works for you?,何時ごろが都合がいいですか？,nanji goro ga tsugō ga ii desu ka?,0,,0,ASK
+71,plans,What are you doing this weekend?,週末は何をしますか？,shūmatsu wa nani o shimasu ka?,0,,0,ASK
+72,plans,Are you free tomorrow?,明日は暇ですか？,ashita wa hima desu ka?,0,,0,SEED
+73,plans,Would you like to go together?,一緒に行きませんか？,issho ni ikimasen ka?,0,,0,SEED
+74,plans,"Sounds good, let's go.",いいですね、行きましょう。,"ii desu ne, ikimashō.",0,,0,SEED
+75,plans,"Sorry, that day doesn't work for me.",すみません、その日は都合が悪いです。,"sumimasen, sono hi wa tsugō ga warui desu.",0,,0,SEED
+76,plans,How about next Saturday?,来週の土曜日はどうですか？,raishū no doyōbi wa dō desu ka?,0,,0,SEED
+77,plans,Where and what time shall we meet?,どこで何時に会いましょうか？,doko de nanji ni aimashō ka?,0,,0,SEED
+78,plans,Are you going anywhere for summer vacation?,夏休みはどこかに行きますか？,natsuyasumi wa dokoka ni ikimasu ka?,0,,0,ASK
+79,plans,I'm planning to go to Japan next year.,来年、日本に行くつもりです。,"rainen, nihon ni iku tsumori desu.",0,,0,SEED
+80,plans,I'm looking forward to it.,楽しみにしています。,tanoshimi ni shite imasu.,0,,0,SEED
+81,feelings,I'm so happy.,とてもうれしいです。,totemo ureshii desu.,0,,0,SEED
+82,feelings,I'm a little tired.,ちょっと疲れました。,chotto tsukaremashita.,0,,0,SEED
+83,feelings,That was fun.,楽しかったです。,tanoshikatta desu.,0,,0,SEED
+84,feelings,Are you okay?,大丈夫ですか？,daijōbu desu ka?,0,,0,SEED
+85,feelings,Please don't worry.,心配しないでください。,shinpai shinaide kudasai.,0,,0,SEED
+86,feelings,I was surprised.,びっくりしました。,bikkuri shimashita.,0,,0,SEED
+87,feelings,That's too bad.,残念です。,zannen desu.,0,,0,SEED
+88,feelings,I'm glad to hear that.,よかったですね。,yokatta desu ne.,0,,0,SEED
+89,feelings,Has anything fun happened lately?,最近、何か楽しいことはありましたか？,"saikin, nanika tanoshii koto wa arimashita ka?",0,,0,ASK
+90,feelings,How was your day?,今日はどうでしたか？,kyō wa dō deshita ka?,0,,0,ASK
+91,work,What do you do for work?,お仕事は何をされていますか？,oshigoto wa nani o sarete imasu ka?,0,,0,ASK
+92,work,I'm an office worker.,会社員です。,kaishain desu.,0,,0,SEED
+93,work,Work was busy today.,今日は仕事が忙しかったです。,kyō wa shigoto ga isogashikatta desu.,0,,0,SEED
+94,work,I'm off tomorrow.,明日は休みです。,ashita wa yasumi desu.,0,,0,SEED
+95,work,Thanks for your hard work (said to coworkers).,お疲れさまです。,otsukaresama desu.,0,,0,SEED
+96,work,Excuse me for leaving first (said leaving work).,お先に失礼します。,osaki ni shitsurei shimasu.,0,,0,SEED
+97,work,What time does the meeting start?,会議は何時からですか？,kaigi wa nanji kara desu ka?,0,,0,SEED
+98,work,What do you enjoy most about your job?,仕事で一番楽しいことは何ですか？,shigoto de ichiban tanoshii koto wa nan desu ka?,0,,0,ASK
+99,work,Could you help me a little?,少し手伝ってもらえますか？,sukoshi tetsudatte moraemasu ka?,0,,0,SEED
+100,work,I'll send it by email.,メールで送ります。,mēru de okurimasu.,0,,0,SEED
+101,travel,"I'd like to check in, please.",チェックインをお願いします。,chekkuin o onegai shimasu.,0,,0,SEED
+102,travel,Could you hold my luggage?,荷物を預かってもらえますか？,nimotsu o azukatte moraemasu ka?,0,,0,SEED
+103,travel,How long does it take to the airport?,空港までどのぐらいかかりますか？,kūkō made dono gurai kakarimasu ka?,0,,0,SEED
+104,travel,Are there any places you recommend around here?,この近くにおすすめの場所はありますか？,kono chikaku ni osusume no basho wa arimasu ka?,0,,0,ASK
+105,travel,Could you take a picture for me?,写真を撮ってもらえますか？,shashin o totte moraemasu ka?,0,,0,SEED
+106,travel,Where can I buy a ticket?,切符はどこで買えますか？,kippu wa doko de kaemasu ka?,0,,0,SEED
+107,travel,Just one person.,一人です。,hitori desu.,0,,0,SEED
+108,travel,Do you have an English menu?,英語のメニューはありますか？,eigo no menyū wa arimasu ka?,0,,0,SEED
+109,travel,Where's your favorite place in Japan?,日本でどこが一番好きですか？,nihon de doko ga ichiban suki desu ka?,0,,0,ASK
+110,travel,I'd like to come back again.,また来たいです。,mata kitai desu.,0,,0,SEED
+111,small-talk,"It's hot today, huh?",今日は暑いね。,kyō wa atsui ne.,0,,0,SEED
+112,small-talk,"Nice weather, isn't it?",いい天気だね。,ii tenki da ne.,0,,0,SEED
+113,small-talk,Have you been busy lately?,最近、忙しい？,"saikin, isogashii?",0,,0,ASK
+114,small-talk,What did you do on the weekend?,週末、何してた？,"shūmatsu, nani shiteta?",0,,0,ASK
+115,small-talk,That sounds nice!,それ、いいね！,"sore, ii ne!",0,,0,SEED
+116,small-talk,Really?,本当に？,hontō ni?,0,,0,SEED
+117,small-talk,"Oh, I see.",そうなんだ。,sō na n da.,0,,0,SEED
+118,small-talk,Did anything interesting happen?,何か面白いことあった？,nanika omoshiroi koto atta?,0,,0,ASK
+119,small-talk,Let's do it next time.,また今度ね。,mata kondo ne.,0,,0,SEED
+120,small-talk,"Okay, see you!",じゃあ、またね。,"jā, mata ne.",0,,0,SEED

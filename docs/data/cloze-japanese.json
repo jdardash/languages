@@ -1,0 +1,3246 @@
+{
+ "language": "japanese",
+ "bcp47": "ja-JP",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "日本____車はいいです。",
+   "answer": "の",
+   "en": "Japanese cars are good.",
+   "gloss": "of, 's (links nouns)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "7時____起きます。",
+   "answer": "に",
+   "en": "I get up at seven.",
+   "gloss": "to, at, in (place, time, target)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "東京____大きいですね。",
+   "answer": "は",
+   "en": "Tokyo is big, isn't it?",
+   "gloss": "topic marker, \"as for\" (said wa)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "日本語____好きです。",
+   "answer": "が",
+   "en": "I like Japanese.",
+   "gloss": "subject marker; also \"but\""
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "水____飲みます。",
+   "answer": "を",
+   "en": "I drink water.",
+   "gloss": "object marker (said o)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "駅____会いましょう。",
+   "answer": "で",
+   "en": "Let's meet at the station.",
+   "gloss": "at, in (where it happens); by, with"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "友達____映画を見ました。",
+   "answer": "と",
+   "en": "I saw a movie with a friend.",
+   "gloss": "and (between nouns); with"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "今日は時間が____。",
+   "answer": "ない",
+   "en": "I don't have time today.",
+   "gloss": "not; there isn't (plain negative)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "明日は休み____。",
+   "answer": "だ",
+   "en": "Tomorrow is a day off.",
+   "gloss": "is, am, are (plain form of desu)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "私____行きます。",
+   "answer": "も",
+   "en": "I'm going too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "毎朝コーヒーを飲み____。",
+   "answer": "ます",
+   "en": "I drink coffee every morning.",
+   "gloss": "polite verb ending"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "日本人です____？",
+   "answer": "か",
+   "en": "Are you Japanese?",
+   "gloss": "question marker at the end of a sentence"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "今日は暑い____。",
+   "answer": "です",
+   "en": "It's hot today.",
+   "gloss": "is, am, are (polite)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "アメリカ____来ました。",
+   "answer": "から",
+   "en": "I came from the US.",
+   "gloss": "from; because"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "おいしいです____。",
+   "answer": "よ",
+   "en": "It's delicious, you know.",
+   "gloss": "sentence ending: \"I'm telling you\""
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "大切な____を忘れました。",
+   "answer": "こと",
+   "en": "I forgot something important.",
+   "gloss": "thing, matter (abstract)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "いい天気です____。",
+   "answer": "ね",
+   "en": "Nice weather, isn't it?",
+   "gloss": "sentence ending: \"right?\", \"isn't it?\""
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "もう____度お願いします。",
+   "answer": "一",
+   "en": "One more time, please.",
+   "gloss": "one (いち); 1 in times and prices"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "日本の____は親切ですね。",
+   "answer": "人",
+   "en": "Japanese people are kind.",
+   "gloss": "person (ひと)"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "ここは____店ですね。",
+   "answer": "いい",
+   "en": "This is a nice place.",
+   "gloss": "good, nice (also よい)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "その____は暇です。",
+   "answer": "日",
+   "en": "I'm free that day.",
+   "gloss": "day; sun (ひ)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "私も____思います。",
+   "answer": "そう",
+   "en": "I think so too.",
+   "gloss": "so, like that"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "日本に行き____です。",
+   "answer": "たい",
+   "en": "I want to go to Japan.",
+   "gloss": "want to (after a verb stem)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "____本は面白いです。",
+   "answer": "この",
+   "en": "This book is interesting.",
+   "gloss": "this (before a noun)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "明日は雨だ____。",
+   "answer": "って",
+   "en": "They say it'll rain tomorrow.",
+   "gloss": "casual quote marker: \"they say\""
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "高い____、おいしいです。",
+   "answer": "けど",
+   "en": "It's pricey, but delicious.",
+   "gloss": "but, although (casual)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "____は何ですか？",
+   "answer": "これ",
+   "en": "What is this?",
+   "gloss": "this (thing near me)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____を食べますか？",
+   "answer": "何",
+   "en": "What will you have?",
+   "gloss": "what (なに, なん)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "今____はいい年でした。",
+   "answer": "年",
+   "en": "This was a good year.",
+   "gloss": "year; age (とし)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "何か冷たい____を飲みたいです。",
+   "answer": "もの",
+   "en": "I want something cold to drink.",
+   "gloss": "thing (physical)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "____かばんはいくらですか？",
+   "answer": "その",
+   "en": "How much is that bag?",
+   "gloss": "that (before a noun, near you)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "一つ____ください。",
+   "answer": "だけ",
+   "en": "Just one, please.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "5時____働きます。",
+   "answer": "まで",
+   "en": "I work until five.",
+   "gloss": "until; as far as"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "今日は____が明るいですね。",
+   "answer": "月",
+   "en": "The moon is bright tonight.",
+   "gloss": "moon; month (つき)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____は何ですか？",
+   "answer": "それ",
+   "en": "What's that?",
+   "gloss": "that (thing near you)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "かばんの____に何がありますか？",
+   "answer": "中",
+   "en": "What's in the bag?",
+   "gloss": "inside, middle (なか)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "____はアメリカ人です。",
+   "answer": "私",
+   "en": "I'm American.",
+   "gloss": "I, me (わたし)"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "家族の____に働いています。",
+   "answer": "ため",
+   "en": "I work for my family.",
+   "gloss": "for the sake of; because of"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____、ちょっと高いです。",
+   "answer": "でも",
+   "en": "But it's a little expensive.",
+   "gloss": "but, however"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "____、何時ですか？",
+   "answer": "今",
+   "en": "What time is it now?",
+   "gloss": "now (いま)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "どこ____行きますか？",
+   "answer": "へ",
+   "en": "Where are you going?",
+   "gloss": "to, toward (said e)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "こっちの____がいいです。",
+   "answer": "方",
+   "en": "This one is better.",
+   "gloss": "side, direction; the one (ほう)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "田中____は先生です。",
+   "answer": "さん",
+   "en": "Mr. Tanaka is a teacher.",
+   "gloss": "Mr., Ms. (after a name)"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "雨な____、家にいます。",
+   "answer": "ので",
+   "en": "It's raining, so I'm staying in.",
+   "gloss": "because, so (soft, polite)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "____で何をしたいですか？",
+   "answer": "日本",
+   "en": "What do you want to do in Japan?",
+   "gloss": "Japan (にほん)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "すしやラーメン____が好きです。",
+   "answer": "など",
+   "en": "I like sushi, ramen and so on.",
+   "gloss": "and so on, such as"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____で作りました。",
+   "answer": "自分",
+   "en": "I made it myself.",
+   "gloss": "oneself (じぶん)"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "仕事の____で飲みに行きませんか？",
+   "answer": "後",
+   "en": "Want to get a drink after work?",
+   "gloss": "after, later (あと)"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "日本は____ですか？",
+   "answer": "どう",
+   "en": "How do you like Japan?",
+   "gloss": "how, what about"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "電車はバス____速いです。",
+   "answer": "より",
+   "en": "The train is faster than the bus.",
+   "gloss": "than"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "週末は映画____見ます。",
+   "answer": "とか",
+   "en": "On weekends I watch movies and stuff.",
+   "gloss": "things like, or (casual list)"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "駅の____で会いましょう。",
+   "answer": "前",
+   "en": "Let's meet in front of the station.",
+   "gloss": "front; before (まえ)"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "____をつけてください。",
+   "answer": "気",
+   "en": "Please take care.",
+   "gloss": "spirit, mood, attention (き)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "今、____がありますか？",
+   "answer": "時間",
+   "en": "Do you have time now?",
+   "gloss": "time, hours (じかん)"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "1時間____かかります。",
+   "answer": "くらい",
+   "en": "It takes about an hour.",
+   "gloss": "about, around (amount)"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "私____はアメリカから来ました。",
+   "answer": "たち",
+   "en": "We came from the US.",
+   "gloss": "plural for people (as in 私たち)"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "____が痛いです。",
+   "answer": "目",
+   "en": "My eyes hurt.",
+   "gloss": "eye (め)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "____来てください。",
+   "answer": "また",
+   "en": "Please come again.",
+   "gloss": "again; also"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "____昼ご飯を食べました。",
+   "answer": "もう",
+   "en": "I already had lunch.",
+   "gloss": "already; (any) more"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "メニューを____。",
+   "answer": "ください",
+   "en": "The menu, please.",
+   "gloss": "please give me; please do"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "その____は面白いですね。",
+   "answer": "話",
+   "en": "That's an interesting story.",
+   "gloss": "talk, story (はなし)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "東京は人が____ですね。",
+   "answer": "多い",
+   "en": "Tokyo has a lot of people.",
+   "gloss": "many, a lot (おおい)"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____で晩ご飯を食べます。",
+   "answer": "家",
+   "en": "I eat dinner at home.",
+   "gloss": "house, home (いえ)"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "あと5____で着きます。",
+   "answer": "分",
+   "en": "I'll be there in five minutes.",
+   "gloss": "minute (ふん)"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "これは500____です。",
+   "answer": "円",
+   "en": "This is 500 yen.",
+   "gloss": "yen (えん)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "____に座ってもいいですか？",
+   "answer": "ここ",
+   "en": "May I sit here?",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "日本の音楽が____です。",
+   "answer": "好き",
+   "en": "I like Japanese music.",
+   "gloss": "liked; to like (すき)"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "____に何かありますか？",
+   "answer": "他",
+   "en": "Is there anything else?",
+   "gloss": "other, else (ほか)"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "静かな____が好きです。",
+   "answer": "ところ",
+   "en": "I like quiet places.",
+   "gloss": "place; point (in time)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "雨____ですね。",
+   "answer": "みたい",
+   "en": "It looks like rain.",
+   "gloss": "seems like, like"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "新しい靴が____です。",
+   "answer": "欲しい",
+   "en": "I want new shoes.",
+   "gloss": "to want (a thing) (ほしい)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "これは____のかばんですか？",
+   "answer": "誰",
+   "en": "Whose bag is this?",
+   "gloss": "who (だれ)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "机の____にあります。",
+   "answer": "上",
+   "en": "It's on the desk.",
+   "gloss": "top, above, on (うえ)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "日本は2____目です。",
+   "answer": "回",
+   "en": "This is my second time in Japan.",
+   "gloss": "times (counter) (かい)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "音楽を____のが好きです。",
+   "answer": "聞く",
+   "en": "I like listening to music.",
+   "gloss": "to hear, listen; to ask (きく)"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "手伝ってくれて、____。",
+   "answer": "ありがとう",
+   "en": "Thanks for helping me.",
+   "gloss": "thank you"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "いい____ですね。",
+   "answer": "感じ",
+   "en": "That looks good.",
+   "gloss": "feeling, impression (かんじ)"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "____待ってください。",
+   "answer": "ちょっと",
+   "en": "Please wait a moment.",
+   "gloss": "a little; a bit (softens a no)"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "____は何ですか？",
+   "answer": "あれ",
+   "en": "What's that over there?",
+   "gloss": "that (over there)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "予約は____ですか？",
+   "answer": "必要",
+   "en": "Do I need a reservation?",
+   "gloss": "necessary (ひつよう)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "____で写真を撮りましょう。",
+   "answer": "みんな",
+   "en": "Let's all take a photo together.",
+   "gloss": "everyone"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "____がもうありません。",
+   "answer": "お金",
+   "en": "I'm out of money.",
+   "gloss": "money (おかね)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "いえ、____ことはありません。",
+   "answer": "そんな",
+   "en": "Oh no, not at all.",
+   "gloss": "that kind of, such"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "これは1____円です。",
+   "answer": "万",
+   "en": "This is 10,000 yen.",
+   "gloss": "ten thousand (まん)"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "____はどう思いますか？",
+   "answer": "あなた",
+   "en": "What do you think?",
+   "gloss": "you (often avoided; use the name)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "____、そうですか。",
+   "answer": "ああ",
+   "en": "Oh, I see.",
+   "gloss": "ah, oh"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "この____を読みましたか？",
+   "answer": "本",
+   "en": "Have you read this book?",
+   "gloss": "book (ほん)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "____も行きたいです。",
+   "answer": "僕",
+   "en": "I want to go too.",
+   "gloss": "I, me (casual, used mostly by men)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "____ここに来ます。",
+   "answer": "よく",
+   "en": "I come here often.",
+   "gloss": "often; well"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "1000円____ありません。",
+   "answer": "しか",
+   "en": "I only have 1,000 yen.",
+   "gloss": "only (with a negative verb)"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "____は楽しいです。",
+   "answer": "仕事",
+   "en": "My job is fun.",
+   "gloss": "work, job (しごと)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "____店は初めてです。",
+   "answer": "こんな",
+   "en": "I've never seen a place like this.",
+   "gloss": "this kind of, like this"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "旅行____話しましょう。",
+   "answer": "について",
+   "en": "Let's talk about the trip.",
+   "gloss": "about, concerning"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "私も____ものをください。",
+   "answer": "同じ",
+   "en": "I'll have the same.",
+   "gloss": "same (おなじ)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "今日は天気が____ですね。",
+   "answer": "悪い",
+   "en": "The weather is bad today.",
+   "gloss": "bad (わるい)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "____食べていません。",
+   "answer": "まだ",
+   "en": "I haven't eaten yet.",
+   "gloss": "still; not yet"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "子供の____、よく泳ぎました。",
+   "answer": "時",
+   "en": "I swam a lot as a kid.",
+   "gloss": "time, when (とき)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "____を洗ってください。",
+   "answer": "手",
+   "en": "Please wash your hands.",
+   "gloss": "hand (て)"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "それは____ですね！",
+   "answer": "すごい",
+   "en": "That's amazing!",
+   "gloss": "amazing; very"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "____、家に帰りました。",
+   "answer": "そして",
+   "en": "And then I went home.",
+   "gloss": "and then, and also"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "____は何をしますか？",
+   "answer": "今日",
+   "en": "What are you doing today?",
+   "gloss": "today (きょう)"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "____へどうぞ。",
+   "answer": "こちら",
+   "en": "This way, please.",
+   "gloss": "this way; this (polite)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "どこの____から来ましたか？",
+   "answer": "国",
+   "en": "Which country are you from?",
+   "gloss": "country (くに)"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "____で降りますか？",
+   "answer": "どこ",
+   "en": "Where do I get off?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "____ありがとうございます。",
+   "answer": "本当に",
+   "en": "Thank you so much.",
+   "gloss": "really, truly (ほんとうに)"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "____で行きましょう。",
+   "answer": "車",
+   "en": "Let's go by car.",
+   "gloss": "car (くるま)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "あの____の人は誰ですか？",
+   "answer": "女",
+   "en": "Who is that woman?",
+   "gloss": "woman, female (おんな)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "____の人が来ました。",
+   "answer": "男",
+   "en": "A man came.",
+   "gloss": "man, male (おとこ)"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "____店はおいしいですよ。",
+   "answer": "あの",
+   "en": "That place over there is good.",
+   "gloss": "that (over there); also \"um\""
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "駅と銀行の____にあります。",
+   "answer": "間",
+   "en": "It's between the station and the bank.",
+   "gloss": "between; during (あいだ)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "____、眠いです。",
+   "answer": "なんか",
+   "en": "I'm kind of sleepy.",
+   "gloss": "something; kind of (casual)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "____が二人います。",
+   "answer": "子供",
+   "en": "I have two children.",
+   "gloss": "child (こども)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "____の駅で降ります。",
+   "answer": "次",
+   "en": "I'm getting off at the next station.",
+   "gloss": "next (つぎ)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "ちょっと____ですね。",
+   "answer": "高い",
+   "en": "It's a bit expensive.",
+   "gloss": "expensive; tall, high (たかい)"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "娘は5____です。",
+   "answer": "歳",
+   "en": "My daughter is five.",
+   "gloss": "years old (さい)"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "今____行きます。",
+   "answer": "すぐ",
+   "en": "I'll be right there.",
+   "gloss": "right away, soon"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "今日は____ですね。",
+   "answer": "早い",
+   "en": "You're early today.",
+   "gloss": "early; fast (はやい)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____、いいですよ。",
+   "answer": "まあ",
+   "en": "Well, that's fine.",
+   "gloss": "well, I guess"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "____が分かりません。",
+   "answer": "意味",
+   "en": "I don't understand what it means.",
+   "gloss": "meaning (いみ)"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "____で待っていてください。",
+   "answer": "そこ",
+   "en": "Please wait there.",
+   "gloss": "there (near you)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "____に食べませんか？",
+   "answer": "一緒",
+   "en": "Shall we eat together?",
+   "gloss": "together (いっしょ)"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "____は私の友達です。",
+   "answer": "彼",
+   "en": "He's my friend.",
+   "gloss": "he; boyfriend (かれ)"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "3時____に着きます。",
+   "answer": "頃",
+   "en": "I'll arrive around three.",
+   "gloss": "around (a time); days (ころ, ごろ)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "ここで写真は____です。",
+   "answer": "だめ",
+   "en": "No photos here.",
+   "gloss": "no good, not allowed"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "どうもありがとう____。",
+   "answer": "ございます",
+   "en": "Thank you very much.",
+   "gloss": "to be, have (very polite)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "____ゆっくりお願いします。",
+   "answer": "もっと",
+   "en": "Slower, please.",
+   "gloss": "more"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "この____は何時までですか？",
+   "answer": "店",
+   "en": "How late is this place open?",
+   "gloss": "shop, restaurant (みせ)"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "今日は____一日でした。",
+   "answer": "長い",
+   "en": "Today was a long day.",
+   "gloss": "long (ながい)"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "お____にどうぞ。",
+   "answer": "先",
+   "en": "After you.",
+   "gloss": "ahead; earlier, first (さき)"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "____を撮ってもいいですか？",
+   "answer": "写真",
+   "en": "May I take a photo?",
+   "gloss": "photo (しゃしん)"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "朝、____を洗います。",
+   "answer": "顔",
+   "en": "I wash my face in the morning.",
+   "gloss": "face (かお)"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "この犬、____ですね。",
+   "answer": "かわいい",
+   "en": "This dog is so cute.",
+   "gloss": "cute"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "一つ____があります。",
+   "answer": "お願い",
+   "en": "I have a favor to ask.",
+   "gloss": "request, favor (おねがい)"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "____まで電車で行きます。",
+   "answer": "会社",
+   "en": "I take the train to work.",
+   "gloss": "company, office (かいしゃ)"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "____、忙しいです。",
+   "answer": "最近",
+   "en": "I've been busy lately.",
+   "gloss": "recently, these days (さいきん)"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "____、これにします。",
+   "answer": "やっぱり",
+   "en": "I'll take this one after all.",
+   "gloss": "as expected; after all"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "静かな____ですね。",
+   "answer": "町",
+   "en": "It's a quiet town.",
+   "gloss": "town (まち)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "____月に日本へ行きます。",
+   "answer": "十",
+   "en": "I'm going to Japan in October.",
+   "gloss": "ten (じゅう); 10 in times and prices"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "ここで____休みましょう。",
+   "answer": "少し",
+   "en": "Let's rest here a little.",
+   "gloss": "a little (すこし)"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "____が痛いです。",
+   "answer": "頭",
+   "en": "I have a headache.",
+   "gloss": "head (あたま)"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "それは____ですか？",
+   "answer": "本当",
+   "en": "Is that true?",
+   "gloss": "truth; real (ほんとう)"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "____ありがとうございます。",
+   "answer": "いつも",
+   "en": "Thanks, as always.",
+   "gloss": "always, usually"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "____楽しかったです。",
+   "answer": "とても",
+   "en": "It was a lot of fun.",
+   "gloss": "very"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "これを____ください。",
+   "answer": "一つ",
+   "en": "One of these, please.",
+   "gloss": "one (thing) (ひとつ)"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "お____は何ですか？",
+   "answer": "名前",
+   "en": "What's your name?",
+   "gloss": "name (なまえ)"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "机の____にかばんがあります。",
+   "answer": "下",
+   "en": "There's a bag under the desk.",
+   "gloss": "under, below (した)"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "ここはいい____ですね。",
+   "answer": "場所",
+   "en": "This is a nice spot.",
+   "gloss": "place (ばしょ)"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "これが____です。",
+   "answer": "最後",
+   "en": "This is the last one.",
+   "gloss": "last, the end (さいご)"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "これが____好きです。",
+   "answer": "一番",
+   "en": "I like this one best.",
+   "gloss": "most, number one (いちばん)"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "はい、____です。",
+   "answer": "大丈夫",
+   "en": "Yes, I'm okay.",
+   "gloss": "okay, all right (だいじょうぶ)"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "この____は知りません。",
+   "answer": "言葉",
+   "en": "I don't know this word.",
+   "gloss": "word, language (ことば)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "日本の____をよく見ます。",
+   "answer": "映画",
+   "en": "I often watch Japanese movies.",
+   "gloss": "movie (えいが)"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "____は難しかったです。",
+   "answer": "最初",
+   "en": "It was hard at first.",
+   "gloss": "first, beginning (さいしょ)"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "この映画は____です。",
+   "answer": "面白い",
+   "en": "This movie is good.",
+   "gloss": "interesting, funny (おもしろい)"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "____に気をつけてください。",
+   "answer": "体",
+   "en": "Take care of yourself.",
+   "gloss": "body; health (からだ)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "____は日本人です。",
+   "answer": "彼女",
+   "en": "She's Japanese.",
+   "gloss": "she; girlfriend (かのじょ)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "____まで歩いて10分です。",
+   "answer": "駅",
+   "en": "It's a ten-minute walk to the station.",
+   "gloss": "station (えき)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "____食べてください。",
+   "answer": "たくさん",
+   "en": "Please eat a lot.",
+   "gloss": "a lot, many"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "今日は風が____ですね。",
+   "answer": "強い",
+   "en": "It's windy today.",
+   "gloss": "strong (つよい)"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "____しないでください。",
+   "answer": "無理",
+   "en": "Don't push yourself.",
+   "gloss": "impossible; too much (むり)"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____を買いたいです。",
+   "answer": "水",
+   "en": "I want to buy some water.",
+   "gloss": "water (みず)"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "____日本に来たんですか？",
+   "answer": "なぜ",
+   "en": "Why did you come to Japan?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "____ありがとうございました。",
+   "answer": "いろいろ",
+   "en": "Thanks for everything.",
+   "gloss": "various"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "これは____の値段ですか？",
+   "answer": "普通",
+   "en": "Is this a normal price?",
+   "gloss": "normal, usual (ふつう)"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "すしを____食べました。",
+   "answer": "初めて",
+   "en": "I had sushi for the first time.",
+   "gloss": "for the first time (はじめて)"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "____まで歩いて行きます。",
+   "answer": "学校",
+   "en": "I walk to school.",
+   "gloss": "school (がっこう)"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "今日は____の日でした。",
+   "answer": "最高",
+   "en": "Today was the best day.",
+   "gloss": "the best, great (さいこう)"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "この料理は____です。",
+   "answer": "簡単",
+   "en": "This dish is easy.",
+   "gloss": "easy, simple (かんたん)"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "____にまた来ます。",
+   "answer": "絶対",
+   "en": "I'll definitely come again.",
+   "gloss": "definitely, absolutely (ぜったい)"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "____、私が行きます。",
+   "answer": "はい",
+   "en": "Yes, I'll go.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "____駅ですね。",
+   "answer": "大きい",
+   "en": "What a big station.",
+   "gloss": "big (おおきい)"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "何____が好きですか？",
+   "answer": "色",
+   "en": "What color do you like?",
+   "gloss": "color (いろ)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "____、質問があります。",
+   "answer": "先生",
+   "en": "Sensei, I have a question.",
+   "gloss": "teacher; doctor (せんせい)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "____がいいですね。",
+   "answer": "気持ち",
+   "en": "This feels nice.",
+   "gloss": "feeling (きもち)"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "____仕事はどうですか？",
+   "answer": "新しい",
+   "en": "How's your new job?",
+   "gloss": "new (あたらしい)"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "____一人で食べました。",
+   "answer": "全部",
+   "en": "I ate it all by myself.",
+   "gloss": "all, everything (ぜんぶ)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "____は寒いです。",
+   "answer": "夜",
+   "en": "It's cold at night.",
+   "gloss": "night (よる)"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "この____をまっすぐ行ってください。",
+   "answer": "道",
+   "en": "Go straight along this road.",
+   "gloss": "road, way (みち)"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "____がいいですか？",
+   "answer": "どれ",
+   "en": "Which one is good?",
+   "gloss": "which one"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "____大丈夫です。",
+   "answer": "たぶん",
+   "en": "It's probably fine.",
+   "gloss": "probably, maybe"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "地震は____です。",
+   "answer": "怖い",
+   "en": "Earthquakes are scary.",
+   "gloss": "scary; afraid (こわい)"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____はあまり見ません。",
+   "answer": "テレビ",
+   "en": "I don't watch much TV.",
+   "gloss": "TV"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "____は寒いですよ。",
+   "answer": "外",
+   "en": "It's cold outside.",
+   "gloss": "outside (そと)"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "____していますか？",
+   "answer": "結婚",
+   "en": "Are you married?",
+   "gloss": "marriage (けっこん)"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "____バスに乗りますか？",
+   "answer": "どの",
+   "en": "Which bus do I take?",
+   "gloss": "which (before a noun)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "____時間がありません。",
+   "answer": "あまり",
+   "en": "I don't have much time.",
+   "gloss": "not very (with a negative)"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "____、大丈夫です。",
+   "answer": "いえ",
+   "en": "No, I'm fine.",
+   "gloss": "no (polite)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____日本に来たかったです。",
+   "answer": "ずっと",
+   "en": "I've always wanted to come to Japan.",
+   "gloss": "all along; by far"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "____と一緒に来ました。",
+   "answer": "友達",
+   "en": "I came with a friend.",
+   "gloss": "friend (ともだち)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "____いいですよ。",
+   "answer": "もちろん",
+   "en": "Of course, that's fine.",
+   "gloss": "of course"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "今日は____暑いですね。",
+   "answer": "かなり",
+   "en": "It's pretty hot today.",
+   "gloss": "quite, fairly"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____音楽が好きですか？",
+   "answer": "どんな",
+   "en": "What kind of music do you like?",
+   "gloss": "what kind of"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "____がいいですか？",
+   "answer": "どちら",
+   "en": "Which would you prefer?",
+   "gloss": "which; where (polite)"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "これは____書きます。",
+   "answer": "こう",
+   "en": "You write this one like this.",
+   "gloss": "like this, this way"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "それは____でしたね。",
+   "answer": "大変",
+   "en": "That must have been tough.",
+   "gloss": "hard, tough; very (たいへん)"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "____何もしませんでした。",
+   "answer": "特に",
+   "en": "I didn't do anything special.",
+   "gloss": "especially (とくに)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "____時もありますね。",
+   "answer": "そういう",
+   "en": "That happens sometimes.",
+   "gloss": "that kind of"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "____遅れたんですか？",
+   "answer": "なんで",
+   "en": "Why were you late?",
+   "gloss": "why (casual)"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "景色が____ですね。",
+   "answer": "きれい",
+   "en": "The view is beautiful.",
+   "gloss": "pretty; clean"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "____来てください。",
+   "answer": "ぜひ",
+   "en": "Please be sure to come.",
+   "gloss": "by all means, definitely"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "あとで____します。",
+   "answer": "電話",
+   "en": "I'll call you later.",
+   "gloss": "phone; phone call (でんわ)"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "____寝てください。",
+   "answer": "ちゃんと",
+   "en": "Make sure you get some sleep.",
+   "gloss": "properly, as you should"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "今日の____を見ましたか？",
+   "answer": "ニュース",
+   "en": "Did you see today's news?",
+   "gloss": "news"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "週末は何か____がありますか？",
+   "answer": "予定",
+   "en": "Do you have plans this weekend?",
+   "gloss": "plan, schedule (よてい)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "____、また来ます。",
+   "answer": "明日",
+   "en": "I'll come again tomorrow.",
+   "gloss": "tomorrow (あした)"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "友達を____します。",
+   "answer": "紹介",
+   "en": "Let me introduce my friend.",
+   "gloss": "introduction (しょうかい)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "いいえ、____です。",
+   "answer": "結構",
+   "en": "No, thank you.",
+   "gloss": "quite; \"no, thanks\" (けっこう)"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "____！本当に？",
+   "answer": "うそ",
+   "en": "No way! Really?",
+   "gloss": "lie; \"no way!\""
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "____日本に来ましたか？",
+   "answer": "いつ",
+   "en": "When did you come to Japan?",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "遅れて____。",
+   "answer": "ごめんなさい",
+   "en": "Sorry I'm late.",
+   "gloss": "I'm sorry"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "____よろしくお願いします。",
+   "answer": "これから",
+   "en": "I look forward to working with you.",
+   "gloss": "from now on; now"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "____、ここは海でした。",
+   "answer": "昔",
+   "en": "Long ago, this was the sea.",
+   "gloss": "long ago, the old days (むかし)"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "____は何を食べますか？",
+   "answer": "朝",
+   "en": "What do you eat in the morning?",
+   "gloss": "morning (あさ)"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "____毎日歩きます。",
+   "answer": "ほとんど",
+   "en": "I walk almost every day.",
+   "gloss": "almost, mostly"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "____が好きです。",
+   "answer": "猫",
+   "en": "I like cats.",
+   "gloss": "cat (ねこ)"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "____、いいよ。",
+   "answer": "うん",
+   "en": "Yeah, sure.",
+   "gloss": "yeah (casual yes)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "____は4人です。",
+   "answer": "家族",
+   "en": "There are four of us in my family.",
+   "gloss": "family (かぞく)"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "____はどこですか？",
+   "answer": "部屋",
+   "en": "Where is the room?",
+   "gloss": "room (へや)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "____は海に行きます。",
+   "answer": "夏",
+   "en": "In summer I go to the beach.",
+   "gloss": "summer (なつ)"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "____を話せますか？",
+   "answer": "英語",
+   "en": "Can you speak English?",
+   "gloss": "English (えいご)"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "このラーメンは____です。",
+   "answer": "おいしい",
+   "en": "This ramen is delicious.",
+   "gloss": "delicious, tasty"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "____、日本語を勉強しています。",
+   "answer": "だから",
+   "en": "That's why I'm studying Japanese.",
+   "gloss": "so, that's why"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "____で日本語を勉強しました。",
+   "answer": "大学",
+   "en": "I studied Japanese in college.",
+   "gloss": "university, college (だいがく)"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "____してもいいですか？",
+   "answer": "質問",
+   "en": "May I ask a question?",
+   "gloss": "question (しつもん)"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "今日は人が____ですね。",
+   "answer": "少ない",
+   "en": "There aren't many people today.",
+   "gloss": "few, little (すくない)"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "____が痛いです。",
+   "answer": "足",
+   "en": "My feet hurt.",
+   "gloss": "foot, leg (あし)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "また____します。",
+   "answer": "連絡",
+   "en": "I'll be in touch.",
+   "gloss": "contact, getting in touch (れんらく)"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "家族が一番____です。",
+   "answer": "大事",
+   "en": "Family matters most.",
+   "gloss": "important, precious (だいじ)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "____日本語を勉強しています。",
+   "answer": "毎日",
+   "en": "I study Japanese every day.",
+   "gloss": "every day (まいにち)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "____が大好きです。",
+   "answer": "音楽",
+   "en": "I love music.",
+   "gloss": "music (おんがく)"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "会えて____です。",
+   "answer": "うれしい",
+   "en": "I'm happy to see you.",
+   "gloss": "happy, glad"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "____はどこですか？",
+   "answer": "病院",
+   "en": "Where is the hospital?",
+   "gloss": "hospital, clinic (びょういん)"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "漢字は____です。",
+   "answer": "難しい",
+   "en": "Kanji are hard.",
+   "gloss": "difficult (むずかしい)"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "____、初めてです。",
+   "answer": "実は",
+   "en": "Actually, it's my first time.",
+   "gloss": "actually, to tell the truth (じつは)"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "旅行が____です。",
+   "answer": "楽しみ",
+   "en": "I'm looking forward to the trip.",
+   "gloss": "something to look forward to (たのしみ)"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "____旅行が好きです。",
+   "answer": "海外",
+   "en": "I like traveling abroad.",
+   "gloss": "overseas, abroad (かいがい)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "毎朝、____と散歩します。",
+   "answer": "犬",
+   "en": "I walk my dog every morning.",
+   "gloss": "dog (いぬ)"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "____、ありがとうございました。",
+   "answer": "皆さん",
+   "en": "Thank you, everyone.",
+   "gloss": "everyone (polite) (みなさん)"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "____は料理が上手です。",
+   "answer": "母",
+   "en": "My mother is a good cook.",
+   "gloss": "(my) mother (はは)"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "____がきれいですね。",
+   "answer": "海",
+   "en": "The sea is beautiful.",
+   "gloss": "sea, ocean (うみ)"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "2____日本にいます。",
+   "answer": "週間",
+   "en": "I'll be in Japan for two weeks.",
+   "gloss": "weeks (counter) (しゅうかん)"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "この____を知っていますか？",
+   "answer": "歌",
+   "en": "Do you know this song?",
+   "gloss": "song (うた)"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "____、また明日。",
+   "answer": "じゃあ",
+   "en": "Okay, see you tomorrow.",
+   "gloss": "well then, so (casual)"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "日本語は____分かりません。",
+   "answer": "全然",
+   "en": "I don't understand Japanese at all.",
+   "gloss": "(not) at all (ぜんぜん)"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "____円札しかありません。",
+   "answer": "千",
+   "en": "I only have a 1,000-yen bill.",
+   "gloss": "thousand (せん)"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "____にコンビニはありますか？",
+   "answer": "近く",
+   "en": "Is there a convenience store nearby?",
+   "gloss": "nearby (ちかく)"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "____、そうです。",
+   "answer": "ええ",
+   "en": "Yes, that's right.",
+   "gloss": "yes (soft)"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "____を読みました。",
+   "answer": "メール",
+   "en": "I read your email.",
+   "gloss": "email; text message"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "____は会社員です。",
+   "answer": "父",
+   "en": "My father works at a company.",
+   "gloss": "(my) father (ちち)"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "____、ホテルに行きます。",
+   "answer": "まず",
+   "en": "First, I'll go to the hotel.",
+   "gloss": "first, first of all"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "____、日本に行きます。",
+   "answer": "今年",
+   "en": "I'm going to Japan this year.",
+   "gloss": "this year (ことし)"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "ちょっと____です。",
+   "answer": "心配",
+   "en": "I'm a little worried.",
+   "gloss": "worry (しんぱい)"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "____は何をしましたか？",
+   "answer": "昨日",
+   "en": "What did you do yesterday?",
+   "gloss": "yesterday (きのう)"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "日本の歴史に____があります。",
+   "answer": "興味",
+   "en": "I'm interested in Japanese history.",
+   "gloss": "interest (きょうみ)"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "____は飲みますか？",
+   "answer": "お酒",
+   "en": "Do you drink?",
+   "gloss": "alcohol; sake (おさけ)"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "____停はどこですか？",
+   "answer": "バス",
+   "en": "Where is the bus stop?",
+   "gloss": "bus"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "子供たちは____です。",
+   "answer": "元気",
+   "en": "The kids are doing well.",
+   "gloss": "well, energetic (げんき)"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "____ですが、行けません。",
+   "answer": "残念",
+   "en": "Unfortunately, I can't go.",
+   "gloss": "too bad, a shame (ざんねん)"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "車の____ができますか？",
+   "answer": "運転",
+   "en": "Can you drive?",
+   "gloss": "driving (うんてん)"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "____は楽しいです。",
+   "answer": "勉強",
+   "en": "Studying is fun.",
+   "gloss": "study (べんきょう)"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "新しい____を買いました。",
+   "answer": "服",
+   "en": "I bought new clothes.",
+   "gloss": "clothes (ふく)"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "駅は____ですか？",
+   "answer": "遠い",
+   "en": "Is the station far?",
+   "gloss": "far (とおい)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "____な食べ物はありますか？",
+   "answer": "嫌い",
+   "en": "Is there any food you don't like?",
+   "gloss": "disliked; to dislike (きらい)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "来年また来る____です。",
+   "answer": "つもり",
+   "en": "I plan to come again next year.",
+   "gloss": "intention, plan"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "____ビールをください。",
+   "answer": "とりあえず",
+   "en": "A beer to start, please.",
+   "gloss": "for now, to start with"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "バスが____来ません。",
+   "answer": "なかなか",
+   "en": "The bus just isn't coming.",
+   "gloss": "quite; (not) easily"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "____時間があれば、来てください。",
+   "answer": "もし",
+   "en": "If you have time, please come.",
+   "gloss": "if, in case"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "この店は____ですね。",
+   "answer": "安い",
+   "en": "This place is cheap.",
+   "gloss": "cheap (やすい)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "____のが好きです。",
+   "answer": "こういう",
+   "en": "I like this kind of thing.",
+   "gloss": "this kind of"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "どんな____ですか？",
+   "answer": "味",
+   "en": "What does it taste like?",
+   "gloss": "taste, flavor (あじ)"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "今日は____がいいです。",
+   "answer": "気分",
+   "en": "I feel good today.",
+   "gloss": "mood, feeling (きぶん)"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "____部屋ですね。",
+   "answer": "広い",
+   "en": "What a spacious room.",
+   "gloss": "wide, spacious (ひろい)"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "お腹が____です。",
+   "answer": "痛い",
+   "en": "My stomach hurts.",
+   "gloss": "painful; it hurts (いたい)"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "私は____です。",
+   "answer": "学生",
+   "en": "I'm a student.",
+   "gloss": "student (がくせい)"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "それを聞いて____しました。",
+   "answer": "安心",
+   "en": "That's a relief to hear.",
+   "gloss": "relief, peace of mind (あんしん)"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "今、とても____です。",
+   "answer": "幸せ",
+   "en": "I'm very happy now.",
+   "gloss": "happy (deeply) (しあわせ)"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "____を飲みましたか？",
+   "answer": "薬",
+   "en": "Did you take your medicine?",
+   "gloss": "medicine (くすり)"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "駅は____にあります。",
+   "answer": "右",
+   "en": "The station is on the right.",
+   "gloss": "right (みぎ)"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "日本____を作ってみたいです。",
+   "answer": "料理",
+   "en": "I want to try making Japanese food.",
+   "gloss": "cooking; dish (りょうり)"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "____の友達がいます。",
+   "answer": "日本人",
+   "en": "I have a Japanese friend.",
+   "gloss": "Japanese person (にほんじん)"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "____大丈夫ですよ。",
+   "answer": "きっと",
+   "en": "I'm sure it'll be fine.",
+   "gloss": "surely, I bet"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "すしが____です。",
+   "answer": "大好き",
+   "en": "I love sushi.",
+   "gloss": "to love, really like (だいすき)"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "____に日本へ行きます。",
+   "answer": "春",
+   "en": "I'm going to Japan in spring.",
+   "gloss": "spring (はる)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "____はできましたか？",
+   "answer": "準備",
+   "en": "Are you ready?",
+   "gloss": "preparation (じゅんび)"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "このお寺は____です。",
+   "answer": "古い",
+   "en": "This temple is old.",
+   "gloss": "old (things) (ふるい)"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "____、一緒に行きましょう。",
+   "answer": "今度",
+   "en": "Let's go together next time.",
+   "gloss": "next time; this coming (こんど)"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "これは____な写真です。",
+   "answer": "大切",
+   "en": "This is a precious photo.",
+   "gloss": "important, precious (たいせつ)"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "____と一緒に住んでいます。",
+   "answer": "親",
+   "en": "I live with my parents.",
+   "gloss": "parent (おや)"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "____はしていません。",
+   "answer": "予約",
+   "en": "I don't have a reservation.",
+   "gloss": "reservation (よやく)"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "____が上手になりたいです。",
+   "answer": "日本語",
+   "en": "I want to get good at Japanese.",
+   "gloss": "Japanese (language) (にほんご)"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "電話____を教えてください。",
+   "answer": "番号",
+   "en": "Can I have your phone number?",
+   "gloss": "number (ばんごう)"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "ホテルは駅から____です。",
+   "answer": "近い",
+   "en": "The hotel is close to the station.",
+   "gloss": "near, close (ちかい)"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "____は何時までですか？",
+   "answer": "銀行",
+   "en": "How late is the bank open?",
+   "gloss": "bank (ぎんこう)"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "____サイズはありますか？",
+   "answer": "小さい",
+   "en": "Do you have a small size?",
+   "gloss": "small (ちいさい)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "お腹が____です。",
+   "answer": "いっぱい",
+   "en": "I'm full.",
+   "gloss": "full; a lot"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "トイレは2____です。",
+   "answer": "階",
+   "en": "The restroom is on the second floor.",
+   "gloss": "floor (counter) (かい)"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "____、どんな料理ですか？",
+   "answer": "例えば",
+   "en": "For example, what kind of food?",
+   "gloss": "for example (たとえば)"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "____、座ってください。",
+   "answer": "どうぞ",
+   "en": "Please, have a seat.",
+   "gloss": "please, go ahead"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "____で買い物をします。",
+   "answer": "スーパー",
+   "en": "I shop at the supermarket.",
+   "gloss": "supermarket"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "____と魚、どちらが好きですか？",
+   "answer": "肉",
+   "en": "Which do you prefer, meat or fish?",
+   "gloss": "meat (にく)"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "____の京都はきれいです。",
+   "answer": "秋",
+   "en": "Kyoto is beautiful in the fall.",
+   "gloss": "autumn, fall (あき)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "この仕事は____です。",
+   "answer": "楽",
+   "en": "This job is easy.",
+   "gloss": "easy, comfortable (らく)"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "____で行きます。",
+   "answer": "電車",
+   "en": "I'll go by train.",
+   "gloss": "train (でんしゃ)"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "____に荷物を置きました。",
+   "answer": "ホテル",
+   "en": "I left my bags at the hotel.",
+   "gloss": "hotel"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "____なお店ですね。",
+   "answer": "素敵",
+   "en": "What a lovely shop.",
+   "gloss": "lovely, wonderful (すてき)"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "この店は____ですか？",
+   "answer": "有名",
+   "en": "Is this place famous?",
+   "gloss": "famous (ゆうめい)"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "田中さんに____。",
+   "answer": "よろしく",
+   "en": "Say hi to Tanaka-san for me.",
+   "gloss": "regards; please treat me well"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "____は使えますか？",
+   "answer": "ドル",
+   "en": "Can I use dollars?",
+   "gloss": "dollar"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "今から____です。",
+   "answer": "会議",
+   "en": "I have a meeting now.",
+   "gloss": "meeting (かいぎ)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____に住んだことがありますか？",
+   "answer": "外国",
+   "en": "Have you ever lived abroad?",
+   "gloss": "foreign country (がいこく)"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "____に曲がってください。",
+   "answer": "左",
+   "en": "Please turn left.",
+   "gloss": "left (ひだり)"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "明日は____ですか？",
+   "answer": "雨",
+   "en": "Will it rain tomorrow?",
+   "gloss": "rain (あめ)"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "一緒に____しませんか？",
+   "answer": "食事",
+   "en": "Would you like to have a meal together?",
+   "gloss": "meal (しょくじ)"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "____ことですか？",
+   "answer": "どういう",
+   "en": "What do you mean?",
+   "gloss": "what kind of, how"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "____で払えますか？",
+   "answer": "スマホ",
+   "en": "Can I pay with my phone?",
+   "gloss": "smartphone"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "朝は____を食べます。",
+   "answer": "パン",
+   "en": "I have bread in the morning.",
+   "gloss": "bread"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "この____、いいですか？",
+   "answer": "席",
+   "en": "Is this seat free?",
+   "gloss": "seat (せき)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "____で来ました。",
+   "answer": "観光",
+   "en": "I'm here for sightseeing.",
+   "gloss": "sightseeing (かんこう)"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "____買いますか？",
+   "answer": "いくつ",
+   "en": "How many will you buy?",
+   "gloss": "how many; how old"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "____はどうでしたか？",
+   "answer": "旅行",
+   "en": "How was your trip?",
+   "gloss": "trip, travel (りょこう)"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "私の____は写真です。",
+   "answer": "趣味",
+   "en": "My hobby is photography.",
+   "gloss": "hobby (しゅみ)"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "____！よく寝た？",
+   "answer": "おはよう",
+   "en": "Morning! Did you sleep well?",
+   "gloss": "good morning (casual)"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "お誕生日____ございます！",
+   "answer": "おめでとう",
+   "en": "Happy birthday!",
+   "gloss": "congratulations"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "____を一つお願いします。",
+   "answer": "コーヒー",
+   "en": "One coffee, please.",
+   "gloss": "coffee"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "____を借りてもいいですか？",
+   "answer": "トイレ",
+   "en": "May I use the restroom?",
+   "gloss": "toilet, restroom"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "では、____します。",
+   "answer": "失礼",
+   "en": "Well, I'll be going now.",
+   "gloss": "rudeness; \"excuse me\" (しつれい)"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "みんな____です。",
+   "answer": "優しい",
+   "en": "Everyone is kind.",
+   "gloss": "kind, gentle (やさしい)"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "もう____ですね。",
+   "answer": "遅い",
+   "en": "It's already late.",
+   "gloss": "late; slow (おそい)"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "先生の____です。",
+   "answer": "おかげ",
+   "en": "It's thanks to my teacher.",
+   "gloss": "thanks to (you)"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "毎日____しています。",
+   "answer": "練習",
+   "en": "I practice every day.",
+   "gloss": "practice (れんしゅう)"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "____いいです。",
+   "answer": "ちょうど",
+   "en": "It's just right.",
+   "gloss": "exactly, just"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "____してください。",
+   "answer": "ゆっくり",
+   "en": "Please make yourself at home.",
+   "gloss": "slowly; take your time"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "____の練習をしたいです。",
+   "answer": "会話",
+   "en": "I want to practice conversation.",
+   "gloss": "conversation (かいわ)"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "____は大学生です。",
+   "answer": "弟",
+   "en": "My younger brother is in college.",
+   "gloss": "(my) younger brother (おとうと)"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "駅の____にあります。",
+   "answer": "横",
+   "en": "It's next to the station.",
+   "gloss": "side, next to (よこ)"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "一泊____ですか？",
+   "answer": "いくら",
+   "en": "How much is it per night?",
+   "gloss": "how much (price)"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "____は何をしていますか？",
+   "answer": "普段",
+   "en": "What do you usually do?",
+   "gloss": "usually, normally (ふだん)"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "大きい音に____しました。",
+   "answer": "びっくり",
+   "en": "The loud noise surprised me.",
+   "gloss": "surprised (びっくりする)"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "____は東京に住んでいます。",
+   "answer": "兄",
+   "en": "My older brother lives in Tokyo.",
+   "gloss": "(my) older brother (あに)"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "____は雪が多いです。",
+   "answer": "冬",
+   "en": "We get a lot of snow in winter.",
+   "gloss": "winter (ふゆ)"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "____行きましょうか。",
+   "answer": "そろそろ",
+   "en": "Shall we get going?",
+   "gloss": "soon; it's about time"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "____、よく分かりました。",
+   "answer": "なるほど",
+   "en": "I see, that makes sense now.",
+   "gloss": "I see, that makes sense"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "ちょっと____があります。",
+   "answer": "相談",
+   "en": "Can I ask your advice on something?",
+   "gloss": "asking advice, talking over (そうだん)"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "____を散歩しましょう。",
+   "answer": "公園",
+   "en": "Let's take a walk in the park.",
+   "gloss": "park (こうえん)"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "____を見てください。",
+   "answer": "後ろ",
+   "en": "Look behind you.",
+   "gloss": "back, behind (うしろ)"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "____日本に住みたいです。",
+   "answer": "いつか",
+   "en": "I want to live in Japan someday.",
+   "gloss": "someday"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "____駅に着きました。",
+   "answer": "さっき",
+   "en": "I just got to the station.",
+   "gloss": "a moment ago"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "____を食べに行きましょう。",
+   "answer": "ご飯",
+   "en": "Let's go get something to eat.",
+   "gloss": "cooked rice; meal (ごはん)"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "____、お元気ですか？",
+   "answer": "こんにちは",
+   "en": "Hello, how are you?",
+   "gloss": "hello, good afternoon"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "____待ってください。",
+   "answer": "しばらく",
+   "en": "Please wait a while.",
+   "gloss": "a while"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "____で休みました。",
+   "answer": "病気",
+   "en": "I was off sick.",
+   "gloss": "illness (びょうき)"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "____そう思いますか？",
+   "answer": "どうして",
+   "en": "Why do you think so?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "____ホテルに着きました。",
+   "answer": "やっと",
+   "en": "We finally got to the hotel.",
+   "gloss": "at last, finally"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "____の日は何をしますか？",
+   "answer": "休み",
+   "en": "What do you do on your days off?",
+   "gloss": "day off, break, vacation (やすみ)"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "____が高いですね。",
+   "answer": "値段",
+   "en": "The price is high.",
+   "gloss": "price (ねだん)"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "____何もありません。",
+   "answer": "別に",
+   "en": "Nothing in particular.",
+   "gloss": "(not) particularly (べつに)"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "____に2回ジムに行きます。",
+   "answer": "週",
+   "en": "I go to the gym twice a week.",
+   "gloss": "week (しゅう)"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____を食べに行きませんか？",
+   "answer": "ラーメン",
+   "en": "Want to go get ramen?",
+   "gloss": "ramen"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "____3時に会いましょう。",
+   "answer": "午後",
+   "en": "Let's meet at 3 p.m.",
+   "gloss": "afternoon, p.m. (ごご)"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "____が二人います。",
+   "answer": "姉",
+   "en": "I have two older sisters.",
+   "gloss": "(my) older sister (あね)"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "____が好きです。",
+   "answer": "魚",
+   "en": "I like fish.",
+   "gloss": "fish (さかな)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "町を____します。",
+   "answer": "案内",
+   "en": "I'll show you around town.",
+   "gloss": "guidance, showing around (あんない)"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "____ものが好きです。",
+   "answer": "甘い",
+   "en": "I like sweets.",
+   "gloss": "sweet (あまい)"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "____、ちょっといいですか？",
+   "answer": "すみません",
+   "en": "Excuse me, do you have a moment?",
+   "gloss": "excuse me; sorry; thank you"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "____に座ってもいいですか？",
+   "answer": "隣",
+   "en": "May I sit next to you?",
+   "gloss": "next door, next to (となり)"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "この駅は____ですね。",
+   "answer": "便利",
+   "en": "This station is convenient.",
+   "gloss": "convenient (べんり)"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "今週は____です。",
+   "answer": "忙しい",
+   "en": "I'm busy this week.",
+   "gloss": "busy (いそがしい)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "____安いのはありますか？",
+   "answer": "もう少し",
+   "en": "Do you have something a bit cheaper?",
+   "gloss": "a little more (もうすこし)"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "学生の時、____をしていました。",
+   "answer": "バイト",
+   "en": "I had a part-time job as a student.",
+   "gloss": "part-time job"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "____を二つください。",
+   "answer": "ビール",
+   "en": "Two beers, please.",
+   "gloss": "beer"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "アメリカ____です。",
+   "answer": "出身",
+   "en": "I'm from the US.",
+   "gloss": "hometown, where you're from (しゅっしん)"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "明日、____があります。",
+   "answer": "約束",
+   "en": "I have plans tomorrow.",
+   "gloss": "promise; appointment (やくそく)"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "____ですね！",
+   "answer": "久しぶり",
+   "en": "It's been a while!",
+   "gloss": "been a long time (ひさしぶり)"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "週末に部屋を____しました。",
+   "answer": "掃除",
+   "en": "I cleaned my room on the weekend.",
+   "gloss": "cleaning (そうじ)"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "ここで____を脱いでください。",
+   "answer": "靴",
+   "en": "Please take off your shoes here.",
+   "gloss": "shoes (くつ)"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "休みが____です。",
+   "answer": "短い",
+   "en": "My vacation is short.",
+   "gloss": "short (みじかい)"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____、お久しぶりです。",
+   "answer": "どうも",
+   "en": "Hi, long time no see.",
+   "gloss": "thanks; hi (casual)"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "____がすきました。",
+   "answer": "お腹",
+   "en": "I'm hungry.",
+   "gloss": "stomach, belly (おなか)"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "料理が____です。",
+   "answer": "得意",
+   "en": "I'm good at cooking.",
+   "gloss": "good at (とくい)"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "____中は家にいます。",
+   "answer": "午前",
+   "en": "I'll be home in the morning.",
+   "gloss": "morning, a.m. (ごぜん)"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "からいものが____です。",
+   "answer": "苦手",
+   "en": "I'm not good with spicy food.",
+   "gloss": "bad at; not fond of (にがて)"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "____をもっと食べたいです。",
+   "answer": "野菜",
+   "en": "I want to eat more vegetables.",
+   "gloss": "vegetables (やさい)"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "それは____ですね。",
+   "answer": "悲しい",
+   "en": "That's sad.",
+   "gloss": "sad (かなしい)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "____してもいいですか？",
+   "answer": "注文",
+   "en": "Can I order now?",
+   "gloss": "order (ちゅうもん)"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "____で買いました。",
+   "answer": "コンビニ",
+   "en": "I bought it at a convenience store.",
+   "gloss": "convenience store"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "日本語が____ですね。",
+   "answer": "上手",
+   "en": "Your Japanese is good.",
+   "gloss": "skilled, good at (じょうず)"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "____、日本に行きました。",
+   "answer": "去年",
+   "en": "I went to Japan last year.",
+   "gloss": "last year (きょねん)"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "____までバスで行きます。",
+   "answer": "空港",
+   "en": "I'll take the bus to the airport.",
+   "gloss": "airport (くうこう)"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____と話しました。",
+   "answer": "上司",
+   "en": "I talked with my boss.",
+   "gloss": "boss (じょうし)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "ご____はどうですか？",
+   "answer": "都合",
+   "en": "Does that work for you?",
+   "gloss": "convenience, schedule (つごう)"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "今日は____ですね。",
+   "answer": "寒い",
+   "en": "It's cold today.",
+   "gloss": "cold (weather) (さむい)"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "明日の____はどうですか？",
+   "answer": "天気",
+   "en": "What's the weather like tomorrow?",
+   "gloss": "weather (てんき)"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "今、____ですか？",
+   "answer": "暇",
+   "en": "Are you free now?",
+   "gloss": "free (time), not busy (ひま)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "____はアメリカにいます。",
+   "answer": "両親",
+   "en": "My parents are in the US.",
+   "gloss": "parents (りょうしん)"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "____の土曜日はどうですか？",
+   "answer": "今週",
+   "en": "How about this Saturday?",
+   "gloss": "this week (こんしゅう)"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "好きな____は何ですか？",
+   "answer": "食べ物",
+   "en": "What's your favorite food?",
+   "gloss": "food (たべもの)"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "____が多いです。",
+   "answer": "荷物",
+   "en": "I have a lot of luggage.",
+   "gloss": "luggage, bags (にもつ)"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "____に行きませんか？",
+   "answer": "買い物",
+   "en": "Want to go shopping?",
+   "gloss": "shopping (かいもの)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "____ご飯を食べましたか？",
+   "answer": "昼",
+   "en": "Have you had lunch?",
+   "gloss": "noon, daytime (ひる)"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "____をなくしました。",
+   "answer": "財布",
+   "en": "I lost my wallet.",
+   "gloss": "wallet (さいふ)"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "____を2枚ください。",
+   "answer": "チケット",
+   "en": "Two tickets, please.",
+   "gloss": "ticket"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "____を見せてください。",
+   "answer": "地図",
+   "en": "Could you show me the map?",
+   "gloss": "map (ちず)"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "____をどうぞ。",
+   "answer": "お茶",
+   "en": "Here's some tea.",
+   "gloss": "tea (おちゃ)"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "____また来ます。",
+   "answer": "来年",
+   "en": "I'll come again next year.",
+   "gloss": "next year (らいねん)"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "____と昼ご飯を食べます。",
+   "answer": "同僚",
+   "en": "I have lunch with coworkers.",
+   "gloss": "coworker (どうりょう)"
+  }
+ ]
+}
