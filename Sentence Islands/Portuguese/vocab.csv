@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,que,,conj,"that, what, than; o quê? = what?",Acho que vai chover.,,I think it's going to rain.
+2,o,,part,"the (masculine; os = plural); also him, it",O café está quente.,,The coffee is hot.
+3,é,,verb,"is, are (ser, to be: lasting traits)",Ela é muito simpática.,,She's very nice.
+4,não,,adv,"no, not",Não gosto de café.,,I don't like coffee.
+5,a,,part,"the (feminine; as = plural); to, at; her",A praia fica perto.,,The beach is nearby.
+6,de,,prep,"of, from, by",Ela é de São Paulo.,,She's from São Paulo.
+7,um,,part,"a, an, one (uma = feminine)",Tenho um irmão e uma irmã.,,I have a brother and a sister.
+8,está,,verb,"is, are (estar: states, location; spoken tá)",Onde está o meu celular?,,Where's my phone?
+9,você,,pron,you (often cê in fast speech),Você fala inglês?,,Do you speak English?
+10,e,,conj,and,"Arroz e feijão, por favor.",,"Rice and beans, please."
+11,eu,,pron,I,Eu moro na Califórnia.,,I live in California.
+12,do,,prep,"of the (de + o; da, dos, das)",Esse é o carro do meu pai.,,That's my dad's car.
+13,vai,,verb,"goes, will (ir, to go); vamos = let's go",Você vai à festa?,,Are you going to the party?
+14,tem,,verb,"has; there is (ter, to have)",Tem café na cozinha.,,There's coffee in the kitchen.
+15,para,,prep,"for, to, in order to (said pra)",Esse presente é para você.,,This gift is for you.
+16,no,,prep,"in the, at the (em + o; na, nas)",Ela está no trabalho.,,She's at work.
+17,seu,,pron,"your; his, her (sua, seus, suas)",Qual é o seu nome?,,What's your name?
+18,se,,conj,if; also oneself (reflexive),"Se chover, a gente fica em casa.",,"If it rains, we'll stay home."
+19,com,,prep,with,Quer vir com a gente?,,Do you want to come with us?
+20,por,,prep,"for, by, through; por favor = please",Vamos por aqui.,,Let's go this way.
+21,ele,,pron,"he, him",Ele é meu irmão.,,He's my brother.
+22,pode,,verb,"can, may (poder, to be able)",Você pode me ajudar?,,Can you help me?
+23,fazer,,verb,"to do, to make",O que você quer fazer hoje?,,What do you want to do today?
+24,isso,,pron,"that, this; isso! = exactly",O que é isso aqui?,,What's this here?
+25,meu,,pron,"my, mine (minha, meus, minhas)",Esse é o meu amigo Pedro.,,This is my friend Pedro.
+26,em,,prep,"in, on, at",Moro em São Paulo.,,I live in São Paulo.
+27,sei,,verb,"I know (saber, to know facts)",Não sei onde fica.,,I don't know where it is.
+28,me,,pron,"me, to me, myself",Me liga mais tarde.,,Call me later.
+29,quer,,verb,"wants; you want (querer, to want)",Você quer um café?,,Do you want a coffee?
+30,disse,,verb,"said, told (dizer, to say)",Ela disse que vem amanhã.,,She said she's coming tomorrow.
+31,mas,,conj,but,"Quero ir, mas não posso.",,"I want to go, but I can't."
+32,como,,adv,"how; like, as",Como você está?,,How are you?
+33,bem,,adv,"well, fine; very",Você fala português muito bem.,,You speak Portuguese very well.
+34,foi,,verb,was; went (past of both ser and ir),A festa foi ótima.,,The party was great.
+35,ela,,pron,"she, her",Ela trabalha no centro.,,She works downtown.
+36,muito,,adv,"very, a lot; much, many",Gostei muito do filme.,,I really liked the movie.
+37,sim,,interj,yes,"Sim, eu falo um pouco.",,"Yes, I speak a little."
+38,aqui,,adv,here,Moro aqui perto.,,I live near here.
+39,mais,,adv,"more, most; não... mais = not anymore",Quer mais arroz?,,Do you want more rice?
+40,ao,,prep,"to the (a + o; à, aos, às)",Vou ao mercado agora.,,I'm going to the market now.
+41,ver,,verb,"to see, to watch",Quero ver esse filme.,,I want to see that movie.
+42,acho,,verb,"I think (achar, to think, to find)",Acho que sim.,,I think so.
+43,esse,,pron,"this, that (essa, esses, essas)",Esse lugar é lindo.,,This place is beautiful.
+44,todos,,pron,"all, everyone (todo, toda, todas)",Todos gostaram da comida.,,Everyone liked the food.
+45,tudo,,pron,everything; tudo bem? = how are you?,Está tudo pronto.,,Everything is ready.
+46,ficar,,verb,to stay; to become; to be located,Vou ficar em casa hoje.,,I'm going to stay home today.
+47,bom,,adj,"good (boa, bons, boas); bom... = well...",Esse restaurante é muito bom.,,This restaurant is really good.
+48,só,,adv,"only, just","Só um minuto, por favor.",,"Just a minute, please."
+49,então,,adv,"so, then",Então a gente se vê amanhã.,,So we'll see each other tomorrow.
+50,agora,,adv,now,Agora não posso falar.,,I can't talk now.
+51,há,,verb,"there is; ago, for (haver; spoken tem)",Moro aqui há dois anos.,,I've lived here for two years.
+52,preciso,,verb,"I need (precisar, to need)",Preciso de ajuda.,,I need help.
+53,eles,,pron,"they, them (elas = feminine)",Eles moram no Rio.,,They live in Rio.
+54,deve,,verb,"must, should; probably (dever)",Ele deve chegar logo.,,He should be here soon.
+55,coisa,,noun,thing,Preciso comprar uma coisa.,,I need to buy something.
+56,quando,,adv,when,Quando você chega?,,When do you arrive?
+57,falar,,verb,"to speak, to talk",Posso falar com você?,,Can I talk to you?
+58,esta,,pron,"this (este, estes, estas); not está",Esta é a minha casa.,,This is my house.
+59,certo,,adj,"right, correct; okay","Certo, te vejo amanhã.",,"Okay, see you tomorrow."
+60,dar,,verb,to give; dá pra = it's possible,Pode me dar uma água?,,Can I have a water?
+61,venha,,verb,"come! (vir, to come)",Venha jantar com a gente.,,Come have dinner with us.
+62,nós,,pron,"we, us (spoken a gente)",Nós vamos de carro.,,We're going by car.
+63,te,,pron,"you, to you (informal object)",Te vejo amanhã.,,See you tomorrow.
+64,alguma,,pron,"some, any (algum, alguns, algumas)",Você tem alguma pergunta?,,Do you have any questions?
+65,já,,adv,already; yet; right away,Você já comeu?,,Have you eaten yet?
+66,mesmo,,adj,same; really; even,É o mesmo ônibus?,,Is it the same bus?
+67,nos,,pron,"us, to us; also em + os (in the)",Ele nos convidou para jantar.,,He invited us to dinner.
+68,quem,,pron,who,Quem é aquela moça?,,Who's that young woman?
+69,ou,,conj,or,Café ou chá?,,Coffee or tea?
+70,nada,,pron,"nothing, anything; de nada = you're welcome",Não comi nada hoje.,,I haven't eaten anything today.
+71,lá,,adv,there,Você já foi lá?,,Have you been there?
+72,onde,,adv,where,Onde fica a farmácia?,,Where's the pharmacy?
+73,pelo,,prep,"by the, through the (por + o; pela)",Passamos pelo centro.,,We went through downtown.
+74,espere,,verb,"wait! (esperar, to wait; to hope)","Espere um pouco, por favor.",,"Wait a moment, please."
+75,nossa,,pron,"our (nosso, nossos); Nossa! = Wow!",A nossa casa fica ali.,,Our house is over there.
+76,outro,,pron,"other, another (outra, outros)",Quero outro café.,,I want another coffee.
+77,obrigado,,interj,thank you (a woman says obrigada),Obrigado pela ajuda!,,Thanks for the help!
+78,volta,,verb,"comes back; return (voltar, to return)",Ela volta amanhã.,,She's coming back tomorrow.
+79,sobre,,prep,"about, on",Vamos falar sobre isso depois.,,Let's talk about it later.
+80,mim,,pron,me (after a preposition),Isso é para mim?,,Is this for me?
+81,pensei,,verb,"I thought (pensar, to think)",Pensei em você hoje.,,I thought of you today.
+82,porque,,conj,because (por que = why),Não fui porque estava doente.,,I didn't go because I was sick.
+83,deixar,,verb,to leave; to let,Pode deixar comigo.,,Leave it to me.
+84,senhor,,noun,"sir, Mr. (senhora = ma'am, Mrs.)",O senhor precisa de ajuda?,,"Do you need help, sir?"
+85,dia,,noun,day; bom dia = good morning,Que dia lindo!,,What a beautiful day!
+86,sinto,,verb,I feel (sentir); sinto muito = I'm sorry,Sinto falta da praia.,,I miss the beach.
+87,tempo,,noun,time; weather,Não tenho tempo hoje.,,I don't have time today.
+88,vez,,noun,"time, turn (uma vez = once)",É a minha primeira vez aqui.,,It's my first time here.
+89,gosto,,verb,"I like (gostar de, to like)",Gosto muito de música.,,I really like music.
+90,algo,,pron,something (spoken alguma coisa),Quer beber algo?,,Do you want something to drink?
+91,até,,prep,until; even; até logo = see you,Fico aqui até sexta.,,I'm staying here until Friday.
+92,assim,,adv,"like this, like that, so",É assim que se fala?,,Is this how you say it?
+93,casa,,noun,"house, home",Vamos para casa.,,Let's go home.
+94,sair,,verb,"to go out, to leave",Vamos sair hoje à noite?,,Shall we go out tonight?
+95,nunca,,adv,never,Ele nunca chega na hora.,,He's never on time.
+96,vocês,,pron,"you (plural), you guys",Vocês querem pizza?,,Do you guys want pizza?
+97,cara,,noun,"face; guy, dude (casual)",Esse cara é muito engraçado.,,This guy is really funny.
+98,olhe,,verb,"look! (olhar, to look; casual olha)",Olhe só que bonito!,,Look how pretty!
+99,anos,,noun,years (ano = year),Tenho trinta anos.,,I'm thirty years old.
+100,também,,adv,"also, too",Eu também gosto.,,I like it too.
+101,dele,,pron,"his, of him (de + ele; deles)",Esse carro é dele.,,That car is his.
+102,parece,,verb,"seems, looks like (parecer)",Parece uma boa ideia.,,Sounds like a good idea.
+103,aconteceu,,verb,"happened (acontecer, to happen)",O que aconteceu?,,What happened?
+104,melhor,,adj,"better, best",Você está melhor hoje?,,Are you feeling better today?
+105,dois,,num,two (duas before feminine nouns),"Dois cafés, por favor.",,"Two coffees, please."
+106,ainda,,adv,"still, yet",Ainda não sei.,,I don't know yet.
+107,pessoas,,noun,people (pessoa = person),Tem muitas pessoas aqui.,,There are a lot of people here.
+108,consigo,,verb,"I can, I manage (conseguir)",Não consigo dormir.,,I can't sleep.
+109,tão,,adv,"so, such",Você é tão gentil!,,You're so kind!
+110,homem,,noun,man,Aquele homem é o dono.,,That man is the owner.
+111,noite,,noun,"night, evening","Boa noite, até amanhã.",,"Good night, see you tomorrow."
+112,favor,,noun,favor; por favor = please,Pode me fazer um favor?,,Can you do me a favor?
+113,novo,,adj,"new; young (nova, novos)",Comprei um celular novo.,,I bought a new phone.
+114,sem,,prep,without,"Um café sem açúcar, por favor.",,"A coffee without sugar, please."
+115,vida,,noun,life,A vida aqui é tranquila.,,Life here is calm.
+116,filho,,noun,"son, child (filha = daughter)",Meu filho tem cinco anos.,,My son is five.
+117,talvez,,adv,maybe,Talvez a gente vá amanhã.,,Maybe we'll go tomorrow.
+118,Deus,,noun,God; graças a Deus = thank God,"Graças a Deus, deu tudo certo.",,"Thank God, it all worked out."
+119,ouvir,,verb,"to hear, to listen",Gosto de ouvir samba.,,I like listening to samba.
+120,pai,,noun,"father, dad",Meu pai cozinha muito bem.,,My dad cooks really well.
+121,pegar,,verb,"to get, to grab, to catch (a bus)",Vou pegar um ônibus.,,I'm going to take a bus.
+122,mãe,,noun,"mother, mom",Minha mãe faz um bolo ótimo.,,My mom makes a great cake.
+123,alguém,,pron,"someone, anyone",Alguém fala inglês aqui?,,Does anyone speak English here?
+124,tentando,,verb,"trying (tentar, to try)",Estou tentando aprender português.,,I'm trying to learn Portuguese.
+125,chegar,,verb,"to arrive, to get (somewhere)",Vou chegar às oito.,,I'll get there at eight.
+126,isto,,pron,this (formal; spoken isso),O que é isto?,,What is this?
+127,amigo,,noun,friend (amiga = female friend),Ele é meu melhor amigo.,,He's my best friend.
+128,sempre,,adv,always,Ela sempre chega cedo.,,She always arrives early.
+129,ajudar,,verb,to help,Posso te ajudar?,,Can I help you?
+130,pouco,,adv,"little, not much; um pouco = a bit",Falo um pouco de português.,,I speak a little Portuguese.
+131,verdade,,noun,truth; é verdade = that's true,Isso é mesmo verdade?,,Is that really true?
+132,claro,,adv,"of course; clear, light","Claro, pode entrar.",,"Of course, come in."
+133,entendo,,verb,I understand (entender),Não entendo essa palavra.,,I don't understand this word.
+134,depois,,adv,"after, later, then",A gente conversa depois.,,We'll talk later.
+135,antes,,adv,before,Ligue antes de vir.,,Call before you come.
+136,aquele,,pron,"that, over there (aquela, aqueles)",Aquele prédio é novo.,,That building is new.
+137,encontrar,,verb,to find; to meet,Não consigo encontrar a chave.,,I can't find the key.
+138,hora,,noun,hour; time (que horas são?),Está na hora de ir.,,It's time to go.
+139,lugar,,noun,place,Que lugar bonito!,,What a pretty place!
+140,pare,,verb,"stop! (parar, to stop)","Pare aqui, por favor.",,"Stop here, please."
+141,desculpe,,verb,"sorry, excuse me (desculpar; casual desculpa)","Desculpe, não entendi.",,"Sorry, I didn't understand."
+142,começar,,verb,"to start, to begin",A aula vai começar.,,Class is about to start.
+143,garota,,noun,girl (garoto = boy; menina is more common),Aquela garota é minha prima.,,That girl is my cousin.
+144,qual,,pron,"which, what (quais = plural)",Qual ônibus vai para o centro?,,Which bus goes downtown?
+145,apenas,,adv,"only, just (more formal than só)",Foi apenas um erro.,,It was just a mistake.
+146,conhece,,verb,"knows, has been to (conhecer: people, places)",Você conhece o Rio?,,Have you been to Rio?
+147,primeiro,,adj,"first (primeira, primeiros)",O primeiro dia foi difícil.,,The first day was hard.
+148,nem,,conj,"nor, not even",Não tenho nem um real.,,I don't have even one real.
+149,acabou,,verb,"ended, ran out (acabar, to finish)",O café acabou.,,We're out of coffee.
+150,quanto,,adv,how much (quantos = how many),Quanto é a passagem?,,How much is the ticket?
+151,levar,,verb,"to take, to carry, to bring along",Vou levar um guarda-chuva.,,I'll take an umbrella.
+152,trabalho,,noun,"work, job",Estou indo para o trabalho.,,I'm on my way to work.
+153,aí,,adv,there (near you); then,Você está aí?,,Are you there?
+154,grande,,adj,"big, large; great",A cidade é muito grande.,,The city is very big.
+155,fora,,adv,"out, outside",Vamos jantar fora hoje.,,Let's eat out tonight.
+156,problema,,noun,problem,Não tem problema nenhum.,,It's no problem at all.
+157,disso,,pron,"of this, about that (de + isso)",Eu gosto muito disso.,,I really like that.
+158,comigo,,pron,with me (contigo = with you),Quer ir comigo?,,Do you want to go with me?
+159,chamar,,verb,to call; to invite,Vou chamar um táxi.,,I'll call a taxi.
+160,acredito,,verb,I believe (acreditar),Não acredito nisso.,,I don't believe that.
+161,hoje,,adv,today,Hoje está muito quente.,,It's very hot today.
+162,ninguém,,pron,"nobody, anyone (after não)",Ninguém atendeu o telefone.,,Nobody answered the phone.
+163,passar,,verb,to pass; to spend (time); to stop by,Vou passar na sua casa.,,I'll stop by your house.
+164,morrer,,verb,to die; morrer de = to be dying of,Vou morrer de calor aqui.,,I'm going to die of heat here.
+165,mulher,,noun,woman; wife,Aquela mulher é minha professora.,,That woman is my teacher.
+166,ei,,interj,hey,"Ei, tudo bem?",,"Hey, how's it going?"
+167,mundo,,noun,world; todo mundo = everybody,Todo mundo gosta de pizza.,,Everybody likes pizza.
+168,amo,,verb,I love (amar),Amo essa música!,,I love this song!
+169,pedir,,verb,"to ask for, to order",Vamos pedir uma pizza?,,Shall we order a pizza?
+170,usar,,verb,to use; to wear,Posso usar o banheiro?,,Can I use the bathroom?
+171,nome,,noun,name,Qual é o nome dela?,,What's her name?
+172,dela,,pron,"her, hers (de + ela; delas)",A casa dela é linda.,,Her house is beautiful.
+173,lhe,,pron,"to you, to him, to her (formal)",Posso lhe fazer uma pergunta?,,May I ask you a question?
+174,dinheiro,,noun,money,Não tenho dinheiro agora.,,I don't have any money right now.
+175,ligar,,verb,to call (phone); to turn on,Vou te ligar amanhã.,,I'll call you tomorrow.
+176,irmão,,noun,brother (irmã = sister),Meu irmão mora em Nova York.,,My brother lives in New York.
+177,qualquer,,pron,"any, whichever",Pode sentar em qualquer lugar.,,You can sit anywhere.
+178,ótimo,,adj,"great, excellent",Esse café está ótimo.,,This coffee is great.
+179,entrar,,verb,"to come in, to enter","Pode entrar, a porta está aberta.",,"Come in, the door's open."
+180,querida,,adj,"dear, sweet (querido for a man)",Ela é muito querida.,,She's really sweet.
+181,trabalhar,,verb,to work,Amanhã eu tenho que trabalhar.,,I have to work tomorrow.
+182,oi,,interj,hi,"Oi, quanto tempo!",,"Hi, long time no see!"
+183,perder,,verb,"to lose; to miss (a bus, a flight)",Não quero perder o ônibus.,,I don't want to miss the bus.
+184,nenhum,,pron,"no, not any, none (nenhuma)",Não tenho nenhum problema com isso.,,I have no problem with that.
+185,certeza,,noun,certainty; com certeza = definitely,Você tem certeza?,,Are you sure?
+186,contar,,verb,to tell; to count,Vou te contar uma coisa.,,I'll tell you something.
+187,dessa,,prep,"of this, of that (de + essa; desse)",Gosto dessa música.,,I like this song.
+188,tipo,,noun,"type, kind; like (filler word)",Esse tipo de coisa é comum aqui.,,That kind of thing is common here.
+189,carro,,noun,car,Vamos de carro.,,Let's go by car.
+190,tomar,,verb,to take; to drink (tomar café),Preciso tomar um banho.,,I need to take a shower.
+191,lembra,,verb,"remembers; você lembra? (lembrar, to remember)",Você lembra o nome dele?,,Do you remember his name?
+192,olá,,interj,hello (a bit formal; oi is casual),"Olá, como vai?",,"Hello, how are you?"
+193,última,,adj,"last (último, últimos)","É a última vez, prometo.",,"It's the last time, I promise."
+194,realmente,,adv,"really, truly",Foi realmente incrível.,,It was really amazing.
+195,menos,,adv,"less, fewer; minus","Menos açúcar, por favor.",,"Less sugar, please."
+196,ideia,,noun,idea (old spelling idéia),Que boa ideia!,,What a good idea!
+197,num,,prep,"in a, on a (em + um; numa)",Moro num apartamento pequeno.,,I live in a small apartment.
+198,colocar,,verb,"to put, to place",Pode colocar aqui na mesa.,,You can put it here on the table.
+199,feliz,,adj,happy,Estou muito feliz aqui.,,I'm very happy here.
+200,tirar,,verb,"to take off, to take out; tirar foto",Posso tirar uma foto?,,Can I take a picture?
+201,crianças,,noun,"children, kids (criança = child)",As crianças estão na escola.,,The kids are at school.
+202,tanto,,adv,"so much (tanta, tantos)",Comi tanto hoje!,,I ate so much today!
+203,mãos,,noun,hands (mão = hand),Lave as mãos antes de comer.,,Wash your hands before eating.
+204,parte,,noun,part,Essa é a melhor parte.,,That's the best part.
+205,sério,,adj,serious; sério? = really?,Sério? Não sabia.,,Really? I didn't know.
+206,importa,,verb,matters (importar); não importa = never mind,Isso não importa agora.,,That doesn't matter now.
+207,continuar,,verb,"to continue, to keep (doing)",Vamos continuar amanhã.,,Let's continue tomorrow.
+208,procurando,,verb,"looking for (procurar, to look for)",Estou procurando o metrô.,,I'm looking for the subway.
+209,três,,num,three,Tenho três irmãos.,,I have three siblings.
+210,entre,,prep,"between, among; entre! = come in",Fica entre o banco e a farmácia.,,It's between the bank and the pharmacy.
+211,semana,,noun,week,Até a semana que vem!,,See you next week!
+212,minutos,,noun,minutes (minuto = minute),Chego em cinco minutos.,,I'll be there in five minutes.
+213,família,,noun,family,Minha família é grande.,,My family is big.
+214,daqui,,adv,from here; daqui a = in (time),Fica longe daqui?,,Is it far from here?
+215,mudar,,verb,to change; to move (house),Vou me mudar para o Rio.,,I'm moving to Rio.
+216,ah,,interj,"oh, ah","Ah, agora entendi tudo.",,"Oh, now I get it."
+217,pronto,,adj,"ready; pronto! = there, done","Pronto, já terminei tudo!",,"There, I'm all done!"
+218,amor,,noun,"love; honey, darling","Bom dia, amor!",,"Good morning, honey!"
+219,única,,adj,"only, single (único)",É a única farmácia aberta.,,It's the only pharmacy open.
+220,meio,,adv,"half; kind of, a bit",A comida está meio fria.,,The food is kind of cold.
+221,embora,,adv,away (ir embora = to leave); although,Já vou embora.,,I'm leaving now.
+222,atrás,,adv,behind; ago,Fica atrás da igreja.,,It's behind the church.
+223,caso,,noun,case; in case; affair,"Leve um casaco, caso esfrie.",,Take a jacket in case it gets cold.
+224,esqueça,,verb,"forget it! (esquecer, to forget)","Esqueça, não é nada.",,"Forget it, it's nothing."
+225,errado,,adj,wrong,Peguei o ônibus errado.,,I took the wrong bus.
+226,lado,,noun,side; ao lado = next to,O banco fica ao lado do mercado.,,The bank is next to the market.
+227,trouxe,,verb,"brought (trazer, to bring)",Trouxe um presente para você.,,I brought you a gift.
+228,andar,,verb,to walk; floor (of a building),Gosto de andar na praia.,,I like walking on the beach.
+229,momento,,noun,moment,"Um momento, por favor.",,"One moment, please."
+230,comer,,verb,to eat,Vamos comer alguma coisa?,,Shall we eat something?
+231,frente,,noun,front; em frente = straight ahead,Te espero na frente do hotel.,,I'll wait for you in front of the hotel.
+232,perguntar,,verb,to ask (a question),Posso perguntar uma coisa?,,Can I ask you something?
+233,dormir,,verb,to sleep,Vou dormir cedo hoje.,,I'm going to bed early tonight.
+234,viver,,verb,to live (a life),Quero viver perto do mar.,,I want to live near the ocean.
+235,próxima,,adj,next (próximo); near,Desço na próxima parada.,,I'm getting off at the next stop.
+236,rápido,,adj,"fast, quick",O metrô é mais rápido.,,The subway is faster.
+237,cidade,,noun,"city, town",Adoro essa cidade.,,I love this city.
+238,nessa,,prep,"in this, in that (em + essa; nesse)",Moro nessa rua.,,I live on this street.
+239,segundo,,noun,second; according to,Só um segundo!,,Just a second!
+240,cabeça,,noun,head,Estou com dor de cabeça.,,I have a headache.
+241,mandou,,verb,"sent (mandar, to send; to order)",Ela mandou uma mensagem.,,She sent a message.
+242,velho,,adj,"old (velha, velhos)",Esse prédio é muito velho.,,This building is very old.
+243,menina,,noun,girl (menino = boy),A menina tem seis anos.,,The girl is six.
+244,juntos,,adv,together (junto),Vamos almoçar juntos?,,Shall we have lunch together?
+245,tarde,,noun,afternoon; late,"Já está tarde, vou embora.",,"It's late, I'm heading out."
+246,história,,noun,story; history,Me conta essa história!,,Tell me that story!
+247,pequeno,,adj,"small, little (pequena)",Meu apartamento é pequeno.,,My apartment is small.
+248,dentro,,adv,"inside; dentro de = in, within",Está dentro da bolsa.,,It's inside the bag.
+249,legal,,adj,"cool, nice; legal (lawful)",Seu amigo é muito legal.,,Your friend is really nice.
+250,olhos,,noun,eyes (olho = eye),Ela tem olhos verdes.,,She has green eyes.
+251,descobrir,,verb,"to find out, to discover",Quero descobrir lugares novos.,,I want to discover new places.
+252,gente,,noun,people; a gente = we,A gente vai sair hoje.,,We're going out today.
+253,neste,,prep,in this (em + este; nesta),Moro neste prédio.,,I live in this building.
+254,amanhã,,adv,tomorrow,A gente se vê amanhã.,,See you tomorrow.
+255,conversar,,verb,"to chat, to talk",Adoro conversar com você.,,I love talking with you.
+256,desta,,prep,of this (de + esta; deste),A comida desta região é ótima.,,The food in this region is great.
+257,sozinho,,adj,"alone, by oneself (sozinha)",Ele mora sozinho.,,He lives alone.
+258,ganhar,,verb,to win; to earn; to get (a gift),Quem vai ganhar o jogo?,,Who's going to win the game?
+259,mal,,adv,"badly, poorly; barely",Dormi mal ontem.,,I slept badly last night.
+260,enquanto,,conj,while,Leio enquanto espero.,,I read while I wait.
+261,difícil,,adj,"hard, difficult",Português não é tão difícil.,,Portuguese isn't that hard.
+262,pagar,,verb,to pay,Quero pagar a conta.,,I want to pay the bill.
+263,logo,,adv,soon; right away; até logo = bye,Ele vai chegar logo.,,He'll be here soon.
+264,desde,,prep,since,Estudo desde janeiro.,,I've been studying since January.
+265,preocupe,,verb,"(don't) worry (preocupar-se, to worry)",Não se preocupe com isso.,,Don't worry about that.
+266,medo,,noun,fear; ter medo = to be afraid,Tenho medo de avião.,,I'm afraid of flying.
+267,forma,,noun,"way, form, shape",Essa é a melhor forma de ir.,,That's the best way to go.
+268,cada,,pron,"each, every",Cada dia é diferente.,,Every day is different.
+269,jeito,,noun,"way, manner; knack",Gosto do seu jeito de falar.,,I like the way you talk.
+270,mostrar,,verb,to show,Pode me mostrar o caminho?,,Can you show me the way?
+271,pessoal,,noun,"everyone, folks; personal","Tchau, pessoal, até amanhã!",,"Bye everyone, see you tomorrow!"
+272,mente,,verb,"lies (mentir, to lie); also mind",Ele nunca mente.,,He never lies.
+273,jogar,,verb,"to play (a game, a sport); to throw",Vamos jogar futebol no sábado?,,Shall we play soccer on Saturday?
+274,comprar,,verb,to buy,Preciso comprar pão.,,I need to buy bread.
+275,escute,,verb,"listen! (escutar, to listen)",Escute essa música.,,Listen to this song.
+276,quase,,adv,almost,Quase perdi o voo.,,I almost missed the flight.
+277,próprio,,adj,own; itself,Ele tem o próprio negócio.,,He has his own business.
+278,porta,,noun,door,Pode fechar a porta?,,Can you close the door?
+279,abrir,,verb,to open,Pode abrir a janela?,,Can you open the window?
+280,contra,,prep,against,Sou contra essa ideia.,,I'm against that idea.
+281,quarto,,noun,"bedroom, room; quarter",O quarto tem vista para o mar.,,The room has an ocean view.
+282,perto,,adv,"near, close",Tem uma farmácia perto daqui?,,Is there a pharmacy near here?
+283,demais,,adv,"too much; really, so (casual)",Esse bolo é bom demais!,,This cake is so good!
+284,significa,,verb,"means (significar, to mean)",O que significa essa palavra?,,What does this word mean?
+285,caminho,,noun,"way, path, route",Você sabe o caminho?,,Do you know the way?
+286,cuidar,,verb,to take care (of),Preciso cuidar da minha saúde.,,I need to take care of my health.
+287,vivo,,adj,alive; lively; bright (color),O peixe ainda está vivo.,,The fish is still alive.
+288,estranho,,adj,"strange, weird; stranger",Isso é muito estranho.,,That's really weird.
+289,meses,,noun,months (mês = month),Estudo há três meses.,,I've been studying for three months.
+290,manter,,verb,"to keep, to maintain",Vamos manter contato.,,Let's keep in touch.
+291,polícia,,noun,police,Chame a polícia!,,Call the police!
+292,terminar,,verb,"to finish, to end; to break up",Preciso terminar isso hoje.,,I need to finish this today.
+293,manhã,,noun,morning,Corro de manhã.,,I run in the morning.
+294,nele,,pron,"in him, in it (em + ele; nela)",Eu confio muito nele.,,I trust him a lot.
+295,conta,,noun,"bill, check; account",Vamos dividir a conta?,,Shall we split the bill?
+296,jogo,,noun,"game, match",O jogo começa às quatro.,,The game starts at four.
+297,direito,,adj,right (side); properly; law,Não dormi direito.,,I didn't sleep well.
+298,nisso,,pron,"in that, about that (em + isso)",Nunca pensei nisso.,,I never thought about that.
+299,importante,,adj,important,É muito importante para mim.,,It's very important to me.
+300,palavra,,noun,word,Como se escreve essa palavra?,,How do you spell this word?
+301,corpo,,noun,body,Meu corpo todo dói.,,My whole body hurts.
+302,sorte,,noun,luck; boa sorte = good luck,Boa sorte amanhã!,,Good luck tomorrow!
+303,pergunta,,noun,question,Tenho uma pergunta.,,I have a question.
+304,água,,noun,water,"Uma água sem gás, por favor.",,"A still water, please."
+305,razão,,noun,reason; ter razão = to be right,Você tem razão.,,You're right.
+306,papai,,noun,"dad, daddy",O papai vai buscar as crianças.,,Dad is picking up the kids.
+307,bonito,,adj,"pretty, handsome, nice (bonita)",Que dia bonito!,,What a nice day!
+308,seguir,,verb,to follow; to go on,É só seguir essa rua.,,Just follow this street.
+309,ali,,adv,"there, over there",O banheiro é ali.,,The bathroom is over there.
+310,louco,,adj,crazy (louca),Esse trânsito é louco.,,This traffic is crazy.
+311,lutar,,verb,to fight; to struggle,Vale a pena lutar por isso.,,It's worth fighting for.
+312,esposa,,noun,wife,Esta é a minha esposa.,,This is my wife.
+313,coração,,noun,heart,Ela tem um coração enorme.,,She has a huge heart.
+314,cair,,verb,to fall; to drop,Cuidado para não cair!,,Careful not to fall!
+315,cima,,adv,"em cima = on top, upstairs",O livro está em cima da mesa.,,The book is on the table.
+316,linda,,adj,"beautiful, lovely (lindo)",Que praia linda!,,What a beautiful beach!
+317,receber,,verb,"to receive, to get",Você vai receber um e-mail.,,You'll get an email.
+318,diferente,,adj,different,Aqui é tudo diferente.,,Everything is different here.
+319,chance,,noun,chance,Ainda tem chance.,,There's still a chance.
+320,terra,,noun,"earth, land; homeland",Sinto falta da minha terra.,,I miss my homeland.
+321,passado,,adj,"last, past (passada)",Fui ao Rio no ano passado.,,I went to Rio last year.
+322,maior,,adj,"bigger, biggest",São Paulo é a maior cidade do Brasil.,,São Paulo is Brazil's biggest city.
+323,existe,,verb,"exists, there is (existir)",Existe metrô nessa cidade?,,Is there a subway in this city?
+324,correr,,verb,to run,Gosto de correr de manhã.,,I like running in the morning.
+325,cuidado,,noun,care; cuidado! = careful!,Cuidado com o degrau!,,Watch the step!
+326,fim,,noun,end; fim de semana = weekend,Bom fim de semana!,,Have a good weekend!
+327,chefe,,noun,boss,Minha chefe é muito legal.,,My boss is really nice.
+328,escola,,noun,school,As crianças vão à escola a pé.,,The kids walk to school.
+329,funciona,,verb,"works (funcionar, to work, to function)",O chuveiro não funciona.,,The shower doesn't work.
+330,bater,,verb,to hit; to knock; to beat,Ouvi alguém bater na porta.,,I heard someone knock on the door.
+331,médico,,noun,doctor (médica),Preciso ir ao médico.,,I need to go to the doctor.
+332,adoro,,verb,"I love (adorar, to love, adore)",Adoro pão de queijo!,,I love cheese bread!
+333,mamãe,,noun,"mom, mommy",A mamãe está na cozinha.,,Mom is in the kitchen.
+334,beber,,verb,to drink,"Não posso beber, estou dirigindo.",,"I can't drink, I'm driving."
+335,tal,,pron,such; que tal? = how about?,Que tal um cinema?,,How about a movie?
+336,número,,noun,number; size (shoes),Que número você calça?,,What shoe size do you wear?
+337,exatamente,,adv,exactly,Foi exatamente isso.,,That's exactly it.
+338,causa,,noun,cause; por causa de = because of,Chegamos tarde por causa da chuva.,,We got there late because of the rain.
+339,longe,,adv,far,A praia fica longe?,,Is the beach far?
+340,música,,noun,music; song,Que música é essa?,,What song is this?
+341,festa,,noun,party,A festa é no sábado.,,The party is on Saturday.
+342,pois,,conj,"since, because; pois não? = how can I help?","Pois não, o que deseja?",,"Yes, what would you like?"
+343,negócio,,noun,business; thing (casual),Ele tem um negócio pequeno.,,He has a small business.
+344,ontem,,adv,yesterday,Ontem choveu muito.,,It rained a lot yesterday.
+345,marido,,noun,husband,O marido dela é muito simpático.,,Her husband is very nice.
+346,imaginar,,verb,to imagine,Não consigo imaginar isso.,,I can't imagine that.
+347,tornar,,verb,"to make, to turn; tornar-se = to become",Ele quer se tornar médico.,,He wants to become a doctor.
+348,bebê,,noun,baby,O bebê está dormindo.,,The baby is sleeping.
+349,plano,,noun,plan,Qual é o plano para hoje?,,What's the plan for today?
+350,jovem,,adj,young; young person,Ele é muito jovem.,,He's very young.
+351,falta,,verb,is missing (faltar); sentir falta = to miss,Falta sal na comida.,,The food needs salt.
+352,rapazes,,noun,"guys, young men (rapaz)",Os rapazes foram jogar bola.,,The guys went to play soccer.
+353,escrever,,verb,to write,Pode escrever para mim?,,Can you write it down for me?
+354,foto,,noun,"photo, picture",Que foto bonita!,,What a nice photo!
+355,ruim,,adj,bad,O tempo está ruim hoje.,,The weather is bad today.
+356,suficiente,,adj,enough,Temos comida suficiente?,,Do we have enough food?
+357,brincando,,verb,"kidding; playing (brincar, to play, to joke)",Você está brincando!,,You're kidding!
+358,filme,,noun,"movie, film",Vamos ver um filme?,,Shall we watch a movie?
+359,fácil,,adj,easy,Essa receita é fácil.,,This recipe is easy.
+360,forte,,adj,strong,O café aqui é forte.,,The coffee here is strong.
+361,maneira,,noun,"way, manner",Não tem outra maneira?,,Isn't there another way?
+362,ponto,,noun,point; dot; stop (ponto de ônibus),Desça no próximo ponto.,,Get off at the next stop.
+363,boca,,noun,mouth,Não fale de boca cheia!,,Don't talk with your mouth full!
+364,tocar,,verb,to touch; to play (music); to ring,Você sabe tocar violão?,,Can you play the guitar?
+365,pé,,noun,foot; a pé = on foot,Vamos a pé?,,Shall we walk?
+366,livro,,noun,book,Estou lendo um livro ótimo.,,I'm reading a great book.
+367,licença,,noun,"permission, leave; com licença = excuse me","Com licença, posso passar?",,"Excuse me, can I get by?"
+368,seguro,,adj,safe; sure; insurance (noun),Esse bairro é seguro?,,Is this neighborhood safe?
+369,novamente,,adv,again (spoken de novo),Tente novamente mais tarde.,,Try again later.
+370,além,,adv,"besides, beyond; além disso = also","Além disso, é barato.",,"Besides, it's cheap."
+371,alto,,adj,"tall, high; loud",Pode falar mais alto?,,Can you speak louder?
+372,odeio,,verb,I hate (odiar),Odeio acordar cedo.,,I hate waking up early.
+373,pais,,noun,parents,Meus pais moram longe.,,My parents live far away.
+374,decidir,,verb,to decide,Ainda não consegui decidir.,,I still can't decide.
+375,cinco,,num,five,"Mesa para cinco pessoas, por favor.",,"A table for five, please."
+376,equipe,,noun,"team, staff",Nossa equipe é pequena.,,Our team is small.
+377,possível,,adj,possible,É possível mudar a reserva?,,Is it possible to change the reservation?
+378,força,,noun,"strength, force; força! = hang in there","Força, você consegue!",,"Hang in there, you can do it!"
+379,casamento,,noun,wedding; marriage,O casamento é em junho.,,The wedding is in June.
+380,prometo,,verb,I promise (prometer),Prometo que vou ligar.,,I promise I'll call.
+381,ler,,verb,to read,Gosto de ler antes de dormir.,,I like reading before bed.
+382,tio,,noun,uncle (tia = aunt),Meu tio mora no Rio.,,My uncle lives in Rio.
+383,confiar,,verb,to trust,Pode confiar em mim.,,You can trust me.
+384,telefone,,noun,telephone; phone number,Qual é o seu telefone?,,What's your phone number?
+385,namorado,,noun,boyfriend (namorada = girlfriend),Ela tem namorado?,,Does she have a boyfriend?
+386,bastante,,adv,"quite, a lot, plenty",Tem bastante gente aqui hoje.,,There are quite a few people here today.
+387,quatro,,num,four,O voo sai às quatro.,,The flight leaves at four.
+388,acordo,,noun,agreement; de acordo = in agreement,Estou de acordo com você.,,I agree with you.
+389,naquela,,prep,in that (em + aquela; naquele),Moro naquela casa azul.,,I live in that blue house.
+390,casar,,verb,"to marry, to get married",Eles vão casar em maio.,,They're getting married in May.
+391,luz,,noun,light; electricity,Pode apagar a luz?,,Can you turn off the light?
+392,fugir,,verb,"to run away, to escape",O cachorro tentou fugir.,,The dog tried to run away.
+393,durante,,prep,during,Durante a semana eu trabalho.,,During the week I work.
+394,humano,,adj,human,Errar é humano.,,To err is human.
+395,final,,noun,end; final (adj),"No final da rua, vire à direita.",,"At the end of the street, turn right."
+396,incrível,,adj,"incredible, amazing",A vista é incrível!,,The view is amazing!
+397,café,,noun,coffee; café da manhã = breakfast,O café da manhã é às sete.,,Breakfast is at seven.
+398,perfeito,,adj,perfect,O dia está perfeito para a praia.,,It's a perfect day for the beach.
+399,graças,,noun,thanks to (graças a); de graça = free,"Graças a você, deu certo.",,"Thanks to you, it worked out."
+400,mau,,adj,"bad, evil (má; ruim is more common)",Não é um mau lugar.,,It's not a bad place.
+401,culpa,,noun,"fault, blame",Não foi culpa sua.,,It wasn't your fault.
+402,divertido,,adj,fun (divertir-se = to have fun),O passeio foi muito divertido.,,The trip was a lot of fun.
+403,jantar,,noun,dinner; to have dinner,O que tem para o jantar?,,What's for dinner?
+404,aparecer,,verb,"to appear, to show up",Ele vai aparecer mais tarde.,,He'll show up later.
+405,provavelmente,,adv,probably,Provavelmente chego tarde.,,I'll probably get there late.
+406,prazer,,noun,pleasure; muito prazer = nice to meet you,O prazer é meu.,,The pleasure is mine.
+407,mil,,num,thousand,Custa mil reais.,,It costs a thousand reais.
+408,percebi,,verb,"I noticed, I realized (perceber)",Não percebi que era tarde.,,I didn't realize it was late.
+409,sala,,noun,"living room; room, classroom",Vamos sentar na sala.,,Let's sit in the living room.
+410,aprender,,verb,to learn,Quero aprender a cozinhar.,,I want to learn to cook.
+411,salvar,,verb,"to save, to rescue",Esqueci de salvar o arquivo.,,I forgot to save the file.
+412,roupas,,noun,clothes (roupa = clothing),Comprei roupas novas.,,I bought new clothes.
+413,estado,,noun,state; condition,De que estado você é?,,What state are you from?
+414,ordem,,noun,order,Está tudo em ordem.,,Everything is in order.
+415,rua,,noun,street,Qual é o nome desta rua?,,What's the name of this street?
+416,segurança,,noun,"safety, security; security guard",Segurança em primeiro lugar.,,Safety first.
+417,sonho,,noun,dream,Conhecer o Brasil é meu sonho.,,Visiting Brazil is my dream.
+418,aquilo,,pron,that (thing over there),O que é aquilo?,,What's that?
+419,país,,noun,country,O Brasil é um país enorme.,,Brazil is a huge country.
+420,pena,,noun,pity; feather; vale a pena = worth it,Que pena que você não veio.,,What a shame you didn't come.
+421,cama,,noun,bed,Vou para a cama.,,I'm going to bed.
+422,especial,,adj,special,Hoje é um dia especial.,,Today is a special day.
+423,paz,,noun,peace,Quero um pouco de paz.,,I want a bit of peace.
+424,mora,,verb,"lives (morar, to live somewhere)",Onde você mora?,,Where do you live?
+425,vale,,verb,is worth (valer); vale a pena = worth it,Vale a pena visitar.,,It's worth visiting.
+426,comida,,noun,food,A comida brasileira é deliciosa.,,Brazilian food is delicious.
+427,bela,,adj,beautiful (belo; more formal than lindo),Que bela vista!,,What a beautiful view!
+428,milhões,,noun,millions (milhão = million),São Paulo tem milhões de pessoas.,,São Paulo has millions of people.
+429,criar,,verb,to create; to raise (children),Ela quer criar o próprio site.,,She wants to create her own website.
+430,baixo,,adj,"short, low; quiet (voice)","Fale mais baixo, por favor.",,"Speak more quietly, please."
+431,trás,,adv,back; para trás = backward,Olhe para trás.,,Look behind you.
+432,sentar,,verb,to sit down,Posso sentar aqui?,,Can I sit here?
+433,tchau,,interj,bye,"Tchau, até amanhã!",,"Bye, see you tomorrow!"
+434,fogo,,noun,fire,Cuidado com o fogo.,,Careful with the fire.
+435,real,,noun,real (Brazilian money; plural reais); real (adj),Isso custa um real.,,This costs one real.
+436,calma,,noun,calm; calma! = take it easy,"Calma, está tudo bem.",,"Relax, everything's fine."
+437,escolher,,verb,to choose,Você pode escolher o filme.,,You can pick the movie.
+438,branco,,adj,white,Prefiro vinho branco.,,I prefer white wine.
+439,cá,,adv,here (para cá = over here),Vem cá um minuto.,,Come here a minute.
+440,notícias,,noun,news (notícia = piece of news),Tenho boas notícias!,,I have good news!
+441,guarda,,verb,"keeps, puts away (guardar); guard (noun)",Ele guarda tudo na gaveta.,,He keeps everything in the drawer.
+442,fato,,noun,fact; de fato = indeed,Isso é um fato.,,That's a fact.
+443,sinal,,noun,signal; sign; traffic light,Não tem sinal aqui.,,There's no signal here.
+444,partir,,verb,"to leave, to depart; a partir de = from",A loja abre a partir das nove.,,The store opens from nine on.
+445,pior,,adj,"worse, worst",Hoje o trânsito está pior.,,Traffic is worse today.
+446,fechar,,verb,to close,A loja vai fechar às seis.,,The store closes at six.
+447,explicar,,verb,to explain,Pode explicar de novo?,,Can you explain again?
+448,daquele,,prep,"of that, from that (de + aquele)",Gostei daquele restaurante.,,I liked that restaurant.
+449,rei,,noun,king,Pelé é o rei do futebol.,,Pelé is the king of soccer.
+450,resto,,noun,"rest, remainder; leftovers",O resto eu pago.,,I'll pay the rest.
+451,enviar,,verb,to send,Pode enviar o endereço?,,Can you send the address?
+452,presente,,noun,"gift, present",Comprei um presente para ela.,,I bought her a gift.
+453,hospital,,noun,hospital,Onde fica o hospital?,,Where's the hospital?
+454,carta,,noun,letter; playing card,Recebi uma carta da minha avó.,,I got a letter from my grandma.
+455,cantar,,verb,to sing,Adoro cantar no chuveiro.,,I love singing in the shower.
+456,sob,,prep,under (formal; spoken embaixo de),Tudo sob controle.,,Everything's under control.
+457,preparar,,verb,"to prepare, to get ready",Vou preparar o almoço.,,I'll make lunch.
+458,cheio,,adj,full; crowded (cheia),O ônibus está cheio.,,The bus is full.
+459,verdadeiro,,adj,"true, real",Ele é um amigo verdadeiro.,,He's a true friend.
+460,encontro,,noun,meeting; date,Tenho um encontro hoje à noite.,,I have a date tonight.
+461,adeus,,interj,"goodbye, farewell (final; everyday is tchau)","Não é adeus, é até logo.",,"It's not goodbye, it's see you later."
+462,livre,,adj,free (not busy),Você está livre amanhã?,,Are you free tomorrow?
+463,escritório,,noun,office,Trabalho no escritório às segundas.,,I work at the office on Mondays.
+464,prova,,noun,"test, exam; proof",Tenho prova amanhã.,,I have a test tomorrow.
+465,responder,,verb,"to answer, to reply",Esqueci de responder sua mensagem.,,I forgot to answer your message.
+466,vender,,verb,to sell,Eles vão vender a casa.,,They're going to sell the house.
+467,engraçado,,adj,funny (engraçada),Que filme engraçado!,,What a funny movie!
+468,cedo,,adv,early,Acordo cedo todo dia.,,I wake up early every day.
+469,cabelo,,noun,hair,Vou cortar o cabelo.,,I'm getting a haircut.
+470,maravilhoso,,adj,wonderful,Foi um dia maravilhoso.,,It was a wonderful day.
+471,longo,,adj,long,Foi um dia longo.,,It was a long day.
+472,dólares,,noun,dollars (dólar),Vocês aceitam dólares aqui?,,Do you take dollars here?
+473,buscar,,verb,"to pick up, to fetch; to search",Vou te buscar no aeroporto.,,I'll pick you up at the airport.
+474,quebrar,,verb,to break,Cuidado para não quebrar.,,Careful not to break it.
+475,atenção,,noun,attention,Preste atenção nessa parte.,,Pay attention to this part.
+476,seis,,num,six,Acordo às seis.,,I wake up at six.
+477,aceitar,,verb,to accept,É difícil aceitar isso.,,That's hard to accept.
+478,escolha,,noun,choice,Foi uma ótima escolha.,,It was a great choice.
+479,informação,,noun,information,Preciso de uma informação.,,I need some information.
+480,trata,,verb,treats (tratar); se trata de = it's about,Ele trata todo mundo bem.,,He treats everyone well.
+481,advogado,,noun,lawyer (advogada),Meu primo é advogado.,,My cousin is a lawyer.
+482,após,,prep,after (formal; spoken depois de),Volto após o almoço.,,I'll be back after lunch.
+483,dirigir,,verb,to drive; to direct,Você sabe dirigir?,,Do you know how to drive?
+484,alô,,interj,hello (on the phone),"Alô, quem fala?",,"Hello, who's speaking?"
+485,grupo,,noun,group; group chat,Vou mandar no grupo da família.,,I'll send it in the family group chat.
+486,mensagem,,noun,"message, text",Me manda uma mensagem.,,Send me a text.
+487,controle,,noun,control; remote control,Onde está o controle da TV?,,Where's the TV remote?
+488,si,,pron,"oneself, himself, herself (after a preposition)",Ele só pensa em si mesmo.,,He only thinks about himself.
+489,linha,,noun,line; bus or subway line,Qual linha vai para o centro?,,Which line goes downtown?
+490,presidente,,noun,president,Quem é o presidente da empresa?,,Who's the president of the company?
+491,resposta,,noun,"answer, reply",Ainda não tenho resposta.,,I don't have an answer yet.
+492,vestido,,noun,"dress; dressed (vestir, to dress)",Que vestido bonito!,,What a pretty dress!
+493,aposto,,verb,I bet (apostar),Aposto que ele esqueceu.,,I bet he forgot.
+494,aonde,,adv,where (to),Aonde você vai?,,Where are you going?
+495,esconder,,verb,to hide,Onde você vai esconder o presente?,,Where are you going to hide the gift?
+496,doutor,,noun,"doctor (as a title, also for lawyers)","Bom dia, doutor.",,"Good morning, doctor."
+497,local,,adj,local; place (noun),Prefiro comida local.,,I prefer local food.
+498,erro,,noun,"mistake, error","Desculpe, foi um erro.",,"Sorry, it was a mistake."
+499,machucar,,verb,"to hurt, to injure",Cuidado para não se machucar.,,Careful not to hurt yourself.
+500,antigo,,adj,"old, ancient; former",Meu antigo chefe mora aqui.,,My former boss lives here.

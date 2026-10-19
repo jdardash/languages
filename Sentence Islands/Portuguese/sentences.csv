@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Hi, how are you?","Oi, tudo bem?",,0,,0,SEED
+2,greetings,"I'm good, and you?","Tudo bem, e você?",,0,,0,SEED
+3,greetings,Good morning!,Bom dia!,,0,,0,SEED
+4,greetings,Nice to meet you.,Prazer em te conhecer.,,0,,0,SEED
+5,greetings,What's your name?,Como você se chama?,,0,,0,SEED
+6,greetings,How was your weekend?,Como foi o seu fim de semana?,,0,,0,ASK
+7,greetings,"So, what's new with you?","E aí, quais são as novidades?",,0,,0,ASK
+8,greetings,"Thanks, you too.","Obrigado, igualmente.",,0,,0,SEED
+9,greetings,It was great to see you.,Foi ótimo te ver.,,0,,0,SEED
+10,greetings,See you later!,Até mais!,,0,,0,SEED
+11,learning,"Can you speak more slowly, please?","Você pode falar mais devagar, por favor?",,0,,0,SEED
+12,learning,"Could you repeat that, please?","Pode repetir, por favor?",,0,,0,SEED
+13,learning,"What does ""saudade"" mean?","O que significa ""saudade""?",,0,,0,ASK
+14,learning,"How do you say ""awkward"" in Portuguese?","Como se diz ""awkward"" em português?",,0,,0,SEED
+15,learning,I'm learning Portuguese so I can talk with you.,Estou aprendendo português para conversar com você.,,0,,0,SEED
+16,learning,Please correct me if I make a mistake.,Pode me corrigir se eu errar.,,0,,0,SEED
+17,learning,I only understood a little.,Entendi só um pouco.,,0,,0,SEED
+18,learning,I didn't understand.,Não entendi.,,0,,0,SEED
+19,learning,Did I say it right?,Eu falei certo?,,0,,0,SEED
+20,learning,What do you call this in Portuguese?,Como se chama isso em português?,,0,,0,ASK
+21,about-me,I'm American.,Sou americano.,,0,,0,SEED
+22,about-me,I live in California.,Moro na Califórnia.,,0,,0,SEED
+23,about-me,I work in tech.,Trabalho com tecnologia.,,0,,0,SEED
+24,about-me,"In my free time, I like to read.","Nas horas vagas, gosto de ler.",,0,,0,SEED
+25,about-me,I've been studying Portuguese for two months.,Estudo português há dois meses.,,0,,0,SEED
+26,about-me,I've never been to Brazil.,Nunca fui ao Brasil.,,0,,0,SEED
+27,about-me,I want to visit Brazil next year.,Quero conhecer o Brasil no ano que vem.,,0,,0,SEED
+28,about-me,I really like Brazilian music.,Gosto muito de música brasileira.,,0,,0,SEED
+29,about-me,"And you, where are you from?","E você, é de onde?",,0,,0,ASK
+30,about-me,What do you do on weekends?,O que você faz no fim de semana?,,0,,0,ASK
+31,food,I'm hungry.,Estou com fome.,,0,,0,SEED
+32,food,This is delicious!,Está uma delícia!,,0,,0,SEED
+33,food,What's your favorite dish?,Qual é o seu prato preferido?,,0,,0,ASK
+34,food,How do you make this?,Como se faz isso?,,0,,0,ASK
+35,food,What do you recommend?,O que você recomenda?,,0,,0,ASK
+36,food,"I'd like a coffee, please.","Eu queria um café, por favor.",,0,,0,SEED
+37,food,"The check, please.","A conta, por favor.",,0,,0,SEED
+38,food,What's the typical food in your city?,Qual é a comida típica da sua cidade?,,0,,0,ASK
+39,food,What do you all eat for breakfast?,O que vocês comem no café da manhã?,,0,,0,ASK
+40,food,I've never tried feijoada.,Nunca experimentei feijoada.,,0,,0,SEED
+41,directions,"Excuse me, where's the bathroom?","Com licença, onde fica o banheiro?",,0,,0,SEED
+42,directions,Where's the subway station?,Onde fica a estação de metrô?,,0,,0,SEED
+43,directions,Is it far from here?,É longe daqui?,,0,,0,SEED
+44,directions,Turn right.,Vire à direita.,,0,,0,SEED
+45,directions,Go straight ahead.,Siga em frente.,,0,,0,SEED
+46,directions,It's on the left.,Fica à esquerda.,,0,,0,SEED
+47,directions,How do I get to the beach?,Como eu chego na praia?,,0,,0,SEED
+48,directions,Can you show me on the map?,Você pode me mostrar no mapa?,,0,,0,SEED
+49,directions,I'm lost.,Estou perdido.,,0,,0,SEED
+50,directions,What's good to see around here?,O que tem de bom para ver por aqui?,,0,,0,ASK
+51,shopping,How much is this?,Quanto custa isso?,,0,,0,SEED
+52,shopping,It's too expensive.,Está caro demais.,,0,,0,SEED
+53,shopping,Do you have a smaller size?,Tem um tamanho menor?,,0,,0,SEED
+54,shopping,Can I try it on?,Posso experimentar?,,0,,0,SEED
+55,shopping,"I'm just looking, thanks.","Só estou olhando, obrigado.",,0,,0,SEED
+56,shopping,Can I pay by card?,Posso pagar com cartão?,,0,,0,SEED
+57,shopping,Is there a discount?,Tem desconto?,,0,,0,SEED
+58,shopping,I'll take this one.,Vou levar esse.,,0,,0,SEED
+59,shopping,Which one do you prefer?,Qual você prefere?,,0,,0,ASK
+60,shopping,Where do you usually shop?,Onde você costuma fazer compras?,,0,,0,ASK
+61,time,What time is it?,Que horas são?,,0,,0,SEED
+62,time,It's three o'clock.,São três horas.,,0,,0,SEED
+63,time,What time does it open?,Que horas abre?,,0,,0,SEED
+64,time,I'm running late.,Estou atrasado.,,0,,0,SEED
+65,time,What day is today?,Que dia é hoje?,,0,,0,SEED
+66,time,I'll be there in ten minutes.,Chego em dez minutos.,,0,,0,SEED
+67,time,I'm free on Saturday.,Sábado eu estou livre.,,0,,0,SEED
+68,time,This week was hectic.,Essa semana foi corrida.,,0,,0,SEED
+69,time,I get up early during the week.,Acordo cedo durante a semana.,,0,,0,SEED
+70,time,How do you usually spend Sundays?,Como você costuma passar o domingo?,,0,,0,ASK
+71,plans,What are you doing this weekend?,O que você vai fazer no fim de semana?,,0,,0,ASK
+72,plans,Shall we get a coffee?,Vamos tomar um café?,,0,,0,SEED
+73,plans,Shall we go to the beach on Saturday?,Vamos à praia no sábado?,,0,,0,SEED
+74,plans,Can we meet up tomorrow?,A gente pode se ver amanhã?,,0,,0,SEED
+75,plans,What time works for you?,Que horário é bom para você?,,0,,0,SEED
+76,plans,"Today doesn't work, but tomorrow could.","Hoje não dá, mas amanhã pode ser.",,0,,0,SEED
+77,plans,I'll text you.,Te mando uma mensagem.,,0,,0,SEED
+78,plans,Where should we meet?,Onde a gente se encontra?,,0,,0,SEED
+79,plans,"Deal, sounds good!",Combinado!,,0,,0,SEED
+80,plans,What do you feel like doing?,O que você está a fim de fazer?,,0,,0,ASK
+81,feelings,I'm tired.,Estou cansado.,,0,,0,SEED
+82,feelings,I'm really happy today.,Estou muito feliz hoje.,,0,,0,SEED
+83,feelings,I'm a little nervous.,Estou um pouco nervoso.,,0,,0,SEED
+84,feelings,I miss my family.,Estou com saudade da minha família.,,0,,0,SEED
+85,feelings,How are you feeling?,Como você está se sentindo?,,0,,0,ASK
+86,feelings,What makes you happy?,O que te deixa feliz?,,0,,0,ASK
+87,feelings,I'm worried about work.,Estou preocupado com o trabalho.,,0,,0,SEED
+88,feelings,What great news!,Que notícia boa!,,0,,0,SEED
+89,feelings,I'm so sorry.,Sinto muito.,,0,,0,SEED
+90,feelings,"Don't worry, it's all fine.","Não se preocupe, está tudo bem.",,0,,0,SEED
+91,work,What do you do for work?,Você trabalha com o quê?,,0,,0,ASK
+92,work,I work from home.,Trabalho em casa.,,0,,0,SEED
+93,work,I have a meeting at ten.,Tenho uma reunião às dez.,,0,,0,SEED
+94,work,I have a lot of work this week.,Tenho muito trabalho essa semana.,,0,,0,SEED
+95,work,I really like my job.,Gosto muito do meu trabalho.,,0,,0,SEED
+96,work,How long have you worked there?,Há quanto tempo você trabalha lá?,,0,,0,ASK
+97,work,What do you like most about your job?,O que você mais gosta no seu trabalho?,,0,,0,ASK
+98,work,My team is great.,Minha equipe é ótima.,,0,,0,SEED
+99,work,I start work at nine.,Começo a trabalhar às nove.,,0,,0,SEED
+100,work,I need a vacation!,Preciso de férias!,,0,,0,SEED
+101,travel,"I'd like a ticket to Rio, please.","Eu queria uma passagem para o Rio, por favor.",,0,,0,SEED
+102,travel,What time does the bus leave?,Que horas sai o ônibus?,,0,,0,SEED
+103,travel,I have a reservation.,Tenho uma reserva.,,0,,0,SEED
+104,travel,Is breakfast included?,O café da manhã está incluído?,,0,,0,SEED
+105,travel,Where's the bus stop?,Onde fica o ponto de ônibus?,,0,,0,SEED
+106,travel,Can you call a taxi for me?,Pode chamar um táxi para mim?,,0,,0,SEED
+107,travel,It's my first time in Brazil.,É a minha primeira vez no Brasil.,,0,,0,SEED
+108,travel,What's worth visiting in São Paulo?,O que vale a pena visitar em São Paulo?,,0,,0,ASK
+109,travel,What's the most beautiful place you know?,Qual o lugar mais bonito que você conhece?,,0,,0,ASK
+110,travel,Can you take a picture of us?,Você pode tirar uma foto da gente?,,0,,0,SEED
+111,small-talk,"So hot today, right?","Que calor hoje, né?",,0,,0,SEED
+112,small-talk,I'm loving this city.,Tô adorando essa cidade.,,0,,0,SEED
+113,small-talk,Have you lived here long?,Faz tempo que você mora aqui?,,0,,0,ASK
+114,small-talk,Did you see the game yesterday?,Você viu o jogo ontem?,,0,,0,SEED
+115,small-talk,Which team do you root for?,Pra qual time você torce?,,0,,0,ASK
+116,small-talk,Really? No way!,Sério? Não acredito!,,0,,0,SEED
+117,small-talk,That's awesome!,Que legal!,,0,,0,SEED
+118,small-talk,"Well, I'm heading out.","Bom, tô indo.",,0,,0,SEED
+119,small-talk,"Let's keep in touch, okay?","Vamos manter contato, tá?",,0,,0,SEED
+120,small-talk,What music are you listening to lately?,Que música você tá ouvindo ultimamente?,,0,,0,ASK

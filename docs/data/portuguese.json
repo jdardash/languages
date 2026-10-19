@@ -1,0 +1,1102 @@
+{
+ "language": "portuguese",
+ "label": "Portuguese",
+ "bcp47": "pt-BR",
+ "resources": [
+  {
+   "label": "FSI Portuguese Programmatic Course - public domain, Brazilian, with audio",
+   "url": "https://www.livelingua.com",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Colloquial Portuguese of Brazil (Routledge)",
+  "free": "FSI Portuguese Programmatic Course"
+ },
+ "fsiHours": 960,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hi, how are you?",
+   "target": "Oi, tudo bem?",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-1.mp3",
+   "promptAudio": "audio/portuguese/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "I'm good, and you?",
+   "target": "Tudo bem, e você?",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-2.mp3",
+   "promptAudio": "audio/portuguese/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "Good morning!",
+   "target": "Bom dia!",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-3.mp3",
+   "promptAudio": "audio/portuguese/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Nice to meet you.",
+   "target": "Prazer em te conhecer.",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-4.mp3",
+   "promptAudio": "audio/portuguese/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "What's your name?",
+   "target": "Como você se chama?",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-5.mp3",
+   "promptAudio": "audio/portuguese/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "How was your weekend?",
+   "target": "Como foi o seu fim de semana?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/portuguese/t-6.mp3",
+   "promptAudio": "audio/portuguese/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "So, what's new with you?",
+   "target": "E aí, quais são as novidades?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/portuguese/t-7.mp3",
+   "promptAudio": "audio/portuguese/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Thanks, you too.",
+   "target": "Obrigado, igualmente.",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-8.mp3",
+   "promptAudio": "audio/portuguese/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "It was great to see you.",
+   "target": "Foi ótimo te ver.",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-9.mp3",
+   "promptAudio": "audio/portuguese/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "See you later!",
+   "target": "Até mais!",
+   "topic": "greetings",
+   "audio": "audio/portuguese/t-10.mp3",
+   "promptAudio": "audio/portuguese/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Can you speak more slowly, please?",
+   "target": "Você pode falar mais devagar, por favor?",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-11.mp3",
+   "promptAudio": "audio/portuguese/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you repeat that, please?",
+   "target": "Pode repetir, por favor?",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-12.mp3",
+   "promptAudio": "audio/portuguese/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does \"saudade\" mean?",
+   "target": "O que significa \"saudade\"?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/portuguese/t-13.mp3",
+   "promptAudio": "audio/portuguese/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say \"awkward\" in Portuguese?",
+   "target": "Como se diz \"awkward\" em português?",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-14.mp3",
+   "promptAudio": "audio/portuguese/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Portuguese so I can talk with you.",
+   "target": "Estou aprendendo português para conversar com você.",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-15.mp3",
+   "promptAudio": "audio/portuguese/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "Please correct me if I make a mistake.",
+   "target": "Pode me corrigir se eu errar.",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-16.mp3",
+   "promptAudio": "audio/portuguese/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I only understood a little.",
+   "target": "Entendi só um pouco.",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-17.mp3",
+   "promptAudio": "audio/portuguese/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I didn't understand.",
+   "target": "Não entendi.",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-18.mp3",
+   "promptAudio": "audio/portuguese/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Did I say it right?",
+   "target": "Eu falei certo?",
+   "topic": "learning",
+   "audio": "audio/portuguese/t-19.mp3",
+   "promptAudio": "audio/portuguese/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "What do you call this in Portuguese?",
+   "target": "Como se chama isso em português?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/portuguese/t-20.mp3",
+   "promptAudio": "audio/portuguese/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm American.",
+   "target": "Sou americano.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-21.mp3",
+   "promptAudio": "audio/portuguese/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I live in California.",
+   "target": "Moro na Califórnia.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-22.mp3",
+   "promptAudio": "audio/portuguese/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I work in tech.",
+   "target": "Trabalho com tecnologia.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-23.mp3",
+   "promptAudio": "audio/portuguese/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "In my free time, I like to read.",
+   "target": "Nas horas vagas, gosto de ler.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-24.mp3",
+   "promptAudio": "audio/portuguese/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I've been studying Portuguese for two months.",
+   "target": "Estudo português há dois meses.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-25.mp3",
+   "promptAudio": "audio/portuguese/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I've never been to Brazil.",
+   "target": "Nunca fui ao Brasil.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-26.mp3",
+   "promptAudio": "audio/portuguese/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I want to visit Brazil next year.",
+   "target": "Quero conhecer o Brasil no ano que vem.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-27.mp3",
+   "promptAudio": "audio/portuguese/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "I really like Brazilian music.",
+   "target": "Gosto muito de música brasileira.",
+   "topic": "about-me",
+   "audio": "audio/portuguese/t-28.mp3",
+   "promptAudio": "audio/portuguese/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "And you, where are you from?",
+   "target": "E você, é de onde?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/portuguese/t-29.mp3",
+   "promptAudio": "audio/portuguese/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "What do you do on weekends?",
+   "target": "O que você faz no fim de semana?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/portuguese/t-30.mp3",
+   "promptAudio": "audio/portuguese/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm hungry.",
+   "target": "Estou com fome.",
+   "topic": "food",
+   "audio": "audio/portuguese/t-31.mp3",
+   "promptAudio": "audio/portuguese/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "This is delicious!",
+   "target": "Está uma delícia!",
+   "topic": "food",
+   "audio": "audio/portuguese/t-32.mp3",
+   "promptAudio": "audio/portuguese/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "What's your favorite dish?",
+   "target": "Qual é o seu prato preferido?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/portuguese/t-33.mp3",
+   "promptAudio": "audio/portuguese/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "How do you make this?",
+   "target": "Como se faz isso?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/portuguese/t-34.mp3",
+   "promptAudio": "audio/portuguese/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "What do you recommend?",
+   "target": "O que você recomenda?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/portuguese/t-35.mp3",
+   "promptAudio": "audio/portuguese/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "I'd like a coffee, please.",
+   "target": "Eu queria um café, por favor.",
+   "topic": "food",
+   "audio": "audio/portuguese/t-36.mp3",
+   "promptAudio": "audio/portuguese/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "The check, please.",
+   "target": "A conta, por favor.",
+   "topic": "food",
+   "audio": "audio/portuguese/t-37.mp3",
+   "promptAudio": "audio/portuguese/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "What's the typical food in your city?",
+   "target": "Qual é a comida típica da sua cidade?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/portuguese/t-38.mp3",
+   "promptAudio": "audio/portuguese/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What do you all eat for breakfast?",
+   "target": "O que vocês comem no café da manhã?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/portuguese/t-39.mp3",
+   "promptAudio": "audio/portuguese/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "I've never tried feijoada.",
+   "target": "Nunca experimentei feijoada.",
+   "topic": "food",
+   "audio": "audio/portuguese/t-40.mp3",
+   "promptAudio": "audio/portuguese/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where's the bathroom?",
+   "target": "Com licença, onde fica o banheiro?",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-41.mp3",
+   "promptAudio": "audio/portuguese/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Where's the subway station?",
+   "target": "Onde fica a estação de metrô?",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-42.mp3",
+   "promptAudio": "audio/portuguese/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "É longe daqui?",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-43.mp3",
+   "promptAudio": "audio/portuguese/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Turn right.",
+   "target": "Vire à direita.",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-44.mp3",
+   "promptAudio": "audio/portuguese/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Go straight ahead.",
+   "target": "Siga em frente.",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-45.mp3",
+   "promptAudio": "audio/portuguese/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "It's on the left.",
+   "target": "Fica à esquerda.",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-46.mp3",
+   "promptAudio": "audio/portuguese/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "How do I get to the beach?",
+   "target": "Como eu chego na praia?",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-47.mp3",
+   "promptAudio": "audio/portuguese/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Can you show me on the map?",
+   "target": "Você pode me mostrar no mapa?",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-48.mp3",
+   "promptAudio": "audio/portuguese/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "I'm lost.",
+   "target": "Estou perdido.",
+   "topic": "directions",
+   "audio": "audio/portuguese/t-49.mp3",
+   "promptAudio": "audio/portuguese/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "What's good to see around here?",
+   "target": "O que tem de bom para ver por aqui?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/portuguese/t-50.mp3",
+   "promptAudio": "audio/portuguese/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "Quanto custa isso?",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-51.mp3",
+   "promptAudio": "audio/portuguese/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "It's too expensive.",
+   "target": "Está caro demais.",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-52.mp3",
+   "promptAudio": "audio/portuguese/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Do you have a smaller size?",
+   "target": "Tem um tamanho menor?",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-53.mp3",
+   "promptAudio": "audio/portuguese/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Can I try it on?",
+   "target": "Posso experimentar?",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-54.mp3",
+   "promptAudio": "audio/portuguese/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "I'm just looking, thanks.",
+   "target": "Só estou olhando, obrigado.",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-55.mp3",
+   "promptAudio": "audio/portuguese/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Can I pay by card?",
+   "target": "Posso pagar com cartão?",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-56.mp3",
+   "promptAudio": "audio/portuguese/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Is there a discount?",
+   "target": "Tem desconto?",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-57.mp3",
+   "promptAudio": "audio/portuguese/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "I'll take this one.",
+   "target": "Vou levar esse.",
+   "topic": "shopping",
+   "audio": "audio/portuguese/t-58.mp3",
+   "promptAudio": "audio/portuguese/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Which one do you prefer?",
+   "target": "Qual você prefere?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/portuguese/t-59.mp3",
+   "promptAudio": "audio/portuguese/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Where do you usually shop?",
+   "target": "Onde você costuma fazer compras?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/portuguese/t-60.mp3",
+   "promptAudio": "audio/portuguese/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "Que horas são?",
+   "topic": "time",
+   "audio": "audio/portuguese/t-61.mp3",
+   "promptAudio": "audio/portuguese/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three o'clock.",
+   "target": "São três horas.",
+   "topic": "time",
+   "audio": "audio/portuguese/t-62.mp3",
+   "promptAudio": "audio/portuguese/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time does it open?",
+   "target": "Que horas abre?",
+   "topic": "time",
+   "audio": "audio/portuguese/t-63.mp3",
+   "promptAudio": "audio/portuguese/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "I'm running late.",
+   "target": "Estou atrasado.",
+   "topic": "time",
+   "audio": "audio/portuguese/t-64.mp3",
+   "promptAudio": "audio/portuguese/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "What day is today?",
+   "target": "Que dia é hoje?",
+   "topic": "time",
+   "audio": "audio/portuguese/t-65.mp3",
+   "promptAudio": "audio/portuguese/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "I'll be there in ten minutes.",
+   "target": "Chego em dez minutos.",
+   "topic": "time",
+   "audio": "audio/portuguese/t-66.mp3",
+   "promptAudio": "audio/portuguese/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "I'm free on Saturday.",
+   "target": "Sábado eu estou livre.",
+   "topic": "time",
+   "audio": "audio/portuguese/t-67.mp3",
+   "promptAudio": "audio/portuguese/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "This week was hectic.",
+   "target": "Essa semana foi corrida.",
+   "topic": "time",
+   "audio": "audio/portuguese/t-68.mp3",
+   "promptAudio": "audio/portuguese/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "I get up early during the week.",
+   "target": "Acordo cedo durante a semana.",
+   "topic": "time",
+   "audio": "audio/portuguese/t-69.mp3",
+   "promptAudio": "audio/portuguese/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "How do you usually spend Sundays?",
+   "target": "Como você costuma passar o domingo?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/portuguese/t-70.mp3",
+   "promptAudio": "audio/portuguese/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing this weekend?",
+   "target": "O que você vai fazer no fim de semana?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/portuguese/t-71.mp3",
+   "promptAudio": "audio/portuguese/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Shall we get a coffee?",
+   "target": "Vamos tomar um café?",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-72.mp3",
+   "promptAudio": "audio/portuguese/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Shall we go to the beach on Saturday?",
+   "target": "Vamos à praia no sábado?",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-73.mp3",
+   "promptAudio": "audio/portuguese/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Can we meet up tomorrow?",
+   "target": "A gente pode se ver amanhã?",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-74.mp3",
+   "promptAudio": "audio/portuguese/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "What time works for you?",
+   "target": "Que horário é bom para você?",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-75.mp3",
+   "promptAudio": "audio/portuguese/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Today doesn't work, but tomorrow could.",
+   "target": "Hoje não dá, mas amanhã pode ser.",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-76.mp3",
+   "promptAudio": "audio/portuguese/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "I'll text you.",
+   "target": "Te mando uma mensagem.",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-77.mp3",
+   "promptAudio": "audio/portuguese/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Where should we meet?",
+   "target": "Onde a gente se encontra?",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-78.mp3",
+   "promptAudio": "audio/portuguese/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Deal, sounds good!",
+   "target": "Combinado!",
+   "topic": "plans",
+   "audio": "audio/portuguese/t-79.mp3",
+   "promptAudio": "audio/portuguese/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "What do you feel like doing?",
+   "target": "O que você está a fim de fazer?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/portuguese/t-80.mp3",
+   "promptAudio": "audio/portuguese/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm tired.",
+   "target": "Estou cansado.",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-81.mp3",
+   "promptAudio": "audio/portuguese/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm really happy today.",
+   "target": "Estou muito feliz hoje.",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-82.mp3",
+   "promptAudio": "audio/portuguese/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a little nervous.",
+   "target": "Estou um pouco nervoso.",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-83.mp3",
+   "promptAudio": "audio/portuguese/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I miss my family.",
+   "target": "Estou com saudade da minha família.",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-84.mp3",
+   "promptAudio": "audio/portuguese/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "How are you feeling?",
+   "target": "Como você está se sentindo?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/portuguese/t-85.mp3",
+   "promptAudio": "audio/portuguese/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "What makes you happy?",
+   "target": "O que te deixa feliz?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/portuguese/t-86.mp3",
+   "promptAudio": "audio/portuguese/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I'm worried about work.",
+   "target": "Estou preocupado com o trabalho.",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-87.mp3",
+   "promptAudio": "audio/portuguese/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "What great news!",
+   "target": "Que notícia boa!",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-88.mp3",
+   "promptAudio": "audio/portuguese/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "I'm so sorry.",
+   "target": "Sinto muito.",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-89.mp3",
+   "promptAudio": "audio/portuguese/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "Don't worry, it's all fine.",
+   "target": "Não se preocupe, está tudo bem.",
+   "topic": "feelings",
+   "audio": "audio/portuguese/t-90.mp3",
+   "promptAudio": "audio/portuguese/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "Você trabalha com o quê?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/portuguese/t-91.mp3",
+   "promptAudio": "audio/portuguese/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work from home.",
+   "target": "Trabalho em casa.",
+   "topic": "work",
+   "audio": "audio/portuguese/t-92.mp3",
+   "promptAudio": "audio/portuguese/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I have a meeting at ten.",
+   "target": "Tenho uma reunião às dez.",
+   "topic": "work",
+   "audio": "audio/portuguese/t-93.mp3",
+   "promptAudio": "audio/portuguese/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I have a lot of work this week.",
+   "target": "Tenho muito trabalho essa semana.",
+   "topic": "work",
+   "audio": "audio/portuguese/t-94.mp3",
+   "promptAudio": "audio/portuguese/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I really like my job.",
+   "target": "Gosto muito do meu trabalho.",
+   "topic": "work",
+   "audio": "audio/portuguese/t-95.mp3",
+   "promptAudio": "audio/portuguese/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "How long have you worked there?",
+   "target": "Há quanto tempo você trabalha lá?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/portuguese/t-96.mp3",
+   "promptAudio": "audio/portuguese/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "What do you like most about your job?",
+   "target": "O que você mais gosta no seu trabalho?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/portuguese/t-97.mp3",
+   "promptAudio": "audio/portuguese/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "My team is great.",
+   "target": "Minha equipe é ótima.",
+   "topic": "work",
+   "audio": "audio/portuguese/t-98.mp3",
+   "promptAudio": "audio/portuguese/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I start work at nine.",
+   "target": "Começo a trabalhar às nove.",
+   "topic": "work",
+   "audio": "audio/portuguese/t-99.mp3",
+   "promptAudio": "audio/portuguese/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I need a vacation!",
+   "target": "Preciso de férias!",
+   "topic": "work",
+   "audio": "audio/portuguese/t-100.mp3",
+   "promptAudio": "audio/portuguese/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'd like a ticket to Rio, please.",
+   "target": "Eu queria uma passagem para o Rio, por favor.",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-101.mp3",
+   "promptAudio": "audio/portuguese/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "What time does the bus leave?",
+   "target": "Que horas sai o ônibus?",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-102.mp3",
+   "promptAudio": "audio/portuguese/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "I have a reservation.",
+   "target": "Tenho uma reserva.",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-103.mp3",
+   "promptAudio": "audio/portuguese/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Is breakfast included?",
+   "target": "O café da manhã está incluído?",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-104.mp3",
+   "promptAudio": "audio/portuguese/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Where's the bus stop?",
+   "target": "Onde fica o ponto de ônibus?",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-105.mp3",
+   "promptAudio": "audio/portuguese/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Can you call a taxi for me?",
+   "target": "Pode chamar um táxi para mim?",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-106.mp3",
+   "promptAudio": "audio/portuguese/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "It's my first time in Brazil.",
+   "target": "É a minha primeira vez no Brasil.",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-107.mp3",
+   "promptAudio": "audio/portuguese/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "What's worth visiting in São Paulo?",
+   "target": "O que vale a pena visitar em São Paulo?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/portuguese/t-108.mp3",
+   "promptAudio": "audio/portuguese/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "What's the most beautiful place you know?",
+   "target": "Qual o lugar mais bonito que você conhece?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/portuguese/t-109.mp3",
+   "promptAudio": "audio/portuguese/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Can you take a picture of us?",
+   "target": "Você pode tirar uma foto da gente?",
+   "topic": "travel",
+   "audio": "audio/portuguese/t-110.mp3",
+   "promptAudio": "audio/portuguese/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "So hot today, right?",
+   "target": "Que calor hoje, né?",
+   "topic": "small-talk",
+   "audio": "audio/portuguese/t-111.mp3",
+   "promptAudio": "audio/portuguese/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "I'm loving this city.",
+   "target": "Tô adorando essa cidade.",
+   "topic": "small-talk",
+   "audio": "audio/portuguese/t-112.mp3",
+   "promptAudio": "audio/portuguese/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Have you lived here long?",
+   "target": "Faz tempo que você mora aqui?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/portuguese/t-113.mp3",
+   "promptAudio": "audio/portuguese/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Did you see the game yesterday?",
+   "target": "Você viu o jogo ontem?",
+   "topic": "small-talk",
+   "audio": "audio/portuguese/t-114.mp3",
+   "promptAudio": "audio/portuguese/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Which team do you root for?",
+   "target": "Pra qual time você torce?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/portuguese/t-115.mp3",
+   "promptAudio": "audio/portuguese/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Really? No way!",
+   "target": "Sério? Não acredito!",
+   "topic": "small-talk",
+   "audio": "audio/portuguese/t-116.mp3",
+   "promptAudio": "audio/portuguese/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "That's awesome!",
+   "target": "Que legal!",
+   "topic": "small-talk",
+   "audio": "audio/portuguese/t-117.mp3",
+   "promptAudio": "audio/portuguese/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Well, I'm heading out.",
+   "target": "Bom, tô indo.",
+   "topic": "small-talk",
+   "audio": "audio/portuguese/t-118.mp3",
+   "promptAudio": "audio/portuguese/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Let's keep in touch, okay?",
+   "target": "Vamos manter contato, tá?",
+   "topic": "small-talk",
+   "audio": "audio/portuguese/t-119.mp3",
+   "promptAudio": "audio/portuguese/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "What music are you listening to lately?",
+   "target": "Que música você tá ouvindo ultimamente?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/portuguese/t-120.mp3",
+   "promptAudio": "audio/portuguese/e-120.mp3"
+  }
+ ]
+}

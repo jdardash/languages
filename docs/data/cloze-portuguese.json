@@ -1,0 +1,4006 @@
+{
+ "language": "portuguese",
+ "bcp47": "pt-BR",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "Acho ____ vai chover.",
+   "answer": "que",
+   "en": "I think it's going to rain.",
+   "gloss": "that, what, than; o quê? = what?"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____ café está quente.",
+   "answer": "O",
+   "en": "The coffee is hot.",
+   "gloss": "the (masculine; os = plural); also him, it"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "Ela ____ muito simpática.",
+   "answer": "é",
+   "en": "She's very nice.",
+   "gloss": "is, are (ser, to be: lasting traits)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "____ gosto de café.",
+   "answer": "Não",
+   "en": "I don't like coffee.",
+   "gloss": "no, not"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "____ praia fica perto.",
+   "answer": "A",
+   "en": "The beach is nearby.",
+   "gloss": "the (feminine; as = plural); to, at; her"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "Ela é ____ São Paulo.",
+   "answer": "de",
+   "en": "She's from São Paulo.",
+   "gloss": "of, from, by"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "Tenho ____ irmão e uma irmã.",
+   "answer": "um",
+   "en": "I have a brother and a sister.",
+   "gloss": "a, an, one (uma = feminine)"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "Onde ____ o meu celular?",
+   "answer": "está",
+   "en": "Where's my phone?",
+   "gloss": "is, are (estar: states, location; spoken tá)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "____ fala inglês?",
+   "answer": "Você",
+   "en": "Do you speak English?",
+   "gloss": "you (often cê in fast speech)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "Arroz ____ feijão, por favor.",
+   "answer": "e",
+   "en": "Rice and beans, please.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "____ moro na Califórnia.",
+   "answer": "Eu",
+   "en": "I live in California.",
+   "gloss": "I"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "Esse é o carro ____ meu pai.",
+   "answer": "do",
+   "en": "That's my dad's car.",
+   "gloss": "of the (de + o; da, dos, das)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "Você ____ à festa?",
+   "answer": "vai",
+   "en": "Are you going to the party?",
+   "gloss": "goes, will (ir, to go); vamos = let's go"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "____ café na cozinha.",
+   "answer": "Tem",
+   "en": "There's coffee in the kitchen.",
+   "gloss": "has; there is (ter, to have)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "Esse presente é ____ você.",
+   "answer": "para",
+   "en": "This gift is for you.",
+   "gloss": "for, to, in order to (said pra)"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "Ela está ____ trabalho.",
+   "answer": "no",
+   "en": "She's at work.",
+   "gloss": "in the, at the (em + o; na, nas)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "Qual é o ____ nome?",
+   "answer": "seu",
+   "en": "What's your name?",
+   "gloss": "your; his, her (sua, seus, suas)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____ chover, a gente fica em casa.",
+   "answer": "Se",
+   "en": "If it rains, we'll stay home.",
+   "gloss": "if; also oneself (reflexive)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "Quer vir ____ a gente?",
+   "answer": "com",
+   "en": "Do you want to come with us?",
+   "gloss": "with"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "Vamos ____ aqui.",
+   "answer": "por",
+   "en": "Let's go this way.",
+   "gloss": "for, by, through; por favor = please"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "____ é meu irmão.",
+   "answer": "Ele",
+   "en": "He's my brother.",
+   "gloss": "he, him"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "Você ____ me ajudar?",
+   "answer": "pode",
+   "en": "Can you help me?",
+   "gloss": "can, may (poder, to be able)"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "O que você quer ____ hoje?",
+   "answer": "fazer",
+   "en": "What do you want to do today?",
+   "gloss": "to do, to make"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "O que é ____ aqui?",
+   "answer": "isso",
+   "en": "What's this here?",
+   "gloss": "that, this; isso! = exactly"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "Esse é o ____ amigo Pedro.",
+   "answer": "meu",
+   "en": "This is my friend Pedro.",
+   "gloss": "my, mine (minha, meus, minhas)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "Moro ____ São Paulo.",
+   "answer": "em",
+   "en": "I live in São Paulo.",
+   "gloss": "in, on, at"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "Não ____ onde fica.",
+   "answer": "sei",
+   "en": "I don't know where it is.",
+   "gloss": "I know (saber, to know facts)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "____ liga mais tarde.",
+   "answer": "Me",
+   "en": "Call me later.",
+   "gloss": "me, to me, myself"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "Você ____ um café?",
+   "answer": "quer",
+   "en": "Do you want a coffee?",
+   "gloss": "wants; you want (querer, to want)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "Ela ____ que vem amanhã.",
+   "answer": "disse",
+   "en": "She said she's coming tomorrow.",
+   "gloss": "said, told (dizer, to say)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "Quero ir, ____ não posso.",
+   "answer": "mas",
+   "en": "I want to go, but I can't.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "____ você está?",
+   "answer": "Como",
+   "en": "How are you?",
+   "gloss": "how; like, as"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "Você fala português muito ____.",
+   "answer": "bem",
+   "en": "You speak Portuguese very well.",
+   "gloss": "well, fine; very"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "A festa ____ ótima.",
+   "answer": "foi",
+   "en": "The party was great.",
+   "gloss": "was; went (past of both ser and ir)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "____ trabalha no centro.",
+   "answer": "Ela",
+   "en": "She works downtown.",
+   "gloss": "she, her"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "Gostei ____ do filme.",
+   "answer": "muito",
+   "en": "I really liked the movie.",
+   "gloss": "very, a lot; much, many"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "____, eu falo um pouco.",
+   "answer": "Sim",
+   "en": "Yes, I speak a little.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "Moro ____ perto.",
+   "answer": "aqui",
+   "en": "I live near here.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "Quer ____ arroz?",
+   "answer": "mais",
+   "en": "Do you want more rice?",
+   "gloss": "more, most; não... mais = not anymore"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "Vou ____ mercado agora.",
+   "answer": "ao",
+   "en": "I'm going to the market now.",
+   "gloss": "to the (a + o; à, aos, às)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "Quero ____ esse filme.",
+   "answer": "ver",
+   "en": "I want to see that movie.",
+   "gloss": "to see, to watch"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "____ que sim.",
+   "answer": "Acho",
+   "en": "I think so.",
+   "gloss": "I think (achar, to think, to find)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "____ lugar é lindo.",
+   "answer": "Esse",
+   "en": "This place is beautiful.",
+   "gloss": "this, that (essa, esses, essas)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "____ gostaram da comida.",
+   "answer": "Todos",
+   "en": "Everyone liked the food.",
+   "gloss": "all, everyone (todo, toda, todas)"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "Está ____ pronto.",
+   "answer": "tudo",
+   "en": "Everything is ready.",
+   "gloss": "everything; tudo bem? = how are you?"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "Vou ____ em casa hoje.",
+   "answer": "ficar",
+   "en": "I'm going to stay home today.",
+   "gloss": "to stay; to become; to be located"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "Esse restaurante é muito ____.",
+   "answer": "bom",
+   "en": "This restaurant is really good.",
+   "gloss": "good (boa, bons, boas); bom... = well..."
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "____ um minuto, por favor.",
+   "answer": "Só",
+   "en": "Just a minute, please.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "____ a gente se vê amanhã.",
+   "answer": "Então",
+   "en": "So we'll see each other tomorrow.",
+   "gloss": "so, then"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "____ não posso falar.",
+   "answer": "Agora",
+   "en": "I can't talk now.",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "Moro aqui ____ dois anos.",
+   "answer": "há",
+   "en": "I've lived here for two years.",
+   "gloss": "there is; ago, for (haver; spoken tem)"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "____ de ajuda.",
+   "answer": "Preciso",
+   "en": "I need help.",
+   "gloss": "I need (precisar, to need)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "____ moram no Rio.",
+   "answer": "Eles",
+   "en": "They live in Rio.",
+   "gloss": "they, them (elas = feminine)"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "Ele ____ chegar logo.",
+   "answer": "deve",
+   "en": "He should be here soon.",
+   "gloss": "must, should; probably (dever)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "Preciso comprar uma ____.",
+   "answer": "coisa",
+   "en": "I need to buy something.",
+   "gloss": "thing"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "____ você chega?",
+   "answer": "Quando",
+   "en": "When do you arrive?",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "Posso ____ com você?",
+   "answer": "falar",
+   "en": "Can I talk to you?",
+   "gloss": "to speak, to talk"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____ é a minha casa.",
+   "answer": "Esta",
+   "en": "This is my house.",
+   "gloss": "this (este, estes, estas); not está"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____, te vejo amanhã.",
+   "answer": "Certo",
+   "en": "Okay, see you tomorrow.",
+   "gloss": "right, correct; okay"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "Pode me ____ uma água?",
+   "answer": "dar",
+   "en": "Can I have a water?",
+   "gloss": "to give; dá pra = it's possible"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ jantar com a gente.",
+   "answer": "Venha",
+   "en": "Come have dinner with us.",
+   "gloss": "come! (vir, to come)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "____ vamos de carro.",
+   "answer": "Nós",
+   "en": "We're going by car.",
+   "gloss": "we, us (spoken a gente)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "____ vejo amanhã.",
+   "answer": "Te",
+   "en": "See you tomorrow.",
+   "gloss": "you, to you (informal object)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "Você tem ____ pergunta?",
+   "answer": "alguma",
+   "en": "Do you have any questions?",
+   "gloss": "some, any (algum, alguns, algumas)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "Você ____ comeu?",
+   "answer": "já",
+   "en": "Have you eaten yet?",
+   "gloss": "already; yet; right away"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "É o ____ ônibus?",
+   "answer": "mesmo",
+   "en": "Is it the same bus?",
+   "gloss": "same; really; even"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "Ele ____ convidou para jantar.",
+   "answer": "nos",
+   "en": "He invited us to dinner.",
+   "gloss": "us, to us; also em + os (in the)"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "____ é aquela moça?",
+   "answer": "Quem",
+   "en": "Who's that young woman?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "Café ____ chá?",
+   "answer": "ou",
+   "en": "Coffee or tea?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "Não comi ____ hoje.",
+   "answer": "nada",
+   "en": "I haven't eaten anything today.",
+   "gloss": "nothing, anything; de nada = you're welcome"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "Você já foi ____?",
+   "answer": "lá",
+   "en": "Have you been there?",
+   "gloss": "there"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "____ fica a farmácia?",
+   "answer": "Onde",
+   "en": "Where's the pharmacy?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "Passamos ____ centro.",
+   "answer": "pelo",
+   "en": "We went through downtown.",
+   "gloss": "by the, through the (por + o; pela)"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "____ um pouco, por favor.",
+   "answer": "Espere",
+   "en": "Wait a moment, please.",
+   "gloss": "wait! (esperar, to wait; to hope)"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "A ____ casa fica ali.",
+   "answer": "nossa",
+   "en": "Our house is over there.",
+   "gloss": "our (nosso, nossos); Nossa! = Wow!"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "Quero ____ café.",
+   "answer": "outro",
+   "en": "I want another coffee.",
+   "gloss": "other, another (outra, outros)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "____ pela ajuda!",
+   "answer": "Obrigado",
+   "en": "Thanks for the help!",
+   "gloss": "thank you (a woman says obrigada)"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "Ela ____ amanhã.",
+   "answer": "volta",
+   "en": "She's coming back tomorrow.",
+   "gloss": "comes back; return (voltar, to return)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "Vamos falar ____ isso depois.",
+   "answer": "sobre",
+   "en": "Let's talk about it later.",
+   "gloss": "about, on"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "Isso é para ____?",
+   "answer": "mim",
+   "en": "Is this for me?",
+   "gloss": "me (after a preposition)"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "____ em você hoje.",
+   "answer": "Pensei",
+   "en": "I thought of you today.",
+   "gloss": "I thought (pensar, to think)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "Não fui ____ estava doente.",
+   "answer": "porque",
+   "en": "I didn't go because I was sick.",
+   "gloss": "because (por que = why)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "Pode ____ comigo.",
+   "answer": "deixar",
+   "en": "Leave it to me.",
+   "gloss": "to leave; to let"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "O ____ precisa de ajuda?",
+   "answer": "senhor",
+   "en": "Do you need help, sir?",
+   "gloss": "sir, Mr. (senhora = ma'am, Mrs.)"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "Que ____ lindo!",
+   "answer": "dia",
+   "en": "What a beautiful day!",
+   "gloss": "day; bom dia = good morning"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "____ falta da praia.",
+   "answer": "Sinto",
+   "en": "I miss the beach.",
+   "gloss": "I feel (sentir); sinto muito = I'm sorry"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "Não tenho ____ hoje.",
+   "answer": "tempo",
+   "en": "I don't have time today.",
+   "gloss": "time; weather"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "É a minha primeira ____ aqui.",
+   "answer": "vez",
+   "en": "It's my first time here.",
+   "gloss": "time, turn (uma vez = once)"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____ muito de música.",
+   "answer": "Gosto",
+   "en": "I really like music.",
+   "gloss": "I like (gostar de, to like)"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "Quer beber ____?",
+   "answer": "algo",
+   "en": "Do you want something to drink?",
+   "gloss": "something (spoken alguma coisa)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "Fico aqui ____ sexta.",
+   "answer": "até",
+   "en": "I'm staying here until Friday.",
+   "gloss": "until; even; até logo = see you"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "É ____ que se fala?",
+   "answer": "assim",
+   "en": "Is this how you say it?",
+   "gloss": "like this, like that, so"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "Vamos para ____.",
+   "answer": "casa",
+   "en": "Let's go home.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "Vamos ____ hoje à noite?",
+   "answer": "sair",
+   "en": "Shall we go out tonight?",
+   "gloss": "to go out, to leave"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Ele ____ chega na hora.",
+   "answer": "nunca",
+   "en": "He's never on time.",
+   "gloss": "never"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "____ querem pizza?",
+   "answer": "Vocês",
+   "en": "Do you guys want pizza?",
+   "gloss": "you (plural), you guys"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "Esse ____ é muito engraçado.",
+   "answer": "cara",
+   "en": "This guy is really funny.",
+   "gloss": "face; guy, dude (casual)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "____ só que bonito!",
+   "answer": "Olhe",
+   "en": "Look how pretty!",
+   "gloss": "look! (olhar, to look; casual olha)"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "Tenho trinta ____.",
+   "answer": "anos",
+   "en": "I'm thirty years old.",
+   "gloss": "years (ano = year)"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "Eu ____ gosto.",
+   "answer": "também",
+   "en": "I like it too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "Esse carro é ____.",
+   "answer": "dele",
+   "en": "That car is his.",
+   "gloss": "his, of him (de + ele; deles)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____ uma boa ideia.",
+   "answer": "Parece",
+   "en": "Sounds like a good idea.",
+   "gloss": "seems, looks like (parecer)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "O que ____?",
+   "answer": "aconteceu",
+   "en": "What happened?",
+   "gloss": "happened (acontecer, to happen)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "Você está ____ hoje?",
+   "answer": "melhor",
+   "en": "Are you feeling better today?",
+   "gloss": "better, best"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "____ cafés, por favor.",
+   "answer": "Dois",
+   "en": "Two coffees, please.",
+   "gloss": "two (duas before feminine nouns)"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "____ não sei.",
+   "answer": "Ainda",
+   "en": "I don't know yet.",
+   "gloss": "still, yet"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "Tem muitas ____ aqui.",
+   "answer": "pessoas",
+   "en": "There are a lot of people here.",
+   "gloss": "people (pessoa = person)"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "Não ____ dormir.",
+   "answer": "consigo",
+   "en": "I can't sleep.",
+   "gloss": "I can, I manage (conseguir)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "Você é ____ gentil!",
+   "answer": "tão",
+   "en": "You're so kind!",
+   "gloss": "so, such"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "Aquele ____ é o dono.",
+   "answer": "homem",
+   "en": "That man is the owner.",
+   "gloss": "man"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "Boa ____, até amanhã.",
+   "answer": "noite",
+   "en": "Good night, see you tomorrow.",
+   "gloss": "night, evening"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "Pode me fazer um ____?",
+   "answer": "favor",
+   "en": "Can you do me a favor?",
+   "gloss": "favor; por favor = please"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "Comprei um celular ____.",
+   "answer": "novo",
+   "en": "I bought a new phone.",
+   "gloss": "new; young (nova, novos)"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "Um café ____ açúcar, por favor.",
+   "answer": "sem",
+   "en": "A coffee without sugar, please.",
+   "gloss": "without"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "A ____ aqui é tranquila.",
+   "answer": "vida",
+   "en": "Life here is calm.",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "Meu ____ tem cinco anos.",
+   "answer": "filho",
+   "en": "My son is five.",
+   "gloss": "son, child (filha = daughter)"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "____ a gente vá amanhã.",
+   "answer": "Talvez",
+   "en": "Maybe we'll go tomorrow.",
+   "gloss": "maybe"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "Graças a ____, deu tudo certo.",
+   "answer": "Deus",
+   "en": "Thank God, it all worked out.",
+   "gloss": "God; graças a Deus = thank God"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Gosto de ____ samba.",
+   "answer": "ouvir",
+   "en": "I like listening to samba.",
+   "gloss": "to hear, to listen"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "Meu ____ cozinha muito bem.",
+   "answer": "pai",
+   "en": "My dad cooks really well.",
+   "gloss": "father, dad"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "Vou ____ um ônibus.",
+   "answer": "pegar",
+   "en": "I'm going to take a bus.",
+   "gloss": "to get, to grab, to catch (a bus)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "Minha ____ faz um bolo ótimo.",
+   "answer": "mãe",
+   "en": "My mom makes a great cake.",
+   "gloss": "mother, mom"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "____ fala inglês aqui?",
+   "answer": "Alguém",
+   "en": "Does anyone speak English here?",
+   "gloss": "someone, anyone"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "Estou ____ aprender português.",
+   "answer": "tentando",
+   "en": "I'm trying to learn Portuguese.",
+   "gloss": "trying (tentar, to try)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "Vou ____ às oito.",
+   "answer": "chegar",
+   "en": "I'll get there at eight.",
+   "gloss": "to arrive, to get (somewhere)"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "O que é ____?",
+   "answer": "isto",
+   "en": "What is this?",
+   "gloss": "this (formal; spoken isso)"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "Ele é meu melhor ____.",
+   "answer": "amigo",
+   "en": "He's my best friend.",
+   "gloss": "friend (amiga = female friend)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "Ela ____ chega cedo.",
+   "answer": "sempre",
+   "en": "She always arrives early.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "Posso te ____?",
+   "answer": "ajudar",
+   "en": "Can I help you?",
+   "gloss": "to help"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "Falo um ____ de português.",
+   "answer": "pouco",
+   "en": "I speak a little Portuguese.",
+   "gloss": "little, not much; um pouco = a bit"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "Isso é mesmo ____?",
+   "answer": "verdade",
+   "en": "Is that really true?",
+   "gloss": "truth; é verdade = that's true"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "____, pode entrar.",
+   "answer": "Claro",
+   "en": "Of course, come in.",
+   "gloss": "of course; clear, light"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "Não ____ essa palavra.",
+   "answer": "entendo",
+   "en": "I don't understand this word.",
+   "gloss": "I understand (entender)"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "A gente conversa ____.",
+   "answer": "depois",
+   "en": "We'll talk later.",
+   "gloss": "after, later, then"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "Ligue ____ de vir.",
+   "answer": "antes",
+   "en": "Call before you come.",
+   "gloss": "before"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "____ prédio é novo.",
+   "answer": "Aquele",
+   "en": "That building is new.",
+   "gloss": "that, over there (aquela, aqueles)"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "Não consigo ____ a chave.",
+   "answer": "encontrar",
+   "en": "I can't find the key.",
+   "gloss": "to find; to meet"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "Está na ____ de ir.",
+   "answer": "hora",
+   "en": "It's time to go.",
+   "gloss": "hour; time (que horas são?)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "Que ____ bonito!",
+   "answer": "lugar",
+   "en": "What a pretty place!",
+   "gloss": "place"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "____ aqui, por favor.",
+   "answer": "Pare",
+   "en": "Stop here, please.",
+   "gloss": "stop! (parar, to stop)"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "____, não entendi.",
+   "answer": "Desculpe",
+   "en": "Sorry, I didn't understand.",
+   "gloss": "sorry, excuse me (desculpar; casual desculpa)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "A aula vai ____.",
+   "answer": "começar",
+   "en": "Class is about to start.",
+   "gloss": "to start, to begin"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "Aquela ____ é minha prima.",
+   "answer": "garota",
+   "en": "That girl is my cousin.",
+   "gloss": "girl (garoto = boy; menina is more common)"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "____ ônibus vai para o centro?",
+   "answer": "Qual",
+   "en": "Which bus goes downtown?",
+   "gloss": "which, what (quais = plural)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "Foi ____ um erro.",
+   "answer": "apenas",
+   "en": "It was just a mistake.",
+   "gloss": "only, just (more formal than só)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "Você ____ o Rio?",
+   "answer": "conhece",
+   "en": "Have you been to Rio?",
+   "gloss": "knows, has been to (conhecer: people, places)"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "O ____ dia foi difícil.",
+   "answer": "primeiro",
+   "en": "The first day was hard.",
+   "gloss": "first (primeira, primeiros)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "Não tenho ____ um real.",
+   "answer": "nem",
+   "en": "I don't have even one real.",
+   "gloss": "nor, not even"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "O café ____.",
+   "answer": "acabou",
+   "en": "We're out of coffee.",
+   "gloss": "ended, ran out (acabar, to finish)"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ é a passagem?",
+   "answer": "Quanto",
+   "en": "How much is the ticket?",
+   "gloss": "how much (quantos = how many)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "Vou ____ um guarda-chuva.",
+   "answer": "levar",
+   "en": "I'll take an umbrella.",
+   "gloss": "to take, to carry, to bring along"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "Estou indo para o ____.",
+   "answer": "trabalho",
+   "en": "I'm on my way to work.",
+   "gloss": "work, job"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "Você está ____?",
+   "answer": "aí",
+   "en": "Are you there?",
+   "gloss": "there (near you); then"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "A cidade é muito ____.",
+   "answer": "grande",
+   "en": "The city is very big.",
+   "gloss": "big, large; great"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "Vamos jantar ____ hoje.",
+   "answer": "fora",
+   "en": "Let's eat out tonight.",
+   "gloss": "out, outside"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "Não tem ____ nenhum.",
+   "answer": "problema",
+   "en": "It's no problem at all.",
+   "gloss": "problem"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "Eu gosto muito ____.",
+   "answer": "disso",
+   "en": "I really like that.",
+   "gloss": "of this, about that (de + isso)"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "Quer ir ____?",
+   "answer": "comigo",
+   "en": "Do you want to go with me?",
+   "gloss": "with me (contigo = with you)"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "Vou ____ um táxi.",
+   "answer": "chamar",
+   "en": "I'll call a taxi.",
+   "gloss": "to call; to invite"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "Não ____ nisso.",
+   "answer": "acredito",
+   "en": "I don't believe that.",
+   "gloss": "I believe (acreditar)"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "____ está muito quente.",
+   "answer": "Hoje",
+   "en": "It's very hot today.",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "____ atendeu o telefone.",
+   "answer": "Ninguém",
+   "en": "Nobody answered the phone.",
+   "gloss": "nobody, anyone (after não)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "Vou ____ na sua casa.",
+   "answer": "passar",
+   "en": "I'll stop by your house.",
+   "gloss": "to pass; to spend (time); to stop by"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Vou ____ de calor aqui.",
+   "answer": "morrer",
+   "en": "I'm going to die of heat here.",
+   "gloss": "to die; morrer de = to be dying of"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "Aquela ____ é minha professora.",
+   "answer": "mulher",
+   "en": "That woman is my teacher.",
+   "gloss": "woman; wife"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "____, tudo bem?",
+   "answer": "Ei",
+   "en": "Hey, how's it going?",
+   "gloss": "hey"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "Todo ____ gosta de pizza.",
+   "answer": "mundo",
+   "en": "Everybody likes pizza.",
+   "gloss": "world; todo mundo = everybody"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "____ essa música!",
+   "answer": "Amo",
+   "en": "I love this song!",
+   "gloss": "I love (amar)"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "Vamos ____ uma pizza?",
+   "answer": "pedir",
+   "en": "Shall we order a pizza?",
+   "gloss": "to ask for, to order"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "Posso ____ o banheiro?",
+   "answer": "usar",
+   "en": "Can I use the bathroom?",
+   "gloss": "to use; to wear"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "Qual é o ____ dela?",
+   "answer": "nome",
+   "en": "What's her name?",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "A casa ____ é linda.",
+   "answer": "dela",
+   "en": "Her house is beautiful.",
+   "gloss": "her, hers (de + ela; delas)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "Posso ____ fazer uma pergunta?",
+   "answer": "lhe",
+   "en": "May I ask you a question?",
+   "gloss": "to you, to him, to her (formal)"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "Não tenho ____ agora.",
+   "answer": "dinheiro",
+   "en": "I don't have any money right now.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Vou te ____ amanhã.",
+   "answer": "ligar",
+   "en": "I'll call you tomorrow.",
+   "gloss": "to call (phone); to turn on"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Meu ____ mora em Nova York.",
+   "answer": "irmão",
+   "en": "My brother lives in New York.",
+   "gloss": "brother (irmã = sister)"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "Pode sentar em ____ lugar.",
+   "answer": "qualquer",
+   "en": "You can sit anywhere.",
+   "gloss": "any, whichever"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "Esse café está ____.",
+   "answer": "ótimo",
+   "en": "This coffee is great.",
+   "gloss": "great, excellent"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Pode ____, a porta está aberta.",
+   "answer": "entrar",
+   "en": "Come in, the door's open.",
+   "gloss": "to come in, to enter"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "Ela é muito ____.",
+   "answer": "querida",
+   "en": "She's really sweet.",
+   "gloss": "dear, sweet (querido for a man)"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "Amanhã eu tenho que ____.",
+   "answer": "trabalhar",
+   "en": "I have to work tomorrow.",
+   "gloss": "to work"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "____, quanto tempo!",
+   "answer": "Oi",
+   "en": "Hi, long time no see!",
+   "gloss": "hi"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "Não quero ____ o ônibus.",
+   "answer": "perder",
+   "en": "I don't want to miss the bus.",
+   "gloss": "to lose; to miss (a bus, a flight)"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "Não tenho ____ problema com isso.",
+   "answer": "nenhum",
+   "en": "I have no problem with that.",
+   "gloss": "no, not any, none (nenhuma)"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "Você tem ____?",
+   "answer": "certeza",
+   "en": "Are you sure?",
+   "gloss": "certainty; com certeza = definitely"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "Vou te ____ uma coisa.",
+   "answer": "contar",
+   "en": "I'll tell you something.",
+   "gloss": "to tell; to count"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "Gosto ____ música.",
+   "answer": "dessa",
+   "en": "I like this song.",
+   "gloss": "of this, of that (de + essa; desse)"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "Esse ____ de coisa é comum aqui.",
+   "answer": "tipo",
+   "en": "That kind of thing is common here.",
+   "gloss": "type, kind; like (filler word)"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "Vamos de ____.",
+   "answer": "carro",
+   "en": "Let's go by car.",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "Preciso ____ um banho.",
+   "answer": "tomar",
+   "en": "I need to take a shower.",
+   "gloss": "to take; to drink (tomar café)"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "Você ____ o nome dele?",
+   "answer": "lembra",
+   "en": "Do you remember his name?",
+   "gloss": "remembers; você lembra? (lembrar, to remember)"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "____, como vai?",
+   "answer": "Olá",
+   "en": "Hello, how are you?",
+   "gloss": "hello (a bit formal; oi is casual)"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "É a ____ vez, prometo.",
+   "answer": "última",
+   "en": "It's the last time, I promise.",
+   "gloss": "last (último, últimos)"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "Foi ____ incrível.",
+   "answer": "realmente",
+   "en": "It was really amazing.",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "____ açúcar, por favor.",
+   "answer": "Menos",
+   "en": "Less sugar, please.",
+   "gloss": "less, fewer; minus"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "Que boa ____!",
+   "answer": "ideia",
+   "en": "What a good idea!",
+   "gloss": "idea (old spelling idéia)"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "Moro ____ apartamento pequeno.",
+   "answer": "num",
+   "en": "I live in a small apartment.",
+   "gloss": "in a, on a (em + um; numa)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "Pode ____ aqui na mesa.",
+   "answer": "colocar",
+   "en": "You can put it here on the table.",
+   "gloss": "to put, to place"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "Estou muito ____ aqui.",
+   "answer": "feliz",
+   "en": "I'm very happy here.",
+   "gloss": "happy"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "Posso ____ uma foto?",
+   "answer": "tirar",
+   "en": "Can I take a picture?",
+   "gloss": "to take off, to take out; tirar foto"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "As ____ estão na escola.",
+   "answer": "crianças",
+   "en": "The kids are at school.",
+   "gloss": "children, kids (criança = child)"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "Comi ____ hoje!",
+   "answer": "tanto",
+   "en": "I ate so much today!",
+   "gloss": "so much (tanta, tantos)"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "Lave as ____ antes de comer.",
+   "answer": "mãos",
+   "en": "Wash your hands before eating.",
+   "gloss": "hands (mão = hand)"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "Essa é a melhor ____.",
+   "answer": "parte",
+   "en": "That's the best part.",
+   "gloss": "part"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "____? Não sabia.",
+   "answer": "Sério",
+   "en": "Really? I didn't know.",
+   "gloss": "serious; sério? = really?"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "Isso não ____ agora.",
+   "answer": "importa",
+   "en": "That doesn't matter now.",
+   "gloss": "matters (importar); não importa = never mind"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "Vamos ____ amanhã.",
+   "answer": "continuar",
+   "en": "Let's continue tomorrow.",
+   "gloss": "to continue, to keep (doing)"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "Estou ____ o metrô.",
+   "answer": "procurando",
+   "en": "I'm looking for the subway.",
+   "gloss": "looking for (procurar, to look for)"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "Tenho ____ irmãos.",
+   "answer": "três",
+   "en": "I have three siblings.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "Fica ____ o banco e a farmácia.",
+   "answer": "entre",
+   "en": "It's between the bank and the pharmacy.",
+   "gloss": "between, among; entre! = come in"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "Até a ____ que vem!",
+   "answer": "semana",
+   "en": "See you next week!",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "Chego em cinco ____.",
+   "answer": "minutos",
+   "en": "I'll be there in five minutes.",
+   "gloss": "minutes (minuto = minute)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "Minha ____ é grande.",
+   "answer": "família",
+   "en": "My family is big.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "Fica longe ____?",
+   "answer": "daqui",
+   "en": "Is it far from here?",
+   "gloss": "from here; daqui a = in (time)"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "Vou me ____ para o Rio.",
+   "answer": "mudar",
+   "en": "I'm moving to Rio.",
+   "gloss": "to change; to move (house)"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "____, agora entendi tudo.",
+   "answer": "Ah",
+   "en": "Oh, now I get it.",
+   "gloss": "oh, ah"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____, já terminei tudo!",
+   "answer": "Pronto",
+   "en": "There, I'm all done!",
+   "gloss": "ready; pronto! = there, done"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "Bom dia, ____!",
+   "answer": "amor",
+   "en": "Good morning, honey!",
+   "gloss": "love; honey, darling"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "É a ____ farmácia aberta.",
+   "answer": "única",
+   "en": "It's the only pharmacy open.",
+   "gloss": "only, single (único)"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "A comida está ____ fria.",
+   "answer": "meio",
+   "en": "The food is kind of cold.",
+   "gloss": "half; kind of, a bit"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "Já vou ____.",
+   "answer": "embora",
+   "en": "I'm leaving now.",
+   "gloss": "away (ir embora = to leave); although"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "Fica ____ da igreja.",
+   "answer": "atrás",
+   "en": "It's behind the church.",
+   "gloss": "behind; ago"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "Leve um casaco, ____ esfrie.",
+   "answer": "caso",
+   "en": "Take a jacket in case it gets cold.",
+   "gloss": "case; in case; affair"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "____, não é nada.",
+   "answer": "Esqueça",
+   "en": "Forget it, it's nothing.",
+   "gloss": "forget it! (esquecer, to forget)"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "Peguei o ônibus ____.",
+   "answer": "errado",
+   "en": "I took the wrong bus.",
+   "gloss": "wrong"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "O banco fica ao ____ do mercado.",
+   "answer": "lado",
+   "en": "The bank is next to the market.",
+   "gloss": "side; ao lado = next to"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "____ um presente para você.",
+   "answer": "Trouxe",
+   "en": "I brought you a gift.",
+   "gloss": "brought (trazer, to bring)"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "Gosto de ____ na praia.",
+   "answer": "andar",
+   "en": "I like walking on the beach.",
+   "gloss": "to walk; floor (of a building)"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "Um ____, por favor.",
+   "answer": "momento",
+   "en": "One moment, please.",
+   "gloss": "moment"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "Vamos ____ alguma coisa?",
+   "answer": "comer",
+   "en": "Shall we eat something?",
+   "gloss": "to eat"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "Te espero na ____ do hotel.",
+   "answer": "frente",
+   "en": "I'll wait for you in front of the hotel.",
+   "gloss": "front; em frente = straight ahead"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "Posso ____ uma coisa?",
+   "answer": "perguntar",
+   "en": "Can I ask you something?",
+   "gloss": "to ask (a question)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "Vou ____ cedo hoje.",
+   "answer": "dormir",
+   "en": "I'm going to bed early tonight.",
+   "gloss": "to sleep"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "Quero ____ perto do mar.",
+   "answer": "viver",
+   "en": "I want to live near the ocean.",
+   "gloss": "to live (a life)"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "Desço na ____ parada.",
+   "answer": "próxima",
+   "en": "I'm getting off at the next stop.",
+   "gloss": "next (próximo); near"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "O metrô é mais ____.",
+   "answer": "rápido",
+   "en": "The subway is faster.",
+   "gloss": "fast, quick"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "Adoro essa ____.",
+   "answer": "cidade",
+   "en": "I love this city.",
+   "gloss": "city, town"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "Moro ____ rua.",
+   "answer": "nessa",
+   "en": "I live on this street.",
+   "gloss": "in this, in that (em + essa; nesse)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "Só um ____!",
+   "answer": "segundo",
+   "en": "Just a second!",
+   "gloss": "second; according to"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "Estou com dor de ____.",
+   "answer": "cabeça",
+   "en": "I have a headache.",
+   "gloss": "head"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "Ela ____ uma mensagem.",
+   "answer": "mandou",
+   "en": "She sent a message.",
+   "gloss": "sent (mandar, to send; to order)"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "Esse prédio é muito ____.",
+   "answer": "velho",
+   "en": "This building is very old.",
+   "gloss": "old (velha, velhos)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "A ____ tem seis anos.",
+   "answer": "menina",
+   "en": "The girl is six.",
+   "gloss": "girl (menino = boy)"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "Vamos almoçar ____?",
+   "answer": "juntos",
+   "en": "Shall we have lunch together?",
+   "gloss": "together (junto)"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "Já está ____, vou embora.",
+   "answer": "tarde",
+   "en": "It's late, I'm heading out.",
+   "gloss": "afternoon; late"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "Me conta essa ____!",
+   "answer": "história",
+   "en": "Tell me that story!",
+   "gloss": "story; history"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "Meu apartamento é ____.",
+   "answer": "pequeno",
+   "en": "My apartment is small.",
+   "gloss": "small, little (pequena)"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "Está ____ da bolsa.",
+   "answer": "dentro",
+   "en": "It's inside the bag.",
+   "gloss": "inside; dentro de = in, within"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "Seu amigo é muito ____.",
+   "answer": "legal",
+   "en": "Your friend is really nice.",
+   "gloss": "cool, nice; legal (lawful)"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "Ela tem ____ verdes.",
+   "answer": "olhos",
+   "en": "She has green eyes.",
+   "gloss": "eyes (olho = eye)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "Quero ____ lugares novos.",
+   "answer": "descobrir",
+   "en": "I want to discover new places.",
+   "gloss": "to find out, to discover"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "A ____ vai sair hoje.",
+   "answer": "gente",
+   "en": "We're going out today.",
+   "gloss": "people; a gente = we"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "Moro ____ prédio.",
+   "answer": "neste",
+   "en": "I live in this building.",
+   "gloss": "in this (em + este; nesta)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "A gente se vê ____.",
+   "answer": "amanhã",
+   "en": "See you tomorrow.",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "Adoro ____ com você.",
+   "answer": "conversar",
+   "en": "I love talking with you.",
+   "gloss": "to chat, to talk"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "A comida ____ região é ótima.",
+   "answer": "desta",
+   "en": "The food in this region is great.",
+   "gloss": "of this (de + esta; deste)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "Ele mora ____.",
+   "answer": "sozinho",
+   "en": "He lives alone.",
+   "gloss": "alone, by oneself (sozinha)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "Quem vai ____ o jogo?",
+   "answer": "ganhar",
+   "en": "Who's going to win the game?",
+   "gloss": "to win; to earn; to get (a gift)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "Dormi ____ ontem.",
+   "answer": "mal",
+   "en": "I slept badly last night.",
+   "gloss": "badly, poorly; barely"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "Leio ____ espero.",
+   "answer": "enquanto",
+   "en": "I read while I wait.",
+   "gloss": "while"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "Português não é tão ____.",
+   "answer": "difícil",
+   "en": "Portuguese isn't that hard.",
+   "gloss": "hard, difficult"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "Quero ____ a conta.",
+   "answer": "pagar",
+   "en": "I want to pay the bill.",
+   "gloss": "to pay"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "Ele vai chegar ____.",
+   "answer": "logo",
+   "en": "He'll be here soon.",
+   "gloss": "soon; right away; até logo = bye"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "Estudo ____ janeiro.",
+   "answer": "desde",
+   "en": "I've been studying since January.",
+   "gloss": "since"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "Não se ____ com isso.",
+   "answer": "preocupe",
+   "en": "Don't worry about that.",
+   "gloss": "(don't) worry (preocupar-se, to worry)"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "Tenho ____ de avião.",
+   "answer": "medo",
+   "en": "I'm afraid of flying.",
+   "gloss": "fear; ter medo = to be afraid"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "Essa é a melhor ____ de ir.",
+   "answer": "forma",
+   "en": "That's the best way to go.",
+   "gloss": "way, form, shape"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "____ dia é diferente.",
+   "answer": "Cada",
+   "en": "Every day is different.",
+   "gloss": "each, every"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "Gosto do seu ____ de falar.",
+   "answer": "jeito",
+   "en": "I like the way you talk.",
+   "gloss": "way, manner; knack"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "Pode me ____ o caminho?",
+   "answer": "mostrar",
+   "en": "Can you show me the way?",
+   "gloss": "to show"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Tchau, ____, até amanhã!",
+   "answer": "pessoal",
+   "en": "Bye everyone, see you tomorrow!",
+   "gloss": "everyone, folks; personal"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "Ele nunca ____.",
+   "answer": "mente",
+   "en": "He never lies.",
+   "gloss": "lies (mentir, to lie); also mind"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "Vamos ____ futebol no sábado?",
+   "answer": "jogar",
+   "en": "Shall we play soccer on Saturday?",
+   "gloss": "to play (a game, a sport); to throw"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "Preciso ____ pão.",
+   "answer": "comprar",
+   "en": "I need to buy bread.",
+   "gloss": "to buy"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "____ essa música.",
+   "answer": "Escute",
+   "en": "Listen to this song.",
+   "gloss": "listen! (escutar, to listen)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "____ perdi o voo.",
+   "answer": "Quase",
+   "en": "I almost missed the flight.",
+   "gloss": "almost"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "Ele tem o ____ negócio.",
+   "answer": "próprio",
+   "en": "He has his own business.",
+   "gloss": "own; itself"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "Pode fechar a ____?",
+   "answer": "porta",
+   "en": "Can you close the door?",
+   "gloss": "door"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "Pode ____ a janela?",
+   "answer": "abrir",
+   "en": "Can you open the window?",
+   "gloss": "to open"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "Sou ____ essa ideia.",
+   "answer": "contra",
+   "en": "I'm against that idea.",
+   "gloss": "against"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "O ____ tem vista para o mar.",
+   "answer": "quarto",
+   "en": "The room has an ocean view.",
+   "gloss": "bedroom, room; quarter"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "Tem uma farmácia ____ daqui?",
+   "answer": "perto",
+   "en": "Is there a pharmacy near here?",
+   "gloss": "near, close"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "Esse bolo é bom ____!",
+   "answer": "demais",
+   "en": "This cake is so good!",
+   "gloss": "too much; really, so (casual)"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "O que ____ essa palavra?",
+   "answer": "significa",
+   "en": "What does this word mean?",
+   "gloss": "means (significar, to mean)"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "Você sabe o ____?",
+   "answer": "caminho",
+   "en": "Do you know the way?",
+   "gloss": "way, path, route"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "Preciso ____ da minha saúde.",
+   "answer": "cuidar",
+   "en": "I need to take care of my health.",
+   "gloss": "to take care (of)"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "O peixe ainda está ____.",
+   "answer": "vivo",
+   "en": "The fish is still alive.",
+   "gloss": "alive; lively; bright (color)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "Isso é muito ____.",
+   "answer": "estranho",
+   "en": "That's really weird.",
+   "gloss": "strange, weird; stranger"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "Estudo há três ____.",
+   "answer": "meses",
+   "en": "I've been studying for three months.",
+   "gloss": "months (mês = month)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "Vamos ____ contato.",
+   "answer": "manter",
+   "en": "Let's keep in touch.",
+   "gloss": "to keep, to maintain"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "Chame a ____!",
+   "answer": "polícia",
+   "en": "Call the police!",
+   "gloss": "police"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "Preciso ____ isso hoje.",
+   "answer": "terminar",
+   "en": "I need to finish this today.",
+   "gloss": "to finish, to end; to break up"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "Corro de ____.",
+   "answer": "manhã",
+   "en": "I run in the morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Eu confio muito ____.",
+   "answer": "nele",
+   "en": "I trust him a lot.",
+   "gloss": "in him, in it (em + ele; nela)"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "Vamos dividir a ____?",
+   "answer": "conta",
+   "en": "Shall we split the bill?",
+   "gloss": "bill, check; account"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "O ____ começa às quatro.",
+   "answer": "jogo",
+   "en": "The game starts at four.",
+   "gloss": "game, match"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "Não dormi ____.",
+   "answer": "direito",
+   "en": "I didn't sleep well.",
+   "gloss": "right (side); properly; law"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "Nunca pensei ____.",
+   "answer": "nisso",
+   "en": "I never thought about that.",
+   "gloss": "in that, about that (em + isso)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "É muito ____ para mim.",
+   "answer": "importante",
+   "en": "It's very important to me.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "Como se escreve essa ____?",
+   "answer": "palavra",
+   "en": "How do you spell this word?",
+   "gloss": "word"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "Meu ____ todo dói.",
+   "answer": "corpo",
+   "en": "My whole body hurts.",
+   "gloss": "body"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "Boa ____ amanhã!",
+   "answer": "sorte",
+   "en": "Good luck tomorrow!",
+   "gloss": "luck; boa sorte = good luck"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "Tenho uma ____.",
+   "answer": "pergunta",
+   "en": "I have a question.",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Uma ____ sem gás, por favor.",
+   "answer": "água",
+   "en": "A still water, please.",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Você tem ____.",
+   "answer": "razão",
+   "en": "You're right.",
+   "gloss": "reason; ter razão = to be right"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "O ____ vai buscar as crianças.",
+   "answer": "papai",
+   "en": "Dad is picking up the kids.",
+   "gloss": "dad, daddy"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "Que dia ____!",
+   "answer": "bonito",
+   "en": "What a nice day!",
+   "gloss": "pretty, handsome, nice (bonita)"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "É só ____ essa rua.",
+   "answer": "seguir",
+   "en": "Just follow this street.",
+   "gloss": "to follow; to go on"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "O banheiro é ____.",
+   "answer": "ali",
+   "en": "The bathroom is over there.",
+   "gloss": "there, over there"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "Esse trânsito é ____.",
+   "answer": "louco",
+   "en": "This traffic is crazy.",
+   "gloss": "crazy (louca)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "Vale a pena ____ por isso.",
+   "answer": "lutar",
+   "en": "It's worth fighting for.",
+   "gloss": "to fight; to struggle"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "Esta é a minha ____.",
+   "answer": "esposa",
+   "en": "This is my wife.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "Ela tem um ____ enorme.",
+   "answer": "coração",
+   "en": "She has a huge heart.",
+   "gloss": "heart"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "Cuidado para não ____!",
+   "answer": "cair",
+   "en": "Careful not to fall!",
+   "gloss": "to fall; to drop"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "O livro está em ____ da mesa.",
+   "answer": "cima",
+   "en": "The book is on the table.",
+   "gloss": "em cima = on top, upstairs"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "Que praia ____!",
+   "answer": "linda",
+   "en": "What a beautiful beach!",
+   "gloss": "beautiful, lovely (lindo)"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "Você vai ____ um e-mail.",
+   "answer": "receber",
+   "en": "You'll get an email.",
+   "gloss": "to receive, to get"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "Aqui é tudo ____.",
+   "answer": "diferente",
+   "en": "Everything is different here.",
+   "gloss": "different"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "Ainda tem ____.",
+   "answer": "chance",
+   "en": "There's still a chance.",
+   "gloss": "chance"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "Sinto falta da minha ____.",
+   "answer": "terra",
+   "en": "I miss my homeland.",
+   "gloss": "earth, land; homeland"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "Fui ao Rio no ano ____.",
+   "answer": "passado",
+   "en": "I went to Rio last year.",
+   "gloss": "last, past (passada)"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "São Paulo é a ____ cidade do Brasil.",
+   "answer": "maior",
+   "en": "São Paulo is Brazil's biggest city.",
+   "gloss": "bigger, biggest"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "____ metrô nessa cidade?",
+   "answer": "Existe",
+   "en": "Is there a subway in this city?",
+   "gloss": "exists, there is (existir)"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "Gosto de ____ de manhã.",
+   "answer": "correr",
+   "en": "I like running in the morning.",
+   "gloss": "to run"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "____ com o degrau!",
+   "answer": "Cuidado",
+   "en": "Watch the step!",
+   "gloss": "care; cuidado! = careful!"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "Bom ____ de semana!",
+   "answer": "fim",
+   "en": "Have a good weekend!",
+   "gloss": "end; fim de semana = weekend"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "Minha ____ é muito legal.",
+   "answer": "chefe",
+   "en": "My boss is really nice.",
+   "gloss": "boss"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "As crianças vão à ____ a pé.",
+   "answer": "escola",
+   "en": "The kids walk to school.",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "O chuveiro não ____.",
+   "answer": "funciona",
+   "en": "The shower doesn't work.",
+   "gloss": "works (funcionar, to work, to function)"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "Ouvi alguém ____ na porta.",
+   "answer": "bater",
+   "en": "I heard someone knock on the door.",
+   "gloss": "to hit; to knock; to beat"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "Preciso ir ao ____.",
+   "answer": "médico",
+   "en": "I need to go to the doctor.",
+   "gloss": "doctor (médica)"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "____ pão de queijo!",
+   "answer": "Adoro",
+   "en": "I love cheese bread!",
+   "gloss": "I love (adorar, to love, adore)"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "A ____ está na cozinha.",
+   "answer": "mamãe",
+   "en": "Mom is in the kitchen.",
+   "gloss": "mom, mommy"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "Não posso ____, estou dirigindo.",
+   "answer": "beber",
+   "en": "I can't drink, I'm driving.",
+   "gloss": "to drink"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "Que ____ um cinema?",
+   "answer": "tal",
+   "en": "How about a movie?",
+   "gloss": "such; que tal? = how about?"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "Que ____ você calça?",
+   "answer": "número",
+   "en": "What shoe size do you wear?",
+   "gloss": "number; size (shoes)"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "Foi ____ isso.",
+   "answer": "exatamente",
+   "en": "That's exactly it.",
+   "gloss": "exactly"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "Chegamos tarde por ____ da chuva.",
+   "answer": "causa",
+   "en": "We got there late because of the rain.",
+   "gloss": "cause; por causa de = because of"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "A praia fica ____?",
+   "answer": "longe",
+   "en": "Is the beach far?",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "Que ____ é essa?",
+   "answer": "música",
+   "en": "What song is this?",
+   "gloss": "music; song"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "A ____ é no sábado.",
+   "answer": "festa",
+   "en": "The party is on Saturday.",
+   "gloss": "party"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "____ não, o que deseja?",
+   "answer": "Pois",
+   "en": "Yes, what would you like?",
+   "gloss": "since, because; pois não? = how can I help?"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "Ele tem um ____ pequeno.",
+   "answer": "negócio",
+   "en": "He has a small business.",
+   "gloss": "business; thing (casual)"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "____ choveu muito.",
+   "answer": "Ontem",
+   "en": "It rained a lot yesterday.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "O ____ dela é muito simpático.",
+   "answer": "marido",
+   "en": "Her husband is very nice.",
+   "gloss": "husband"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "Não consigo ____ isso.",
+   "answer": "imaginar",
+   "en": "I can't imagine that.",
+   "gloss": "to imagine"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "Ele quer se ____ médico.",
+   "answer": "tornar",
+   "en": "He wants to become a doctor.",
+   "gloss": "to make, to turn; tornar-se = to become"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "O ____ está dormindo.",
+   "answer": "bebê",
+   "en": "The baby is sleeping.",
+   "gloss": "baby"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Qual é o ____ para hoje?",
+   "answer": "plano",
+   "en": "What's the plan for today?",
+   "gloss": "plan"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "Ele é muito ____.",
+   "answer": "jovem",
+   "en": "He's very young.",
+   "gloss": "young; young person"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____ sal na comida.",
+   "answer": "Falta",
+   "en": "The food needs salt.",
+   "gloss": "is missing (faltar); sentir falta = to miss"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "Os ____ foram jogar bola.",
+   "answer": "rapazes",
+   "en": "The guys went to play soccer.",
+   "gloss": "guys, young men (rapaz)"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "Pode ____ para mim?",
+   "answer": "escrever",
+   "en": "Can you write it down for me?",
+   "gloss": "to write"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "Que ____ bonita!",
+   "answer": "foto",
+   "en": "What a nice photo!",
+   "gloss": "photo, picture"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "O tempo está ____ hoje.",
+   "answer": "ruim",
+   "en": "The weather is bad today.",
+   "gloss": "bad"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "Temos comida ____?",
+   "answer": "suficiente",
+   "en": "Do we have enough food?",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "Você está ____!",
+   "answer": "brincando",
+   "en": "You're kidding!",
+   "gloss": "kidding; playing (brincar, to play, to joke)"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "Vamos ver um ____?",
+   "answer": "filme",
+   "en": "Shall we watch a movie?",
+   "gloss": "movie, film"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "Essa receita é ____.",
+   "answer": "fácil",
+   "en": "This recipe is easy.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "O café aqui é ____.",
+   "answer": "forte",
+   "en": "The coffee here is strong.",
+   "gloss": "strong"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "Não tem outra ____?",
+   "answer": "maneira",
+   "en": "Isn't there another way?",
+   "gloss": "way, manner"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Desça no próximo ____.",
+   "answer": "ponto",
+   "en": "Get off at the next stop.",
+   "gloss": "point; dot; stop (ponto de ônibus)"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "Não fale de ____ cheia!",
+   "answer": "boca",
+   "en": "Don't talk with your mouth full!",
+   "gloss": "mouth"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "Você sabe ____ violão?",
+   "answer": "tocar",
+   "en": "Can you play the guitar?",
+   "gloss": "to touch; to play (music); to ring"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "Vamos a ____?",
+   "answer": "pé",
+   "en": "Shall we walk?",
+   "gloss": "foot; a pé = on foot"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "Estou lendo um ____ ótimo.",
+   "answer": "livro",
+   "en": "I'm reading a great book.",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "Com ____, posso passar?",
+   "answer": "licença",
+   "en": "Excuse me, can I get by?",
+   "gloss": "permission, leave; com licença = excuse me"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "Esse bairro é ____?",
+   "answer": "seguro",
+   "en": "Is this neighborhood safe?",
+   "gloss": "safe; sure; insurance (noun)"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "Tente ____ mais tarde.",
+   "answer": "novamente",
+   "en": "Try again later.",
+   "gloss": "again (spoken de novo)"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "____ disso, é barato.",
+   "answer": "Além",
+   "en": "Besides, it's cheap.",
+   "gloss": "besides, beyond; além disso = also"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "Pode falar mais ____?",
+   "answer": "alto",
+   "en": "Can you speak louder?",
+   "gloss": "tall, high; loud"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "____ acordar cedo.",
+   "answer": "Odeio",
+   "en": "I hate waking up early.",
+   "gloss": "I hate (odiar)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "Meus ____ moram longe.",
+   "answer": "pais",
+   "en": "My parents live far away.",
+   "gloss": "parents"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "Ainda não consegui ____.",
+   "answer": "decidir",
+   "en": "I still can't decide.",
+   "gloss": "to decide"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "Mesa para ____ pessoas, por favor.",
+   "answer": "cinco",
+   "en": "A table for five, please.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "Nossa ____ é pequena.",
+   "answer": "equipe",
+   "en": "Our team is small.",
+   "gloss": "team, staff"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "É ____ mudar a reserva?",
+   "answer": "possível",
+   "en": "Is it possible to change the reservation?",
+   "gloss": "possible"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "____, você consegue!",
+   "answer": "Força",
+   "en": "Hang in there, you can do it!",
+   "gloss": "strength, force; força! = hang in there"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "O ____ é em junho.",
+   "answer": "casamento",
+   "en": "The wedding is in June.",
+   "gloss": "wedding; marriage"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "____ que vou ligar.",
+   "answer": "Prometo",
+   "en": "I promise I'll call.",
+   "gloss": "I promise (prometer)"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "Gosto de ____ antes de dormir.",
+   "answer": "ler",
+   "en": "I like reading before bed.",
+   "gloss": "to read"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "Meu ____ mora no Rio.",
+   "answer": "tio",
+   "en": "My uncle lives in Rio.",
+   "gloss": "uncle (tia = aunt)"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "Pode ____ em mim.",
+   "answer": "confiar",
+   "en": "You can trust me.",
+   "gloss": "to trust"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "Qual é o seu ____?",
+   "answer": "telefone",
+   "en": "What's your phone number?",
+   "gloss": "telephone; phone number"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Ela tem ____?",
+   "answer": "namorado",
+   "en": "Does she have a boyfriend?",
+   "gloss": "boyfriend (namorada = girlfriend)"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "Tem ____ gente aqui hoje.",
+   "answer": "bastante",
+   "en": "There are quite a few people here today.",
+   "gloss": "quite, a lot, plenty"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "O voo sai às ____.",
+   "answer": "quatro",
+   "en": "The flight leaves at four.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "Estou de ____ com você.",
+   "answer": "acordo",
+   "en": "I agree with you.",
+   "gloss": "agreement; de acordo = in agreement"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "Moro ____ casa azul.",
+   "answer": "naquela",
+   "en": "I live in that blue house.",
+   "gloss": "in that (em + aquela; naquele)"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "Eles vão ____ em maio.",
+   "answer": "casar",
+   "en": "They're getting married in May.",
+   "gloss": "to marry, to get married"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "Pode apagar a ____?",
+   "answer": "luz",
+   "en": "Can you turn off the light?",
+   "gloss": "light; electricity"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "O cachorro tentou ____.",
+   "answer": "fugir",
+   "en": "The dog tried to run away.",
+   "gloss": "to run away, to escape"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "____ a semana eu trabalho.",
+   "answer": "Durante",
+   "en": "During the week I work.",
+   "gloss": "during"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "Errar é ____.",
+   "answer": "humano",
+   "en": "To err is human.",
+   "gloss": "human"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "No ____ da rua, vire à direita.",
+   "answer": "final",
+   "en": "At the end of the street, turn right.",
+   "gloss": "end; final (adj)"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "A vista é ____!",
+   "answer": "incrível",
+   "en": "The view is amazing!",
+   "gloss": "incredible, amazing"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "O ____ da manhã é às sete.",
+   "answer": "café",
+   "en": "Breakfast is at seven.",
+   "gloss": "coffee; café da manhã = breakfast"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "O dia está ____ para a praia.",
+   "answer": "perfeito",
+   "en": "It's a perfect day for the beach.",
+   "gloss": "perfect"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "____ a você, deu certo.",
+   "answer": "Graças",
+   "en": "Thanks to you, it worked out.",
+   "gloss": "thanks to (graças a); de graça = free"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "Não é um ____ lugar.",
+   "answer": "mau",
+   "en": "It's not a bad place.",
+   "gloss": "bad, evil (má; ruim is more common)"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "Não foi ____ sua.",
+   "answer": "culpa",
+   "en": "It wasn't your fault.",
+   "gloss": "fault, blame"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "O passeio foi muito ____.",
+   "answer": "divertido",
+   "en": "The trip was a lot of fun.",
+   "gloss": "fun (divertir-se = to have fun)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "O que tem para o ____?",
+   "answer": "jantar",
+   "en": "What's for dinner?",
+   "gloss": "dinner; to have dinner"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "Ele vai ____ mais tarde.",
+   "answer": "aparecer",
+   "en": "He'll show up later.",
+   "gloss": "to appear, to show up"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "____ chego tarde.",
+   "answer": "Provavelmente",
+   "en": "I'll probably get there late.",
+   "gloss": "probably"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "O ____ é meu.",
+   "answer": "prazer",
+   "en": "The pleasure is mine.",
+   "gloss": "pleasure; muito prazer = nice to meet you"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "Custa ____ reais.",
+   "answer": "mil",
+   "en": "It costs a thousand reais.",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "Não ____ que era tarde.",
+   "answer": "percebi",
+   "en": "I didn't realize it was late.",
+   "gloss": "I noticed, I realized (perceber)"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "Vamos sentar na ____.",
+   "answer": "sala",
+   "en": "Let's sit in the living room.",
+   "gloss": "living room; room, classroom"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "Quero ____ a cozinhar.",
+   "answer": "aprender",
+   "en": "I want to learn to cook.",
+   "gloss": "to learn"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "Esqueci de ____ o arquivo.",
+   "answer": "salvar",
+   "en": "I forgot to save the file.",
+   "gloss": "to save, to rescue"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "Comprei ____ novas.",
+   "answer": "roupas",
+   "en": "I bought new clothes.",
+   "gloss": "clothes (roupa = clothing)"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "De que ____ você é?",
+   "answer": "estado",
+   "en": "What state are you from?",
+   "gloss": "state; condition"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "Está tudo em ____.",
+   "answer": "ordem",
+   "en": "Everything is in order.",
+   "gloss": "order"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "Qual é o nome desta ____?",
+   "answer": "rua",
+   "en": "What's the name of this street?",
+   "gloss": "street"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "____ em primeiro lugar.",
+   "answer": "Segurança",
+   "en": "Safety first.",
+   "gloss": "safety, security; security guard"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "Conhecer o Brasil é meu ____.",
+   "answer": "sonho",
+   "en": "Visiting Brazil is my dream.",
+   "gloss": "dream"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "O que é ____?",
+   "answer": "aquilo",
+   "en": "What's that?",
+   "gloss": "that (thing over there)"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "O Brasil é um ____ enorme.",
+   "answer": "país",
+   "en": "Brazil is a huge country.",
+   "gloss": "country"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "Que ____ que você não veio.",
+   "answer": "pena",
+   "en": "What a shame you didn't come.",
+   "gloss": "pity; feather; vale a pena = worth it"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "Vou para a ____.",
+   "answer": "cama",
+   "en": "I'm going to bed.",
+   "gloss": "bed"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "Hoje é um dia ____.",
+   "answer": "especial",
+   "en": "Today is a special day.",
+   "gloss": "special"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "Quero um pouco de ____.",
+   "answer": "paz",
+   "en": "I want a bit of peace.",
+   "gloss": "peace"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "Onde você ____?",
+   "answer": "mora",
+   "en": "Where do you live?",
+   "gloss": "lives (morar, to live somewhere)"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "____ a pena visitar.",
+   "answer": "Vale",
+   "en": "It's worth visiting.",
+   "gloss": "is worth (valer); vale a pena = worth it"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "A ____ brasileira é deliciosa.",
+   "answer": "comida",
+   "en": "Brazilian food is delicious.",
+   "gloss": "food"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "Que ____ vista!",
+   "answer": "bela",
+   "en": "What a beautiful view!",
+   "gloss": "beautiful (belo; more formal than lindo)"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "São Paulo tem ____ de pessoas.",
+   "answer": "milhões",
+   "en": "São Paulo has millions of people.",
+   "gloss": "millions (milhão = million)"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "Ela quer ____ o próprio site.",
+   "answer": "criar",
+   "en": "She wants to create her own website.",
+   "gloss": "to create; to raise (children)"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "Fale mais ____, por favor.",
+   "answer": "baixo",
+   "en": "Speak more quietly, please.",
+   "gloss": "short, low; quiet (voice)"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "Olhe para ____.",
+   "answer": "trás",
+   "en": "Look behind you.",
+   "gloss": "back; para trás = backward"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "Posso ____ aqui?",
+   "answer": "sentar",
+   "en": "Can I sit here?",
+   "gloss": "to sit down"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "____, até amanhã!",
+   "answer": "Tchau",
+   "en": "Bye, see you tomorrow!",
+   "gloss": "bye"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "Cuidado com o ____.",
+   "answer": "fogo",
+   "en": "Careful with the fire.",
+   "gloss": "fire"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "Isso custa um ____.",
+   "answer": "real",
+   "en": "This costs one real.",
+   "gloss": "real (Brazilian money; plural reais); real (adj)"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "____, está tudo bem.",
+   "answer": "Calma",
+   "en": "Relax, everything's fine.",
+   "gloss": "calm; calma! = take it easy"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Você pode ____ o filme.",
+   "answer": "escolher",
+   "en": "You can pick the movie.",
+   "gloss": "to choose"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "Prefiro vinho ____.",
+   "answer": "branco",
+   "en": "I prefer white wine.",
+   "gloss": "white"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "Vem ____ um minuto.",
+   "answer": "cá",
+   "en": "Come here a minute.",
+   "gloss": "here (para cá = over here)"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "Tenho boas ____!",
+   "answer": "notícias",
+   "en": "I have good news!",
+   "gloss": "news (notícia = piece of news)"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "Ele ____ tudo na gaveta.",
+   "answer": "guarda",
+   "en": "He keeps everything in the drawer.",
+   "gloss": "keeps, puts away (guardar); guard (noun)"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "Isso é um ____.",
+   "answer": "fato",
+   "en": "That's a fact.",
+   "gloss": "fact; de fato = indeed"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "Não tem ____ aqui.",
+   "answer": "sinal",
+   "en": "There's no signal here.",
+   "gloss": "signal; sign; traffic light"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "A loja abre a ____ das nove.",
+   "answer": "partir",
+   "en": "The store opens from nine on.",
+   "gloss": "to leave, to depart; a partir de = from"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "Hoje o trânsito está ____.",
+   "answer": "pior",
+   "en": "Traffic is worse today.",
+   "gloss": "worse, worst"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "A loja vai ____ às seis.",
+   "answer": "fechar",
+   "en": "The store closes at six.",
+   "gloss": "to close"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "Pode ____ de novo?",
+   "answer": "explicar",
+   "en": "Can you explain again?",
+   "gloss": "to explain"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Gostei ____ restaurante.",
+   "answer": "daquele",
+   "en": "I liked that restaurant.",
+   "gloss": "of that, from that (de + aquele)"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "Pelé é o ____ do futebol.",
+   "answer": "rei",
+   "en": "Pelé is the king of soccer.",
+   "gloss": "king"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "O ____ eu pago.",
+   "answer": "resto",
+   "en": "I'll pay the rest.",
+   "gloss": "rest, remainder; leftovers"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "Pode ____ o endereço?",
+   "answer": "enviar",
+   "en": "Can you send the address?",
+   "gloss": "to send"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "Comprei um ____ para ela.",
+   "answer": "presente",
+   "en": "I bought her a gift.",
+   "gloss": "gift, present"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "Onde fica o ____?",
+   "answer": "hospital",
+   "en": "Where's the hospital?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "Recebi uma ____ da minha avó.",
+   "answer": "carta",
+   "en": "I got a letter from my grandma.",
+   "gloss": "letter; playing card"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "Adoro ____ no chuveiro.",
+   "answer": "cantar",
+   "en": "I love singing in the shower.",
+   "gloss": "to sing"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "Tudo ____ controle.",
+   "answer": "sob",
+   "en": "Everything's under control.",
+   "gloss": "under (formal; spoken embaixo de)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "Vou ____ o almoço.",
+   "answer": "preparar",
+   "en": "I'll make lunch.",
+   "gloss": "to prepare, to get ready"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "O ônibus está ____.",
+   "answer": "cheio",
+   "en": "The bus is full.",
+   "gloss": "full; crowded (cheia)"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "Ele é um amigo ____.",
+   "answer": "verdadeiro",
+   "en": "He's a true friend.",
+   "gloss": "true, real"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "Tenho um ____ hoje à noite.",
+   "answer": "encontro",
+   "en": "I have a date tonight.",
+   "gloss": "meeting; date"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "Não é ____, é até logo.",
+   "answer": "adeus",
+   "en": "It's not goodbye, it's see you later.",
+   "gloss": "goodbye, farewell (final; everyday is tchau)"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "Você está ____ amanhã?",
+   "answer": "livre",
+   "en": "Are you free tomorrow?",
+   "gloss": "free (not busy)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "Trabalho no ____ às segundas.",
+   "answer": "escritório",
+   "en": "I work at the office on Mondays.",
+   "gloss": "office"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "Tenho ____ amanhã.",
+   "answer": "prova",
+   "en": "I have a test tomorrow.",
+   "gloss": "test, exam; proof"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "Esqueci de ____ sua mensagem.",
+   "answer": "responder",
+   "en": "I forgot to answer your message.",
+   "gloss": "to answer, to reply"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "Eles vão ____ a casa.",
+   "answer": "vender",
+   "en": "They're going to sell the house.",
+   "gloss": "to sell"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "Que filme ____!",
+   "answer": "engraçado",
+   "en": "What a funny movie!",
+   "gloss": "funny (engraçada)"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "Acordo ____ todo dia.",
+   "answer": "cedo",
+   "en": "I wake up early every day.",
+   "gloss": "early"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "Vou cortar o ____.",
+   "answer": "cabelo",
+   "en": "I'm getting a haircut.",
+   "gloss": "hair"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "Foi um dia ____.",
+   "answer": "maravilhoso",
+   "en": "It was a wonderful day.",
+   "gloss": "wonderful"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "Foi um dia ____.",
+   "answer": "longo",
+   "en": "It was a long day.",
+   "gloss": "long"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "Vocês aceitam ____ aqui?",
+   "answer": "dólares",
+   "en": "Do you take dollars here?",
+   "gloss": "dollars (dólar)"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "Vou te ____ no aeroporto.",
+   "answer": "buscar",
+   "en": "I'll pick you up at the airport.",
+   "gloss": "to pick up, to fetch; to search"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "Cuidado para não ____.",
+   "answer": "quebrar",
+   "en": "Careful not to break it.",
+   "gloss": "to break"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "Preste ____ nessa parte.",
+   "answer": "atenção",
+   "en": "Pay attention to this part.",
+   "gloss": "attention"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "Acordo às ____.",
+   "answer": "seis",
+   "en": "I wake up at six.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "É difícil ____ isso.",
+   "answer": "aceitar",
+   "en": "That's hard to accept.",
+   "gloss": "to accept"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "Foi uma ótima ____.",
+   "answer": "escolha",
+   "en": "It was a great choice.",
+   "gloss": "choice"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "Preciso de uma ____.",
+   "answer": "informação",
+   "en": "I need some information.",
+   "gloss": "information"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "Ele ____ todo mundo bem.",
+   "answer": "trata",
+   "en": "He treats everyone well.",
+   "gloss": "treats (tratar); se trata de = it's about"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "Meu primo é ____.",
+   "answer": "advogado",
+   "en": "My cousin is a lawyer.",
+   "gloss": "lawyer (advogada)"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "Volto ____ o almoço.",
+   "answer": "após",
+   "en": "I'll be back after lunch.",
+   "gloss": "after (formal; spoken depois de)"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "Você sabe ____?",
+   "answer": "dirigir",
+   "en": "Do you know how to drive?",
+   "gloss": "to drive; to direct"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____, quem fala?",
+   "answer": "Alô",
+   "en": "Hello, who's speaking?",
+   "gloss": "hello (on the phone)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "Vou mandar no ____ da família.",
+   "answer": "grupo",
+   "en": "I'll send it in the family group chat.",
+   "gloss": "group; group chat"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "Me manda uma ____.",
+   "answer": "mensagem",
+   "en": "Send me a text.",
+   "gloss": "message, text"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "Onde está o ____ da TV?",
+   "answer": "controle",
+   "en": "Where's the TV remote?",
+   "gloss": "control; remote control"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "Ele só pensa em ____ mesmo.",
+   "answer": "si",
+   "en": "He only thinks about himself.",
+   "gloss": "oneself, himself, herself (after a preposition)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "Qual ____ vai para o centro?",
+   "answer": "linha",
+   "en": "Which line goes downtown?",
+   "gloss": "line; bus or subway line"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "Quem é o ____ da empresa?",
+   "answer": "presidente",
+   "en": "Who's the president of the company?",
+   "gloss": "president"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "Ainda não tenho ____.",
+   "answer": "resposta",
+   "en": "I don't have an answer yet.",
+   "gloss": "answer, reply"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "Que ____ bonito!",
+   "answer": "vestido",
+   "en": "What a pretty dress!",
+   "gloss": "dress; dressed (vestir, to dress)"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "____ que ele esqueceu.",
+   "answer": "Aposto",
+   "en": "I bet he forgot.",
+   "gloss": "I bet (apostar)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "____ você vai?",
+   "answer": "Aonde",
+   "en": "Where are you going?",
+   "gloss": "where (to)"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "Onde você vai ____ o presente?",
+   "answer": "esconder",
+   "en": "Where are you going to hide the gift?",
+   "gloss": "to hide"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "Bom dia, ____.",
+   "answer": "doutor",
+   "en": "Good morning, doctor.",
+   "gloss": "doctor (as a title, also for lawyers)"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "Prefiro comida ____.",
+   "answer": "local",
+   "en": "I prefer local food.",
+   "gloss": "local; place (noun)"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "Desculpe, foi um ____.",
+   "answer": "erro",
+   "en": "Sorry, it was a mistake.",
+   "gloss": "mistake, error"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "Cuidado para não se ____.",
+   "answer": "machucar",
+   "en": "Careful not to hurt yourself.",
+   "gloss": "to hurt, to injure"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "Meu ____ chefe mora aqui.",
+   "answer": "antigo",
+   "en": "My former boss lives here.",
+   "gloss": "old, ancient; former"
+  }
+ ]
+}
