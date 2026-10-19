@@ -1,0 +1,3814 @@
+{
+ "language": "swahili",
+ "bcp47": "sw-TZ",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "Hii ni nyumba ____ rafiki yangu.",
+   "answer": "ya",
+   "en": "This is my friend's house.",
+   "gloss": "of (also za, la, cha, vya by class)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "Chai ____ mkate, tafadhali.",
+   "answer": "na",
+   "en": "Tea and bread, please.",
+   "gloss": "and, with; by"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "Huyu ni mtoto ____ dada yangu.",
+   "answer": "wa",
+   "en": "This is my sister's child.",
+   "gloss": "of (for people and m- nouns)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "Tutaenda ____ basi.",
+   "answer": "kwa",
+   "en": "We'll go by bus.",
+   "gloss": "by, with, for; at someone's place"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "Nataka ____ mwalimu.",
+   "answer": "kuwa",
+   "en": "I want to be a teacher.",
+   "gloss": "to be, become (alikuwa = was); that"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "Huyu ____ mama yangu.",
+   "answer": "ni",
+   "en": "This is my mother.",
+   "gloss": "is, am, are"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "Ninaishi ____ mji huu.",
+   "answer": "katika",
+   "en": "I live in this town.",
+   "gloss": "in, at, during"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "Nyumba ____ iko karibu.",
+   "answer": "yake",
+   "en": "Her house is nearby.",
+   "gloss": "his, her, its (wake, chake, lake)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "Tiketi ____, tafadhali.",
+   "answer": "moja",
+   "en": "One ticket, please.",
+   "gloss": "one (mmoja for people)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "Tanzania ni ____ nzuri.",
+   "answer": "nchi",
+   "en": "Tanzania is a beautiful country.",
+   "gloss": "country, land (nchini = in the country)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "Hii ni hoteli ____ ninaipenda.",
+   "answer": "ambayo",
+   "en": "This is the hotel I like.",
+   "gloss": "which, that (ambaye, ambao by class)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "____ huu nitajifunza Kiswahili.",
+   "answer": "Mwaka",
+   "en": "This year I'll learn Swahili.",
+   "gloss": "year (pl. miaka)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "Kila ____ anakaribishwa.",
+   "answer": "mtu",
+   "en": "Everyone is welcome.",
+   "gloss": "person (pl. watu)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "Kuna watu ____ sokoni.",
+   "answer": "wengi",
+   "en": "There are lots of people at the market.",
+   "gloss": "many (-ingi; nyingi, mengi)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____ una muda, njoo.",
+   "answer": "Kama",
+   "en": "If you have time, come.",
+   "gloss": "like, as; if"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "Chai ____, tafadhali.",
+   "answer": "mbili",
+   "en": "Two teas, please.",
+   "gloss": "two (wawili for people)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "Hii ni shilingi ____ kumi.",
+   "answer": "elfu",
+   "en": "This is ten thousand shillings.",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "Ninataka chupa ____ ya maji.",
+   "answer": "kubwa",
+   "en": "I want a big bottle of water.",
+   "gloss": "big, large (-kubwa; mkubwa)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "Nataka ____ kuongea Kiswahili.",
+   "answer": "kuweza",
+   "en": "I want to be able to speak Swahili.",
+   "gloss": "to be able, can (unaweza = you can)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "Weka begi ____ kiti.",
+   "answer": "kwenye",
+   "en": "Put the bag on the chair.",
+   "gloss": "on, at, in"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "Ni vizuri ____ marafiki.",
+   "answer": "kuwa na",
+   "en": "It's good to have friends.",
+   "gloss": "to have (nina = I have)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "Asante ____, rafiki.",
+   "answer": "sana",
+   "en": "Thanks a lot, friend.",
+   "gloss": "very, a lot"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "Ni shilingi ____ tano tu.",
+   "answer": "mia",
+   "en": "It's only five hundred shillings.",
+   "gloss": "hundred"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "Rafiki yangu anakuja ____ Nairobi.",
+   "answer": "kutoka",
+   "en": "My friend is coming from Nairobi.",
+   "gloss": "to come from, go out; from"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "Nipe rangi ____, tafadhali.",
+   "answer": "nyingine",
+   "en": "Give me another color, please.",
+   "gloss": "other, another (-ingine; mwingine)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "Mimi ____ ninapenda chai.",
+   "answer": "pia",
+   "en": "I like tea too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "Sijui la ____ sasa.",
+   "answer": "kufanya",
+   "en": "I don't know what to do now.",
+   "gloss": "to do, make"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "Ninaipenda rangi ____.",
+   "answer": "hiyo",
+   "en": "I like that color.",
+   "gloss": "that (just mentioned; n- class)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "Nyumba ____ ni nzuri sana.",
+   "answer": "yao",
+   "en": "Their house is very nice.",
+   "gloss": "their (wao, chao, lao)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "Watoto ____ wako shuleni.",
+   "answer": "wote",
+   "en": "All the children are at school.",
+   "gloss": "all (yote, zote, kote by class)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "____ duka yuko wapi?",
+   "answer": "Mwenye",
+   "en": "Where is the shop owner?",
+   "gloss": "having, owner of (wenye, yenye)"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "Ninahitaji muda ____.",
+   "answer": "zaidi",
+   "en": "I need more time.",
+   "gloss": "more"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "Unaweza ____ tena?",
+   "answer": "kusema",
+   "en": "Can you say that again?",
+   "gloss": "to say, speak"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "____ huo nilikuwa mdogo.",
+   "answer": "Wakati",
+   "en": "At that time I was little.",
+   "gloss": "time; while, when"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "Nimeishi hapa miaka ____.",
+   "answer": "kumi",
+   "en": "I've lived here ten years.",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "Niko ____ leo.",
+   "answer": "nyumbani",
+   "en": "I'm at home today.",
+   "gloss": "at home, home"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "Nyumba ____ ni yako?",
+   "answer": "hii",
+   "en": "Is this house yours?",
+   "gloss": "this (n- and mi- class)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "Mtoto wangu ana miaka ____.",
+   "answer": "tisa",
+   "en": "My child is nine years old.",
+   "gloss": "nine"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "Alisema ____ atakuja.",
+   "answer": "kwamba",
+   "en": "He said that he would come.",
+   "gloss": "that (he said that...)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "Sina ____ za kutosha.",
+   "answer": "pesa",
+   "en": "I don't have enough money.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "Ninaweza ____ teksi wapi?",
+   "answer": "kupata",
+   "en": "Where can I get a taxi?",
+   "gloss": "to get, obtain"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "Chumba namba ____, tafadhali.",
+   "answer": "tatu",
+   "en": "Room number three, please.",
+   "gloss": "three (watatu for people)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "____ duka karibu hapa?",
+   "answer": "Kuna",
+   "en": "Is there a shop near here?",
+   "gloss": "there is, there are"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "Ni ghali, ____ ni nzuri.",
+   "answer": "lakini",
+   "en": "It's expensive, but it's good.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "Tuonane ____ ya kazi.",
+   "answer": "baada",
+   "en": "Let's meet after work.",
+   "gloss": "after (baada ya)"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "Naweza ____ choo chako?",
+   "answer": "kutumia",
+   "en": "May I use your toilet?",
+   "gloss": "to use"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "Ninapenda ____ lugha.",
+   "answer": "kujifunza",
+   "en": "I love learning languages.",
+   "gloss": "to learn"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "Leo ____ kesho?",
+   "answer": "au",
+   "en": "Today or tomorrow?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "Mwaka ____ nilikuwa Kenya.",
+   "answer": "huo",
+   "en": "That year I was in Kenya.",
+   "gloss": "that (mentioned; u- and m- class)"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "Naweza ____ pesa hapa?",
+   "answer": "kutoa",
+   "en": "Can I withdraw money here?",
+   "gloss": "to give out, take out"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____ ya hizi, ipi ni bora?",
+   "answer": "Kati",
+   "en": "Of these, which is best?",
+   "gloss": "between, among (kati ya)"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "Tukutane saa ____ asubuhi.",
+   "answer": "tano",
+   "en": "Let's meet at eleven in the morning.",
+   "gloss": "five (watano for people)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "____ yangu anakuja kesho.",
+   "answer": "Rafiki",
+   "en": "My friend is coming tomorrow.",
+   "gloss": "friend (pl. marafiki)"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "Nimekuja hapa ____ mbili.",
+   "answer": "mara",
+   "en": "I've come here twice.",
+   "gloss": "time, times; once"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "Ninakunywa chai ____ asubuhi.",
+   "answer": "kila",
+   "en": "I drink tea every morning.",
+   "gloss": "every, each"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "Ninapenda ____ wa Mombasa.",
+   "answer": "mji",
+   "en": "I like the city of Mombasa.",
+   "gloss": "town, city (pl. miji)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "____ hizi ninafanya kazi sana.",
+   "answer": "Siku",
+   "en": "These days I work a lot.",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "Usiseme ____, rafiki.",
+   "answer": "hivyo",
+   "en": "Don't say that, friend.",
+   "gloss": "so, thus, like that"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ hii ni salama?",
+   "answer": "Sehemu",
+   "en": "Is this area safe?",
+   "gloss": "part, place, section"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "Tule ____ leo jioni.",
+   "answer": "pamoja",
+   "en": "Let's eat together this evening.",
+   "gloss": "together"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "Nitakaa ____ Jumapili.",
+   "answer": "hadi",
+   "en": "I'll stay until Sunday.",
+   "gloss": "until, up to, as far as"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "____ ni swali zuri sana.",
+   "answer": "Hilo",
+   "en": "That's a very good question.",
+   "gloss": "that (mentioned; ji- class)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "Nina miaka ____ na tano.",
+   "answer": "ishirini",
+   "en": "I'm twenty-five.",
+   "gloss": "twenty"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "Tuonane Jumamosi saa ____.",
+   "answer": "nne",
+   "en": "Let's meet Saturday at ten.",
+   "gloss": "four (wanne for people)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "Tule ____, halafu twende.",
+   "answer": "kwanza",
+   "en": "Let's eat first, then go.",
+   "gloss": "first, first of all"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "Ninapenda ____ na watu.",
+   "answer": "kuongea",
+   "en": "I like talking with people.",
+   "gloss": "to talk, speak"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "Ninataka ____ sasa.",
+   "answer": "kulipa",
+   "en": "I want to pay now.",
+   "gloss": "to pay"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "Ninaondoka ____, kwaheri.",
+   "answer": "sasa",
+   "en": "I'm leaving now, bye.",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "Tunaweza ____ sasa?",
+   "answer": "kuanza",
+   "en": "Can we start now?",
+   "gloss": "to begin, start"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "Yule ni ____ gani?",
+   "answer": "mnyama",
+   "en": "What animal is that?",
+   "gloss": "animal (pl. wanyama)"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "Ninataka ____ kujifunza.",
+   "answer": "kuendelea",
+   "en": "I want to keep learning.",
+   "gloss": "to continue, keep on"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "Wapi naweza ____ maji?",
+   "answer": "kununua",
+   "en": "Where can I buy water?",
+   "gloss": "to buy"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "Ninataka ____ sokoni.",
+   "answer": "kwenda",
+   "en": "I want to go to the market.",
+   "gloss": "to go (nenda = go!)"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "____ wangu anasoma shule.",
+   "answer": "Mtoto",
+   "en": "My child goes to school.",
+   "gloss": "child (pl. watoto)"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "Kitabu kiko ____ ya meza.",
+   "answer": "juu",
+   "en": "The book is on the table.",
+   "gloss": "up, above, on top (juu ya)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "Naweza kutumia ____ yako?",
+   "answer": "simu",
+   "en": "May I use your phone?",
+   "gloss": "phone; phone call"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "Ni muhimu ____ kesho asubuhi.",
+   "answer": "kuwepo",
+   "en": "It's important to be there tomorrow morning.",
+   "gloss": "to be present, be there (yupo, ipo)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "Sijala ____ kidogo.",
+   "answer": "hata",
+   "en": "I haven't eaten at all.",
+   "gloss": "even; (not) at all"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "Ninahitaji kumwona ____.",
+   "answer": "daktari",
+   "en": "I need to see a doctor.",
+   "gloss": "doctor (pl. madaktari)"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "Tuonane ____, sawa?",
+   "answer": "jioni",
+   "en": "See you this evening, okay?",
+   "gloss": "evening"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "Samahani kwa kuchelewa ____.",
+   "answer": "kujibu",
+   "en": "Sorry for the late reply.",
+   "gloss": "to answer, reply"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "Tuko watu ____ leo.",
+   "answer": "sita",
+   "en": "There are six of us today.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "Wiki ina siku ____.",
+   "answer": "saba",
+   "en": "A week has seven days.",
+   "gloss": "seven"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "____ ujao nitarudi Marekani.",
+   "answer": "Mwezi",
+   "en": "Next month I'll go back to America.",
+   "gloss": "month; moon (pl. miezi)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "Kazi inaisha saa ____ mchana.",
+   "answer": "nane",
+   "en": "Work ends at two in the afternoon.",
+   "gloss": "eight"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "____ za safari?",
+   "answer": "Habari",
+   "en": "How was the trip?",
+   "gloss": "news; how are things? (reply: nzuri)"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____ lako ni nani?",
+   "answer": "Jina",
+   "en": "What's your name?",
+   "gloss": "name (pl. majina)"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "Karibu ____, ukae hapa.",
+   "answer": "ndani",
+   "en": "Come inside and sit here.",
+   "gloss": "inside, in"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "____ ni nzuri, asante.",
+   "answer": "Hali",
+   "en": "Things are good, thanks.",
+   "gloss": "condition, state; how things are"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "Nina ____ moja la kukuambia.",
+   "answer": "jambo",
+   "en": "I have one thing to tell you.",
+   "gloss": "matter, thing (pl. mambo); hello"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "Ule ____ unaitwaje?",
+   "answer": "mlima",
+   "en": "What's that mountain called?",
+   "gloss": "mountain (pl. milima)"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "Mlango ____ haufunguki.",
+   "answer": "huu",
+   "en": "This door won't open.",
+   "gloss": "this (u- and m- class)"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Unaweza ____ dirisha?",
+   "answer": "kufungua",
+   "en": "Could you open the window?",
+   "gloss": "to open"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "Nataka ____ vizuri zaidi.",
+   "answer": "kuelewa",
+   "en": "I want to understand better.",
+   "gloss": "to understand"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "Ni rahisi ____ mjini.",
+   "answer": "kupotea",
+   "en": "It's easy to get lost in town.",
+   "gloss": "to get lost; to be lost"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "Nitaamka mapema ____ niwahi basi.",
+   "answer": "ili",
+   "en": "I'll get up early to catch the bus.",
+   "gloss": "so that, in order to"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "Unaweza ____ hapa, tafadhali?",
+   "answer": "kusimama",
+   "en": "Can you stop here, please?",
+   "gloss": "to stand; to stop"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "____, nimeelewa vizuri.",
+   "answer": "Ndiyo",
+   "en": "Yes, I understood well.",
+   "gloss": "yes; it is (often spelled ndio)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "____ hiki kina mtu?",
+   "answer": "Kiti",
+   "en": "Is this seat taken?",
+   "gloss": "chair, seat (pl. viti)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____ ni marafiki zangu.",
+   "answer": "Wao",
+   "en": "They are my friends.",
+   "gloss": "they, them"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "____ nitakuja kesho.",
+   "answer": "Labda",
+   "en": "Maybe I'll come tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "Benki iko upande wa ____.",
+   "answer": "kulia",
+   "en": "The bank is on the right.",
+   "gloss": "right (side); also to cry"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "Naomba ____ ya kunywa.",
+   "answer": "maji",
+   "en": "May I have some drinking water?",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "Tutakula, ____ tutapumzika.",
+   "answer": "halafu",
+   "en": "We'll eat, then we'll rest.",
+   "gloss": "then, and then"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "Ninataka kununua ____ mpya.",
+   "answer": "nguo",
+   "en": "I want to buy new clothes.",
+   "gloss": "clothes, cloth"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "Tutaonana ____ asubuhi.",
+   "answer": "kesho",
+   "en": "See you tomorrow morning.",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "____ hili linaitwaje?",
+   "answer": "Tunda",
+   "en": "What's this fruit called?",
+   "gloss": "fruit (pl. matunda)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "Unaongea ____ kidogo?",
+   "answer": "Kiingereza",
+   "en": "Do you speak a little English?",
+   "gloss": "English (the language)"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "____ uko wazi.",
+   "answer": "Mlango",
+   "en": "The door is open.",
+   "gloss": "door (pl. milango)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "Ninataka ____ simba.",
+   "answer": "kuona",
+   "en": "I want to see lions.",
+   "gloss": "to see"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "Huyu ni ____?",
+   "answer": "nani",
+   "en": "Who's this?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "Unaongea ____ ngapi?",
+   "answer": "lugha",
+   "en": "How many languages do you speak?",
+   "gloss": "language"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "____, umeshakula chakula cha mchana?",
+   "answer": "Je",
+   "en": "Have you had lunch yet?",
+   "gloss": "question marker (starts a question)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "Sina ____ leo, samahani.",
+   "answer": "muda",
+   "en": "I don't have time today, sorry.",
+   "gloss": "time, period"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "Nimechelewa kwa ____ ya mvua.",
+   "answer": "sababu",
+   "en": "I'm late because of the rain.",
+   "gloss": "reason (kwa sababu = because)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "Ninaamka ____ na mapema.",
+   "answer": "asubuhi",
+   "en": "I get up early in the morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Ninapenda ____ hapa.",
+   "answer": "kuishi",
+   "en": "I love living here.",
+   "gloss": "to live"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "Duka liko ____ wa pili.",
+   "answer": "upande",
+   "en": "The shop is on the other side.",
+   "gloss": "side, direction (pl. pande)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "Simu ____ iko wapi?",
+   "answer": "yako",
+   "en": "Where is your phone?",
+   "gloss": "your (wako, chako, lako)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "Nina ____ ya kichwa.",
+   "answer": "maumivu",
+   "en": "I have a headache.",
+   "gloss": "pain"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "____ kina maji ya moto?",
+   "answer": "Chumba",
+   "en": "Does the room have hot water?",
+   "gloss": "room (pl. vyumba)"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "Hii ni nyumba ____.",
+   "answer": "yetu",
+   "en": "This is our house.",
+   "gloss": "our (wetu, chetu, letu)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "____ wangu anakusalimu.",
+   "answer": "Mke",
+   "en": "My wife says hello.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "Ninapenda matunda, ____ ndizi.",
+   "answer": "hasa",
+   "en": "I like fruit, especially bananas.",
+   "gloss": "especially; exactly"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "____ yangu ana miaka themanini.",
+   "answer": "Bibi",
+   "en": "My grandmother is eighty.",
+   "gloss": "grandmother; lady, Mrs."
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "Mbwa yuko ____ ya meza.",
+   "answer": "chini",
+   "en": "The dog is under the table.",
+   "gloss": "down, below, under (chini ya)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "Hoteli hii ni ____ sana.",
+   "answer": "nzuri",
+   "en": "This hotel is very nice.",
+   "gloss": "good, nice, beautiful (-zuri; mzuri)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "____ sana, ingia ndani.",
+   "answer": "Karibu",
+   "en": "Welcome, come on in.",
+   "gloss": "welcome; near; almost"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "Watoto huniita ____.",
+   "answer": "mzungu",
+   "en": "Kids call me mzungu.",
+   "gloss": "white person, foreigner (pl. wazungu)"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "Unapenda ____ gani ya chakula?",
+   "answer": "aina",
+   "en": "What kind of food do you like?",
+   "gloss": "kind, type, sort"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "____ wangu ni mzito sana.",
+   "answer": "Mzigo",
+   "en": "My luggage is very heavy.",
+   "gloss": "luggage, load (pl. mizigo)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "____ iko mbali na hapa?",
+   "answer": "Hospitali",
+   "en": "Is the hospital far from here?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "Hili ni jambo ____.",
+   "answer": "muhimu",
+   "en": "This is an important matter.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "Ninataka ____ nafasi ya meza.",
+   "answer": "kuweka",
+   "en": "I'd like to reserve a table.",
+   "gloss": "to put, place, keep"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "Hatuwezi ____ zaidi.",
+   "answer": "kusubiri",
+   "en": "We can't wait any longer.",
+   "gloss": "to wait"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "Ulienda ____ lini?",
+   "answer": "huko",
+   "en": "When did you go there?",
+   "gloss": "there (far or out of sight)"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "Ninataka maji ____, asante.",
+   "answer": "tu",
+   "en": "I just want water, thanks.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "Chai ____ sukari, tafadhali.",
+   "answer": "bila",
+   "en": "Tea without sugar, please.",
+   "gloss": "without"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "____ hapa ni mazuri.",
+   "answer": "Maisha",
+   "en": "Life here is good.",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "Niambie ____ familia yako.",
+   "answer": "kuhusu",
+   "en": "Tell me about your family.",
+   "gloss": "about, concerning"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ huu ni safi sana.",
+   "answer": "Ufukwe",
+   "en": "This beach is very clean.",
+   "gloss": "beach (pl. fukwe; ufukweni = at the beach)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "Hii ni simu ____?",
+   "answer": "mpya",
+   "en": "Is this a new phone?",
+   "gloss": "new (-pya; jipya)"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "Chagua rangi ____.",
+   "answer": "yoyote",
+   "en": "Pick any color.",
+   "gloss": "any (yeyote, chochote, popote)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "Ninataka ____ hapa.",
+   "answer": "kushuka",
+   "en": "I want to get off here.",
+   "gloss": "to get off, go down"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "Ni salama ____ hapa?",
+   "answer": "kuvuka",
+   "en": "Is it safe to cross here?",
+   "gloss": "to cross"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ yangu anapenda kupika.",
+   "answer": "Dada",
+   "en": "My sister loves to cook.",
+   "gloss": "sister"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "Benki ____ wapi?",
+   "answer": "iko",
+   "en": "Where is the bank?",
+   "gloss": "it is (located); niko, uko, yuko"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "____ ya watu hawali nyama.",
+   "answer": "Baadhi",
+   "en": "Some people don't eat meat.",
+   "gloss": "some (baadhi ya)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "Ninafanya ____ ndogo.",
+   "answer": "biashara",
+   "en": "I run a small business.",
+   "gloss": "business, trade"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "Naweza ____ sasa?",
+   "answer": "kuingia",
+   "en": "Can I come in now?",
+   "gloss": "to enter, go in"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "Hii ndiyo ____ ya kwenda sokoni?",
+   "answer": "njia",
+   "en": "Is this the way to the market?",
+   "gloss": "way, path, route"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "____ yule ni daktari.",
+   "answer": "Mwanamke",
+   "en": "That woman is a doctor.",
+   "gloss": "woman (pl. wanawake)"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "Nina nyumba ____ mjini.",
+   "answer": "ndogo",
+   "en": "I have a small house in town.",
+   "gloss": "small, little (-dogo; mdogo)"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "____ cha hapa ni kitamu.",
+   "answer": "Chakula",
+   "en": "The food here is delicious.",
+   "gloss": "food, meal (pl. vyakula)"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "____ ni siku nzuri.",
+   "answer": "Leo",
+   "en": "Today is a nice day.",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "____ yangu ana watoto wawili.",
+   "answer": "Kaka",
+   "en": "My brother has two children.",
+   "gloss": "brother"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "____ yetu iko karibu na bahari.",
+   "answer": "Hoteli",
+   "en": "Our hotel is near the sea.",
+   "gloss": "hotel; restaurant, café"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "Swali ____ ni gumu.",
+   "answer": "hili",
+   "en": "This question is hard.",
+   "gloss": "this (ji- class)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "Nimesahau ____ chumbani.",
+   "answer": "kitu",
+   "en": "I left something in the room.",
+   "gloss": "thing (pl. vitu)"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Simama ____, tafadhali.",
+   "answer": "hapo",
+   "en": "Stop there, please.",
+   "gloss": "there (near you); right then"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "Hii ni ____ kidogo.",
+   "answer": "tofauti",
+   "en": "This one is a bit different.",
+   "gloss": "different; difference"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "Kaka yangu ni ____ sana.",
+   "answer": "mrefu",
+   "en": "My brother is very tall.",
+   "gloss": "tall, long (-refu; ndefu)"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "Nimekuwa hapa ____ Jumatatu.",
+   "answer": "tangu",
+   "en": "I've been here since Monday.",
+   "gloss": "since"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "____ viatu ni vyako?",
+   "answer": "Vile",
+   "en": "Are those shoes yours?",
+   "gloss": "those (vi- class); like that"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "Usisahau ____ simu nyumbani.",
+   "answer": "kupiga",
+   "en": "Don't forget to call home.",
+   "gloss": "to hit (kupiga simu = to phone)"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "Ninapenda ____ watu.",
+   "answer": "kusaidia",
+   "en": "I like helping people.",
+   "gloss": "to help"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "Chai ____ imepoa.",
+   "answer": "yangu",
+   "en": "My tea has gone cold.",
+   "gloss": "my (wangu, changu, langu)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "Fanya ____, angalia.",
+   "answer": "hivi",
+   "en": "Do it like this, look.",
+   "gloss": "these (vi- class); like this"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "Unakaa ____ hapa mjini?",
+   "answer": "wapi",
+   "en": "Where are you staying in town?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Naomba ____, samahani.",
+   "answer": "kupita",
+   "en": "Excuse me, may I get past?",
+   "gloss": "to pass, go past"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Una ____ kesho?",
+   "answer": "nafasi",
+   "en": "Are you free tomorrow?",
+   "gloss": "space, room; chance, free time"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "Maji ya ____ ni ya joto.",
+   "answer": "bahari",
+   "en": "The sea water is warm.",
+   "gloss": "sea, ocean"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "Watoto wanacheza ____.",
+   "answer": "nje",
+   "en": "The children are playing outside.",
+   "gloss": "outside"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Ninaweza ____ hii?",
+   "answer": "kuchukua",
+   "en": "Can I take this one?",
+   "gloss": "to take"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "Itachukua muda gani ____ huko?",
+   "answer": "kufika",
+   "en": "How long does it take to get there?",
+   "gloss": "to arrive, get to"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "Nataka ____ bei yake.",
+   "answer": "kujua",
+   "en": "I want to know the price.",
+   "gloss": "to know"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "Ni rahisi ____ nchi hii.",
+   "answer": "kupenda",
+   "en": "It's easy to love this country.",
+   "gloss": "to like, love"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "Nipigie simu ____ ya kuja.",
+   "answer": "kabla",
+   "en": "Call me before you come.",
+   "gloss": "before (kabla ya)"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "____ yule ananisaidia.",
+   "answer": "Kijana",
+   "en": "That young man is helping me.",
+   "gloss": "young person (pl. vijana)"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "____ ya hapa ni safi.",
+   "answer": "Hewa",
+   "en": "The air here is clean.",
+   "gloss": "air (hali ya hewa = weather)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "Tuko tayari ____.",
+   "answer": "kuagiza",
+   "en": "We're ready to order.",
+   "gloss": "to order (food, goods)"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "Hii ndiyo hoteli ____ mjini.",
+   "answer": "bora",
+   "en": "This is the best hotel in town.",
+   "gloss": "better, best"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "Nimepika chakula hiki ____.",
+   "answer": "mwenyewe",
+   "en": "I cooked this food myself.",
+   "gloss": "oneself; myself, yourself"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "Watoto wanaenda ____ asubuhi.",
+   "answer": "shule",
+   "en": "The kids go to school in the morning.",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "Ni ____ hapa kula kwa mkono.",
+   "answer": "kawaida",
+   "en": "It's normal here to eat with your hand.",
+   "gloss": "normal, usual; ordinary"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "Uko sahihi ____.",
+   "answer": "kabisa",
+   "en": "You're absolutely right.",
+   "gloss": "completely, absolutely"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "Tutafika baada ya dakika ____.",
+   "answer": "thelathini",
+   "en": "We'll arrive in thirty minutes.",
+   "gloss": "thirty"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "Nisubiri ____ saa nne.",
+   "answer": "mpaka",
+   "en": "Wait for me until ten.",
+   "gloss": "until, up to; border"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "Nimejifunza ____ jipya leo.",
+   "answer": "neno",
+   "en": "I learned a new word today.",
+   "gloss": "word (pl. maneno)"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "Ninaweza kukaa ____?",
+   "answer": "hapa",
+   "en": "Can I sit here?",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "Hii ni mara yangu ya ____.",
+   "answer": "pili",
+   "en": "This is my second time.",
+   "gloss": "second; secondly (ya pili)"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "Tunahitaji ____ basi la saa moja.",
+   "answer": "kuwahi",
+   "en": "We need to catch the seven o'clock bus.",
+   "gloss": "to be in time; to have ever"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "____ yake ni nini?",
+   "answer": "Maana",
+   "en": "What does it mean?",
+   "gloss": "meaning"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "Ninajifunza ____ kila siku.",
+   "answer": "Kiswahili",
+   "en": "I study Swahili every day.",
+   "gloss": "Swahili (the language)"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "Watoto wanapenda ____ mpira.",
+   "answer": "kucheza",
+   "en": "Kids love to play football.",
+   "gloss": "to play; to dance"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "Tule chakula cha ____ pamoja.",
+   "answer": "mchana",
+   "en": "Let's have lunch together.",
+   "gloss": "daytime, afternoon"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "Ninahitaji ____ kidogo.",
+   "answer": "kupumzika",
+   "en": "I need to rest a bit.",
+   "gloss": "to rest"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "Mimi ____ mwalimu.",
+   "answer": "si",
+   "en": "I'm not a teacher.",
+   "gloss": "is not, am not"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "____ shida, rafiki.",
+   "answer": "Hakuna",
+   "en": "No problem, friend.",
+   "gloss": "there isn't, there is no"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "Ndizi ____ ni bei gani?",
+   "answer": "hizi",
+   "en": "How much are these bananas?",
+   "gloss": "these (n- class plural)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "Unaweza ____ hii?",
+   "answer": "kutafsiri",
+   "en": "Can you translate this?",
+   "gloss": "to translate"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "Unaweza ____ kesho?",
+   "answer": "kuja",
+   "en": "Can you come tomorrow?",
+   "gloss": "to come (njoo = come!)"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "Sema ____, tafadhali.",
+   "answer": "tena",
+   "en": "Say it again, please.",
+   "gloss": "again; anymore"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "Unahitaji kunywa ____ hii.",
+   "answer": "dawa",
+   "en": "You need to take this medicine.",
+   "gloss": "medicine; remedy"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "Njoo ____, rafiki.",
+   "answer": "huku",
+   "en": "Come over here, friend.",
+   "gloss": "here, this way; while"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "Nitakula wali na ____.",
+   "answer": "kuku",
+   "en": "I'll have rice and chicken.",
+   "gloss": "chicken"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "Nina ____ sana sasa.",
+   "answer": "njaa",
+   "en": "I'm really hungry now.",
+   "gloss": "hunger"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "____ akipenda, nitarudi.",
+   "answer": "Mungu",
+   "en": "God willing, I'll come back.",
+   "gloss": "God"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "Ungependa ____ au kahawa?",
+   "answer": "chai",
+   "en": "Would you like tea or coffee?",
+   "gloss": "tea; breakfast"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "Hii ni kwa ____ yako.",
+   "answer": "ajili",
+   "en": "This is for you.",
+   "gloss": "sake (kwa ajili ya = for)"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "____ yangu anaishi Marekani.",
+   "answer": "Mama",
+   "en": "My mother lives in America.",
+   "gloss": "mother; ma'am (polite to women)"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ umeahirishwa hadi kesho.",
+   "answer": "Mkutano",
+   "en": "The meeting has been moved to tomorrow.",
+   "gloss": "meeting (pl. mikutano)"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "Bei ni elfu ____, sawa?",
+   "answer": "hamsini",
+   "en": "The price is fifty thousand, okay?",
+   "gloss": "fifty"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "Mtu ____ ni nani?",
+   "answer": "huyo",
+   "en": "Who is that person?",
+   "gloss": "that person (just mentioned)"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "____ yetu imechelewa.",
+   "answer": "Ndege",
+   "en": "Our flight is delayed.",
+   "gloss": "airplane; bird"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "Choo kiko upande wa ____.",
+   "answer": "kushoto",
+   "en": "The toilet is on the left.",
+   "gloss": "left"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "____ hiki ni kichafu.",
+   "answer": "Kikombe",
+   "en": "This cup is dirty.",
+   "gloss": "cup (pl. vikombe)"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "____, twende sasa.",
+   "answer": "Haya",
+   "en": "Okay, let's go now.",
+   "gloss": "these (ma- class); okay, come on"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "Leo ni siku yangu ya ____.",
+   "answer": "kuzaliwa",
+   "en": "Today is my birthday.",
+   "gloss": "to be born"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "Unaweza ____ bili?",
+   "answer": "kuleta",
+   "en": "Could you bring the bill?",
+   "gloss": "to bring"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "____ ni rafiki yangu.",
+   "answer": "Yeye",
+   "en": "She's my friend.",
+   "gloss": "he, she, him, her"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "Tunataka ____ ya watu wawili.",
+   "answer": "meza",
+   "en": "We'd like a table for two.",
+   "gloss": "table"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "Ninasoma ____ kikuu.",
+   "answer": "chuo",
+   "en": "I study at university.",
+   "gloss": "college (chuo kikuu = university)"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "Hakuna ____, nitasubiri.",
+   "answer": "tatizo",
+   "en": "No problem, I'll wait.",
+   "gloss": "problem (pl. matatizo)"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "____ yetu ina vyumba vitatu.",
+   "answer": "Nyumba",
+   "en": "Our house has three rooms.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "____ yangu alikuwa mkulima.",
+   "answer": "Babu",
+   "en": "My grandfather was a farmer.",
+   "gloss": "grandfather"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "____ la dawa liko wapi?",
+   "answer": "Duka",
+   "en": "Where's the pharmacy?",
+   "gloss": "shop (pl. maduka)"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "____ ya Tanzania ni nzuri.",
+   "answer": "Kahawa",
+   "en": "Tanzanian coffee is good.",
+   "gloss": "coffee"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "Unapenda ____ nini?",
+   "answer": "kula",
+   "en": "What do you like to eat?",
+   "gloss": "to eat"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "Unapenda ____ gani?",
+   "answer": "rangi",
+   "en": "What color do you like?",
+   "gloss": "color; paint"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "Endesha ____, tafadhali.",
+   "answer": "polepole",
+   "en": "Drive slowly, please.",
+   "gloss": "slowly; gently"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "____ kwa msaada wako.",
+   "answer": "Asante",
+   "en": "Thanks for your help.",
+   "gloss": "thank you (asanteni to several)"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "____ wangu yuko kazini.",
+   "answer": "Mume",
+   "en": "My husband is at work.",
+   "gloss": "husband (pl. waume)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "Unaongea Kiswahili ____!",
+   "answer": "vizuri",
+   "en": "You speak Swahili well!",
+   "gloss": "well, nicely"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "Pilipili hii ni ____ sana!",
+   "answer": "kali",
+   "en": "This chili is really hot!",
+   "gloss": "sharp, fierce, strict; spicy"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____ huu ni mzuri sana.",
+   "answer": "Muziki",
+   "en": "This music is really good.",
+   "gloss": "music"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "Usisahau ____ mlango.",
+   "answer": "kufunga",
+   "en": "Don't forget to lock the door.",
+   "gloss": "to close, lock; to tie"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "Ninahitaji kwenda ____.",
+   "answer": "benki",
+   "en": "I need to go to the bank.",
+   "gloss": "bank"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "Nyumbani kwangu ni ____ sana.",
+   "answer": "mbali",
+   "en": "My home is very far.",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "Hapana, ____ sijala.",
+   "answer": "bado",
+   "en": "No, I haven't eaten yet.",
+   "gloss": "still; not yet"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____ ni muhimu kuliko pesa.",
+   "answer": "Afya",
+   "en": "Health matters more than money.",
+   "gloss": "health"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "Nipe ____ mmoja, tafadhali.",
+   "answer": "mfano",
+   "en": "Give me one example, please.",
+   "gloss": "example (pl. mifano)"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "Unguja ni ____ kizuri.",
+   "answer": "kisiwa",
+   "en": "Unguja is a beautiful island.",
+   "gloss": "island (pl. visiwa)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "____ wangu ni mvumilivu sana.",
+   "answer": "Mwalimu",
+   "en": "My teacher is very patient.",
+   "gloss": "teacher (pl. walimu)"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "Mimi si ____, ninaishi hapa.",
+   "answer": "mtalii",
+   "en": "I'm not a tourist, I live here.",
+   "gloss": "tourist (pl. watalii)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "____, karibu ukae hapa.",
+   "answer": "Mzee",
+   "en": "Sir, please sit here.",
+   "gloss": "elder, old man; sir (pl. wazee)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "Unaweza ____ mzigo hapa.",
+   "answer": "kuacha",
+   "en": "You can leave your luggage here.",
+   "gloss": "to leave, let, stop"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "Unaweza ____ simu yangu?",
+   "answer": "kutengeneza",
+   "en": "Can you fix my phone?",
+   "gloss": "to make, fix, repair"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "Ningependa ____ hapa wiki moja.",
+   "answer": "kukaa",
+   "en": "I'd like to stay here a week.",
+   "gloss": "to sit, stay, live"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "____ yangu ni mwalimu.",
+   "answer": "Baba",
+   "en": "My father is a teacher.",
+   "gloss": "father; sir"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "Leo ni bora ____ jana.",
+   "answer": "kuliko",
+   "en": "Today is better than yesterday.",
+   "gloss": "than"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "Watu wa ____ wanapenda samaki.",
+   "answer": "pwani",
+   "en": "Coast people love fish.",
+   "gloss": "coast, shore"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "Shika ____ wangu.",
+   "answer": "mkono",
+   "en": "Hold my hand.",
+   "gloss": "hand, arm (pl. mikono)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "Ongeza ____ kidogo.",
+   "answer": "sauti",
+   "en": "Turn the volume up a little.",
+   "gloss": "voice, sound; volume"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "Nina siku ____ tu hapa.",
+   "answer": "chache",
+   "en": "I only have a few days here.",
+   "gloss": "few (-chache; wachache)"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "____ niliishi Nairobi.",
+   "answer": "Zamani",
+   "en": "I used to live in Nairobi.",
+   "gloss": "long ago; in the old days"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "Tiketi ni shilingi ____?",
+   "answer": "ngapi",
+   "en": "How many shillings is a ticket?",
+   "gloss": "how many, how much"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "____ yangu ni kubwa.",
+   "answer": "Familia",
+   "en": "My family is big.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "____ ninatoka Marekani.",
+   "answer": "Mimi",
+   "en": "I'm from America.",
+   "gloss": "I, me"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Ninapenda kula ____.",
+   "answer": "mboga",
+   "en": "I like eating vegetables.",
+   "gloss": "vegetable; side dish"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "____ ni watoto wangu.",
+   "answer": "Hawa",
+   "en": "These are my children.",
+   "gloss": "these people"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "____ hivyo, rafiki.",
+   "answer": "Siyo",
+   "en": "It's not like that, friend.",
+   "gloss": "not, it isn't (also sio)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "Ni shilingi elfu ____.",
+   "answer": "arobaini",
+   "en": "It's forty thousand shillings.",
+   "gloss": "forty"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "Sitaki ____ na mbu.",
+   "answer": "kuumwa",
+   "en": "I don't want to get bitten by mosquitoes.",
+   "gloss": "to be sick, ache; to be bitten"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "Ninalipa kwa ____ taslimu.",
+   "answer": "fedha",
+   "en": "I'm paying in cash.",
+   "gloss": "money, finance; silver"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "Ninataka kununua ____ tano.",
+   "answer": "ndizi",
+   "en": "I want to buy five bananas.",
+   "gloss": "banana, plantain"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "Ninataka ____ hotelini.",
+   "answer": "kurudi",
+   "en": "I want to go back to the hotel.",
+   "gloss": "to return, come back"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "Nitarudi baada ya ____ moja.",
+   "answer": "saa",
+   "en": "I'll be back in an hour.",
+   "gloss": "hour; clock, watch; o'clock"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "Ninapenda ____ maneno mapya.",
+   "answer": "kurudia",
+   "en": "I like repeating new words.",
+   "gloss": "to repeat"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "Tunataka ____ mlima Kilimanjaro.",
+   "answer": "kupanda",
+   "en": "We want to climb Mount Kilimanjaro.",
+   "gloss": "to climb, get on; to plant"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "Chakula kiko ____.",
+   "answer": "tayari",
+   "en": "The food is ready.",
+   "gloss": "ready; already"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "Ninapenda ____ mapema.",
+   "answer": "kuamka",
+   "en": "I like to get up early.",
+   "gloss": "to wake up, get up"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "Unaweza ____ hapa, tafadhali?",
+   "answer": "kuandika",
+   "en": "Could you write it here, please?",
+   "gloss": "to write"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "Una ____ gani kesho?",
+   "answer": "mpango",
+   "en": "What are your plans for tomorrow?",
+   "gloss": "plan (pl. mipango)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "Unaweza ____ tena?",
+   "answer": "kueleza",
+   "en": "Can you explain again?",
+   "gloss": "to explain"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "____ langu linauma.",
+   "answer": "Tumbo",
+   "en": "My stomach hurts.",
+   "gloss": "stomach, belly"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "____ ya chumba ni ngapi?",
+   "answer": "Bei",
+   "en": "What's the price of the room?",
+   "gloss": "price"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "____ chetu kiko karibu na ziwa.",
+   "answer": "Kijiji",
+   "en": "Our village is near the lake.",
+   "gloss": "village (pl. vijiji)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "Ni ____ kutembea usiku?",
+   "answer": "hatari",
+   "en": "Is it dangerous to walk at night?",
+   "gloss": "danger; dangerous"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "____ kinachofuata ni kipi?",
+   "answer": "Kituo",
+   "en": "What's the next stop?",
+   "gloss": "station, stop (pl. vituo)"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "Wapi naweza ____ mikono?",
+   "answer": "kunawa",
+   "en": "Where can I wash my hands?",
+   "gloss": "to wash (hands, face)"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "Nenda ____ kidogo.",
+   "answer": "mbele",
+   "en": "Go ahead a little.",
+   "gloss": "in front, ahead"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Hiki ni kituo cha ____?",
+   "answer": "mwisho",
+   "en": "Is this the last stop?",
+   "gloss": "end; last"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "Barabara hii ni ____ sana.",
+   "answer": "mbaya",
+   "en": "This road is very bad.",
+   "gloss": "bad (-baya; vibaya = badly)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "Naweza ____ chumba kwanza?",
+   "answer": "kuangalia",
+   "en": "Can I see the room first?",
+   "gloss": "to look at, watch, check"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "Ninapenda ____ vitabu.",
+   "answer": "kusoma",
+   "en": "I like reading books.",
+   "gloss": "to read, study"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "Unaweza ____ sauti, tafadhali?",
+   "answer": "kupunguza",
+   "en": "Could you turn the volume down, please?",
+   "gloss": "to reduce, lower, turn down"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "____ wetu anaitwa Juma.",
+   "answer": "Dereva",
+   "en": "Our driver is called Juma.",
+   "gloss": "driver (pl. madereva)"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "____ ya chumba haiwaki.",
+   "answer": "Taa",
+   "en": "The room light doesn't work.",
+   "gloss": "lamp, light; traffic light"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "____ inanyesha sana leo.",
+   "answer": "Mvua",
+   "en": "It's raining hard today.",
+   "gloss": "rain"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "Ninaongea Kiswahili ____.",
+   "answer": "kidogo",
+   "en": "I speak a little Swahili.",
+   "gloss": "a little, a bit"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Una ____ gani?",
+   "answer": "umri",
+   "en": "How old are you?",
+   "gloss": "age"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Ni wakati wa ____ sasa.",
+   "answer": "kuondoka",
+   "en": "It's time to leave now.",
+   "gloss": "to leave, depart"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "____ letu limeharibika.",
+   "answer": "Gari",
+   "en": "Our car broke down.",
+   "gloss": "car, vehicle (pl. magari)"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "Umewahi kula ____?",
+   "answer": "ugali",
+   "en": "Have you ever eaten ugali?",
+   "gloss": "stiff maize porridge"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "Nilifika hapa ____.",
+   "answer": "juzi",
+   "en": "I got here the day before yesterday.",
+   "gloss": "the day before yesterday"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "Nimekuja ____ kazi.",
+   "answer": "kutafuta",
+   "en": "I came to look for work.",
+   "gloss": "to look for, search"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "____ wangu unauma kidogo.",
+   "answer": "Mguu",
+   "en": "My leg hurts a little.",
+   "gloss": "foot, leg (pl. miguu)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "____ yako ilikuwaje?",
+   "answer": "Safari",
+   "en": "How was your trip?",
+   "gloss": "trip, journey"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "Samahani kwa ____.",
+   "answer": "kuchelewa",
+   "en": "Sorry I'm late.",
+   "gloss": "to be late"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "Mimi ni ____ kuliko dada yangu.",
+   "answer": "mfupi",
+   "en": "I'm shorter than my sister.",
+   "gloss": "short (-fupi; fupi)"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "Ninataka ____ Zanzibar.",
+   "answer": "kutembelea",
+   "en": "I want to visit Zanzibar.",
+   "gloss": "to visit"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "Nimeshanunua ____ yangu.",
+   "answer": "tiketi",
+   "en": "I've already bought my ticket.",
+   "gloss": "ticket (also tikiti)"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "Nitakula ____, asante.",
+   "answer": "baadaye",
+   "en": "I'll eat later, thanks.",
+   "gloss": "later, afterwards"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "Safari ____, rafiki!",
+   "answer": "njema",
+   "en": "Have a good trip, friend!",
+   "gloss": "good, fine (-ema; mwema, vyema)"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "Wewe ni ____ wa hapa?",
+   "answer": "mwenyeji",
+   "en": "Are you from around here?",
+   "gloss": "local person, host (pl. wenyeji)"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "Tunaweza ____ baadaye?",
+   "answer": "kuzungumza",
+   "en": "Can we talk later?",
+   "gloss": "to talk, converse"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "____ nyumba ni ya nani?",
+   "answer": "Ile",
+   "en": "Whose house is that?",
+   "gloss": "that one (over there; n- class)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "Ninafanya kazi kwenye ____ kubwa.",
+   "answer": "kampuni",
+   "en": "I work for a big company.",
+   "gloss": "company"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "Ninahitaji ____ kazi hii.",
+   "answer": "kumaliza",
+   "en": "I need to finish this work.",
+   "gloss": "to finish"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "Chai ya ____, tafadhali.",
+   "answer": "maziwa",
+   "en": "Tea with milk, please.",
+   "gloss": "milk"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "Nitakaa ____ mbili.",
+   "answer": "wiki",
+   "en": "I'll stay two weeks.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "Tuliona ____ watatu jana!",
+   "answer": "simba",
+   "en": "We saw three lions yesterday!",
+   "gloss": "lion"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "Duka liko ____, kushoto.",
+   "answer": "pale",
+   "en": "The shop is over there, on the left.",
+   "gloss": "there (at that spot)"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____ wa leo ulikuwaje?",
+   "answer": "Mpira",
+   "en": "How was today's game?",
+   "gloss": "ball; football"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "____ unaitwa nani?",
+   "answer": "Wewe",
+   "en": "What's your name?",
+   "gloss": "you (one person)"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "Mimi ni ____ hapa.",
+   "answer": "mgeni",
+   "en": "I'm a visitor here.",
+   "gloss": "guest, visitor (pl. wageni)"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "Ni ____ elfu mbili.",
+   "answer": "shilingi",
+   "en": "It's two thousand shillings.",
+   "gloss": "shilling"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "Ninasoma ____ cha Kiswahili.",
+   "answer": "kitabu",
+   "en": "I'm reading a Swahili book.",
+   "gloss": "book (pl. vitabu)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "____ niondoke sasa.",
+   "answer": "Lazima",
+   "en": "I have to leave now.",
+   "gloss": "must, necessary"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "____ ni mume wangu.",
+   "answer": "Huyu",
+   "en": "This is my husband.",
+   "gloss": "this person"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "Tutaenda ____ huko?",
+   "answer": "vipi",
+   "en": "How will we get there?",
+   "gloss": "how; how about"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "Ni ____, bei imepanda.",
+   "answer": "kweli",
+   "en": "It's true, prices have gone up.",
+   "gloss": "true; really"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "____ huu unaitwaje?",
+   "answer": "Wimbo",
+   "en": "What's this song called?",
+   "gloss": "song (pl. nyimbo)"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "Ninataka ____ na siagi.",
+   "answer": "mkate",
+   "en": "I'd like bread and butter.",
+   "gloss": "bread (pl. mikate)"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "Nionyeshe ____ ya kupika.",
+   "answer": "jinsi",
+   "en": "Show me how to cook it.",
+   "gloss": "how, the way"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "Ni vizuri ____ na watu wapya.",
+   "answer": "kukutana",
+   "en": "It's nice to meet new people.",
+   "gloss": "to meet"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "Hiki ni ____?",
+   "answer": "nini",
+   "en": "What's this?",
+   "gloss": "what"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "Ninataka ____ chakula cha hapa.",
+   "answer": "kujaribu",
+   "en": "I want to try the local food.",
+   "gloss": "to try"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "____ kuu liko wapi?",
+   "answer": "Soko",
+   "en": "Where is the main market?",
+   "gloss": "market (sokoni = at the market)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "Bei ni ____ kwangu.",
+   "answer": "sawa",
+   "en": "The price is fine for me.",
+   "gloss": "okay, fine; same, equal"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "____, asante, nimeshiba.",
+   "answer": "Hapana",
+   "en": "No thanks, I'm full.",
+   "gloss": "no"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "____ umechelewa leo?",
+   "answer": "Kwanini",
+   "en": "Why are you late today?",
+   "gloss": "why (also written kwa nini)"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Hapa ni ____ pazuri.",
+   "answer": "mahali",
+   "en": "This is a nice place.",
+   "gloss": "place, spot"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "Kahawa ____, bila sukari.",
+   "answer": "nyeusi",
+   "en": "Black coffee, no sugar.",
+   "gloss": "black (-eusi; mweusi)"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "Unakaa hoteli ____?",
+   "answer": "gani",
+   "en": "Which hotel are you staying at?",
+   "gloss": "which, what kind of"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "Kesho, ____ Jumamosi.",
+   "answer": "yaani",
+   "en": "Tomorrow, I mean Saturday.",
+   "gloss": "that is, I mean"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "Mama yako ni ____?",
+   "answer": "mzima",
+   "en": "Is your mother well?",
+   "gloss": "healthy, well; whole (-zima)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "Nitawapigia ____ simu.",
+   "answer": "polisi",
+   "en": "I'll call the police.",
+   "gloss": "police, police officer"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "Mimi ni ____ wa Kiswahili.",
+   "answer": "mwanafunzi",
+   "en": "I'm a Swahili student.",
+   "gloss": "student (pl. wanafunzi)"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "Choo kiko ____ ya nyumba.",
+   "answer": "nyuma",
+   "en": "The toilet is behind the house.",
+   "gloss": "behind, back (nyuma ya)"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "____ la Arusha linaondoka lini?",
+   "answer": "Basi",
+   "en": "When does the Arusha bus leave?",
+   "gloss": "bus; so, well then"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "Nisaidie ____ mzigo huu.",
+   "answer": "kubeba",
+   "en": "Help me carry this bag.",
+   "gloss": "to carry"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "Njoo ____, basi linaondoka!",
+   "answer": "haraka",
+   "en": "Come quickly, the bus is leaving!",
+   "gloss": "quickly; hurry"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "Kiswahili si lugha ____.",
+   "answer": "ngumu",
+   "en": "Swahili isn't a hard language.",
+   "gloss": "hard, difficult (-gumu; mgumu)"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "Ni rahisi ____ maneno mapya.",
+   "answer": "kusahau",
+   "en": "It's easy to forget new words.",
+   "gloss": "to forget"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Mtoto wangu ni ____.",
+   "answer": "mgonjwa",
+   "en": "My child is sick.",
+   "gloss": "sick person, patient; sick"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "Habari yako, ____?",
+   "answer": "bwana",
+   "en": "How are you, sir?",
+   "gloss": "Mr., sir; husband"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "____ huu ni mtamu sana.",
+   "answer": "Wali",
+   "en": "This rice is really tasty.",
+   "gloss": "cooked rice"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "Nina ____, nitalala mapema.",
+   "answer": "usingizi",
+   "en": "I'm sleepy, I'll go to bed early.",
+   "gloss": "sleep, sleepiness"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "Maji ya ____ yapo?",
+   "answer": "moto",
+   "en": "Is there hot water?",
+   "gloss": "fire; heat (ya moto = hot)"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "Ni vigumu ____ majina yote.",
+   "answer": "kukumbuka",
+   "en": "It's hard to remember all the names.",
+   "gloss": "to remember"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "Naweza ____ swali moja?",
+   "answer": "kuuliza",
+   "en": "May I ask one question?",
+   "gloss": "to ask (a question)"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "Basi linaondoka saa nne ____.",
+   "answer": "usiku",
+   "en": "The bus leaves at ten at night.",
+   "gloss": "night"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "____ wa ndege uko mbali?",
+   "answer": "Uwanja",
+   "en": "Is the airport far?",
+   "gloss": "open ground (uwanja wa ndege = airport)"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "Kitabu ____ ni changu.",
+   "answer": "hiki",
+   "en": "This book is mine.",
+   "gloss": "this (ki- class)"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "Nina ____ dogo.",
+   "answer": "swali",
+   "en": "I have a small question.",
+   "gloss": "question (pl. maswali)"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "Naweza kupiga ____ hapa?",
+   "answer": "picha",
+   "en": "Can I take a photo here?",
+   "gloss": "picture, photo"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "Nilifika ____ jioni.",
+   "answer": "jana",
+   "en": "I arrived yesterday evening.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "____ hujala chakula?",
+   "answer": "Mbona",
+   "en": "How come you haven't eaten?",
+   "gloss": "why, how come"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "____ na safari ndefu.",
+   "answer": "Pole",
+   "en": "Sorry about the long trip.",
+   "gloss": "sorry (sympathy); gently"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "Usiogope ____, endelea tu.",
+   "answer": "kukosea",
+   "en": "Don't be afraid of mistakes, just keep going.",
+   "gloss": "to make a mistake"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "Subiri ____ tano, tafadhali.",
+   "answer": "dakika",
+   "en": "Wait five minutes, please.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "Ninataka ____ pesa.",
+   "answer": "kubadilisha",
+   "en": "I want to change money.",
+   "gloss": "to change, exchange"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "Tunahitaji ____ safari yetu.",
+   "answer": "kupanga",
+   "en": "We need to plan our trip.",
+   "gloss": "to plan, arrange; to rent"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "____ huyu ni mtamu sana.",
+   "answer": "Samaki",
+   "en": "This fish is really tasty.",
+   "gloss": "fish"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "____ hii inaenda Arusha?",
+   "answer": "Barabara",
+   "en": "Does this road go to Arusha?",
+   "gloss": "road, street"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "Ninataka ____ mapema leo.",
+   "answer": "kulala",
+   "en": "I want to go to bed early today.",
+   "gloss": "to sleep, lie down"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Ni vigumu ____ hapa.",
+   "answer": "kusikia",
+   "en": "It's hard to hear in here.",
+   "gloss": "to hear; to feel, understand"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "Sitaki ____ basi la asubuhi.",
+   "answer": "kukosa",
+   "en": "I don't want to miss the morning bus.",
+   "gloss": "to miss, lack"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "Chumba kina ____ kimoja tu.",
+   "answer": "kitanda",
+   "en": "The room has just one bed.",
+   "gloss": "bed (pl. vitanda)"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "Ninataka ____ simu yangu ya zamani.",
+   "answer": "kuuza",
+   "en": "I want to sell my old phone.",
+   "gloss": "to sell"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "Duka liko ____ sasa?",
+   "answer": "wazi",
+   "en": "Is the shop open now?",
+   "gloss": "open; clear"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "Unajua ____ pilau?",
+   "answer": "kupika",
+   "en": "Do you know how to cook pilau?",
+   "gloss": "to cook"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "____ huyu ni dereva wetu.",
+   "answer": "Mwanamume",
+   "en": "This man is our driver.",
+   "gloss": "man (pl. wanaume; also mwanaume)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "Nina ____ tangu jana.",
+   "answer": "homa",
+   "en": "I've had a fever since yesterday.",
+   "gloss": "fever"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "Ninapenda ____ sana.",
+   "answer": "kusafiri",
+   "en": "I really love traveling.",
+   "gloss": "to travel"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "____ la Dar ni kali sana.",
+   "answer": "Joto",
+   "en": "The heat in Dar is intense.",
+   "gloss": "heat, warmth"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "____ ni mwalimu wangu.",
+   "answer": "Yule",
+   "en": "That's my teacher.",
+   "gloss": "that person (over there)"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "Tuonane saa tatu na ____.",
+   "answer": "nusu",
+   "en": "Let's meet at half past nine.",
+   "gloss": "half"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "Tunaweza ____ hadi hapo?",
+   "answer": "kutembea",
+   "en": "Can we walk there?",
+   "gloss": "to walk; to stroll"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "Chumba ni shilingi ____ moja.",
+   "answer": "laki",
+   "en": "The room is a hundred thousand shillings.",
+   "gloss": "hundred thousand"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "____ hakina maji.",
+   "answer": "Choo",
+   "en": "The toilet has no water.",
+   "gloss": "toilet (pl. vyoo)"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "Kuna ____ kesho jioni.",
+   "answer": "sherehe",
+   "en": "There's a party tomorrow evening.",
+   "gloss": "party, celebration"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "Tufike ____, tafadhali.",
+   "answer": "mapema",
+   "en": "Let's get there early, please.",
+   "gloss": "early"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "Nunua tiketi, ____ subiri hapa.",
+   "answer": "kisha",
+   "en": "Buy a ticket, then wait here.",
+   "gloss": "then, after that"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "____ mnatoka wapi?",
+   "answer": "Ninyi",
+   "en": "Where are you all from?",
+   "gloss": "you (plural)"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "Utarudi nyumbani ____?",
+   "answer": "lini",
+   "en": "When will you go back home?",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "____, rafiki yangu?",
+   "answer": "Hujambo",
+   "en": "How are you, my friend?",
+   "gloss": "how are you? (reply: sijambo)"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "____, mzee, habari za leo?",
+   "answer": "Shikamoo",
+   "en": "My respects, sir, how are you today?",
+   "gloss": "respectful greeting to an elder"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "____, mwanangu, karibu.",
+   "answer": "Marahaba",
+   "en": "Thank you, my child, welcome.",
+   "gloss": "an elder's reply to shikamoo"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "Niko ____, asante.",
+   "answer": "poa",
+   "en": "I'm good, thanks.",
+   "gloss": "cool, fine (casual reply)"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "____, nisaidie kidogo.",
+   "answer": "Tafadhali",
+   "en": "Please help me a little.",
+   "gloss": "please"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "____, sikuelewa vizuri.",
+   "answer": "Samahani",
+   "en": "Sorry, I didn't quite understand.",
+   "gloss": "excuse me, sorry"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "____, nitarudi tena.",
+   "answer": "Kwaheri",
+   "en": "Goodbye, I'll come back.",
+   "gloss": "goodbye (kwaherini to several)"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "____ kwa kazi mpya!",
+   "answer": "Hongera",
+   "en": "Congratulations on the new job!",
+   "gloss": "congratulations; well done"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "____! Kuna mtu nyumbani?",
+   "answer": "Hodi",
+   "en": "Hello, may I come in? Anyone home?",
+   "gloss": "may I come in? (said at a door)"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "____ yule ni binti yangu.",
+   "answer": "Msichana",
+   "en": "That girl is my daughter.",
+   "gloss": "girl (pl. wasichana)"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "Tule kwenye ____ ule.",
+   "answer": "mgahawa",
+   "en": "Let's eat at that restaurant.",
+   "gloss": "restaurant, café (also mkahawa)"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "Nisubiri pale kwenye ____.",
+   "answer": "kona",
+   "en": "Wait for me there at the corner.",
+   "gloss": "corner, turn"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "____ hii inaenda mjini?",
+   "answer": "Daladala",
+   "en": "Does this minibus go to town?",
+   "gloss": "minibus (shared ride)"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "Nitachukua ____ hadi hotelini.",
+   "answer": "teksi",
+   "en": "I'll take a taxi to the hotel.",
+   "gloss": "taxi"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "Nimepoteza ____ wa chumba.",
+   "answer": "ufunguo",
+   "en": "I've lost the room key.",
+   "gloss": "key (pl. funguo)"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "Chumba changu kina ____ kubwa.",
+   "answer": "dirisha",
+   "en": "My room has a big window.",
+   "gloss": "window (pl. madirisha)"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "____ moja ya maji, tafadhali.",
+   "answer": "Chupa",
+   "en": "One bottle of water, please.",
+   "gloss": "bottle"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "____ yangu inaisha kesho.",
+   "answer": "Likizo",
+   "en": "My vacation ends tomorrow.",
+   "gloss": "vacation, leave"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "Nina ____, ninataka maji.",
+   "answer": "kiu",
+   "en": "I'm thirsty, I want water.",
+   "gloss": "thirst"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "____ ni shilingi ngapi?",
+   "answer": "Bili",
+   "en": "How much is the bill?",
+   "gloss": "bill, check"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "____ yangu iko hotelini.",
+   "answer": "Pasipoti",
+   "en": "My passport is at the hotel.",
+   "gloss": "passport"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "Hoteli hii ni ____ kidogo.",
+   "answer": "ghali",
+   "en": "This hotel is a bit expensive.",
+   "gloss": "expensive"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "Ninataka ____ kwanza.",
+   "answer": "kuoga",
+   "en": "I want to shower first.",
+   "gloss": "to bathe, shower"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "Usiwe na ____.",
+   "answer": "wasiwasi",
+   "en": "Don't worry.",
+   "gloss": "worry, anxiety"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "____ changu kinauma kidogo.",
+   "answer": "Kichwa",
+   "en": "My head hurts a little.",
+   "gloss": "head (pl. vichwa)"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "Usiku kuna ____ kidogo.",
+   "answer": "baridi",
+   "en": "It's a bit cold at night.",
+   "gloss": "cold; coolness"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "Nimefika ____, asante.",
+   "answer": "salama",
+   "en": "I arrived safely, thanks.",
+   "gloss": "safe, peaceful; fine"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "Naomba ____ yako ya simu.",
+   "answer": "namba",
+   "en": "Can I have your phone number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "Ni lazima ____ koti?",
+   "answer": "kuvaa",
+   "en": "Do I need to wear a jacket?",
+   "gloss": "to wear, put on"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "____ ya posta iko wapi?",
+   "answer": "Ofisi",
+   "en": "Where is the post office?",
+   "gloss": "office"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Nguo ____ zinachafuka haraka.",
+   "answer": "nyeupe",
+   "en": "White clothes get dirty fast.",
+   "gloss": "white (-eupe; mweupe)"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "Hii ni ____ kuliko ile.",
+   "answer": "rahisi",
+   "en": "This one is cheaper than that one.",
+   "gloss": "easy; cheap"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "____ ya mbuzi ni tamu hapa.",
+   "answer": "Nyama",
+   "en": "The goat meat here is tasty.",
+   "gloss": "meat"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "Ninapenda ____ watoto.",
+   "answer": "kufundisha",
+   "en": "I like teaching children.",
+   "gloss": "to teach"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "____ tunatoka Marekani.",
+   "answer": "Sisi",
+   "en": "We're from America.",
+   "gloss": "we, us"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "Ninataka kanga ____.",
+   "answer": "nyekundu",
+   "en": "I want a red kanga.",
+   "gloss": "red (-ekundu; mwekundu)"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "Ninaishi ____ huu.",
+   "answer": "mtaa",
+   "en": "I live on this street.",
+   "gloss": "street, neighborhood (pl. mitaa)"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "Naomba ____, nimepotea.",
+   "answer": "msaada",
+   "en": "I need help, I'm lost.",
+   "gloss": "help, aid"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "Ninapenda ____ muziki.",
+   "answer": "kusikiliza",
+   "en": "I like listening to music.",
+   "gloss": "to listen"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "Twende ____ ufukweni.",
+   "answer": "kule",
+   "en": "Let's go over there to the beach.",
+   "gloss": "over there, far"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "Nipe chai ____ ya kahawa.",
+   "answer": "badala",
+   "en": "Give me tea instead of coffee.",
+   "gloss": "instead (badala ya)"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Tuonane saa tatu ____.",
+   "answer": "kamili",
+   "en": "Let's meet at nine sharp.",
+   "gloss": "complete; exactly, sharp (time)"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "Ninakula kila kitu ____ nyama.",
+   "answer": "ila",
+   "en": "I eat everything except meat.",
+   "gloss": "except; but"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "Hoteli iko ____ ya mji.",
+   "answer": "katikati",
+   "en": "The hotel is in the center of town.",
+   "gloss": "in the middle, center"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "Una ____ wangapi?",
+   "answer": "ndugu",
+   "en": "How many siblings do you have?",
+   "gloss": "sibling, relative"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "Kuna ____ hapa hotelini?",
+   "answer": "mtandao",
+   "en": "Is there internet here at the hotel?",
+   "gloss": "internet, network"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____ ni mnyama mkubwa sana.",
+   "answer": "Tembo",
+   "en": "The elephant is a very big animal.",
+   "gloss": "elephant"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "Sinywi ____, asante.",
+   "answer": "pombe",
+   "en": "I don't drink alcohol, thanks.",
+   "gloss": "alcohol, liquor"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "____ wako ni mkali?",
+   "answer": "Mbwa",
+   "en": "Is your dog fierce?",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "Kuna ____ gani?",
+   "answer": "shida",
+   "en": "What's the problem?",
+   "gloss": "trouble, difficulty, need"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "Chumba ni ____ sana.",
+   "answer": "safi",
+   "en": "The room is very clean.",
+   "gloss": "clean; great, cool"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "Nisaidie ____ zawadi.",
+   "answer": "kuchagua",
+   "en": "Help me choose a gift.",
+   "gloss": "to choose"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "Hilo ni ____ zuri!",
+   "answer": "wazo",
+   "en": "That's a good idea!",
+   "gloss": "idea, thought (pl. mawazo)"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "____ huyu anaongea Kiingereza.",
+   "answer": "Mvulana",
+   "en": "This boy speaks English.",
+   "gloss": "boy (pl. wavulana)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "____ umekatika tena.",
+   "answer": "Umeme",
+   "en": "The power is out again.",
+   "gloss": "electricity, power"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "Weka ____ kidogo tu.",
+   "answer": "sukari",
+   "en": "Put in just a little sugar.",
+   "gloss": "sugar"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "Ninataka ____ gari.",
+   "answer": "kukodi",
+   "en": "I want to rent a car.",
+   "gloss": "to rent, hire"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "____ ni kali sana leo.",
+   "answer": "Jua",
+   "en": "The sun is very strong today.",
+   "gloss": "sun; sunshine"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "Je, nimesema ____?",
+   "answer": "sahihi",
+   "en": "Did I say it right?",
+   "gloss": "correct, right"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "____ mvua itanyesha leo.",
+   "answer": "Pengine",
+   "en": "It might rain today.",
+   "gloss": "perhaps; sometimes"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "____ changu kimeharibika.",
+   "answer": "Kiatu",
+   "en": "My shoe is broken.",
+   "gloss": "shoe (pl. viatu)"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "____ ya Zanzibar inaondoka saa ngapi?",
+   "answer": "Boti",
+   "en": "What time does the Zanzibar ferry leave?",
+   "gloss": "boat, ferry"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "Hakuna sababu ya ____.",
+   "answer": "kuogopa",
+   "en": "There's no reason to be afraid.",
+   "gloss": "to be afraid"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "Sijui ____ lake.",
+   "answer": "jibu",
+   "en": "I don't know the answer.",
+   "gloss": "answer (pl. majibu)"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "Nina ____ kukuona.",
+   "answer": "furaha",
+   "en": "I'm happy to see you.",
+   "gloss": "joy, happiness"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "Kaka yangu anataka ____ mwakani.",
+   "answer": "kuoa",
+   "en": "My brother wants to get married next year.",
+   "gloss": "to marry (said of a man)"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "Bei hii ni kubwa ____.",
+   "answer": "mno",
+   "en": "This price is too high.",
+   "gloss": "too, too much"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "Ninakula ____ kila asubuhi.",
+   "answer": "yai",
+   "en": "I eat an egg every morning.",
+   "gloss": "egg (pl. mayai)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "Ninasafiri ____ yangu.",
+   "answer": "peke",
+   "en": "I'm traveling alone.",
+   "gloss": "alone (peke yangu = by myself)"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "Nimekuja ____, ninaondoka kesho.",
+   "answer": "kuaga",
+   "en": "I've come to say goodbye, I leave tomorrow.",
+   "gloss": "to say goodbye"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "Shati langu ni ____.",
+   "answer": "chafu",
+   "en": "My shirt is dirty.",
+   "gloss": "dirty (-chafu; kichafu)"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "Shule ____ iko wapi?",
+   "answer": "yenu",
+   "en": "Where is your school?",
+   "gloss": "your (plural; wenu, chenu)"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "Nitakutumia ____ pepe.",
+   "answer": "barua",
+   "en": "I'll send you an email.",
+   "gloss": "letter (barua pepe = email)"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____, ninakusikia vizuri.",
+   "answer": "Naam",
+   "en": "Yes, I hear you well.",
+   "gloss": "yes (polite reply to a call)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "Usisahau ____ taa.",
+   "answer": "kuzima",
+   "en": "Don't forget to turn off the light.",
+   "gloss": "to switch off, put out"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "Chakula kinahitaji ____ kidogo.",
+   "answer": "chumvi",
+   "en": "The food needs a little salt.",
+   "gloss": "salt"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "Embe hili ni ____ sana.",
+   "answer": "tamu",
+   "en": "This mango is very sweet.",
+   "gloss": "sweet, tasty"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "Weka vitu kwenye ____ huu.",
+   "answer": "mfuko",
+   "en": "Put the things in this bag.",
+   "gloss": "bag, pocket (pl. mifuko)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "Nimekuletea ____ ndogo.",
+   "answer": "zawadi",
+   "en": "I brought you a small gift.",
+   "gloss": "gift, present"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "Una ____ ya mji?",
+   "answer": "ramani",
+   "en": "Do you have a map of the town?",
+   "gloss": "map"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "Nisaidie ____ vyombo.",
+   "answer": "kuosha",
+   "en": "Help me wash the dishes.",
+   "gloss": "to wash"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "Tunaweza ____ hapa?",
+   "answer": "kuogelea",
+   "en": "Can we swim here?",
+   "gloss": "to swim"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "Unaweza ____ chumba, tafadhali?",
+   "answer": "kusafisha",
+   "en": "Could you clean the room, please?",
+   "gloss": "to clean"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "Ninapenda rangi ya ____.",
+   "answer": "kijani",
+   "en": "I like the color green.",
+   "gloss": "green"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "Unaweza ____ feni?",
+   "answer": "kuwasha",
+   "en": "Could you turn on the fan?",
+   "gloss": "to switch on, light"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "Alikuwa na ____ sana.",
+   "answer": "hasira",
+   "en": "He was very angry.",
+   "gloss": "anger"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "Njia ____ ni fupi zaidi?",
+   "answer": "ipi",
+   "en": "Which way is shorter?",
+   "gloss": "which (one)"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "Ninaanza ____ vizuri.",
+   "answer": "kujisikia",
+   "en": "I'm starting to feel better.",
+   "gloss": "to feel (unajisikiaje = how do you feel)"
+  }
+ ]
+}

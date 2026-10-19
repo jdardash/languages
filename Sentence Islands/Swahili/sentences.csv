@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Good morning, how are you?",Habari za asubuhi?,,0,,0,ASK
+2,greetings,"Good, thanks. And how are you?","Nzuri, asante. Habari zako?",,0,,0,SEED
+3,greetings,"My respects, sir. (to an older man)","Shikamoo, mzee.",,0,,0,SEED
+4,greetings,Thank you (the reply to shikamoo). How's school?,Marahaba. Habari za shule?,,0,,0,SEED
+5,greetings,"I'm fine, thank you very much.","Sijambo, asante sana.",,0,,0,SEED
+6,greetings,How is your family?,Habari za familia yako?,,0,,0,ASK
+7,greetings,Nice to meet you.,Nimefurahi kukutana nawe.,,0,,0,SEED
+8,greetings,Thank you for welcoming me.,Asante kwa kunikaribisha.,,0,,0,SEED
+9,greetings,"Good night, sleep well.","Usiku mwema, lala salama.",,0,,0,SEED
+10,greetings,"Goodbye, see you tomorrow.","Kwaheri, tutaonana kesho.",,0,,0,SEED
+11,learning,Please speak slowly.,"Tafadhali, ongea polepole.",,0,,0,SEED
+12,learning,"Sorry, could you say that again?","Samahani, unaweza kurudia?",,0,,0,SEED
+13,learning,"What does ""foleni"" mean?","Neno ""foleni"" linamaanisha nini?",,0,,0,ASK
+14,learning,"How do you say ""spoon"" in Swahili?","Unasemaje ""spoon"" kwa Kiswahili?",,0,,0,ASK
+15,learning,I'm still learning Swahili.,Bado ninajifunza Kiswahili.,,0,,0,SEED
+16,learning,I'm learning so I can talk with you.,Ninajifunza ili niweze kuongea nawe.,,0,,0,SEED
+17,learning,Please correct me if I'm wrong.,"Tafadhali, nirekebishe nikikosea.",,0,,0,SEED
+18,learning,I only understand a little.,Ninaelewa kidogo tu.,,0,,0,SEED
+19,learning,"Sorry, I don't understand.","Samahani, sijaelewa.",,0,,0,SEED
+20,learning,What other languages do you speak?,Unaongea lugha gani nyingine?,,0,,0,ASK
+21,about-me,I'm from the United States.,Ninatoka Marekani.,,0,,0,SEED
+22,about-me,I live with my family.,Ninaishi na familia yangu.,,0,,0,SEED
+23,about-me,This is my first time in Tanzania.,Hii ni mara yangu ya kwanza kuja Tanzania.,,0,,0,SEED
+24,about-me,I like walking and cooking.,Ninapenda kutembea na kupika.,,0,,0,SEED
+25,about-me,"Languages are hard for me, but I'm trying.","Lugha ni ngumu kwangu, lakini ninajaribu.",,0,,0,SEED
+26,about-me,I have one brother and two sisters.,Nina kaka mmoja na dada wawili.,,0,,0,SEED
+27,about-me,"Do you have children, ma'am?","Mama, una watoto?",,0,,0,ASK
+28,about-me,Where are you from?,Unatoka wapi?,,0,,0,ASK
+29,about-me,I'm forty years old.,Nina miaka arobaini.,,0,,0,SEED
+30,about-me,What do you like to do in your free time?,Unapenda kufanya nini wakati wa mapumziko?,,0,,0,ASK
+31,food,I'm very hungry.,Nina njaa sana.,,0,,0,SEED
+32,food,"May I see the menu, please?","Naomba menyu, tafadhali.",,0,,0,SEED
+33,food,What is this dish called?,Chakula hiki kinaitwa nini?,,0,,0,ASK
+34,food,"Rice and beans, please.",Naomba wali na maharage.,,0,,0,SEED
+35,food,I don't eat meat.,Mimi sili nyama.,,0,,0,SEED
+36,food,Could I have some cold water?,Naomba maji baridi.,,0,,0,SEED
+37,food,The food is delicious!,Chakula ni kitamu sana!,,0,,0,SEED
+38,food,"I'm full, thank you so much.","Nimeshiba, asante sana.",,0,,0,SEED
+39,food,What food do you like best?,Unapenda chakula gani zaidi?,,0,,0,ASK
+40,food,"The bill, please.","Naomba bili, tafadhali.",,0,,0,SEED
+41,directions,"Excuse me, where is the toilet?","Samahani, choo kiko wapi?",,0,,0,SEED
+42,directions,Where is the bus stop?,Kituo cha basi kiko wapi?,,0,,0,SEED
+43,directions,Go straight ahead.,Nenda moja kwa moja.,,0,,0,SEED
+44,directions,Turn left after the bank.,Geuka kushoto baada ya benki.,,0,,0,SEED
+45,directions,Is it far from here?,Ni mbali na hapa?,,0,,0,SEED
+46,directions,"It's close, five minutes on foot.","Ni karibu, dakika tano kwa miguu.",,0,,0,SEED
+47,directions,I'm lost. Can you help me?,Nimepotea. Unaweza kunisaidia?,,0,,0,SEED
+48,directions,How do I get to the market from here?,Nitafikaje sokoni kutoka hapa?,,0,,0,ASK
+49,directions,Please show me on the map.,"Nionyeshe kwenye ramani, tafadhali.",,0,,0,SEED
+50,directions,What's the best way to get to town?,Njia bora ya kwenda mjini ni ipi?,,0,,0,ASK
+51,shopping,How much is this?,Hii ni bei gani?,,0,,0,SEED
+52,shopping,It's very expensive.,Ni ghali sana.,,0,,0,SEED
+53,shopping,Please lower the price a little.,"Punguza bei kidogo, tafadhali.",,0,,0,SEED
+54,shopping,I'll take these two.,Nitachukua hizi mbili.,,0,,0,SEED
+55,shopping,Do you have another color?,Una rangi nyingine?,,0,,0,SEED
+56,shopping,Can I pay with M-Pesa?,Ninaweza kulipa kwa M-Pesa?,,0,,0,SEED
+57,shopping,I'm looking for a pharmacy.,Ninatafuta duka la dawa.,,0,,0,SEED
+58,shopping,"I'm just looking, thanks.","Ninaangalia tu, asante.",,0,,0,SEED
+59,shopping,Which of these would you pick?,Ungechagua ipi kati ya hizi?,,0,,0,ASK
+60,shopping,Where was this made?,Hii imetengenezwa wapi?,,0,,0,ASK
+61,time,What time is it now?,Sasa ni saa ngapi?,,0,,0,SEED
+62,time,It's nine in the morning.,Ni saa tatu asubuhi.,,0,,0,SEED
+63,time,What time does the shop open?,Duka linafunguliwa saa ngapi?,,0,,0,SEED
+64,time,I'll come tomorrow evening.,Nitakuja kesho jioni.,,0,,0,SEED
+65,time,What day is it today?,Leo ni siku gani?,,0,,0,SEED
+66,time,"Wait a moment, please.","Subiri kidogo, tafadhali.",,0,,0,SEED
+67,time,"Sorry, I'm late.","Samahani, nimechelewa.",,0,,0,SEED
+68,time,Let's meet at two in the afternoon.,Tukutane saa nane mchana.,,0,,0,SEED
+69,time,When are you free this week?,Una nafasi lini wiki hii?,,0,,0,ASK
+70,time,What do you do in the morning before work?,Unafanya nini asubuhi kabla ya kazi?,,0,,0,ASK
+71,plans,What are you doing this weekend?,Utafanya nini mwisho wa wiki?,,0,,0,ASK
+72,plans,I want to go to Zanzibar next week.,Ninataka kwenda Zanzibar wiki ijayo.,,0,,0,SEED
+73,plans,Let's go together tomorrow morning.,Twende pamoja kesho asubuhi.,,0,,0,SEED
+74,plans,Tomorrow I'll just rest.,Kesho nitapumzika tu.,,0,,0,SEED
+75,plans,I'll call you this evening.,Nitakupigia simu jioni.,,0,,0,SEED
+76,plans,I'd like to see a wildlife park.,Ningependa kuona mbuga ya wanyama.,,0,,0,SEED
+77,plans,We'll go to the beach on Saturday.,Tutaenda ufukweni Jumamosi.,,0,,0,SEED
+78,plans,Do you want to come with me?,Unataka kuja nami?,,0,,0,SEED
+79,plans,"I can't today, maybe tomorrow.","Leo siwezi, labda kesho.",,0,,0,SEED
+80,plans,Where would you suggest I go?,Ungependekeza niende wapi?,,0,,0,ASK
+81,feelings,I'm very happy today.,Leo nina furaha sana.,,0,,0,SEED
+82,feelings,I'm a little tired.,Nimechoka kidogo.,,0,,0,SEED
+83,feelings,How are you feeling today?,Unajisikiaje leo?,,0,,0,ASK
+84,feelings,I don't feel well.,Sijisikii vizuri.,,0,,0,SEED
+85,feelings,I have a headache.,Kichwa kinaniuma.,,0,,0,SEED
+86,feelings,"Don't worry, it's no problem.","Usijali, hakuna shida.",,0,,0,SEED
+87,feelings,"I'm so sorry, my friend.","Pole sana, rafiki yangu.",,0,,0,SEED
+88,feelings,I miss my family.,Ninaikumbuka familia yangu.,,0,,0,SEED
+89,feelings,I really like this place.,Ninapenda sana mahali hapa.,,0,,0,SEED
+90,feelings,What makes you happiest?,Kitu gani kinakufurahisha zaidi?,,0,,0,ASK
+91,work,What do you do for work?,Unafanya kazi gani?,,0,,0,ASK
+92,work,I work with computers.,Ninafanya kazi na kompyuta.,,0,,0,SEED
+93,work,My office is in town.,Ofisi yangu iko mjini.,,0,,0,SEED
+94,work,I'm here for work.,Niko hapa kwa kazi.,,0,,0,SEED
+95,work,Today I'm working from home.,Leo ninafanya kazi kutoka nyumbani.,,0,,0,SEED
+96,work,Do you like your job?,Unaipenda kazi yako?,,0,,0,ASK
+97,work,I start work at eight in the morning.,Ninaanza kazi saa mbili asubuhi.,,0,,0,SEED
+98,work,I have a meeting at ten.,Nina mkutano saa nne.,,0,,0,SEED
+99,work,I have a lot of work this week.,Nina kazi nyingi wiki hii.,,0,,0,SEED
+100,work,How did you get started in this work?,Ulianzaje kazi hii?,,0,,0,ASK
+101,travel,"One ticket to Arusha, please.",Naomba tiketi moja ya kwenda Arusha.,,0,,0,SEED
+102,travel,Does this bus go to Moshi?,Basi hili linaenda Moshi?,,0,,0,SEED
+103,travel,Do you have a room for one night?,Mna chumba kwa usiku mmoja?,,0,,0,SEED
+104,travel,Here is my passport.,Hii ni pasipoti yangu.,,0,,0,SEED
+105,travel,I'm on vacation for two weeks.,Niko likizoni kwa wiki mbili.,,0,,0,SEED
+106,travel,Please take me to the airport.,"Nipeleke uwanja wa ndege, tafadhali.",,0,,0,SEED
+107,travel,Please let me off here.,"Nishushe hapa, tafadhali.",,0,,0,SEED
+108,travel,Have you ever been to Zanzibar?,Umewahi kwenda Zanzibar?,,0,,0,ASK
+109,travel,My luggage is lost.,Mzigo wangu umepotea.,,0,,0,SEED
+110,travel,"The trip was long, but good.","Safari ilikuwa ndefu, lakini nzuri.",,0,,0,SEED
+111,small-talk,How's it going? (casual),Mambo vipi?,,0,,0,SEED
+112,small-talk,Really good. And you?,Poa sana. Wewe je?,,0,,0,SEED
+113,small-talk,It's so hot today!,Leo kuna joto sana!,,0,,0,SEED
+114,small-talk,Which team are you a fan of?,Wewe ni shabiki wa timu gani?,,0,,0,ASK
+115,small-talk,How long have you lived here?,Umeishi hapa kwa muda gani?,,0,,0,ASK
+116,small-talk,This town is really beautiful.,Mji huu ni mzuri sana.,,0,,0,SEED
+117,small-talk,What music do you listen to?,Wewe unasikiliza muziki gani?,,0,,0,ASK
+118,small-talk,Really? I didn't know that.,Kweli? Sikujua hilo.,,0,,0,SEED
+119,small-talk,That's good news!,Hiyo ni habari njema!,,0,,0,SEED
+120,small-talk,"Okay, see you later!","Haya, tuonane baadaye!",,0,,0,SEED

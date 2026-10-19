@@ -1,0 +1,1107 @@
+{
+ "language": "swahili",
+ "label": "Swahili",
+ "bcp47": "sw-TZ",
+ "resources": [
+  {
+   "label": "FSI Swahili Basic Course - public domain, mp3 per unit",
+   "url": "https://www.livelingua.com/course/fsi/Swahili_Basic_Course",
+   "kind": "listening"
+  },
+  {
+   "label": "Language Transfer Swahili - free audio course",
+   "url": "https://www.languagetransfer.org/swahili",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Complete Swahili - Russell (Teach Yourself)",
+  "free": "FSI Swahili Basic Course"
+ },
+ "fsiHours": 1440,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Good morning, how are you?",
+   "target": "Habari za asubuhi?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/swahili/t-1.mp3",
+   "promptAudio": "audio/swahili/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Good, thanks. And how are you?",
+   "target": "Nzuri, asante. Habari zako?",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-2.mp3",
+   "promptAudio": "audio/swahili/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "My respects, sir. (to an older man)",
+   "target": "Shikamoo, mzee.",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-3.mp3",
+   "promptAudio": "audio/swahili/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Thank you (the reply to shikamoo). How's school?",
+   "target": "Marahaba. Habari za shule?",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-4.mp3",
+   "promptAudio": "audio/swahili/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "I'm fine, thank you very much.",
+   "target": "Sijambo, asante sana.",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-5.mp3",
+   "promptAudio": "audio/swahili/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "How is your family?",
+   "target": "Habari za familia yako?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/swahili/t-6.mp3",
+   "promptAudio": "audio/swahili/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Nice to meet you.",
+   "target": "Nimefurahi kukutana nawe.",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-7.mp3",
+   "promptAudio": "audio/swahili/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Thank you for welcoming me.",
+   "target": "Asante kwa kunikaribisha.",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-8.mp3",
+   "promptAudio": "audio/swahili/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Good night, sleep well.",
+   "target": "Usiku mwema, lala salama.",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-9.mp3",
+   "promptAudio": "audio/swahili/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Goodbye, see you tomorrow.",
+   "target": "Kwaheri, tutaonana kesho.",
+   "topic": "greetings",
+   "audio": "audio/swahili/t-10.mp3",
+   "promptAudio": "audio/swahili/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak slowly.",
+   "target": "Tafadhali, ongea polepole.",
+   "topic": "learning",
+   "audio": "audio/swahili/t-11.mp3",
+   "promptAudio": "audio/swahili/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Sorry, could you say that again?",
+   "target": "Samahani, unaweza kurudia?",
+   "topic": "learning",
+   "audio": "audio/swahili/t-12.mp3",
+   "promptAudio": "audio/swahili/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does \"foleni\" mean?",
+   "target": "Neno \"foleni\" linamaanisha nini?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/swahili/t-13.mp3",
+   "promptAudio": "audio/swahili/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say \"spoon\" in Swahili?",
+   "target": "Unasemaje \"spoon\" kwa Kiswahili?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/swahili/t-14.mp3",
+   "promptAudio": "audio/swahili/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm still learning Swahili.",
+   "target": "Bado ninajifunza Kiswahili.",
+   "topic": "learning",
+   "audio": "audio/swahili/t-15.mp3",
+   "promptAudio": "audio/swahili/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I'm learning so I can talk with you.",
+   "target": "Ninajifunza ili niweze kuongea nawe.",
+   "topic": "learning",
+   "audio": "audio/swahili/t-16.mp3",
+   "promptAudio": "audio/swahili/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "Please correct me if I'm wrong.",
+   "target": "Tafadhali, nirekebishe nikikosea.",
+   "topic": "learning",
+   "audio": "audio/swahili/t-17.mp3",
+   "promptAudio": "audio/swahili/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I only understand a little.",
+   "target": "Ninaelewa kidogo tu.",
+   "topic": "learning",
+   "audio": "audio/swahili/t-18.mp3",
+   "promptAudio": "audio/swahili/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Sorry, I don't understand.",
+   "target": "Samahani, sijaelewa.",
+   "topic": "learning",
+   "audio": "audio/swahili/t-19.mp3",
+   "promptAudio": "audio/swahili/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "What other languages do you speak?",
+   "target": "Unaongea lugha gani nyingine?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/swahili/t-20.mp3",
+   "promptAudio": "audio/swahili/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from the United States.",
+   "target": "Ninatoka Marekani.",
+   "topic": "about-me",
+   "audio": "audio/swahili/t-21.mp3",
+   "promptAudio": "audio/swahili/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I live with my family.",
+   "target": "Ninaishi na familia yangu.",
+   "topic": "about-me",
+   "audio": "audio/swahili/t-22.mp3",
+   "promptAudio": "audio/swahili/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "This is my first time in Tanzania.",
+   "target": "Hii ni mara yangu ya kwanza kuja Tanzania.",
+   "topic": "about-me",
+   "audio": "audio/swahili/t-23.mp3",
+   "promptAudio": "audio/swahili/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I like walking and cooking.",
+   "target": "Ninapenda kutembea na kupika.",
+   "topic": "about-me",
+   "audio": "audio/swahili/t-24.mp3",
+   "promptAudio": "audio/swahili/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "Languages are hard for me, but I'm trying.",
+   "target": "Lugha ni ngumu kwangu, lakini ninajaribu.",
+   "topic": "about-me",
+   "audio": "audio/swahili/t-25.mp3",
+   "promptAudio": "audio/swahili/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I have one brother and two sisters.",
+   "target": "Nina kaka mmoja na dada wawili.",
+   "topic": "about-me",
+   "audio": "audio/swahili/t-26.mp3",
+   "promptAudio": "audio/swahili/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "Do you have children, ma'am?",
+   "target": "Mama, una watoto?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/swahili/t-27.mp3",
+   "promptAudio": "audio/swahili/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Where are you from?",
+   "target": "Unatoka wapi?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/swahili/t-28.mp3",
+   "promptAudio": "audio/swahili/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "I'm forty years old.",
+   "target": "Nina miaka arobaini.",
+   "topic": "about-me",
+   "audio": "audio/swahili/t-29.mp3",
+   "promptAudio": "audio/swahili/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "What do you like to do in your free time?",
+   "target": "Unapenda kufanya nini wakati wa mapumziko?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/swahili/t-30.mp3",
+   "promptAudio": "audio/swahili/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm very hungry.",
+   "target": "Nina njaa sana.",
+   "topic": "food",
+   "audio": "audio/swahili/t-31.mp3",
+   "promptAudio": "audio/swahili/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "May I see the menu, please?",
+   "target": "Naomba menyu, tafadhali.",
+   "topic": "food",
+   "audio": "audio/swahili/t-32.mp3",
+   "promptAudio": "audio/swahili/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "What is this dish called?",
+   "target": "Chakula hiki kinaitwa nini?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/swahili/t-33.mp3",
+   "promptAudio": "audio/swahili/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Rice and beans, please.",
+   "target": "Naomba wali na maharage.",
+   "topic": "food",
+   "audio": "audio/swahili/t-34.mp3",
+   "promptAudio": "audio/swahili/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "I don't eat meat.",
+   "target": "Mimi sili nyama.",
+   "topic": "food",
+   "audio": "audio/swahili/t-35.mp3",
+   "promptAudio": "audio/swahili/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "Could I have some cold water?",
+   "target": "Naomba maji baridi.",
+   "topic": "food",
+   "audio": "audio/swahili/t-36.mp3",
+   "promptAudio": "audio/swahili/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "The food is delicious!",
+   "target": "Chakula ni kitamu sana!",
+   "topic": "food",
+   "audio": "audio/swahili/t-37.mp3",
+   "promptAudio": "audio/swahili/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "I'm full, thank you so much.",
+   "target": "Nimeshiba, asante sana.",
+   "topic": "food",
+   "audio": "audio/swahili/t-38.mp3",
+   "promptAudio": "audio/swahili/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What food do you like best?",
+   "target": "Unapenda chakula gani zaidi?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/swahili/t-39.mp3",
+   "promptAudio": "audio/swahili/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "The bill, please.",
+   "target": "Naomba bili, tafadhali.",
+   "topic": "food",
+   "audio": "audio/swahili/t-40.mp3",
+   "promptAudio": "audio/swahili/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where is the toilet?",
+   "target": "Samahani, choo kiko wapi?",
+   "topic": "directions",
+   "audio": "audio/swahili/t-41.mp3",
+   "promptAudio": "audio/swahili/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Where is the bus stop?",
+   "target": "Kituo cha basi kiko wapi?",
+   "topic": "directions",
+   "audio": "audio/swahili/t-42.mp3",
+   "promptAudio": "audio/swahili/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Go straight ahead.",
+   "target": "Nenda moja kwa moja.",
+   "topic": "directions",
+   "audio": "audio/swahili/t-43.mp3",
+   "promptAudio": "audio/swahili/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Turn left after the bank.",
+   "target": "Geuka kushoto baada ya benki.",
+   "topic": "directions",
+   "audio": "audio/swahili/t-44.mp3",
+   "promptAudio": "audio/swahili/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Is it far from here?",
+   "target": "Ni mbali na hapa?",
+   "topic": "directions",
+   "audio": "audio/swahili/t-45.mp3",
+   "promptAudio": "audio/swahili/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "It's close, five minutes on foot.",
+   "target": "Ni karibu, dakika tano kwa miguu.",
+   "topic": "directions",
+   "audio": "audio/swahili/t-46.mp3",
+   "promptAudio": "audio/swahili/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "I'm lost. Can you help me?",
+   "target": "Nimepotea. Unaweza kunisaidia?",
+   "topic": "directions",
+   "audio": "audio/swahili/t-47.mp3",
+   "promptAudio": "audio/swahili/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "How do I get to the market from here?",
+   "target": "Nitafikaje sokoni kutoka hapa?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/swahili/t-48.mp3",
+   "promptAudio": "audio/swahili/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Please show me on the map.",
+   "target": "Nionyeshe kwenye ramani, tafadhali.",
+   "topic": "directions",
+   "audio": "audio/swahili/t-49.mp3",
+   "promptAudio": "audio/swahili/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "What's the best way to get to town?",
+   "target": "Njia bora ya kwenda mjini ni ipi?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/swahili/t-50.mp3",
+   "promptAudio": "audio/swahili/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "Hii ni bei gani?",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-51.mp3",
+   "promptAudio": "audio/swahili/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "It's very expensive.",
+   "target": "Ni ghali sana.",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-52.mp3",
+   "promptAudio": "audio/swahili/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Please lower the price a little.",
+   "target": "Punguza bei kidogo, tafadhali.",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-53.mp3",
+   "promptAudio": "audio/swahili/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "I'll take these two.",
+   "target": "Nitachukua hizi mbili.",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-54.mp3",
+   "promptAudio": "audio/swahili/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Do you have another color?",
+   "target": "Una rangi nyingine?",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-55.mp3",
+   "promptAudio": "audio/swahili/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Can I pay with M-Pesa?",
+   "target": "Ninaweza kulipa kwa M-Pesa?",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-56.mp3",
+   "promptAudio": "audio/swahili/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "I'm looking for a pharmacy.",
+   "target": "Ninatafuta duka la dawa.",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-57.mp3",
+   "promptAudio": "audio/swahili/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "I'm just looking, thanks.",
+   "target": "Ninaangalia tu, asante.",
+   "topic": "shopping",
+   "audio": "audio/swahili/t-58.mp3",
+   "promptAudio": "audio/swahili/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Which of these would you pick?",
+   "target": "Ungechagua ipi kati ya hizi?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/swahili/t-59.mp3",
+   "promptAudio": "audio/swahili/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Where was this made?",
+   "target": "Hii imetengenezwa wapi?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/swahili/t-60.mp3",
+   "promptAudio": "audio/swahili/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it now?",
+   "target": "Sasa ni saa ngapi?",
+   "topic": "time",
+   "audio": "audio/swahili/t-61.mp3",
+   "promptAudio": "audio/swahili/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's nine in the morning.",
+   "target": "Ni saa tatu asubuhi.",
+   "topic": "time",
+   "audio": "audio/swahili/t-62.mp3",
+   "promptAudio": "audio/swahili/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time does the shop open?",
+   "target": "Duka linafunguliwa saa ngapi?",
+   "topic": "time",
+   "audio": "audio/swahili/t-63.mp3",
+   "promptAudio": "audio/swahili/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "I'll come tomorrow evening.",
+   "target": "Nitakuja kesho jioni.",
+   "topic": "time",
+   "audio": "audio/swahili/t-64.mp3",
+   "promptAudio": "audio/swahili/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "What day is it today?",
+   "target": "Leo ni siku gani?",
+   "topic": "time",
+   "audio": "audio/swahili/t-65.mp3",
+   "promptAudio": "audio/swahili/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Wait a moment, please.",
+   "target": "Subiri kidogo, tafadhali.",
+   "topic": "time",
+   "audio": "audio/swahili/t-66.mp3",
+   "promptAudio": "audio/swahili/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "Sorry, I'm late.",
+   "target": "Samahani, nimechelewa.",
+   "topic": "time",
+   "audio": "audio/swahili/t-67.mp3",
+   "promptAudio": "audio/swahili/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "Let's meet at two in the afternoon.",
+   "target": "Tukutane saa nane mchana.",
+   "topic": "time",
+   "audio": "audio/swahili/t-68.mp3",
+   "promptAudio": "audio/swahili/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "When are you free this week?",
+   "target": "Una nafasi lini wiki hii?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/swahili/t-69.mp3",
+   "promptAudio": "audio/swahili/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "What do you do in the morning before work?",
+   "target": "Unafanya nini asubuhi kabla ya kazi?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/swahili/t-70.mp3",
+   "promptAudio": "audio/swahili/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing this weekend?",
+   "target": "Utafanya nini mwisho wa wiki?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/swahili/t-71.mp3",
+   "promptAudio": "audio/swahili/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "I want to go to Zanzibar next week.",
+   "target": "Ninataka kwenda Zanzibar wiki ijayo.",
+   "topic": "plans",
+   "audio": "audio/swahili/t-72.mp3",
+   "promptAudio": "audio/swahili/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Let's go together tomorrow morning.",
+   "target": "Twende pamoja kesho asubuhi.",
+   "topic": "plans",
+   "audio": "audio/swahili/t-73.mp3",
+   "promptAudio": "audio/swahili/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Tomorrow I'll just rest.",
+   "target": "Kesho nitapumzika tu.",
+   "topic": "plans",
+   "audio": "audio/swahili/t-74.mp3",
+   "promptAudio": "audio/swahili/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "I'll call you this evening.",
+   "target": "Nitakupigia simu jioni.",
+   "topic": "plans",
+   "audio": "audio/swahili/t-75.mp3",
+   "promptAudio": "audio/swahili/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I'd like to see a wildlife park.",
+   "target": "Ningependa kuona mbuga ya wanyama.",
+   "topic": "plans",
+   "audio": "audio/swahili/t-76.mp3",
+   "promptAudio": "audio/swahili/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "We'll go to the beach on Saturday.",
+   "target": "Tutaenda ufukweni Jumamosi.",
+   "topic": "plans",
+   "audio": "audio/swahili/t-77.mp3",
+   "promptAudio": "audio/swahili/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Do you want to come with me?",
+   "target": "Unataka kuja nami?",
+   "topic": "plans",
+   "audio": "audio/swahili/t-78.mp3",
+   "promptAudio": "audio/swahili/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "I can't today, maybe tomorrow.",
+   "target": "Leo siwezi, labda kesho.",
+   "topic": "plans",
+   "audio": "audio/swahili/t-79.mp3",
+   "promptAudio": "audio/swahili/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Where would you suggest I go?",
+   "target": "Ungependekeza niende wapi?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/swahili/t-80.mp3",
+   "promptAudio": "audio/swahili/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm very happy today.",
+   "target": "Leo nina furaha sana.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-81.mp3",
+   "promptAudio": "audio/swahili/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm a little tired.",
+   "target": "Nimechoka kidogo.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-82.mp3",
+   "promptAudio": "audio/swahili/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "How are you feeling today?",
+   "target": "Unajisikiaje leo?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/swahili/t-83.mp3",
+   "promptAudio": "audio/swahili/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I don't feel well.",
+   "target": "Sijisikii vizuri.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-84.mp3",
+   "promptAudio": "audio/swahili/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I have a headache.",
+   "target": "Kichwa kinaniuma.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-85.mp3",
+   "promptAudio": "audio/swahili/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "Don't worry, it's no problem.",
+   "target": "Usijali, hakuna shida.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-86.mp3",
+   "promptAudio": "audio/swahili/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I'm so sorry, my friend.",
+   "target": "Pole sana, rafiki yangu.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-87.mp3",
+   "promptAudio": "audio/swahili/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "I miss my family.",
+   "target": "Ninaikumbuka familia yangu.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-88.mp3",
+   "promptAudio": "audio/swahili/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "I really like this place.",
+   "target": "Ninapenda sana mahali hapa.",
+   "topic": "feelings",
+   "audio": "audio/swahili/t-89.mp3",
+   "promptAudio": "audio/swahili/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "What makes you happiest?",
+   "target": "Kitu gani kinakufurahisha zaidi?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/swahili/t-90.mp3",
+   "promptAudio": "audio/swahili/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "Unafanya kazi gani?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/swahili/t-91.mp3",
+   "promptAudio": "audio/swahili/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work with computers.",
+   "target": "Ninafanya kazi na kompyuta.",
+   "topic": "work",
+   "audio": "audio/swahili/t-92.mp3",
+   "promptAudio": "audio/swahili/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "My office is in town.",
+   "target": "Ofisi yangu iko mjini.",
+   "topic": "work",
+   "audio": "audio/swahili/t-93.mp3",
+   "promptAudio": "audio/swahili/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I'm here for work.",
+   "target": "Niko hapa kwa kazi.",
+   "topic": "work",
+   "audio": "audio/swahili/t-94.mp3",
+   "promptAudio": "audio/swahili/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "Today I'm working from home.",
+   "target": "Leo ninafanya kazi kutoka nyumbani.",
+   "topic": "work",
+   "audio": "audio/swahili/t-95.mp3",
+   "promptAudio": "audio/swahili/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "Do you like your job?",
+   "target": "Unaipenda kazi yako?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/swahili/t-96.mp3",
+   "promptAudio": "audio/swahili/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "I start work at eight in the morning.",
+   "target": "Ninaanza kazi saa mbili asubuhi.",
+   "topic": "work",
+   "audio": "audio/swahili/t-97.mp3",
+   "promptAudio": "audio/swahili/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I have a meeting at ten.",
+   "target": "Nina mkutano saa nne.",
+   "topic": "work",
+   "audio": "audio/swahili/t-98.mp3",
+   "promptAudio": "audio/swahili/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I have a lot of work this week.",
+   "target": "Nina kazi nyingi wiki hii.",
+   "topic": "work",
+   "audio": "audio/swahili/t-99.mp3",
+   "promptAudio": "audio/swahili/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "How did you get started in this work?",
+   "target": "Ulianzaje kazi hii?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/swahili/t-100.mp3",
+   "promptAudio": "audio/swahili/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "One ticket to Arusha, please.",
+   "target": "Naomba tiketi moja ya kwenda Arusha.",
+   "topic": "travel",
+   "audio": "audio/swahili/t-101.mp3",
+   "promptAudio": "audio/swahili/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "Does this bus go to Moshi?",
+   "target": "Basi hili linaenda Moshi?",
+   "topic": "travel",
+   "audio": "audio/swahili/t-102.mp3",
+   "promptAudio": "audio/swahili/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Do you have a room for one night?",
+   "target": "Mna chumba kwa usiku mmoja?",
+   "topic": "travel",
+   "audio": "audio/swahili/t-103.mp3",
+   "promptAudio": "audio/swahili/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Here is my passport.",
+   "target": "Hii ni pasipoti yangu.",
+   "topic": "travel",
+   "audio": "audio/swahili/t-104.mp3",
+   "promptAudio": "audio/swahili/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "I'm on vacation for two weeks.",
+   "target": "Niko likizoni kwa wiki mbili.",
+   "topic": "travel",
+   "audio": "audio/swahili/t-105.mp3",
+   "promptAudio": "audio/swahili/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Please take me to the airport.",
+   "target": "Nipeleke uwanja wa ndege, tafadhali.",
+   "topic": "travel",
+   "audio": "audio/swahili/t-106.mp3",
+   "promptAudio": "audio/swahili/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "Please let me off here.",
+   "target": "Nishushe hapa, tafadhali.",
+   "topic": "travel",
+   "audio": "audio/swahili/t-107.mp3",
+   "promptAudio": "audio/swahili/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Have you ever been to Zanzibar?",
+   "target": "Umewahi kwenda Zanzibar?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/swahili/t-108.mp3",
+   "promptAudio": "audio/swahili/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "My luggage is lost.",
+   "target": "Mzigo wangu umepotea.",
+   "topic": "travel",
+   "audio": "audio/swahili/t-109.mp3",
+   "promptAudio": "audio/swahili/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "The trip was long, but good.",
+   "target": "Safari ilikuwa ndefu, lakini nzuri.",
+   "topic": "travel",
+   "audio": "audio/swahili/t-110.mp3",
+   "promptAudio": "audio/swahili/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "How's it going? (casual)",
+   "target": "Mambo vipi?",
+   "topic": "small-talk",
+   "audio": "audio/swahili/t-111.mp3",
+   "promptAudio": "audio/swahili/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Really good. And you?",
+   "target": "Poa sana. Wewe je?",
+   "topic": "small-talk",
+   "audio": "audio/swahili/t-112.mp3",
+   "promptAudio": "audio/swahili/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "It's so hot today!",
+   "target": "Leo kuna joto sana!",
+   "topic": "small-talk",
+   "audio": "audio/swahili/t-113.mp3",
+   "promptAudio": "audio/swahili/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Which team are you a fan of?",
+   "target": "Wewe ni shabiki wa timu gani?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/swahili/t-114.mp3",
+   "promptAudio": "audio/swahili/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "How long have you lived here?",
+   "target": "Umeishi hapa kwa muda gani?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/swahili/t-115.mp3",
+   "promptAudio": "audio/swahili/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "This town is really beautiful.",
+   "target": "Mji huu ni mzuri sana.",
+   "topic": "small-talk",
+   "audio": "audio/swahili/t-116.mp3",
+   "promptAudio": "audio/swahili/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "What music do you listen to?",
+   "target": "Wewe unasikiliza muziki gani?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/swahili/t-117.mp3",
+   "promptAudio": "audio/swahili/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Really? I didn't know that.",
+   "target": "Kweli? Sikujua hilo.",
+   "topic": "small-talk",
+   "audio": "audio/swahili/t-118.mp3",
+   "promptAudio": "audio/swahili/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "That's good news!",
+   "target": "Hiyo ni habari njema!",
+   "topic": "small-talk",
+   "audio": "audio/swahili/t-119.mp3",
+   "promptAudio": "audio/swahili/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Okay, see you later!",
+   "target": "Haya, tuonane baadaye!",
+   "topic": "small-talk",
+   "audio": "audio/swahili/t-120.mp3",
+   "promptAudio": "audio/swahili/e-120.mp3"
+  }
+ ]
+}

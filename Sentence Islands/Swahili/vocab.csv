@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,ya,,prep,"of (also za, la, cha, vya by class)",Hii ni nyumba ya rafiki yangu.,,This is my friend's house.
+2,na,,conj,"and, with; by","Chai na mkate, tafadhali.",,"Tea and bread, please."
+3,wa,,prep,of (for people and m- nouns),Huyu ni mtoto wa dada yangu.,,This is my sister's child.
+4,kwa,,prep,"by, with, for; at someone's place",Tutaenda kwa basi.,,We'll go by bus.
+5,kuwa,,verb,"to be, become (alikuwa = was); that",Nataka kuwa mwalimu.,,I want to be a teacher.
+6,ni,,verb,"is, am, are",Huyu ni mama yangu.,,This is my mother.
+7,katika,,prep,"in, at, during",Ninaishi katika mji huu.,,I live in this town.
+8,yake,,pron,"his, her, its (wake, chake, lake)",Nyumba yake iko karibu.,,Her house is nearby.
+9,moja,,num,one (mmoja for people),"Tiketi moja, tafadhali.",,"One ticket, please."
+10,nchi,,noun,"country, land (nchini = in the country)",Tanzania ni nchi nzuri.,,Tanzania is a beautiful country.
+11,ambayo,,pron,"which, that (ambaye, ambao by class)",Hii ni hoteli ambayo ninaipenda.,,This is the hotel I like.
+12,mwaka,,noun,year (pl. miaka),Mwaka huu nitajifunza Kiswahili.,,This year I'll learn Swahili.
+13,mtu,,noun,person (pl. watu),Kila mtu anakaribishwa.,,Everyone is welcome.
+14,wengi,,adj,"many (-ingi; nyingi, mengi)",Kuna watu wengi sokoni.,,There are lots of people at the market.
+15,kama,,conj,"like, as; if","Kama una muda, njoo.",,"If you have time, come."
+16,mbili,,num,two (wawili for people),"Chai mbili, tafadhali.",,"Two teas, please."
+17,elfu,,num,thousand,Hii ni shilingi elfu kumi.,,This is ten thousand shillings.
+18,kubwa,,adj,"big, large (-kubwa; mkubwa)",Ninataka chupa kubwa ya maji.,,I want a big bottle of water.
+19,kuweza,,verb,"to be able, can (unaweza = you can)",Nataka kuweza kuongea Kiswahili.,,I want to be able to speak Swahili.
+20,kwenye,,prep,"on, at, in",Weka begi kwenye kiti.,,Put the bag on the chair.
+21,kuwa na,,verb,to have (nina = I have),Ni vizuri kuwa na marafiki.,,It's good to have friends.
+22,sana,,adv,"very, a lot","Asante sana, rafiki.",,"Thanks a lot, friend."
+23,mia,,num,hundred,Ni shilingi mia tano tu.,,It's only five hundred shillings.
+24,kutoka,,verb,"to come from, go out; from",Rafiki yangu anakuja kutoka Nairobi.,,My friend is coming from Nairobi.
+25,nyingine,,adj,"other, another (-ingine; mwingine)","Nipe rangi nyingine, tafadhali.",,"Give me another color, please."
+26,pia,,adv,"also, too",Mimi pia ninapenda chai.,,I like tea too.
+27,kufanya,,verb,"to do, make",Sijui la kufanya sasa.,,I don't know what to do now.
+28,hiyo,,pron,that (just mentioned; n- class),Ninaipenda rangi hiyo.,,I like that color.
+29,yao,,pron,"their (wao, chao, lao)",Nyumba yao ni nzuri sana.,,Their house is very nice.
+30,wote,,adj,"all (yote, zote, kote by class)",Watoto wote wako shuleni.,,All the children are at school.
+31,mwenye,,adj,"having, owner of (wenye, yenye)",Mwenye duka yuko wapi?,,Where is the shop owner?
+32,zaidi,,adv,more,Ninahitaji muda zaidi.,,I need more time.
+33,kusema,,verb,"to say, speak",Unaweza kusema tena?,,Can you say that again?
+34,wakati,,noun,"time; while, when",Wakati huo nilikuwa mdogo.,,At that time I was little.
+35,kumi,,num,ten,Nimeishi hapa miaka kumi.,,I've lived here ten years.
+36,nyumbani,,adv,"at home, home",Niko nyumbani leo.,,I'm at home today.
+37,hii,,pron,this (n- and mi- class),Nyumba hii ni yako?,,Is this house yours?
+38,tisa,,num,nine,Mtoto wangu ana miaka tisa.,,My child is nine years old.
+39,kwamba,,conj,that (he said that...),Alisema kwamba atakuja.,,He said that he would come.
+40,pesa,,noun,money,Sina pesa za kutosha.,,I don't have enough money.
+41,kupata,,verb,"to get, obtain",Ninaweza kupata teksi wapi?,,Where can I get a taxi?
+42,tatu,,num,three (watatu for people),"Chumba namba tatu, tafadhali.",,"Room number three, please."
+43,kuna,,verb,"there is, there are",Kuna duka karibu hapa?,,Is there a shop near here?
+44,lakini,,conj,but,"Ni ghali, lakini ni nzuri.",,"It's expensive, but it's good."
+45,baada,,prep,after (baada ya),Tuonane baada ya kazi.,,Let's meet after work.
+46,kutumia,,verb,to use,Naweza kutumia choo chako?,,May I use your toilet?
+47,kujifunza,,verb,to learn,Ninapenda kujifunza lugha.,,I love learning languages.
+48,au,,conj,or,Leo au kesho?,,Today or tomorrow?
+49,huo,,pron,that (mentioned; u- and m- class),Mwaka huo nilikuwa Kenya.,,That year I was in Kenya.
+50,kutoa,,verb,"to give out, take out",Naweza kutoa pesa hapa?,,Can I withdraw money here?
+51,kati,,prep,"between, among (kati ya)","Kati ya hizi, ipi ni bora?",,"Of these, which is best?"
+52,tano,,num,five (watano for people),Tukutane saa tano asubuhi.,,Let's meet at eleven in the morning.
+53,rafiki,,noun,friend (pl. marafiki),Rafiki yangu anakuja kesho.,,My friend is coming tomorrow.
+54,mara,,noun,"time, times; once",Nimekuja hapa mara mbili.,,I've come here twice.
+55,kila,,adj,"every, each",Ninakunywa chai kila asubuhi.,,I drink tea every morning.
+56,mji,,noun,"town, city (pl. miji)",Ninapenda mji wa Mombasa.,,I like the city of Mombasa.
+57,siku,,noun,day,Siku hizi ninafanya kazi sana.,,These days I work a lot.
+58,hivyo,,adv,"so, thus, like that","Usiseme hivyo, rafiki.",,"Don't say that, friend."
+59,sehemu,,noun,"part, place, section",Sehemu hii ni salama?,,Is this area safe?
+60,pamoja,,adv,together,Tule pamoja leo jioni.,,Let's eat together this evening.
+61,hadi,,prep,"until, up to, as far as",Nitakaa hadi Jumapili.,,I'll stay until Sunday.
+62,hilo,,pron,that (mentioned; ji- class),Hilo ni swali zuri sana.,,That's a very good question.
+63,ishirini,,num,twenty,Nina miaka ishirini na tano.,,I'm twenty-five.
+64,nne,,num,four (wanne for people),Tuonane Jumamosi saa nne.,,Let's meet Saturday at ten.
+65,kwanza,,adv,"first, first of all","Tule kwanza, halafu twende.",,"Let's eat first, then go."
+66,kuongea,,verb,"to talk, speak",Ninapenda kuongea na watu.,,I like talking with people.
+67,kazi,,noun,"work, job (kazini = at work)",Ninaenda kazini sasa.,,I'm going to work now.
+68,kulipa,,verb,to pay,Ninataka kulipa sasa.,,I want to pay now.
+69,sasa,,adv,now,"Ninaondoka sasa, kwaheri.",,"I'm leaving now, bye."
+70,kuanza,,verb,"to begin, start",Tunaweza kuanza sasa?,,Can we start now?
+71,mnyama,,noun,animal (pl. wanyama),Yule ni mnyama gani?,,What animal is that?
+72,kuendelea,,verb,"to continue, keep on",Ninataka kuendelea kujifunza.,,I want to keep learning.
+73,kununua,,verb,to buy,Wapi naweza kununua maji?,,Where can I buy water?
+74,kwenda,,verb,to go (nenda = go!),Ninataka kwenda sokoni.,,I want to go to the market.
+75,mtoto,,noun,child (pl. watoto),Mtoto wangu anasoma shule.,,My child goes to school.
+76,juu,,adv,"up, above, on top (juu ya)",Kitabu kiko juu ya meza.,,The book is on the table.
+77,simu,,noun,phone; phone call,Naweza kutumia simu yako?,,May I use your phone?
+78,kuwepo,,verb,"to be present, be there (yupo, ipo)",Ni muhimu kuwepo kesho asubuhi.,,It's important to be there tomorrow morning.
+79,hata,,adv,even; (not) at all,Sijala hata kidogo.,,I haven't eaten at all.
+80,daktari,,noun,doctor (pl. madaktari),Ninahitaji kumwona daktari.,,I need to see a doctor.
+81,jioni,,noun,evening,"Tuonane jioni, sawa?",,"See you this evening, okay?"
+82,kujibu,,verb,"to answer, reply",Samahani kwa kuchelewa kujibu.,,Sorry for the late reply.
+83,sita,,num,six,Tuko watu sita leo.,,There are six of us today.
+84,saba,,num,seven,Wiki ina siku saba.,,A week has seven days.
+85,mwezi,,noun,month; moon (pl. miezi),Mwezi ujao nitarudi Marekani.,,Next month I'll go back to America.
+86,nane,,num,eight,Kazi inaisha saa nane mchana.,,Work ends at two in the afternoon.
+87,kumaanisha,,verb,to mean,"Samahani, unamaanisha nini?",,"Sorry, what do you mean?"
+88,habari,,noun,news; how are things? (reply: nzuri),Habari za safari?,,How was the trip?
+89,jina,,noun,name (pl. majina),Jina lako ni nani?,,What's your name?
+90,ndani,,adv,"inside, in","Karibu ndani, ukae hapa.",,Come inside and sit here.
+91,hali,,noun,"condition, state; how things are","Hali ni nzuri, asante.",,"Things are good, thanks."
+92,jambo,,noun,"matter, thing (pl. mambo); hello",Nina jambo moja la kukuambia.,,I have one thing to tell you.
+93,mlima,,noun,mountain (pl. milima),Ule mlima unaitwaje?,,What's that mountain called?
+94,huu,,pron,this (u- and m- class),Mlango huu haufunguki.,,This door won't open.
+95,kufungua,,verb,to open,Unaweza kufungua dirisha?,,Could you open the window?
+96,kuelewa,,verb,to understand,Nataka kuelewa vizuri zaidi.,,I want to understand better.
+97,kupotea,,verb,to get lost; to be lost,Ni rahisi kupotea mjini.,,It's easy to get lost in town.
+98,ili,,conj,"so that, in order to",Nitaamka mapema ili niwahi basi.,,I'll get up early to catch the bus.
+99,kusimama,,verb,to stand; to stop,"Unaweza kusimama hapa, tafadhali?",,"Can you stop here, please?"
+100,ndiyo,,interj,yes; it is (often spelled ndio),"Ndiyo, nimeelewa vizuri.",,"Yes, I understood well."
+101,kiti,,noun,"chair, seat (pl. viti)",Kiti hiki kina mtu?,,Is this seat taken?
+102,wao,,pron,"they, them",Wao ni marafiki zangu.,,They are my friends.
+103,labda,,adv,"maybe, perhaps",Labda nitakuja kesho.,,Maybe I'll come tomorrow.
+104,kulia,,adv,right (side); also to cry,Benki iko upande wa kulia.,,The bank is on the right.
+105,maji,,noun,water,Naomba maji ya kunywa.,,May I have some drinking water?
+106,halafu,,adv,"then, and then","Tutakula, halafu tutapumzika.",,"We'll eat, then we'll rest."
+107,nguo,,noun,"clothes, cloth",Ninataka kununua nguo mpya.,,I want to buy new clothes.
+108,kesho,,adv,tomorrow,Tutaonana kesho asubuhi.,,See you tomorrow morning.
+109,tunda,,noun,fruit (pl. matunda),Tunda hili linaitwaje?,,What's this fruit called?
+110,Kiingereza,,noun,English (the language),Unaongea Kiingereza kidogo?,,Do you speak a little English?
+111,mlango,,noun,door (pl. milango),Mlango uko wazi.,,The door is open.
+112,kuona,,verb,to see,Ninataka kuona simba.,,I want to see lions.
+113,nani,,pron,who,Huyu ni nani?,,Who's this?
+114,lugha,,noun,language,Unaongea lugha ngapi?,,How many languages do you speak?
+115,je,,part,question marker (starts a question),"Je, umeshakula chakula cha mchana?",,Have you had lunch yet?
+116,muda,,noun,"time, period","Sina muda leo, samahani.",,"I don't have time today, sorry."
+117,sababu,,noun,reason (kwa sababu = because),Nimechelewa kwa sababu ya mvua.,,I'm late because of the rain.
+118,asubuhi,,noun,morning,Ninaamka asubuhi na mapema.,,I get up early in the morning.
+119,kuishi,,verb,to live,Ninapenda kuishi hapa.,,I love living here.
+120,upande,,noun,"side, direction (pl. pande)",Duka liko upande wa pili.,,The shop is on the other side.
+121,yako,,pron,"your (wako, chako, lako)",Simu yako iko wapi?,,Where is your phone?
+122,maumivu,,noun,pain,Nina maumivu ya kichwa.,,I have a headache.
+123,chumba,,noun,room (pl. vyumba),Chumba kina maji ya moto?,,Does the room have hot water?
+124,yetu,,pron,"our (wetu, chetu, letu)",Hii ni nyumba yetu.,,This is our house.
+125,mke,,noun,wife,Mke wangu anakusalimu.,,My wife says hello.
+126,hasa,,adv,especially; exactly,"Ninapenda matunda, hasa ndizi.",,"I like fruit, especially bananas."
+127,bibi,,noun,"grandmother; lady, Mrs.",Bibi yangu ana miaka themanini.,,My grandmother is eighty.
+128,chini,,adv,"down, below, under (chini ya)",Mbwa yuko chini ya meza.,,The dog is under the table.
+129,kushukuru,,verb,to thank (nashukuru = I'm grateful),Nataka kukushukuru kwa kila kitu.,,I want to thank you for everything.
+130,nzuri,,adj,"good, nice, beautiful (-zuri; mzuri)",Hoteli hii ni nzuri sana.,,This hotel is very nice.
+131,karibu,,interj,welcome; near; almost,"Karibu sana, ingia ndani.",,"Welcome, come on in."
+132,mzungu,,noun,"white person, foreigner (pl. wazungu)",Watoto huniita mzungu.,,Kids call me mzungu.
+133,aina,,noun,"kind, type, sort",Unapenda aina gani ya chakula?,,What kind of food do you like?
+134,mzigo,,noun,"luggage, load (pl. mizigo)",Mzigo wangu ni mzito sana.,,My luggage is very heavy.
+135,hospitali,,noun,hospital,Hospitali iko mbali na hapa?,,Is the hospital far from here?
+136,muhimu,,adj,important,Hili ni jambo muhimu.,,This is an important matter.
+137,kuweka,,verb,"to put, place, keep",Ninataka kuweka nafasi ya meza.,,I'd like to reserve a table.
+138,kusubiri,,verb,to wait,Hatuwezi kusubiri zaidi.,,We can't wait any longer.
+139,huko,,adv,there (far or out of sight),Ulienda huko lini?,,When did you go there?
+140,tu,,adv,"only, just","Ninataka maji tu, asante.",,"I just want water, thanks."
+141,bila,,prep,without,"Chai bila sukari, tafadhali.",,"Tea without sugar, please."
+142,maisha,,noun,life,Maisha hapa ni mazuri.,,Life here is good.
+143,kutaka,,verb,to want (nataka = I want),Ninataka kwenda nyumbani sasa.,,I want to go home now.
+144,kuhusu,,prep,"about, concerning",Niambie kuhusu familia yako.,,Tell me about your family.
+145,ufukwe,,noun,beach (pl. fukwe; ufukweni = at the beach),Ufukwe huu ni safi sana.,,This beach is very clean.
+146,mpya,,adj,new (-pya; jipya),Hii ni simu mpya?,,Is this a new phone?
+147,yoyote,,adj,"any (yeyote, chochote, popote)",Chagua rangi yoyote.,,Pick any color.
+148,kushuka,,verb,"to get off, go down",Ninataka kushuka hapa.,,I want to get off here.
+149,kuvuka,,verb,to cross,Ni salama kuvuka hapa?,,Is it safe to cross here?
+150,dada,,noun,sister,Dada yangu anapenda kupika.,,My sister loves to cook.
+151,iko,,verb,"it is (located); niko, uko, yuko",Benki iko wapi?,,Where is the bank?
+152,baadhi,,noun,some (baadhi ya),Baadhi ya watu hawali nyama.,,Some people don't eat meat.
+153,biashara,,noun,"business, trade",Ninafanya biashara ndogo.,,I run a small business.
+154,kuingia,,verb,"to enter, go in",Naweza kuingia sasa?,,Can I come in now?
+155,njia,,noun,"way, path, route",Hii ndiyo njia ya kwenda sokoni?,,Is this the way to the market?
+156,mwanamke,,noun,woman (pl. wanawake),Mwanamke yule ni daktari.,,That woman is a doctor.
+157,ndogo,,adj,"small, little (-dogo; mdogo)",Nina nyumba ndogo mjini.,,I have a small house in town.
+158,chakula,,noun,"food, meal (pl. vyakula)",Chakula cha hapa ni kitamu.,,The food here is delicious.
+159,leo,,adv,today,Leo ni siku nzuri.,,Today is a nice day.
+160,kaka,,noun,brother,Kaka yangu ana watoto wawili.,,My brother has two children.
+161,hoteli,,noun,"hotel; restaurant, café",Hoteli yetu iko karibu na bahari.,,Our hotel is near the sea.
+162,hili,,pron,this (ji- class),Swali hili ni gumu.,,This question is hard.
+163,kitu,,noun,thing (pl. vitu),Nimesahau kitu chumbani.,,I left something in the room.
+164,hapo,,adv,there (near you); right then,"Simama hapo, tafadhali.",,"Stop there, please."
+165,tofauti,,adj,different; difference,Hii ni tofauti kidogo.,,This one is a bit different.
+166,mrefu,,adj,"tall, long (-refu; ndefu)",Kaka yangu ni mrefu sana.,,My brother is very tall.
+167,tangu,,prep,since,Nimekuwa hapa tangu Jumatatu.,,I've been here since Monday.
+168,vile,,pron,those (vi- class); like that,Vile viatu ni vyako?,,Are those shoes yours?
+169,kupiga,,verb,to hit (kupiga simu = to phone),Usisahau kupiga simu nyumbani.,,Don't forget to call home.
+170,kusaidia,,verb,to help,Ninapenda kusaidia watu.,,I like helping people.
+171,kuitwa,,verb,to be called (ninaitwa = my name is),"Ninaitwa Daudi, na wewe?",,"My name is Daudi, and you?"
+172,yangu,,pron,"my (wangu, changu, langu)",Chai yangu imepoa.,,My tea has gone cold.
+173,hivi,,adv,these (vi- class); like this,"Fanya hivi, angalia.",,"Do it like this, look."
+174,wapi,,adv,where,Unakaa wapi hapa mjini?,,Where are you staying in town?
+175,kupita,,verb,"to pass, go past","Naomba kupita, samahani.",,"Excuse me, may I get past?"
+176,nafasi,,noun,"space, room; chance, free time",Una nafasi kesho?,,Are you free tomorrow?
+177,bahari,,noun,"sea, ocean",Maji ya bahari ni ya joto.,,The sea water is warm.
+178,nje,,adv,outside,Watoto wanacheza nje.,,The children are playing outside.
+179,kuchukua,,verb,to take,Ninaweza kuchukua hii?,,Can I take this one?
+180,kufika,,verb,"to arrive, get to",Itachukua muda gani kufika huko?,,How long does it take to get there?
+181,kujua,,verb,to know,Nataka kujua bei yake.,,I want to know the price.
+182,kupenda,,verb,"to like, love",Ni rahisi kupenda nchi hii.,,It's easy to love this country.
+183,kabla,,prep,before (kabla ya),Nipigie simu kabla ya kuja.,,Call me before you come.
+184,kijana,,noun,young person (pl. vijana),Kijana yule ananisaidia.,,That young man is helping me.
+185,hewa,,noun,air (hali ya hewa = weather),Hewa ya hapa ni safi.,,The air here is clean.
+186,kuagiza,,verb,"to order (food, goods)",Tuko tayari kuagiza.,,We're ready to order.
+187,bora,,adj,"better, best",Hii ndiyo hoteli bora mjini.,,This is the best hotel in town.
+188,mwenyewe,,pron,"oneself; myself, yourself",Nimepika chakula hiki mwenyewe.,,I cooked this food myself.
+189,shule,,noun,school,Watoto wanaenda shule asubuhi.,,The kids go to school in the morning.
+190,kawaida,,adj,"normal, usual; ordinary",Ni kawaida hapa kula kwa mkono.,,It's normal here to eat with your hand.
+191,kabisa,,adv,"completely, absolutely",Uko sahihi kabisa.,,You're absolutely right.
+192,thelathini,,num,thirty,Tutafika baada ya dakika thelathini.,,We'll arrive in thirty minutes.
+193,mpaka,,prep,"until, up to; border",Nisubiri mpaka saa nne.,,Wait for me until ten.
+194,neno,,noun,word (pl. maneno),Nimejifunza neno jipya leo.,,I learned a new word today.
+195,hapa,,adv,here,Ninaweza kukaa hapa?,,Can I sit here?
+196,pili,,num,second; secondly (ya pili),Hii ni mara yangu ya pili.,,This is my second time.
+197,kuwahi,,verb,to be in time; to have ever,Tunahitaji kuwahi basi la saa moja.,,We need to catch the seven o'clock bus.
+198,maana,,noun,meaning,Maana yake ni nini?,,What does it mean?
+199,Kiswahili,,noun,Swahili (the language),Ninajifunza Kiswahili kila siku.,,I study Swahili every day.
+200,kucheza,,verb,to play; to dance,Watoto wanapenda kucheza mpira.,,Kids love to play football.
+201,mchana,,noun,"daytime, afternoon",Tule chakula cha mchana pamoja.,,Let's have lunch together.
+202,kupumzika,,verb,to rest,Ninahitaji kupumzika kidogo.,,I need to rest a bit.
+203,si,,verb,"is not, am not",Mimi si mwalimu.,,I'm not a teacher.
+204,hakuna,,verb,"there isn't, there is no","Hakuna shida, rafiki.",,"No problem, friend."
+205,hizi,,pron,these (n- class plural),Ndizi hizi ni bei gani?,,How much are these bananas?
+206,kutafsiri,,verb,to translate,Unaweza kutafsiri hii?,,Can you translate this?
+207,kuja,,verb,to come (njoo = come!),Unaweza kuja kesho?,,Can you come tomorrow?
+208,tena,,adv,again; anymore,"Sema tena, tafadhali.",,"Say it again, please."
+209,dawa,,noun,medicine; remedy,Unahitaji kunywa dawa hii.,,You need to take this medicine.
+210,huku,,adv,"here, this way; while","Njoo huku, rafiki.",,"Come over here, friend."
+211,kuku,,noun,chicken,Nitakula wali na kuku.,,I'll have rice and chicken.
+212,njaa,,noun,hunger,Nina njaa sana sasa.,,I'm really hungry now.
+213,Mungu,,noun,God,"Mungu akipenda, nitarudi.",,"God willing, I'll come back."
+214,chai,,noun,tea; breakfast,Ungependa chai au kahawa?,,Would you like tea or coffee?
+215,ajili,,noun,sake (kwa ajili ya = for),Hii ni kwa ajili yako.,,This is for you.
+216,mama,,noun,mother; ma'am (polite to women),Mama yangu anaishi Marekani.,,My mother lives in America.
+217,mkutano,,noun,meeting (pl. mikutano),Mkutano umeahirishwa hadi kesho.,,The meeting has been moved to tomorrow.
+218,hamsini,,num,fifty,"Bei ni elfu hamsini, sawa?",,"The price is fifty thousand, okay?"
+219,huyo,,pron,that person (just mentioned),Mtu huyo ni nani?,,Who is that person?
+220,ndege,,noun,airplane; bird,Ndege yetu imechelewa.,,Our flight is delayed.
+221,kushoto,,adv,left,Choo kiko upande wa kushoto.,,The toilet is on the left.
+222,kuonyesha,,verb,to show (nionyeshe = show me),"Nionyeshe chumba, tafadhali.",,"Show me the room, please."
+223,kikombe,,noun,cup (pl. vikombe),Kikombe hiki ni kichafu.,,This cup is dirty.
+224,haya,,interj,"these (ma- class); okay, come on","Haya, twende sasa.",,"Okay, let's go now."
+225,kuzaliwa,,verb,to be born,Leo ni siku yangu ya kuzaliwa.,,Today is my birthday.
+226,kuleta,,verb,to bring,Unaweza kuleta bili?,,Could you bring the bill?
+227,yeye,,pron,"he, she, him, her",Yeye ni rafiki yangu.,,She's my friend.
+228,meza,,noun,table,Tunataka meza ya watu wawili.,,We'd like a table for two.
+229,chuo,,noun,college (chuo kikuu = university),Ninasoma chuo kikuu.,,I study at university.
+230,kupa,,verb,to give (nipe = give me),Nataka kukupa zawadi hii.,,I want to give you this gift.
+231,tatizo,,noun,problem (pl. matatizo),"Hakuna tatizo, nitasubiri.",,"No problem, I'll wait."
+232,nyumba,,noun,"house, home",Nyumba yetu ina vyumba vitatu.,,Our house has three rooms.
+233,babu,,noun,grandfather,Babu yangu alikuwa mkulima.,,My grandfather was a farmer.
+234,duka,,noun,shop (pl. maduka),Duka la dawa liko wapi?,,Where's the pharmacy?
+235,kahawa,,noun,coffee,Kahawa ya Tanzania ni nzuri.,,Tanzanian coffee is good.
+236,kuchoka,,verb,to get tired (nimechoka = I'm tired),Nimechoka sana leo.,,I'm very tired today.
+237,kupona,,verb,"to recover, get well","Pole, upone haraka.",,"Sorry, get well soon."
+238,kula,,verb,to eat,Unapenda kula nini?,,What do you like to eat?
+239,rangi,,noun,color; paint,Unapenda rangi gani?,,What color do you like?
+240,polepole,,adv,slowly; gently,"Endesha polepole, tafadhali.",,"Drive slowly, please."
+241,asante,,interj,thank you (asanteni to several),Asante kwa msaada wako.,,Thanks for your help.
+242,mume,,noun,husband (pl. waume),Mume wangu yuko kazini.,,My husband is at work.
+243,vizuri,,adv,"well, nicely",Unaongea Kiswahili vizuri!,,You speak Swahili well!
+244,kali,,adj,"sharp, fierce, strict; spicy",Pilipili hii ni kali sana!,,This chili is really hot!
+245,muziki,,noun,music,Muziki huu ni mzuri sana.,,This music is really good.
+246,kufunga,,verb,"to close, lock; to tie",Usisahau kufunga mlango.,,Don't forget to lock the door.
+247,benki,,noun,bank,Ninahitaji kwenda benki.,,I need to go to the bank.
+248,kuhitaji,,verb,to need (ninahitaji = I need),Ninahitaji msaada kidogo.,,I need a little help.
+249,mbali,,adv,far,Nyumbani kwangu ni mbali sana.,,My home is very far.
+250,bado,,adv,still; not yet,"Hapana, bado sijala.",,"No, I haven't eaten yet."
+251,afya,,noun,health,Afya ni muhimu kuliko pesa.,,Health matters more than money.
+252,mfano,,noun,example (pl. mifano),"Nipe mfano mmoja, tafadhali.",,"Give me one example, please."
+253,kisiwa,,noun,island (pl. visiwa),Unguja ni kisiwa kizuri.,,Unguja is a beautiful island.
+254,mwalimu,,noun,teacher (pl. walimu),Mwalimu wangu ni mvumilivu sana.,,My teacher is very patient.
+255,mtalii,,noun,tourist (pl. watalii),"Mimi si mtalii, ninaishi hapa.",,"I'm not a tourist, I live here."
+256,kuambia,,verb,to tell (niambie = tell me),Nataka kukuambia kitu.,,I want to tell you something.
+257,mzee,,noun,"elder, old man; sir (pl. wazee)","Mzee, karibu ukae hapa.",,"Sir, please sit here."
+258,kuacha,,verb,"to leave, let, stop",Unaweza kuacha mzigo hapa.,,You can leave your luggage here.
+259,kutengeneza,,verb,"to make, fix, repair",Unaweza kutengeneza simu yangu?,,Can you fix my phone?
+260,kukaa,,verb,"to sit, stay, live",Ningependa kukaa hapa wiki moja.,,I'd like to stay here a week.
+261,baba,,noun,father; sir,Baba yangu ni mwalimu.,,My father is a teacher.
+262,kuliko,,conj,than,Leo ni bora kuliko jana.,,Today is better than yesterday.
+263,pwani,,noun,"coast, shore",Watu wa pwani wanapenda samaki.,,Coast people love fish.
+264,mkono,,noun,"hand, arm (pl. mikono)",Shika mkono wangu.,,Hold my hand.
+265,sauti,,noun,"voice, sound; volume",Ongeza sauti kidogo.,,Turn the volume up a little.
+266,chache,,adj,few (-chache; wachache),Nina siku chache tu hapa.,,I only have a few days here.
+267,zamani,,adv,long ago; in the old days,Zamani niliishi Nairobi.,,I used to live in Nairobi.
+268,ngapi,,adj,"how many, how much",Tiketi ni shilingi ngapi?,,How many shillings is a ticket?
+269,familia,,noun,family,Familia yangu ni kubwa.,,My family is big.
+270,mimi,,pron,"I, me",Mimi ninatoka Marekani.,,I'm from America.
+271,mboga,,noun,vegetable; side dish,Ninapenda kula mboga.,,I like eating vegetables.
+272,hawa,,pron,these people,Hawa ni watoto wangu.,,These are my children.
+273,siyo,,adv,"not, it isn't (also sio)","Siyo hivyo, rafiki.",,"It's not like that, friend."
+274,arobaini,,num,forty,Ni shilingi elfu arobaini.,,It's forty thousand shillings.
+275,kuumwa,,verb,"to be sick, ache; to be bitten",Sitaki kuumwa na mbu.,,I don't want to get bitten by mosquitoes.
+276,fedha,,noun,"money, finance; silver",Ninalipa kwa fedha taslimu.,,I'm paying in cash.
+277,ndizi,,noun,"banana, plantain",Ninataka kununua ndizi tano.,,I want to buy five bananas.
+278,kurudi,,verb,"to return, come back",Ninataka kurudi hotelini.,,I want to go back to the hotel.
+279,saa,,noun,"hour; clock, watch; o'clock",Nitarudi baada ya saa moja.,,I'll be back in an hour.
+280,kurudia,,verb,to repeat,Ninapenda kurudia maneno mapya.,,I like repeating new words.
+281,kupanda,,verb,"to climb, get on; to plant",Tunataka kupanda mlima Kilimanjaro.,,We want to climb Mount Kilimanjaro.
+282,tayari,,adv,ready; already,Chakula kiko tayari.,,The food is ready.
+283,kuamka,,verb,"to wake up, get up",Ninapenda kuamka mapema.,,I like to get up early.
+284,kuandika,,verb,to write,"Unaweza kuandika hapa, tafadhali?",,"Could you write it here, please?"
+285,mpango,,noun,plan (pl. mipango),Una mpango gani kesho?,,What are your plans for tomorrow?
+286,kueleza,,verb,to explain,Unaweza kueleza tena?,,Can you explain again?
+287,tumbo,,noun,"stomach, belly",Tumbo langu linauma.,,My stomach hurts.
+288,bei,,noun,price,Bei ya chumba ni ngapi?,,What's the price of the room?
+289,kijiji,,noun,village (pl. vijiji),Kijiji chetu kiko karibu na ziwa.,,Our village is near the lake.
+290,hatari,,noun,danger; dangerous,Ni hatari kutembea usiku?,,Is it dangerous to walk at night?
+291,kituo,,noun,"station, stop (pl. vituo)",Kituo kinachofuata ni kipi?,,What's the next stop?
+292,kunawa,,verb,"to wash (hands, face)",Wapi naweza kunawa mikono?,,Where can I wash my hands?
+293,mbele,,adv,"in front, ahead",Nenda mbele kidogo.,,Go ahead a little.
+294,mwisho,,noun,end; last,Hiki ni kituo cha mwisho?,,Is this the last stop?
+295,mbaya,,adj,bad (-baya; vibaya = badly),Barabara hii ni mbaya sana.,,This road is very bad.
+296,kupeleka,,verb,"to take (somewhere), deliver","Nipeleke hotelini, tafadhali.",,"Take me to the hotel, please."
+297,kuangalia,,verb,"to look at, watch, check",Naweza kuangalia chumba kwanza?,,Can I see the room first?
+298,kusoma,,verb,"to read, study",Ninapenda kusoma vitabu.,,I like reading books.
+299,kupunguza,,verb,"to reduce, lower, turn down","Unaweza kupunguza sauti, tafadhali?",,"Could you turn the volume down, please?"
+300,dereva,,noun,driver (pl. madereva),Dereva wetu anaitwa Juma.,,Our driver is called Juma.
+301,taa,,noun,"lamp, light; traffic light",Taa ya chumba haiwaki.,,The room light doesn't work.
+302,mvua,,noun,rain,Mvua inanyesha sana leo.,,It's raining hard today.
+303,kidogo,,adv,"a little, a bit",Ninaongea Kiswahili kidogo.,,I speak a little Swahili.
+304,umri,,noun,age,Una umri gani?,,How old are you?
+305,kuondoka,,verb,"to leave, depart",Ni wakati wa kuondoka sasa.,,It's time to leave now.
+306,gari,,noun,"car, vehicle (pl. magari)",Gari letu limeharibika.,,Our car broke down.
+307,ugali,,noun,stiff maize porridge,Umewahi kula ugali?,,Have you ever eaten ugali?
+308,juzi,,adv,the day before yesterday,Nilifika hapa juzi.,,I got here the day before yesterday.
+309,kutafuta,,verb,"to look for, search",Nimekuja kutafuta kazi.,,I came to look for work.
+310,mguu,,noun,"foot, leg (pl. miguu)",Mguu wangu unauma kidogo.,,My leg hurts a little.
+311,safari,,noun,"trip, journey",Safari yako ilikuwaje?,,How was your trip?
+312,kuchelewa,,verb,to be late,Samahani kwa kuchelewa.,,Sorry I'm late.
+313,mfupi,,adj,short (-fupi; fupi),Mimi ni mfupi kuliko dada yangu.,,I'm shorter than my sister.
+314,kutembelea,,verb,to visit,Ninataka kutembelea Zanzibar.,,I want to visit Zanzibar.
+315,tiketi,,noun,ticket (also tikiti),Nimeshanunua tiketi yangu.,,I've already bought my ticket.
+316,kufurahi,,verb,to be glad (nimefurahi = I'm glad),Nimefurahi sana kukuona.,,I'm so glad to see you.
+317,kuumia,,verb,to get hurt,"Pole sana, umeumia wapi?",,"So sorry, where are you hurt?"
+318,baadaye,,adv,"later, afterwards","Nitakula baadaye, asante.",,"I'll eat later, thanks."
+319,njema,,adj,"good, fine (-ema; mwema, vyema)","Safari njema, rafiki!",,"Have a good trip, friend!"
+320,mwenyeji,,noun,"local person, host (pl. wenyeji)",Wewe ni mwenyeji wa hapa?,,Are you from around here?
+321,kuzungumza,,verb,"to talk, converse",Tunaweza kuzungumza baadaye?,,Can we talk later?
+322,ile,,pron,that one (over there; n- class),Ile nyumba ni ya nani?,,Whose house is that?
+323,kampuni,,noun,company,Ninafanya kazi kwenye kampuni kubwa.,,I work for a big company.
+324,kumaliza,,verb,to finish,Ninahitaji kumaliza kazi hii.,,I need to finish this work.
+325,maziwa,,noun,milk,"Chai ya maziwa, tafadhali.",,"Tea with milk, please."
+326,wiki,,noun,week,Nitakaa wiki mbili.,,I'll stay two weeks.
+327,simba,,noun,lion,Tuliona simba watatu jana!,,We saw three lions yesterday!
+328,kuomba,,verb,to request (naomba = may I have),Naomba kikombe cha chai.,,Could I have a cup of tea?
+329,pale,,adv,there (at that spot),"Duka liko pale, kushoto.",,"The shop is over there, on the left."
+330,mpira,,noun,ball; football,Mpira wa leo ulikuwaje?,,How was today's game?
+331,wewe,,pron,you (one person),Wewe unaitwa nani?,,What's your name?
+332,mgeni,,noun,"guest, visitor (pl. wageni)",Mimi ni mgeni hapa.,,I'm a visitor here.
+333,shilingi,,noun,shilling,Ni shilingi elfu mbili.,,It's two thousand shillings.
+334,kitabu,,noun,book (pl. vitabu),Ninasoma kitabu cha Kiswahili.,,I'm reading a Swahili book.
+335,lazima,,adv,"must, necessary",Lazima niondoke sasa.,,I have to leave now.
+336,huyu,,pron,this person,Huyu ni mume wangu.,,This is my husband.
+337,vipi,,adv,how; how about,Tutaenda vipi huko?,,How will we get there?
+338,kweli,,adj,true; really,"Ni kweli, bei imepanda.",,"It's true, prices have gone up."
+339,wimbo,,noun,song (pl. nyimbo),Wimbo huu unaitwaje?,,What's this song called?
+340,mkate,,noun,bread (pl. mikate),Ninataka mkate na siagi.,,I'd like bread and butter.
+341,jinsi,,noun,"how, the way",Nionyeshe jinsi ya kupika.,,Show me how to cook it.
+342,kukutana,,verb,to meet,Ni vizuri kukutana na watu wapya.,,It's nice to meet new people.
+343,nini,,pron,what,Hiki ni nini?,,What's this?
+344,kujaribu,,verb,to try,Ninataka kujaribu chakula cha hapa.,,I want to try the local food.
+345,soko,,noun,market (sokoni = at the market),Soko kuu liko wapi?,,Where is the main market?
+346,sawa,,adj,"okay, fine; same, equal",Bei ni sawa kwangu.,,The price is fine for me.
+347,hapana,,interj,no,"Hapana, asante, nimeshiba.",,"No thanks, I'm full."
+348,kwanini,,adv,why (also written kwa nini),Kwanini umechelewa leo?,,Why are you late today?
+349,mahali,,noun,"place, spot",Hapa ni mahali pazuri.,,This is a nice place.
+350,nyeusi,,adj,black (-eusi; mweusi),"Kahawa nyeusi, bila sukari.",,"Black coffee, no sugar."
+351,gani,,pron,"which, what kind of",Unakaa hoteli gani?,,Which hotel are you staying at?
+352,yaani,,conj,"that is, I mean","Kesho, yaani Jumamosi.",,"Tomorrow, I mean Saturday."
+353,mzima,,adj,"healthy, well; whole (-zima)",Mama yako ni mzima?,,Is your mother well?
+354,polisi,,noun,"police, police officer",Nitawapigia polisi simu.,,I'll call the police.
+355,mwanafunzi,,noun,student (pl. wanafunzi),Mimi ni mwanafunzi wa Kiswahili.,,I'm a Swahili student.
+356,nyuma,,adv,"behind, back (nyuma ya)",Choo kiko nyuma ya nyumba.,,The toilet is behind the house.
+357,basi,,noun,"bus; so, well then",Basi la Arusha linaondoka lini?,,When does the Arusha bus leave?
+358,kubeba,,verb,to carry,Nisaidie kubeba mzigo huu.,,Help me carry this bag.
+359,haraka,,adv,quickly; hurry,"Njoo haraka, basi linaondoka!",,"Come quickly, the bus is leaving!"
+360,ngumu,,adj,"hard, difficult (-gumu; mgumu)",Kiswahili si lugha ngumu.,,Swahili isn't a hard language.
+361,kusahau,,verb,to forget,Ni rahisi kusahau maneno mapya.,,It's easy to forget new words.
+362,mgonjwa,,noun,"sick person, patient; sick",Mtoto wangu ni mgonjwa.,,My child is sick.
+363,bwana,,noun,"Mr., sir; husband","Habari yako, bwana?",,"How are you, sir?"
+364,wali,,noun,cooked rice,Wali huu ni mtamu sana.,,This rice is really tasty.
+365,usingizi,,noun,"sleep, sleepiness","Nina usingizi, nitalala mapema.",,"I'm sleepy, I'll go to bed early."
+366,moto,,noun,fire; heat (ya moto = hot),Maji ya moto yapo?,,Is there hot water?
+367,kukubali,,verb,"to agree, accept",Mnakubali kadi ya benki?,,Do you take bank cards?
+368,kukumbuka,,verb,to remember,Ni vigumu kukumbuka majina yote.,,It's hard to remember all the names.
+369,kuuliza,,verb,to ask (a question),Naweza kuuliza swali moja?,,May I ask one question?
+370,usiku,,noun,night,Basi linaondoka saa nne usiku.,,The bus leaves at ten at night.
+371,uwanja,,noun,open ground (uwanja wa ndege = airport),Uwanja wa ndege uko mbali?,,Is the airport far?
+372,hiki,,pron,this (ki- class),Kitabu hiki ni changu.,,This book is mine.
+373,swali,,noun,question (pl. maswali),Nina swali dogo.,,I have a small question.
+374,picha,,noun,"picture, photo",Naweza kupiga picha hapa?,,Can I take a photo here?
+375,jana,,adv,yesterday,Nilifika jana jioni.,,I arrived yesterday evening.
+376,mbona,,adv,"why, how come",Mbona hujala chakula?,,How come you haven't eaten?
+377,pole,,interj,sorry (sympathy); gently,Pole na safari ndefu.,,Sorry about the long trip.
+378,kukosea,,verb,to make a mistake,"Usiogope kukosea, endelea tu.",,"Don't be afraid of mistakes, just keep going."
+379,dakika,,noun,minute,"Subiri dakika tano, tafadhali.",,"Wait five minutes, please."
+380,kubadilisha,,verb,"to change, exchange",Ninataka kubadilisha pesa.,,I want to change money.
+381,kupanga,,verb,"to plan, arrange; to rent",Tunahitaji kupanga safari yetu.,,We need to plan our trip.
+382,samaki,,noun,fish,Samaki huyu ni mtamu sana.,,This fish is really tasty.
+383,barabara,,noun,"road, street",Barabara hii inaenda Arusha?,,Does this road go to Arusha?
+384,kulala,,verb,"to sleep, lie down",Ninataka kulala mapema leo.,,I want to go to bed early today.
+385,kusikia,,verb,"to hear; to feel, understand",Ni vigumu kusikia hapa.,,It's hard to hear in here.
+386,kukosa,,verb,"to miss, lack",Sitaki kukosa basi la asubuhi.,,I don't want to miss the morning bus.
+387,kitanda,,noun,bed (pl. vitanda),Chumba kina kitanda kimoja tu.,,The room has just one bed.
+388,kuuza,,verb,to sell,Ninataka kuuza simu yangu ya zamani.,,I want to sell my old phone.
+389,kujali,,verb,to care (usijali = don't worry),"Usijali, nitasubiri hapa.",,"Don't worry, I'll wait here."
+390,wazi,,adj,open; clear,Duka liko wazi sasa?,,Is the shop open now?
+391,kupika,,verb,to cook,Unajua kupika pilau?,,Do you know how to cook pilau?
+392,mwanamume,,noun,man (pl. wanaume; also mwanaume),Mwanamume huyu ni dereva wetu.,,This man is our driver.
+393,homa,,noun,fever,Nina homa tangu jana.,,I've had a fever since yesterday.
+394,kusafiri,,verb,to travel,Ninapenda kusafiri sana.,,I really love traveling.
+395,joto,,noun,"heat, warmth",Joto la Dar ni kali sana.,,The heat in Dar is intense.
+396,yule,,pron,that person (over there),Yule ni mwalimu wangu.,,That's my teacher.
+397,nusu,,noun,half,Tuonane saa tatu na nusu.,,Let's meet at half past nine.
+398,kutembea,,verb,to walk; to stroll,Tunaweza kutembea hadi hapo?,,Can we walk there?
+399,laki,,num,hundred thousand,Chumba ni shilingi laki moja.,,The room is a hundred thousand shillings.
+400,choo,,noun,toilet (pl. vyoo),Choo hakina maji.,,The toilet has no water.
+401,sherehe,,noun,"party, celebration",Kuna sherehe kesho jioni.,,There's a party tomorrow evening.
+402,mapema,,adv,early,"Tufike mapema, tafadhali.",,"Let's get there early, please."
+403,kisha,,adv,"then, after that","Nunua tiketi, kisha subiri hapa.",,"Buy a ticket, then wait here."
+404,ninyi,,pron,you (plural),Ninyi mnatoka wapi?,,Where are you all from?
+405,lini,,adv,when,Utarudi nyumbani lini?,,When will you go back home?
+406,hujambo,,interj,how are you? (reply: sijambo),"Hujambo, rafiki yangu?",,"How are you, my friend?"
+407,shikamoo,,interj,respectful greeting to an elder,"Shikamoo, mzee, habari za leo?",,"My respects, sir, how are you today?"
+408,marahaba,,interj,an elder's reply to shikamoo,"Marahaba, mwanangu, karibu.",,"Thank you, my child, welcome."
+409,poa,,adj,"cool, fine (casual reply)","Niko poa, asante.",,"I'm good, thanks."
+410,tafadhali,,interj,please,"Tafadhali, nisaidie kidogo.",,Please help me a little.
+411,samahani,,interj,"excuse me, sorry","Samahani, sikuelewa vizuri.",,"Sorry, I didn't quite understand."
+412,kwaheri,,interj,goodbye (kwaherini to several),"Kwaheri, nitarudi tena.",,"Goodbye, I'll come back."
+413,hongera,,interj,congratulations; well done,Hongera kwa kazi mpya!,,Congratulations on the new job!
+414,hodi,,interj,may I come in? (said at a door),Hodi! Kuna mtu nyumbani?,,"Hello, may I come in? Anyone home?"
+415,msichana,,noun,girl (pl. wasichana),Msichana yule ni binti yangu.,,That girl is my daughter.
+416,mgahawa,,noun,"restaurant, café (also mkahawa)",Tule kwenye mgahawa ule.,,Let's eat at that restaurant.
+417,kona,,noun,"corner, turn",Nisubiri pale kwenye kona.,,Wait for me there at the corner.
+418,daladala,,noun,minibus (shared ride),Daladala hii inaenda mjini?,,Does this minibus go to town?
+419,teksi,,noun,taxi,Nitachukua teksi hadi hotelini.,,I'll take a taxi to the hotel.
+420,ufunguo,,noun,key (pl. funguo),Nimepoteza ufunguo wa chumba.,,I've lost the room key.
+421,dirisha,,noun,window (pl. madirisha),Chumba changu kina dirisha kubwa.,,My room has a big window.
+422,chupa,,noun,bottle,"Chupa moja ya maji, tafadhali.",,"One bottle of water, please."
+423,likizo,,noun,"vacation, leave",Likizo yangu inaisha kesho.,,My vacation ends tomorrow.
+424,kiu,,noun,thirst,"Nina kiu, ninataka maji.",,"I'm thirsty, I want water."
+425,bili,,noun,"bill, check",Bili ni shilingi ngapi?,,How much is the bill?
+426,pasipoti,,noun,passport,Pasipoti yangu iko hotelini.,,My passport is at the hotel.
+427,ghali,,adj,expensive,Hoteli hii ni ghali kidogo.,,This hotel is a bit expensive.
+428,kuoga,,verb,"to bathe, shower",Ninataka kuoga kwanza.,,I want to shower first.
+429,kusalimia,,verb,to greet,Nimekuja kukusalimia tu.,,I just came to say hello.
+430,wasiwasi,,noun,"worry, anxiety",Usiwe na wasiwasi.,,Don't worry.
+431,kichwa,,noun,head (pl. vichwa),Kichwa changu kinauma kidogo.,,My head hurts a little.
+432,baridi,,noun,cold; coolness,Usiku kuna baridi kidogo.,,It's a bit cold at night.
+433,salama,,adj,"safe, peaceful; fine","Nimefika salama, asante.",,"I arrived safely, thanks."
+434,namba,,noun,number,Naomba namba yako ya simu.,,Can I have your phone number?
+435,kuvaa,,verb,"to wear, put on",Ni lazima kuvaa koti?,,Do I need to wear a jacket?
+436,ofisi,,noun,office,Ofisi ya posta iko wapi?,,Where is the post office?
+437,nyeupe,,adj,white (-eupe; mweupe),Nguo nyeupe zinachafuka haraka.,,White clothes get dirty fast.
+438,rahisi,,adj,easy; cheap,Hii ni rahisi kuliko ile.,,This one is cheaper than that one.
+439,nyama,,noun,meat,Nyama ya mbuzi ni tamu hapa.,,The goat meat here is tasty.
+440,kufundisha,,verb,to teach,Ninapenda kufundisha watoto.,,I like teaching children.
+441,sisi,,pron,"we, us",Sisi tunatoka Marekani.,,We're from America.
+442,nyekundu,,adj,red (-ekundu; mwekundu),Ninataka kanga nyekundu.,,I want a red kanga.
+443,mtaa,,noun,"street, neighborhood (pl. mitaa)",Ninaishi mtaa huu.,,I live on this street.
+444,msaada,,noun,"help, aid","Naomba msaada, nimepotea.",,"I need help, I'm lost."
+445,kusikiliza,,verb,to listen,Ninapenda kusikiliza muziki.,,I like listening to music.
+446,kule,,adv,"over there, far",Twende kule ufukweni.,,Let's go over there to the beach.
+447,badala,,noun,instead (badala ya),Nipe chai badala ya kahawa.,,Give me tea instead of coffee.
+448,kamili,,adj,"complete; exactly, sharp (time)",Tuonane saa tatu kamili.,,Let's meet at nine sharp.
+449,ila,,conj,except; but,Ninakula kila kitu ila nyama.,,I eat everything except meat.
+450,katikati,,adv,"in the middle, center",Hoteli iko katikati ya mji.,,The hotel is in the center of town.
+451,ndugu,,noun,"sibling, relative",Una ndugu wangapi?,,How many siblings do you have?
+452,mtandao,,noun,"internet, network",Kuna mtandao hapa hotelini?,,Is there internet here at the hotel?
+453,tembo,,noun,elephant,Tembo ni mnyama mkubwa sana.,,The elephant is a very big animal.
+454,pombe,,noun,"alcohol, liquor","Sinywi pombe, asante.",,"I don't drink alcohol, thanks."
+455,mbwa,,noun,dog,Mbwa wako ni mkali?,,Is your dog fierce?
+456,shida,,noun,"trouble, difficulty, need",Kuna shida gani?,,What's the problem?
+457,kudhani,,verb,"to think, suppose (nadhani = I think)",Nadhani ni sawa.,,I think it's fine.
+458,safi,,adj,"clean; great, cool",Chumba ni safi sana.,,The room is very clean.
+459,kuchagua,,verb,to choose,Nisaidie kuchagua zawadi.,,Help me choose a gift.
+460,kuisha,,verb,"to end, run out",Maji ya kunywa yameisha.,,The drinking water has run out.
+461,wazo,,noun,"idea, thought (pl. mawazo)",Hilo ni wazo zuri!,,That's a good idea!
+462,mvulana,,noun,boy (pl. wavulana),Mvulana huyu anaongea Kiingereza.,,This boy speaks English.
+463,umeme,,noun,"electricity, power",Umeme umekatika tena.,,The power is out again.
+464,sukari,,noun,sugar,Weka sukari kidogo tu.,,Put in just a little sugar.
+465,kukodi,,verb,"to rent, hire",Ninataka kukodi gari.,,I want to rent a car.
+466,jua,,noun,sun; sunshine,Jua ni kali sana leo.,,The sun is very strong today.
+467,sahihi,,adj,"correct, right","Je, nimesema sahihi?",,Did I say it right?
+468,pengine,,adv,perhaps; sometimes,Pengine mvua itanyesha leo.,,It might rain today.
+469,kiatu,,noun,shoe (pl. viatu),Kiatu changu kimeharibika.,,My shoe is broken.
+470,boti,,noun,"boat, ferry",Boti ya Zanzibar inaondoka saa ngapi?,,What time does the Zanzibar ferry leave?
+471,kuogopa,,verb,to be afraid,Hakuna sababu ya kuogopa.,,There's no reason to be afraid.
+472,jibu,,noun,answer (pl. majibu),Sijui jibu lake.,,I don't know the answer.
+473,furaha,,noun,"joy, happiness",Nina furaha kukuona.,,I'm happy to see you.
+474,kuoa,,verb,to marry (said of a man),Kaka yangu anataka kuoa mwakani.,,My brother wants to get married next year.
+475,mno,,adv,"too, too much",Bei hii ni kubwa mno.,,This price is too high.
+476,kuelekeza,,verb,"to direct, show the way",Unaweza kunielekeza njia ya kituo?,,Can you show me the way to the station?
+477,kugeuka,,verb,to turn (geuka = turn!),Geuka kulia kwenye taa.,,Turn right at the lights.
+478,yai,,noun,egg (pl. mayai),Ninakula yai kila asubuhi.,,I eat an egg every morning.
+479,peke,,adv,alone (peke yangu = by myself),Ninasafiri peke yangu.,,I'm traveling alone.
+480,kuaga,,verb,to say goodbye,"Nimekuja kuaga, ninaondoka kesho.",,"I've come to say goodbye, I leave tomorrow."
+481,chafu,,adj,dirty (-chafu; kichafu),Shati langu ni chafu.,,My shirt is dirty.
+482,yenu,,pron,"your (plural; wenu, chenu)",Shule yenu iko wapi?,,Where is your school?
+483,barua,,noun,letter (barua pepe = email),Nitakutumia barua pepe.,,I'll send you an email.
+484,naam,,interj,yes (polite reply to a call),"Naam, ninakusikia vizuri.",,"Yes, I hear you well."
+485,kuzima,,verb,"to switch off, put out",Usisahau kuzima taa.,,Don't forget to turn off the light.
+486,chumvi,,noun,salt,Chakula kinahitaji chumvi kidogo.,,The food needs a little salt.
+487,tamu,,adj,"sweet, tasty",Embe hili ni tamu sana.,,This mango is very sweet.
+488,mfuko,,noun,"bag, pocket (pl. mifuko)",Weka vitu kwenye mfuko huu.,,Put the things in this bag.
+489,zawadi,,noun,"gift, present",Nimekuletea zawadi ndogo.,,I brought you a small gift.
+490,ramani,,noun,map,Una ramani ya mji?,,Do you have a map of the town?
+491,kuosha,,verb,to wash,Nisaidie kuosha vyombo.,,Help me wash the dishes.
+492,kuogelea,,verb,to swim,Tunaweza kuogelea hapa?,,Can we swim here?
+493,kusafisha,,verb,to clean,"Unaweza kusafisha chumba, tafadhali?",,"Could you clean the room, please?"
+494,kijani,,adj,green,Ninapenda rangi ya kijani.,,I like the color green.
+495,kuolewa,,verb,to get married (said of a woman),Dada yangu ameolewa.,,My sister is married.
+496,kuwasha,,verb,"to switch on, light",Unaweza kuwasha feni?,,Could you turn on the fan?
+497,hasira,,noun,anger,Alikuwa na hasira sana.,,He was very angry.
+498,ipi,,pron,which (one),Njia ipi ni fupi zaidi?,,Which way is shorter?
+499,kujisikia,,verb,to feel (unajisikiaje = how do you feel),Ninaanza kujisikia vizuri.,,I'm starting to feel better.
+500,kuonana,,verb,to see each other (tutaonana = see you),Tutaonana wiki ijayo.,,See you next week.
