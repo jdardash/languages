@@ -1,0 +1,3478 @@
+{
+ "language": "turkish",
+ "bcp47": "tr-TR",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "____ çay, lütfen.",
+   "answer": "Bir",
+   "en": "One tea, please.",
+   "gloss": "one; a, an"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "Doktor ____ istiyorum.",
+   "answer": "olmak",
+   "en": "I want to become a doctor.",
+   "gloss": "to be, become; happen (ol-; oldu = it happened)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "Bu ekmek taze ____?",
+   "answer": "mi",
+   "en": "Is this bread fresh?",
+   "gloss": "question particle (mı, mu, mü by vowel harmony)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "____ benim için mi?",
+   "answer": "Bu",
+   "en": "Is this for me?",
+   "gloss": "this (bunu = this, object; bunlar = these)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "____ Kaliforniya'dan geliyorum.",
+   "answer": "Ben",
+   "en": "I'm from California.",
+   "gloss": "I, me (bana = to me; beni = me)"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "Ben iyiyim, ____ nasılsın?",
+   "answer": "sen",
+   "en": "I'm fine, how are you?",
+   "gloss": "you, informal (sana = to you; seni = you)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "____ benim arkadaşım.",
+   "answer": "O",
+   "en": "He's my friend.",
+   "gloss": "he, she, it; that (ona = to him or her)"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "Ben ____ geliyorum.",
+   "answer": "de",
+   "en": "I'm coming too.",
+   "gloss": "too, also (da after back vowels)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "Bu akşam ____ yapıyorsun?",
+   "answer": "ne",
+   "en": "What are you doing tonight?",
+   "gloss": "what (ne zaman = when)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "Çay ____ simit, lütfen.",
+   "answer": "ve",
+   "en": "Tea and a simit, please.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "Yardım ____ istiyorum.",
+   "answer": "etmek",
+   "en": "I want to help.",
+   "gloss": "to do, make (et-; teşekkür ederim = thank you)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "Bugün ne ____ istiyorsun?",
+   "answer": "yapmak",
+   "en": "What do you want to do today?",
+   "gloss": "to do, make (yap-)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "Bir ____ sorabilir miyim?",
+   "answer": "şey",
+   "en": "Can I ask something?",
+   "gloss": "thing (bir şey = something)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "Bu senin ____.",
+   "answer": "için",
+   "en": "This is for you.",
+   "gloss": "for; in order to (postposition, after the noun)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "Burada wifi ____ mı?",
+   "answer": "var",
+   "en": "Is there wifi here?",
+   "gloss": "there is; exists (bende var = I have)"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "Yardım ____ zor değil.",
+   "answer": "istemek",
+   "en": "Asking for help isn't hard.",
+   "gloss": "to want; ask for (iste-; istiyorum = I want)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "Bu benim ____.",
+   "answer": "değil",
+   "en": "This isn't mine.",
+   "gloss": "not (negates nouns and adjectives)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "Bu ____ güzel!",
+   "answer": "çok",
+   "en": "This is really nice!",
+   "gloss": "very; a lot, many"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "Bunu ____ istiyorum.",
+   "answer": "bilmek",
+   "en": "I want to know this.",
+   "gloss": "to know (bil-; bilmiyorum = I don't know)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "Türkçe biliyorum ____ çok az.",
+   "answer": "ama",
+   "en": "I know Turkish, but very little.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "Sizinle ____ istiyorum.",
+   "answer": "gelmek",
+   "en": "I want to come with you.",
+   "gloss": "to come (gel-; geliyorum = I'm coming)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "____, tabii ki.",
+   "answer": "Evet",
+   "en": "Yes, of course.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "Eve ____ istiyorum.",
+   "answer": "gitmek",
+   "en": "I want to go home.",
+   "gloss": "to go (git-, gid- before vowels)"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "____ geceler, yarın görüşürüz!",
+   "answer": "İyi",
+   "en": "Good night, see you tomorrow!",
+   "gloss": "good, well (iyiyim = I'm fine)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "____ oturabilir miyim?",
+   "answer": "Burada",
+   "en": "Can I sit here?",
+   "gloss": "here (buraya = to here; burası = this place)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "Bunu Türkçe ____ zor.",
+   "answer": "söylemek",
+   "en": "It's hard to say this in Turkish.",
+   "gloss": "to say, tell (söyle-)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____, teşekkür ederim.",
+   "answer": "Hayır",
+   "en": "No, thank you.",
+   "gloss": "no"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "Biraz ____ çay?",
+   "answer": "daha",
+   "en": "A little more tea?",
+   "gloss": "more; still, yet (daha değil = not yet)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "\"Kolay gelsin\" ne ____?",
+   "answer": "demek",
+   "en": "What does \"kolay gelsin\" mean?",
+   "gloss": "to say; mean (ne demek = what does it mean)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "Bir bilet ____ istiyorum.",
+   "answer": "almak",
+   "en": "I'd like to buy a ticket.",
+   "gloss": "to take; buy, get (al-)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "Bahşiş ____ gerekiyor mu?",
+   "answer": "vermek",
+   "en": "Do you need to tip?",
+   "gloss": "to give (ver-)"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "Hiç sorun ____.",
+   "answer": "yok",
+   "en": "No problem at all.",
+   "gloss": "there isn't; no, none"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "Bu ne ____?",
+   "answer": "kadar",
+   "en": "How much is this?",
+   "gloss": "until; as much as (ne kadar = how much)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "Ne ____ geliyorsun?",
+   "answer": "zaman",
+   "en": "When are you coming?",
+   "gloss": "time (ne zaman = when)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "Rüya ____ bir gün.",
+   "answer": "gibi",
+   "en": "A day like a dream.",
+   "gloss": "like, as (postposition)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "Seni ____ güzel.",
+   "answer": "görmek",
+   "en": "It's nice to see you.",
+   "gloss": "to see (gör-)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "____ Amerika'dan geliyoruz.",
+   "answer": "Biz",
+   "en": "We're from America.",
+   "gloss": "we, us (bize = to us; bizim = our)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____, şimdi anladım.",
+   "answer": "Tamam",
+   "en": "Okay, now I get it.",
+   "gloss": "okay, alright"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "____ gün kahve içerim.",
+   "answer": "Her",
+   "en": "I drink coffee every day.",
+   "gloss": "every, each (her şey = everything)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "____ nasıl gidiyor?",
+   "answer": "İş",
+   "en": "How's work going?",
+   "gloss": "work, job; business"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "Peki ____ nerelisiniz?",
+   "answer": "siz",
+   "en": "And where are you from?",
+   "gloss": "you, plural or polite (size = to you)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "____ kapıyı çaldı.",
+   "answer": "Biri",
+   "en": "Someone knocked on the door.",
+   "gloss": "someone, one of them (birisi)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "____ Türkçe öğreniyorsun?",
+   "answer": "Neden",
+   "en": "Why are you learning Turkish?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "Dedim ____, yarın gelirim.",
+   "answer": "ki",
+   "en": "I said I'd come tomorrow.",
+   "gloss": "that; so (links clauses)"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "Oraya ____ gidebilirim?",
+   "answer": "nasıl",
+   "en": "How can I get there?",
+   "gloss": "how (nasılsın = how are you)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____ işim var.",
+   "answer": "Kendi",
+   "en": "I have my own business.",
+   "gloss": "own; self (kendim = myself)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "____ kitap kaç lira?",
+   "answer": "Şu",
+   "en": "How much is that book?",
+   "gloss": "that, this here (pointing; şunu = that one)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "Çay mı, kahve mi? ____ da su?",
+   "answer": "Ya",
+   "en": "Tea or coffee? Or water?",
+   "gloss": "or; well, so (ya ... ya = either ... or)"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "____ bakıyorum, teşekkürler.",
+   "answer": "Sadece",
+   "en": "I'm just looking, thanks.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____ mi? Bilmiyordum.",
+   "answer": "Öyle",
+   "en": "Is that so? I didn't know.",
+   "gloss": "like that, so (öyle mi = is that so)"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "Otel ____ kolay mı?",
+   "answer": "bulmak",
+   "en": "Is it easy to find a hotel?",
+   "gloss": "to find (bul-)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "Üç gece ____ istiyorum.",
+   "answer": "kalmak",
+   "en": "I'd like to stay three nights.",
+   "gloss": "to stay, remain (kal-)"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "Tamam, ____ görüşürüz.",
+   "answer": "sonra",
+   "en": "Okay, see you later.",
+   "gloss": "after, later, then"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "Çok iyi bir ____.",
+   "answer": "adam",
+   "en": "He's a really nice man.",
+   "gloss": "man, guy"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "Biraz ____ istiyorum.",
+   "answer": "düşünmek",
+   "en": "I'd like to think about it a bit.",
+   "gloss": "to think (düşün-)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "____, geç kalıyoruz!",
+   "answer": "Hadi",
+   "en": "Come on, we're running late!",
+   "gloss": "come on, let's (haydi)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "Burada boş ____ var mı?",
+   "answer": "yer",
+   "en": "Is there a free seat here?",
+   "gloss": "place, spot; floor"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____, ne zaman?",
+   "answer": "Peki",
+   "en": "Okay, when then?",
+   "gloss": "okay, well then; so"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ müsait misiniz?",
+   "answer": "Şimdi",
+   "en": "Are you free now?",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ İstanbul'a gittin mi?",
+   "answer": "Hiç",
+   "en": "Have you ever been to Istanbul?",
+   "gloss": "never, (not) at all; ever (in questions)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "____ da geliyor mu?",
+   "answer": "Onlar",
+   "en": "Are they coming too?",
+   "gloss": "they, them (onları = them; onların = their)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "Affedersiniz, tuvalet ____?",
+   "answer": "nerede",
+   "en": "Excuse me, where's the restroom?",
+   "gloss": "where (nereye = to where; nereden = from where)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "Bugün ____ zorundayım.",
+   "answer": "çalışmak",
+   "en": "I have to work today.",
+   "gloss": "to work; study, try (çalış-)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____ yakın eczane nerede?",
+   "answer": "En",
+   "en": "Where's the nearest pharmacy?",
+   "gloss": "most (forms superlatives: en iyi = best)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____ çok yakın.",
+   "answer": "Ev",
+   "en": "The house is very close.",
+   "gloss": "house, home (eve = home, to the house)"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "Şu adam ____?",
+   "answer": "kim",
+   "en": "Who's that man?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "____ çay içelim.",
+   "answer": "Önce",
+   "en": "Let's have tea first.",
+   "gloss": "before; first; ago"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "Seninle ____ güzel.",
+   "answer": "konuşmak",
+   "en": "It's nice talking with you.",
+   "gloss": "to talk, speak (konuş-)"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "____ kaç yaşında?",
+   "answer": "Çocuk",
+   "en": "How old is the child?",
+   "gloss": "child, kid"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "Arkadaşım yeni ____ oldu.",
+   "answer": "baba",
+   "en": "My friend just became a dad.",
+   "gloss": "father, dad (babam = my dad)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "Hava çok ____.",
+   "answer": "güzel",
+   "en": "The weather is lovely.",
+   "gloss": "beautiful, nice, good"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "Biz ____ kişiyiz.",
+   "answer": "iki",
+   "en": "There are two of us.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "____ kardeşim öğretmen.",
+   "answer": "Kız",
+   "en": "My sister is a teacher.",
+   "gloss": "girl; daughter"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "Dışarı ____ ister misin?",
+   "answer": "çıkmak",
+   "en": "Do you want to go out?",
+   "gloss": "to go out, leave; come out (çık-)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "____ bir kafe var.",
+   "answer": "Orada",
+   "en": "There's a café there.",
+   "gloss": "there (oraya = to there)"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "Seni ____ istiyorum.",
+   "answer": "anlamak",
+   "en": "I want to understand you.",
+   "gloss": "to understand (anla-; anlamadım = I didn't understand)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "____ Türkçe konuşuyorum.",
+   "answer": "Biraz",
+   "en": "I speak a little Turkish.",
+   "gloss": "a little, a bit"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "____, ben geldim!",
+   "answer": "Anne",
+   "en": "Mom, I'm home!",
+   "gloss": "mother, mom (annem = my mom)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "____, çok naziksiniz.",
+   "answer": "Teşekkürler",
+   "en": "Thanks, you're very kind.",
+   "gloss": "thanks (teşekkür ederim = thank you)"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "Güzel bir ____!",
+   "answer": "gün",
+   "en": "What a nice day!",
+   "gloss": "day (iyi günler = have a nice day)"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "Burada çok ____ var.",
+   "answer": "insan",
+   "en": "There are lots of people here.",
+   "gloss": "person, human; people"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "Sigarayı ____ istiyorum.",
+   "answer": "bırakmak",
+   "en": "I want to quit smoking.",
+   "gloss": "to leave, let go; quit (bırak-)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "____ mi söyleniyor?",
+   "answer": "Böyle",
+   "en": "Is this how you say it?",
+   "gloss": "like this, this way"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "____ çok lezzetli.",
+   "answer": "Yemek",
+   "en": "The food is delicious.",
+   "gloss": "food, meal; also verb to eat (ye-)"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____, biraz zor.",
+   "answer": "Yani",
+   "en": "I mean, it's a bit hard.",
+   "gloss": "I mean, that is, so"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "____ otobüs kaçta?",
+   "answer": "Son",
+   "en": "What time is the last bus?",
+   "gloss": "last, final; end (sonunda = finally)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "Burada ____ nasıl?",
+   "answer": "hayat",
+   "en": "What's life like here?",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "Yarın ____ gelirim.",
+   "answer": "geri",
+   "en": "I'll come back tomorrow.",
+   "gloss": "back, backward (geri gelmek = come back)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "____ bir şey?",
+   "answer": "Başka",
+   "en": "Anything else?",
+   "gloss": "other, another, else"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Bir su, ____.",
+   "answer": "lütfen",
+   "en": "A water, please.",
+   "gloss": "please"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "____ otobüs geliyor.",
+   "answer": "İşte",
+   "en": "Here comes the bus.",
+   "gloss": "here it is; there you go; just"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "Bunu çocuklar ____ biliyor.",
+   "answer": "bile",
+   "en": "Even kids know this.",
+   "gloss": "even"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "Burada ____ sorun mu?",
+   "answer": "beklemek",
+   "en": "Is it a problem to wait here?",
+   "gloss": "to wait, expect (bekle-)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "Geç kaldım ____ otobüs gelmedi.",
+   "answer": "çünkü",
+   "en": "I'm late because the bus didn't come.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "____ istersen yarın buluşalım.",
+   "answer": "Eğer",
+   "en": "If you want, let's meet tomorrow.",
+   "gloss": "if (with -se: eğer istersen = if you want)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "____ gitmem lazım.",
+   "answer": "Artık",
+   "en": "I have to go now.",
+   "gloss": "now, anymore; finally"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "____ mi? Harika!",
+   "answer": "Gerçekten",
+   "en": "Really? Great!",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "____ kişilik oda var mı?",
+   "answer": "Tek",
+   "en": "Is there a single room?",
+   "gloss": "only, single (tek kişilik = for one)"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "____ mu söyledim?",
+   "answer": "Doğru",
+   "en": "Did I say it right?",
+   "gloss": "right, correct, true; straight (doğru gitmek)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "____ uzun mu?",
+   "answer": "Yol",
+   "en": "Is it a long way?",
+   "gloss": "road, way (yol nerede = which way)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "Dün ____ eve geç döndüm.",
+   "answer": "gece",
+   "en": "I got home late last night.",
+   "gloss": "night (iyi geceler = good night)"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "Türkçe ____ ama güzel.",
+   "answer": "zor",
+   "en": "Turkish is hard but beautiful.",
+   "gloss": "hard, difficult"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "____ yarın gelirim.",
+   "answer": "Belki",
+   "en": "Maybe I'll come tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "____ edebilir misiniz?",
+   "answer": "Yardım",
+   "en": "Can you help?",
+   "gloss": "help (yardım etmek = to help)"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "Bu biraz ____.",
+   "answer": "büyük",
+   "en": "This is a bit big.",
+   "gloss": "big, large; great"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "____ üstü kalsın.",
+   "answer": "Para",
+   "en": "Keep the change.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "Yeni ____ edinmek istiyorum.",
+   "answer": "arkadaş",
+   "en": "I want to make new friends.",
+   "gloss": "friend (arkadaşım = my friend)"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "Sağa ____ lazım.",
+   "answer": "dönmek",
+   "en": "You need to turn right.",
+   "gloss": "to turn; return (dön-)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "Sesini ____ güzel.",
+   "answer": "duymak",
+   "en": "It's good to hear your voice.",
+   "gloss": "to hear (duy-)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Yeni bir işe ____ heyecanlı.",
+   "answer": "başlamak",
+   "en": "Starting a new job is exciting.",
+   "gloss": "to start, begin (başla-)"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "Tuvalet ____ katta.",
+   "answer": "üst",
+   "en": "The restroom is upstairs.",
+   "gloss": "top, upper part (üstünde = on; üst kat = upstairs)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "____ değil, merak etme.",
+   "answer": "Sorun",
+   "en": "It's no problem, don't worry.",
+   "gloss": "problem (sorun değil = no problem)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "____ şey anlamadım.",
+   "answer": "Hiçbir",
+   "en": "I didn't understand anything.",
+   "gloss": "no, not any (hiçbir şey = nothing)"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "Şu ____ biraz meşgulüm.",
+   "answer": "an",
+   "en": "I'm a bit busy right now.",
+   "gloss": "moment (şu anda = right now)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "Bu bana ____.",
+   "answer": "fazla",
+   "en": "This is too much for me.",
+   "gloss": "too much, more; extra"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "Annem ____ babam geliyor.",
+   "answer": "ile",
+   "en": "My mom and dad are coming.",
+   "gloss": "with, and (often a suffix: -le, -la)"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "İçeri ____ ücretli mi?",
+   "answer": "girmek",
+   "en": "Is there a fee to go in?",
+   "gloss": "to enter, go in (gir-)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "____ sıra buraya gelirim.",
+   "answer": "Ara",
+   "en": "I come here now and then.",
+   "gloss": "gap, interval; between (arasında = between)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "Hastaydım, o ____ gelmedim.",
+   "answer": "yüzden",
+   "en": "I was sick, so I didn't come.",
+   "gloss": "because of (bu yüzden = that's why, so)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "____ olursa beni ara.",
+   "answer": "İhtiyaç",
+   "en": "Call me if you need anything.",
+   "gloss": "need (ihtiyacım var = I need)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "Burada ____ yok.",
+   "answer": "kimse",
+   "en": "There's nobody here.",
+   "gloss": "nobody, anyone (with a negative verb)"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "____, buyurun, oturun.",
+   "answer": "Tabii",
+   "en": "Of course, please have a seat.",
+   "gloss": "of course, sure"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "Hava bugün çok ____.",
+   "answer": "kötü",
+   "en": "The weather is really bad today.",
+   "gloss": "bad"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "____ birlikte gidelim.",
+   "answer": "Hep",
+   "en": "Let's all go together.",
+   "gloss": "always; all (hepimiz = all of us)"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "O ____ benim öğretmenim.",
+   "answer": "kadın",
+   "en": "That woman is my teacher.",
+   "gloss": "woman"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "____ seni bekliyorum.",
+   "answer": "Hâlâ",
+   "en": "I'm still waiting for you.",
+   "gloss": "still (often typed hala; hala = aunt)"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "____ bir telefon aldım.",
+   "answer": "Yeni",
+   "en": "I bought a new phone.",
+   "gloss": "new"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "____ gün yürüdük.",
+   "answer": "Tüm",
+   "en": "We walked all day.",
+   "gloss": "all, whole"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "____ bir fikir!",
+   "answer": "Harika",
+   "en": "What a great idea!",
+   "gloss": "wonderful, great"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "____ çok sıcak.",
+   "answer": "Dışarı",
+   "en": "It's very hot outside.",
+   "gloss": "outside, out (dışarıda = outside)"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "____, burası boş mu?",
+   "answer": "Merhaba",
+   "en": "Hi, is this seat free?",
+   "gloss": "hello, hi"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "Bu ____ Türkiye'ye gidiyorum.",
+   "answer": "yıl",
+   "en": "I'm going to Turkey this year.",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ çok nazik.",
+   "answer": "Herkes",
+   "en": "Everyone is very kind.",
+   "gloss": "everyone, everybody"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "____? Sizi duyamadım.",
+   "answer": "Efendim",
+   "en": "Pardon? I couldn't hear you.",
+   "gloss": "sir, madam; pardon? (answering a call)"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "Bundan ____ misin?",
+   "answer": "emin",
+   "en": "Are you sure about that?",
+   "gloss": "sure, certain (eminim = I'm sure)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "____ yok, teşekkürler.",
+   "answer": "Gerek",
+   "en": "No need, thanks.",
+   "gloss": "necessary, needed (gerek yok = no need)"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "____ nasıl, her şey yolunda mı?",
+   "answer": "Durum",
+   "en": "How are things, is everything okay?",
+   "gloss": "situation, state"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "Yarın ____ günüm.",
+   "answer": "izin",
+   "en": "Tomorrow is my day off.",
+   "gloss": "permission; time off (izin vermek = to allow)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "Bugün biraz ____ görünüyorsun.",
+   "answer": "üzgün",
+   "en": "You look a bit sad today.",
+   "gloss": "sad, sorry (üzgünüm = I'm sorry)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "Bu ____ bir hikâye.",
+   "answer": "gerçek",
+   "en": "This is a true story.",
+   "gloss": "real, true (gerçekten = really)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "Pardon, ____ kaç?",
+   "answer": "saat",
+   "en": "Excuse me, what time is it?",
+   "gloss": "hour; clock, watch (saat kaç = what time is it)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "Burada ____ nasıl?",
+   "answer": "yaşamak",
+   "en": "What's it like to live here?",
+   "gloss": "to live (yaşa-)"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "____ etmez, sen seç.",
+   "answer": "Fark",
+   "en": "It doesn't matter, you choose.",
+   "gloss": "difference (fark etmez = it doesn't matter)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "____ kez buradayım.",
+   "answer": "İlk",
+   "en": "I'm here for the first time.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "Bu ____ çok ilginç.",
+   "answer": "konu",
+   "en": "This topic is very interesting.",
+   "gloss": "topic, subject, matter"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "____ zamanında geldin.",
+   "answer": "Tam",
+   "en": "You came right on time.",
+   "gloss": "exactly, just; full, complete"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "____ gün evdeydim.",
+   "answer": "Bütün",
+   "en": "I was home all day.",
+   "gloss": "whole, all, entire"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "____ şeyden ben de istiyorum.",
+   "answer": "Aynı",
+   "en": "I'll have the same thing.",
+   "gloss": "same"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "____ çok küçük!",
+   "answer": "Dünya",
+   "en": "It's a small world!",
+   "gloss": "world"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "Karşıya ____ istiyorum.",
+   "answer": "geçmek",
+   "en": "I want to cross to the other side.",
+   "gloss": "to pass, cross; go by (geç-)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ bir kahve, lütfen.",
+   "answer": "Küçük",
+   "en": "A small coffee, please.",
+   "gloss": "small, little; young"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Geç kalmayayım ____ taksiye bindim.",
+   "answer": "diye",
+   "en": "I took a taxi so I wouldn't be late.",
+   "gloss": "so that; saying (quotes speech or reason)"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "____ değil, sorun yok.",
+   "answer": "Önemli",
+   "en": "It's nothing, no problem.",
+   "gloss": "important (önemli değil = it doesn't matter)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "Bir dakika, ____ geliyorum.",
+   "answer": "hemen",
+   "en": "One minute, I'm coming right away.",
+   "gloss": "right away, immediately"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "Kart ____ mümkün mü?",
+   "answer": "kullanmak",
+   "en": "Is it possible to use a card?",
+   "gloss": "to use; drive (kullan-)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "Fotoğraf ____ yasak mı?",
+   "answer": "çekmek",
+   "en": "Is taking photos forbidden?",
+   "gloss": "to pull; take (a photo); withdraw (çek-)"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "____ doktoruna gitmem lazım.",
+   "answer": "Göz",
+   "en": "I need to go to the eye doctor.",
+   "gloss": "eye (gözlük = glasses)"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "Banka hemen ____ tarafta.",
+   "answer": "yan",
+   "en": "The bank is right next door.",
+   "gloss": "side (yanında = next to; yanımda = with me)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "Hangi ____ daha yakın?",
+   "answer": "taraf",
+   "en": "Which way is closer?",
+   "gloss": "side, direction (bu tarafta = on this side)"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "Türk müziği ____ hoşuma gidiyor.",
+   "answer": "dinlemek",
+   "en": "I like listening to Turkish music.",
+   "gloss": "to listen (dinle-)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "Bizim için ____ çok önemli.",
+   "answer": "aile",
+   "en": "Family is very important to us.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "____ kiralamak istiyorum.",
+   "answer": "Araba",
+   "en": "I'd like to rent a car.",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Lütfen ____ edin.",
+   "answer": "devam",
+   "en": "Please go on.",
+   "gloss": "continuation (devam etmek = to continue)"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Bu şehir ____ ne düşünüyorsun?",
+   "answer": "hakkında",
+   "en": "What do you think about this city?",
+   "gloss": "about (postposition: bu konu hakkında)"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "____ ne kadar?",
+   "answer": "Hepsi",
+   "en": "How much for all of it?",
+   "gloss": "all of it, all of them"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "____ zor ama doğru.",
+   "answer": "İnanmak",
+   "en": "It's hard to believe, but it's true.",
+   "gloss": "to believe (inan-; inanamıyorum = I can't believe it)"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Kaç ____ geliyor?",
+   "answer": "kişi",
+   "en": "How many people are coming?",
+   "gloss": "person (kaç kişi = how many people)"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "____ şekerli, lütfen.",
+   "answer": "Az",
+   "en": "With a little sugar, please.",
+   "gloss": "little, few; less"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "Eczane ____ tarafta.",
+   "answer": "karşı",
+   "en": "The pharmacy is on the other side.",
+   "gloss": "opposite; against (karşısında = across from)"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "____ geldiniz, buyurun!",
+   "answer": "Hoş",
+   "en": "Welcome, come on in!",
+   "gloss": "nice, pleasant (hoş geldiniz = welcome)"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "Beş ____ bekler misiniz?",
+   "answer": "dakika",
+   "en": "Could you wait five minutes?",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "Bir şey ____ istiyorum.",
+   "answer": "sormak",
+   "en": "I'd like to ask something.",
+   "gloss": "to ask (sor-)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "____ çok yorgunum.",
+   "answer": "Bugün",
+   "en": "I'm very tired today.",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "Annene ____ söyle.",
+   "answer": "selam",
+   "en": "Say hi to your mom.",
+   "gloss": "hi; greetings (selam söyle = say hi)"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "Bu konuda ____ olabilirsin.",
+   "answer": "haklı",
+   "en": "You might be right about this.",
+   "gloss": "right, justified (haklısın = you're right)"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "____ mısın? Gidelim.",
+   "answer": "Hazır",
+   "en": "Are you ready? Let's go.",
+   "gloss": "ready"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "Sana ____ hangisi daha iyi?",
+   "answer": "göre",
+   "en": "Which one is better, in your view?",
+   "gloss": "according to (bana göre = in my view)"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "____ renk var mı?",
+   "answer": "Diğer",
+   "en": "Do you have the other color?",
+   "gloss": "other"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "Boş ____ var mı?",
+   "answer": "oda",
+   "en": "Do you have a free room?",
+   "gloss": "room"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "____ sadece bir sayı.",
+   "answer": "Yaş",
+   "en": "Age is just a number.",
+   "gloss": "age (kaç yaşındasın = how old are you)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "____ eder misiniz?",
+   "answer": "Tekrar",
+   "en": "Could you repeat that?",
+   "gloss": "again (tekrar eder misiniz = could you repeat)"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "____ gün kalacağım.",
+   "answer": "Üç",
+   "en": "I'll stay three days.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "____ dilerim, anlamadım.",
+   "answer": "Özür",
+   "en": "Sorry, I didn't understand.",
+   "gloss": "apology (özür dilerim = I'm sorry)"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "____ yemek yiyelim.",
+   "answer": "Birlikte",
+   "en": "Let's eat together.",
+   "gloss": "together"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "Bu günü ____ unutmam.",
+   "answer": "asla",
+   "en": "I'll never forget this day.",
+   "gloss": "never"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "____ veriyorum, yarın gelirim.",
+   "answer": "Söz",
+   "en": "I promise, I'll come tomorrow.",
+   "gloss": "word; promise (söz veriyorum = I promise)"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "Bu güzel bir ____!",
+   "answer": "haber",
+   "en": "That's good news!",
+   "gloss": "news (haberin var mı = do you know about it)"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "____ ben de yeni geldim.",
+   "answer": "Aslında",
+   "en": "Actually, I just got here too.",
+   "gloss": "actually, in fact"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "Bana bir taksi ____.",
+   "answer": "lazım",
+   "en": "I need a taxi.",
+   "gloss": "needed, necessary (gitmem lazım = I have to go)"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "____ katta bir market var.",
+   "answer": "Alt",
+   "en": "There's a shop downstairs.",
+   "gloss": "bottom, underside (altında = under; alt kat = downstairs)"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "Çay mı istersin, ____ kahve mi?",
+   "answer": "yoksa",
+   "en": "Do you want tea, or coffee?",
+   "gloss": "or else, otherwise; or (in questions)"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "____ gelin, lütfen.",
+   "answer": "İçeri",
+   "en": "Please come in.",
+   "gloss": "in, inside (içeri gel = come in)"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "Erkek ____ mi, kız kardeş mi?",
+   "answer": "kardeş",
+   "en": "A brother or a sister?",
+   "gloss": "sibling (erkek kardeş = brother)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "____ görüşmek üzere!",
+   "answer": "Yine",
+   "en": "Hope to see you again!",
+   "gloss": "again; still, anyway"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "Seninle tekrar ____ isterim.",
+   "answer": "görüşmek",
+   "en": "I'd love to see you again.",
+   "gloss": "to meet, see each other (görüşürüz = see you)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "____ bu çok güzel.",
+   "answer": "Bence",
+   "en": "I think this is really nice.",
+   "gloss": "in my opinion, I think"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "____ kardeşim Ankara'da.",
+   "answer": "Erkek",
+   "en": "My brother is in Ankara.",
+   "gloss": "man, male; boy"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ bir gün oldu.",
+   "answer": "Uzun",
+   "en": "It's been a long day.",
+   "gloss": "long; tall"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "____ ol, çok naziksin.",
+   "answer": "Sağ",
+   "en": "Thanks, that's very kind of you.",
+   "gloss": "right (side); alive (sağ ol = thanks)"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "____ çok tatlı!",
+   "answer": "Bebek",
+   "en": "The baby is so cute!",
+   "gloss": "baby"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "Ben ____ biliyordum.",
+   "answer": "zaten",
+   "en": "I already knew.",
+   "gloss": "already; anyway, in any case"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "____ çağırır mısınız?",
+   "answer": "Polis",
+   "en": "Could you call the police?",
+   "gloss": "police, police officer"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "____ hafta görüşürüz.",
+   "answer": "Gelecek",
+   "en": "See you next week.",
+   "gloss": "next, coming; future (noun)"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "Türkçe ____ istiyorum.",
+   "answer": "öğrenmek",
+   "en": "I want to learn Turkish.",
+   "gloss": "to learn (öğren-)"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "____ gün buradayım.",
+   "answer": "Birkaç",
+   "en": "I'm here for a few days.",
+   "gloss": "a few, several"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "____ olarak ne var?",
+   "answer": "Tatlı",
+   "en": "What do you have for dessert?",
+   "gloss": "sweet; cute; dessert (noun)"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "____ çok yüksek, kısar mısın?",
+   "answer": "Ses",
+   "en": "It's too loud, can you turn it down?",
+   "gloss": "voice, sound"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "Şifreyi ____ çok kolay.",
+   "answer": "unutmak",
+   "en": "It's very easy to forget the password.",
+   "gloss": "to forget (unut-)"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "Seni ____ güzel.",
+   "answer": "tanımak",
+   "en": "It's nice to get to know you.",
+   "gloss": "to know (a person), recognize (tanı-)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "Bu ____ sonu ne yapıyorsun?",
+   "answer": "hafta",
+   "en": "What are you doing this weekend?",
+   "gloss": "week (hafta sonu = weekend)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "____ iyi değilim.",
+   "answer": "Pek",
+   "en": "I'm not so good.",
+   "gloss": "very; (with negative) not really"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "____ almaz bir manzara!",
+   "answer": "Akıl",
+   "en": "An unbelievable view!",
+   "gloss": "mind, reason (aklıma geldi = it occurred to me)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "____ numaran ne?",
+   "answer": "Telefon",
+   "en": "What's your phone number?",
+   "gloss": "phone"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "Bu çok iyi bir ____!",
+   "answer": "fikir",
+   "en": "That's a really good idea!",
+   "gloss": "idea, opinion (bence iyi fikir)"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "Bu konuyla ____ bir sorum var.",
+   "answer": "ilgili",
+   "en": "I have a question about this.",
+   "gloss": "related, about; interested"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "İki ____ simit, lütfen.",
+   "answer": "tane",
+   "en": "Two simits, please.",
+   "gloss": "piece; counter word (iki tane = two of them)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "Ne kadar ____ kalacaksın?",
+   "answer": "süre",
+   "en": "How long will you stay?",
+   "gloss": "period, length of time (ne kadar süre = how long)"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "Bu çok ____ bir bina.",
+   "answer": "eski",
+   "en": "This is a very old building.",
+   "gloss": "old (things, not people); former"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____ açık mı?",
+   "answer": "Kapı",
+   "en": "Is the door open?",
+   "gloss": "door, gate"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "____ boy bir pizza, lütfen.",
+   "answer": "Orta",
+   "en": "A medium pizza, please.",
+   "gloss": "middle, medium (ortada = in the middle)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "Burada İngilizce bilen ____ var mı?",
+   "answer": "doktor",
+   "en": "Is there a doctor here who speaks English?",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "Bu ____ para?",
+   "answer": "kaç",
+   "en": "How much is this?",
+   "gloss": "how many, how much (kaç para = how much money)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "Seni ____ görmek güzel.",
+   "answer": "mutlu",
+   "en": "It's nice to see you happy.",
+   "gloss": "happy"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "Tavla güzel bir ____.",
+   "answer": "oyun",
+   "en": "Backgammon is a great game.",
+   "gloss": "game; play"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "Seninle vakit ____ çok güzel.",
+   "answer": "geçirmek",
+   "en": "It's lovely spending time with you.",
+   "gloss": "to spend (time); get over (geçir-)"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "____ eder misiniz?",
+   "answer": "Kontrol",
+   "en": "Could you check?",
+   "gloss": "check, control (kontrol etmek = to check)"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "Bir şişe ____, lütfen.",
+   "answer": "su",
+   "en": "A bottle of water, please.",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "Güzel ____ biraz pahalı.",
+   "answer": "fakat",
+   "en": "It's nice, but a bit pricey.",
+   "gloss": "but, however"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "____ kelimeleri anlamadım.",
+   "answer": "Bazı",
+   "en": "I didn't understand some words.",
+   "gloss": "some, certain (bazen = sometimes)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____ kapıdan inebilir miyim?",
+   "answer": "Ön",
+   "en": "Can I get off at the front door?",
+   "gloss": "front (önünde = in front of)"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "____ kapıdan girin.",
+   "answer": "Arka",
+   "en": "Go in through the back door.",
+   "gloss": "back, rear (arkasında = behind)"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "O zaman ____ görüşürüz!",
+   "answer": "yarın",
+   "en": "See you tomorrow, then!",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "Bunu ____ denemelisin!",
+   "answer": "kesinlikle",
+   "en": "You definitely have to try this!",
+   "gloss": "definitely, absolutely"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "Bu ____ boş musun?",
+   "answer": "akşam",
+   "en": "Are you free this evening?",
+   "gloss": "evening (iyi akşamlar = good evening)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "Ekmeği ____ için bıçak var mı?",
+   "answer": "kesmek",
+   "en": "Is there a knife to cut the bread?",
+   "gloss": "to cut (kes-)"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "____ lira yeter mi?",
+   "answer": "Yüz",
+   "en": "Is a hundred lira enough?",
+   "gloss": "hundred; also face (noun)"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "Henüz ____ vermedim.",
+   "answer": "karar",
+   "en": "I haven't decided yet.",
+   "gloss": "decision (karar vermek = to decide)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "Para ____ kolay değil.",
+   "answer": "kazanmak",
+   "en": "Earning money isn't easy.",
+   "gloss": "to win; earn (kazan-)"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "Bu ayakkabı çok ____.",
+   "answer": "rahat",
+   "en": "These shoes are very comfortable.",
+   "gloss": "comfortable, at ease (rahat ol = relax)"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "Market saat kaça kadar ____?",
+   "answer": "açık",
+   "en": "Until what time is the shop open?",
+   "gloss": "open; light (color); clear"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Tavla ____ ister misin?",
+   "answer": "oynamak",
+   "en": "Do you want to play backgammon?",
+   "gloss": "to play (oyna-)"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "____ et, yer ıslak.",
+   "answer": "Dikkat",
+   "en": "Careful, the floor is wet.",
+   "gloss": "attention, care (dikkat et = be careful)"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "Kredi kartı ____ ediyor musunuz?",
+   "answer": "kabul",
+   "en": "Do you accept credit cards?",
+   "gloss": "acceptance (kabul etmek = to accept)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "____ bu kadar gülüyorsun?",
+   "answer": "Niye",
+   "en": "Why are you laughing so much?",
+   "gloss": "why (spoken, like neden)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "____ kaçta bitiyor?",
+   "answer": "Okul",
+   "en": "What time does school finish?",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "Bu kadar ____, teşekkürler.",
+   "answer": "yeter",
+   "en": "That's enough, thanks.",
+   "gloss": "it's enough, that's enough (yetmek)"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "____ otobüse bindim.",
+   "answer": "Yanlış",
+   "en": "I got on the wrong bus.",
+   "gloss": "wrong, mistaken"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "____, çok sıcak!",
+   "answer": "Aman",
+   "en": "Oh, it's so hot!",
+   "gloss": "oh!, oh dear; please (aman dikkat = be careful)"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "____ kabul ediyor musunuz?",
+   "answer": "Dolar",
+   "en": "Do you take dollars?",
+   "gloss": "dollar"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "Bir ____ daha söyler misiniz?",
+   "answer": "kez",
+   "en": "Could you say it one more time?",
+   "gloss": "time, occurrence (ilk kez = for the first time)"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "____, hiç sorun değil.",
+   "answer": "Elbette",
+   "en": "Of course, no problem at all.",
+   "gloss": "of course, certainly"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "Güzel bir ____.",
+   "answer": "isim",
+   "en": "That's a lovely name.",
+   "gloss": "name (ismim = my name)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "Saat beş ____ gelirim.",
+   "answer": "falan",
+   "en": "I'll come around five or so.",
+   "gloss": "and so on, or something (spoken filler)"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "____ ucuz hem lezzetli.",
+   "answer": "Hem",
+   "en": "Both cheap and tasty.",
+   "gloss": "both; also (hem ... hem = both ... and)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "Bir ____ sorabilir miyim?",
+   "answer": "soru",
+   "en": "May I ask a question?",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "____ mı seyahat ediyorsun?",
+   "answer": "Yalnız",
+   "en": "Are you traveling alone?",
+   "gloss": "alone; lonely; only"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "İlk görüşte ____!",
+   "answer": "aşk",
+   "en": "Love at first sight!",
+   "gloss": "love (romantic)"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "Bugün ____ bir gün.",
+   "answer": "özel",
+   "en": "Today is a special day.",
+   "gloss": "special; private"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Bugün ____ nasıl?",
+   "answer": "hava",
+   "en": "What's the weather like today?",
+   "gloss": "weather; air"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "____, metro nerede?",
+   "answer": "Affedersiniz",
+   "en": "Excuse me, where's the metro?",
+   "gloss": "excuse me, sorry (affetmek, to forgive)"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "Buraya ____ mı?",
+   "answer": "uzak",
+   "en": "Is it far from here?",
+   "gloss": "far, distant"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "Kırk iki ____ var mı?",
+   "answer": "numara",
+   "en": "Do you have a size 42?",
+   "gloss": "number; size (shoes)"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "____ oldu, gitmem lazım.",
+   "answer": "Geç",
+   "en": "It's late, I have to go.",
+   "gloss": "late (geç kaldım = I'm late)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "____ otobüs merkeze gidiyor?",
+   "answer": "Hangi",
+   "en": "Which bus goes to the center?",
+   "gloss": "which"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "Bu mahalle çok ____.",
+   "answer": "sakin",
+   "en": "This neighborhood is very quiet.",
+   "gloss": "calm, quiet"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "____ etme, her şey yolunda.",
+   "answer": "Merak",
+   "en": "Don't worry, everything's fine.",
+   "gloss": "curiosity; worry (merak etme = don't worry)"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Bunu ____ istiyorum.",
+   "answer": "denemek",
+   "en": "I'd like to try this on.",
+   "gloss": "to try, try on (dene-)"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Burada ____ var mı?",
+   "answer": "sıra",
+   "en": "Is there a line here?",
+   "gloss": "line, queue; turn (sıra sizde = your turn)"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "____ kahvaltı da dahil.",
+   "answer": "Ayrıca",
+   "en": "Breakfast is also included.",
+   "gloss": "also, besides, in addition"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "____ var, acele etme.",
+   "answer": "Vakit",
+   "en": "There's time, don't rush.",
+   "gloss": "time (vaktin var mı = do you have time)"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "Pazartesiden ____ buradayım.",
+   "answer": "beri",
+   "en": "I've been here since Monday.",
+   "gloss": "since (o zamandan beri = since then)"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "____ erken kalkarım.",
+   "answer": "Sabah",
+   "en": "I get up early in the morning.",
+   "gloss": "morning (sabahleyin = in the morning)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "Oraya ____ ne kadar sürer?",
+   "answer": "yürümek",
+   "en": "How long does it take to walk there?",
+   "gloss": "to walk (yürü-)"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "Bir ____ ekmek alabilir miyim?",
+   "answer": "parça",
+   "en": "Can I have a piece of bread?",
+   "gloss": "piece, part"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "____ çok yürüdük.",
+   "answer": "Dün",
+   "en": "We walked a lot yesterday.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "Mesajıma ____ vermedi.",
+   "answer": "cevap",
+   "en": "He didn't answer my message.",
+   "gloss": "answer, reply"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "____ misin? İnanamıyorum!",
+   "answer": "Ciddi",
+   "en": "Are you serious? I can't believe it!",
+   "gloss": "serious (ciddi misin = are you serious)"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "____ merkezi uzak mı?",
+   "answer": "Şehir",
+   "en": "Is the city center far?",
+   "gloss": "city"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "Gelecek ____ geri döneceğim.",
+   "answer": "ay",
+   "en": "I'll be back next month.",
+   "gloss": "month; moon"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "Akşam film ____ ister misin?",
+   "answer": "izlemek",
+   "en": "Do you want to watch a movie tonight?",
+   "gloss": "to watch (izle-)"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "____ ne, biliyor musun?",
+   "answer": "Sebep",
+   "en": "Do you know the reason?",
+   "gloss": "reason, cause"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "Bu kadar para ____ mi?",
+   "answer": "yeterli",
+   "en": "Is this much money enough?",
+   "gloss": "enough, sufficient"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "Bu ____ çok güzel.",
+   "answer": "film",
+   "en": "This movie is very good.",
+   "gloss": "movie, film"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "Çok ____ görünüyorsun.",
+   "answer": "genç",
+   "en": "You look very young.",
+   "gloss": "young; young person (noun)"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "Ben ____ iniyorum.",
+   "answer": "aşağı",
+   "en": "I'm going downstairs.",
+   "gloss": "down, downstairs (aşağıda = below)"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "____ yıl Antalya'ya gittim.",
+   "answer": "Geçen",
+   "en": "I went to Antalya last year.",
+   "gloss": "last, past (geçen hafta = last week)"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "____ dakikaya oradayım.",
+   "answer": "Beş",
+   "en": "I'll be there in five minutes.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____ yaparsam düzelt, lütfen.",
+   "answer": "Hata",
+   "en": "Correct me if I make a mistake, please.",
+   "gloss": "mistake, error (benim hatam = my fault)"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "Cumartesi bir ____ var.",
+   "answer": "parti",
+   "en": "There's a party on Saturday.",
+   "gloss": "party"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "____ gelsin, usta!",
+   "answer": "Kolay",
+   "en": "Hope the work goes well, boss!",
+   "gloss": "easy (kolay gelsin = hope your work goes easy)"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "____ yağmur yağacak.",
+   "answer": "Sanki",
+   "en": "It looks like it's going to rain.",
+   "gloss": "as if, it's like"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "____ olabilir miyim?",
+   "answer": "Yardımcı",
+   "en": "Can I help you?",
+   "gloss": "helpful; assistant (noun)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "Bugün ____ yarın gelirim.",
+   "answer": "veya",
+   "en": "I'll come today or tomorrow.",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "Kitap ____ en sevdiğim şey.",
+   "answer": "okumak",
+   "en": "Reading books is my favorite thing.",
+   "gloss": "to read; study (oku-)"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "____ için bir sebep yok.",
+   "answer": "Endişelenmek",
+   "en": "There's no reason to worry.",
+   "gloss": "to worry (endişelen-)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "Kahve ____ çay içelim.",
+   "answer": "yerine",
+   "en": "Let's have tea instead of coffee.",
+   "gloss": "instead of"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "____ gel, otobüs geldi!",
+   "answer": "Çabuk",
+   "en": "Come quick, the bus is here!",
+   "gloss": "quick, quickly"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "Hafta sonu için bir ____ yapalım.",
+   "answer": "plan",
+   "en": "Let's make a plan for the weekend.",
+   "gloss": "plan"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "____ kişilik bir masa, lütfen.",
+   "answer": "Dört",
+   "en": "A table for four, please.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "____ unuttum, özür dilerim!",
+   "answer": "Tamamen",
+   "en": "I completely forgot, sorry!",
+   "gloss": "completely, totally"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "____ iyi konuşuyorsun.",
+   "answer": "Oldukça",
+   "en": "You speak quite well.",
+   "gloss": "quite, rather"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "Bütün gün ____ yağmur yağdı.",
+   "answer": "boyunca",
+   "en": "It rained all day long.",
+   "gloss": "throughout, along (yol boyunca = along the way)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "Otel buraya ____ mı?",
+   "answer": "yakın",
+   "en": "Is the hotel close to here?",
+   "gloss": "near, close (yakında = soon; nearby)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "Bu ____ çok komik.",
+   "answer": "hikâye",
+   "en": "This story is really funny.",
+   "gloss": "story (also written hikaye)"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "____, önemli değil.",
+   "answer": "Neyse",
+   "en": "Anyway, it's not important.",
+   "gloss": "anyway, whatever; never mind"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Bu ____ çok güzel.",
+   "answer": "kitap",
+   "en": "This book is very good.",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "Daha fazla ____ alabilir miyim?",
+   "answer": "bilgi",
+   "en": "Can I get more information?",
+   "gloss": "information, knowledge"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____ gidelim mi?",
+   "answer": "Beraber",
+   "en": "Shall we go together?",
+   "gloss": "together (like birlikte)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "____ ısırır mı?",
+   "answer": "Köpek",
+   "en": "Does the dog bite?",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "Bu ____ ben ödüyorum.",
+   "answer": "sefer",
+   "en": "This time I'm paying.",
+   "gloss": "time, occasion; trip (bu sefer = this time)"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "Mehmet ____ burada mı?",
+   "answer": "Bey",
+   "en": "Is Mr. Mehmet here?",
+   "gloss": "Mr., sir (after a first name: Ahmet Bey)"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "Bir ____, lütfen.",
+   "answer": "saniye",
+   "en": "Just a second, please.",
+   "gloss": "second (bir saniye = just a second)"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "____ önemli değil, eğlendik.",
+   "answer": "Sonuç",
+   "en": "The result doesn't matter, we had fun.",
+   "gloss": "result (sonuçta = after all)"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "____ sağlığa iyi gelir.",
+   "answer": "Gülmek",
+   "en": "Laughing is good for your health.",
+   "gloss": "to laugh, smile (gül-)"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Bir şey ____ ister misiniz?",
+   "answer": "içmek",
+   "en": "Would you like something to drink?",
+   "gloss": "to drink; smoke (iç-)"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "____ kelimeleri unutuyorum.",
+   "answer": "Bazen",
+   "en": "Sometimes I forget words.",
+   "gloss": "sometimes"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "Erken ____ istiyorum.",
+   "answer": "uyumak",
+   "en": "I want to sleep early.",
+   "gloss": "to sleep (uyu-)"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "Çok ____ konuşuyorsunuz.",
+   "answer": "hızlı",
+   "en": "You're speaking very fast.",
+   "gloss": "fast, quick; quickly"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "____ yemek yemedim.",
+   "answer": "Henüz",
+   "en": "I haven't eaten yet.",
+   "gloss": "yet, still; just (henüz değil = not yet)"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "Çift kişilik ____ var mı?",
+   "answer": "yatak",
+   "en": "Is there a double bed?",
+   "gloss": "bed"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "Ne ____ müzik seversin?",
+   "answer": "tür",
+   "en": "What kind of music do you like?",
+   "gloss": "kind, type, sort (ne tür = what kind)"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "____ bir soru olabilir ama...",
+   "answer": "Saçma",
+   "en": "This might be a silly question, but...",
+   "gloss": "silly, nonsense"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "Yemek gerçekten ____!",
+   "answer": "mükemmel",
+   "en": "The food is really perfect!",
+   "gloss": "perfect, excellent"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "____ geç kalacağım.",
+   "answer": "Muhtemelen",
+   "en": "I'll probably be late.",
+   "gloss": "probably"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "____ geldik, az kaldı.",
+   "answer": "Neredeyse",
+   "en": "We're almost there, not far now.",
+   "gloss": "almost, nearly"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "İşi ____ üzereyim.",
+   "answer": "bitirmek",
+   "en": "I'm about to finish work.",
+   "gloss": "to finish (bitir-)"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "____ mı? Ben acı sevmem.",
+   "answer": "Acı",
+   "en": "Is it spicy? I don't like spicy food.",
+   "gloss": "spicy, hot; bitter; pain (noun)"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "En sevdiğin ____ hangisi?",
+   "answer": "takım",
+   "en": "What's your favorite team?",
+   "gloss": "team; set"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "Hadi, ____ başlayalım.",
+   "answer": "yeniden",
+   "en": "Come on, let's start again.",
+   "gloss": "again, anew"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "____ sokaktan sola dönün.",
+   "answer": "İkinci",
+   "en": "Turn left at the second street.",
+   "gloss": "second (ordinal)"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "____, çok güzel!",
+   "answer": "Vay",
+   "en": "Wow, so beautiful!",
+   "gloss": "wow, oh (vay be = wow)"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "____ bir ses var.",
+   "answer": "Garip",
+   "en": "There's a strange noise.",
+   "gloss": "strange, odd"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "Bu masa ____ mu?",
+   "answer": "boş",
+   "en": "Is this table free?",
+   "gloss": "empty, free, vacant"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "____ etmeyi sever misin?",
+   "answer": "Dans",
+   "en": "Do you like dancing?",
+   "gloss": "dance (dans etmek = to dance)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Akşamları ____ için nereye gidilir?",
+   "answer": "eğlence",
+   "en": "Where do people go for fun at night?",
+   "gloss": "fun, entertainment"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "Bu ____ çok güzel.",
+   "answer": "şarkı",
+   "en": "This song is beautiful.",
+   "gloss": "song (şarkı söylemek = to sing)"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "____ çıkabilir miyiz?",
+   "answer": "Yukarı",
+   "en": "Can we go up?",
+   "gloss": "up, upstairs (yukarıda = above)"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "____ yapıyorum, merak etme!",
+   "answer": "Şaka",
+   "en": "I'm kidding, don't worry!",
+   "gloss": "joke (şaka yapıyorum = I'm kidding)"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "Bir ____ daha, lütfen.",
+   "answer": "kere",
+   "en": "One more time, please.",
+   "gloss": "time, occurrence (bir kere = once)"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "____ etme, zaman var.",
+   "answer": "Acele",
+   "en": "Don't rush, there's time.",
+   "gloss": "hurry, rush (acelem var = I'm in a hurry)"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "Bir ____ sorum var.",
+   "answer": "sürü",
+   "en": "I have lots of questions.",
+   "gloss": "herd; (bir sürü) lots of"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "Kartla ____ istiyorum.",
+   "answer": "ödemek",
+   "en": "I'd like to pay by card.",
+   "gloss": "to pay (öde-)"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "Sana ____ atarım.",
+   "answer": "mesaj",
+   "en": "I'll text you.",
+   "gloss": "message, text"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "____ mısın? Yemek hazır.",
+   "answer": "Aç",
+   "en": "Are you hungry? Food's ready.",
+   "gloss": "hungry; also \"open!\" (açmak)"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "____ dakika sonra gelirim.",
+   "answer": "On",
+   "en": "I'll come in ten minutes.",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "Çok ____ birisin.",
+   "answer": "komik",
+   "en": "You're a really funny person.",
+   "gloss": "funny"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "Erken ____ istiyorum.",
+   "answer": "yatmak",
+   "en": "I want to go to bed early.",
+   "gloss": "to lie down; go to bed (yat-)"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "____ yanlış yerdeyim.",
+   "answer": "Galiba",
+   "en": "I think I'm in the wrong place.",
+   "gloss": "I guess, probably"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "____, beni duyuyor musun?",
+   "answer": "Alo",
+   "en": "Hello, can you hear me?",
+   "gloss": "hello (on the phone)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____ misin sen?",
+   "answer": "Deli",
+   "en": "Are you crazy?",
+   "gloss": "crazy, mad"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "Ben de ____ oldum!",
+   "answer": "memnun",
+   "en": "Nice to meet you too!",
+   "gloss": "pleased, glad (memnun oldum = nice to meet you)"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "Bu ____ mi?",
+   "answer": "normal",
+   "en": "Is this normal?",
+   "gloss": "normal, regular"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "Sizin için ____ mu?",
+   "answer": "uygun",
+   "en": "Does that work for you?",
+   "gloss": "suitable, convenient; reasonably priced"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "____ bir mola verelim.",
+   "answer": "Kısa",
+   "en": "Let's take a short break.",
+   "gloss": "short"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "En yakın ____ nerede?",
+   "answer": "hastane",
+   "en": "Where's the nearest hospital?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "Saat ____ uygun mu?",
+   "answer": "altı",
+   "en": "Is six o'clock okay?",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "Müzik çok ____.",
+   "answer": "yüksek",
+   "en": "The music is too loud.",
+   "gloss": "high, tall; loud"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "Çok güzel, ____ mükemmel!",
+   "answer": "hatta",
+   "en": "It's lovely, perfect even!",
+   "gloss": "even; in fact"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "Bu ____ ne demek?",
+   "answer": "kelime",
+   "en": "What does this word mean?",
+   "gloss": "word"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "____ lira çok pahalı.",
+   "answer": "Bin",
+   "en": "A thousand lira is too expensive.",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "____ mısın? Geçmiş olsun.",
+   "answer": "Hasta",
+   "en": "Are you sick? Get well soon.",
+   "gloss": "sick, ill; patient (noun)"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "____ değil, belki.",
+   "answer": "Kesin",
+   "en": "It's not certain, maybe.",
+   "gloss": "certain, definite (kesin mi = is it certain)"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "____ bir oda istiyorum.",
+   "answer": "Sessiz",
+   "en": "I'd like a quiet room.",
+   "gloss": "quiet, silent"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "Bu koltuk ____ mu?",
+   "answer": "dolu",
+   "en": "Is this seat taken?",
+   "gloss": "full; busy, booked"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "Erken çıkalım, ____ trafik olmaz.",
+   "answer": "böylece",
+   "en": "Let's leave early, that way there's no traffic.",
+   "gloss": "so, thus, that way"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "____ yarın açık mı?",
+   "answer": "Acaba",
+   "en": "I wonder if it's open tomorrow?",
+   "gloss": "I wonder (softens a question)"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "Türkiye çok güzel bir ____.",
+   "answer": "ülke",
+   "en": "Turkey is a beautiful country.",
+   "gloss": "country"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "Çok ____ olsun!",
+   "answer": "geçmiş",
+   "en": "Get well soon!",
+   "gloss": "past (geçmiş olsun = get well soon)"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "____ yağmur yağıyor.",
+   "answer": "Sürekli",
+   "en": "It rains all the time.",
+   "gloss": "constantly, all the time"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "____ çekebilir miyim?",
+   "answer": "Fotoğraf",
+   "en": "May I take a photo?",
+   "gloss": "photo (fotoğraf çekmek = to take a photo)"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "____ öyle, katılıyorum!",
+   "answer": "Aynen",
+   "en": "Exactly, I agree!",
+   "gloss": "exactly, right (spoken agreement)"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "____ bir tat var.",
+   "answer": "Tuhaf",
+   "en": "It tastes strange.",
+   "gloss": "strange, weird"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "____ et, kim geldi!",
+   "answer": "Tahmin",
+   "en": "Guess who's here!",
+   "gloss": "guess, estimate (tahmin et = guess)"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "Trafik bugün ____.",
+   "answer": "korkunç",
+   "en": "The traffic is terrible today.",
+   "gloss": "terrible, awful"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "____ içmiyorum, teşekkürler.",
+   "answer": "İçki",
+   "en": "I don't drink, thank you.",
+   "gloss": "alcoholic drink"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Bu ____ mü?",
+   "answer": "mümkün",
+   "en": "Is this possible?",
+   "gloss": "possible (mümkün mü = is it possible)"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "____ peynir var mı?",
+   "answer": "Beyaz",
+   "en": "Do you have white cheese?",
+   "gloss": "white"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "Ne tür ____ dinlersin?",
+   "answer": "müzik",
+   "en": "What kind of music do you listen to?",
+   "gloss": "music"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "Daha ____ konuşur musunuz?",
+   "answer": "yavaş",
+   "en": "Could you speak more slowly?",
+   "gloss": "slow; slowly (yavaş yavaş = little by little)"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "____! İyi uyudun mu?",
+   "answer": "Günaydın",
+   "en": "Good morning! Did you sleep well?",
+   "gloss": "good morning"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "____ kaçta iniyor?",
+   "answer": "Uçak",
+   "en": "What time does the plane land?",
+   "gloss": "airplane"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "Bu ____ nereye çıkıyor?",
+   "answer": "sokak",
+   "en": "Where does this street lead?",
+   "gloss": "street"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "Henüz ____ değil.",
+   "answer": "belli",
+   "en": "It's not certain yet.",
+   "gloss": "clear, obvious; certain (belli değil = not sure yet)"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "____ buraya yakın.",
+   "answer": "Ofis",
+   "en": "The office is close to here.",
+   "gloss": "office"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Bugün ____ bir gündü.",
+   "answer": "berbat",
+   "en": "Today was an awful day.",
+   "gloss": "awful, terrible"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "____ ol, yol kaygan.",
+   "answer": "Dikkatli",
+   "en": "Be careful, the road is slippery.",
+   "gloss": "careful (dikkatli ol = be careful)"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "____ bir taksi durağı var.",
+   "answer": "Şurada",
+   "en": "There's a taxi stand over there.",
+   "gloss": "over there, right there (pointing)"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____ yine görüşürüz!",
+   "answer": "Yakında",
+   "en": "See you again soon!",
+   "gloss": "soon; nearby"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "____ kaçta başlıyor?",
+   "answer": "Ders",
+   "en": "What time does class start?",
+   "gloss": "lesson, class"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "Ne ____ lazım?",
+   "answer": "giymek",
+   "en": "What should I wear?",
+   "gloss": "to wear, put on (giy-)"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "____ gidin, sonra sağa dönün.",
+   "answer": "Şöyle",
+   "en": "Go this way, then turn right.",
+   "gloss": "like this, this way (şöyle bir = sort of)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "____ çok temiz.",
+   "answer": "Deniz",
+   "en": "The sea is very clean.",
+   "gloss": "sea"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "____ yapmayı severim.",
+   "answer": "Resim",
+   "en": "I like painting.",
+   "gloss": "picture, painting; photo"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "Evcil ____ sever misin?",
+   "answer": "hayvan",
+   "en": "Do you like pets?",
+   "gloss": "animal"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "____ havlu alabilir miyim?",
+   "answer": "Temiz",
+   "en": "Could I get a clean towel?",
+   "gloss": "clean"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "____ kesimi ne kadar?",
+   "answer": "Saç",
+   "en": "How much is a haircut?",
+   "gloss": "hair"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "____ kırmızı, bekle!",
+   "answer": "Işık",
+   "en": "The light's red, wait!",
+   "gloss": "light; traffic light"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "Annem ____, babam doktor.",
+   "answer": "avukat",
+   "en": "My mom is a lawyer, my dad is a doctor.",
+   "gloss": "lawyer"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "____ içmek ister misin?",
+   "answer": "Kahve",
+   "en": "Do you want to get a coffee?",
+   "gloss": "coffee (Türk kahvesi = Turkish coffee)"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "Bu senin için küçük bir ____.",
+   "answer": "hediye",
+   "en": "This is a little gift for you.",
+   "gloss": "gift, present"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "Görmeye ____ mi?",
+   "answer": "değer",
+   "en": "Is it worth seeing?",
+   "gloss": "value, worth (değer mi = is it worth it)"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "____ taze mi?",
+   "answer": "Balık",
+   "en": "Is the fish fresh?",
+   "gloss": "fish"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "İki kişilik bir ____, lütfen.",
+   "answer": "masa",
+   "en": "A table for two, please.",
+   "gloss": "table"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "____ resepsiyonda mı?",
+   "answer": "Anahtar",
+   "en": "Is the key at reception?",
+   "gloss": "key"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____ istasyonu nerede?",
+   "answer": "Tren",
+   "en": "Where's the train station?",
+   "gloss": "train"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____ ne tarafta?",
+   "answer": "Tuvalet",
+   "en": "Which way is the restroom?",
+   "gloss": "toilet, restroom"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "____ alabilir miyiz?",
+   "answer": "Hesap",
+   "en": "Could we get the check?",
+   "gloss": "bill, check; account"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "____, bu otobüs Kadıköy'e gider mi?",
+   "answer": "Abi",
+   "en": "Excuse me, does this bus go to Kadıköy?",
+   "gloss": "older brother; friendly \"bro\" for an older man"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "Saat ____ uygun mu?",
+   "answer": "sekiz",
+   "en": "Is eight o'clock okay?",
+   "gloss": "eight"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "____ tarafta, bankanın yanında.",
+   "answer": "Sol",
+   "en": "On the left, next to the bank.",
+   "gloss": "left (sola = to the left)"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "____ ister misiniz?",
+   "answer": "Çay",
+   "en": "Would you like some tea?",
+   "gloss": "tea"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "____ ederim, ne demek!",
+   "answer": "Rica",
+   "en": "You're welcome, not at all!",
+   "gloss": "request (rica ederim = you're welcome)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "____ nereden alınıyor?",
+   "answer": "Bilet",
+   "en": "Where do you buy tickets?",
+   "gloss": "ticket"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "Kaç ____ konuşuyorsun?",
+   "answer": "dil",
+   "en": "How many languages do you speak?",
+   "gloss": "language; tongue"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "____ durağı nerede?",
+   "answer": "Otobüs",
+   "en": "Where's the bus stop?",
+   "gloss": "bus"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "____ için buradayım.",
+   "answer": "Tatil",
+   "en": "I'm here on vacation.",
+   "gloss": "vacation, holiday"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "____ başında bir fırın var.",
+   "answer": "Köşe",
+   "en": "There's a bakery on the corner.",
+   "gloss": "corner"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "Çok ____ görünüyorsun.",
+   "answer": "yorgun",
+   "en": "You look very tired.",
+   "gloss": "tired"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "____ saat kaçta?",
+   "answer": "Kahvaltı",
+   "en": "What time is breakfast?",
+   "gloss": "breakfast"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "____ numaralı odadayım.",
+   "answer": "Dokuz",
+   "en": "I'm in room nine.",
+   "gloss": "nine"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "____ durağı nerede?",
+   "answer": "Taksi",
+   "en": "Where's the taxi stand?",
+   "gloss": "taxi"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "Bu biraz ____.",
+   "answer": "pahalı",
+   "en": "This is a bit expensive.",
+   "gloss": "expensive"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "____ yarın gelemem.",
+   "answer": "Maalesef",
+   "en": "Unfortunately, I can't come tomorrow.",
+   "gloss": "unfortunately"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "____ buraya uzak mı?",
+   "answer": "İstasyon",
+   "en": "Is the station far from here?",
+   "gloss": "station"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "Daha ____ bir şey var mı?",
+   "answer": "ucuz",
+   "en": "Is there something cheaper?",
+   "gloss": "cheap, inexpensive"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "Biraz daha ____ alabilir miyim?",
+   "answer": "ekmek",
+   "en": "Could I have a bit more bread?",
+   "gloss": "bread"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "Yakınlarda iyi bir ____ var mı?",
+   "answer": "restoran",
+   "en": "Is there a good restaurant nearby?",
+   "gloss": "restaurant (also lokanta)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "____ lira, değil mi?",
+   "answer": "Yirmi",
+   "en": "Twenty lira, right?",
+   "gloss": "twenty"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "____ biliyor musunuz?",
+   "answer": "İngilizce",
+   "en": "Do you speak English?",
+   "gloss": "English (the language)"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "____ ne kadar?",
+   "answer": "Fiyat",
+   "en": "What's the price?",
+   "gloss": "price"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "____ şehre uzak mı?",
+   "answer": "Havaalanı",
+   "en": "Is the airport far from the city?",
+   "gloss": "airport (also havalimanı)"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "Yarın hava güzel olur ____.",
+   "answer": "inşallah",
+   "en": "Hopefully the weather will be nice tomorrow.",
+   "gloss": "hopefully, God willing"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "____ olsun, buyurun!",
+   "answer": "Afiyet",
+   "en": "Enjoy your meal, help yourself!",
+   "gloss": "good health (afiyet olsun = enjoy your meal)"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "____ çok güzel bir dil.",
+   "answer": "Türkçe",
+   "en": "Turkish is a beautiful language.",
+   "gloss": "Turkish (the language)"
+  }
+ ]
+}

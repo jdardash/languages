@@ -1,0 +1,1109 @@
+{
+ "language": "turkish",
+ "label": "Turkish",
+ "bcp47": "tr-TR",
+ "resources": [
+  {
+   "label": "FSI Turkish Basic Course, Volume 1 - public domain, with audio",
+   "url": "https://www.livelingua.com/course/fsi/Turkish_Basic_Course_(Volume_1)",
+   "kind": "listening"
+  },
+  {
+   "label": "BBC Türkçe - news to read once past the basics",
+   "url": "https://www.bbc.com/turkce",
+   "kind": "reading"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Complete Turkish - Pollard and Pollard (Teach Yourself)",
+  "free": "FSI Turkish Basic Course"
+ },
+ "fsiHours": 1760,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello, how are you?",
+   "target": "Merhaba, nasılsınız?",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-1.mp3",
+   "promptAudio": "audio/turkish/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "I'm fine, thank you. How are you?",
+   "target": "İyiyim, teşekkür ederim. Siz nasılsınız?",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-2.mp3",
+   "promptAudio": "audio/turkish/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "Good morning!",
+   "target": "Günaydın!",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-3.mp3",
+   "promptAudio": "audio/turkish/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Nice to meet you.",
+   "target": "Tanıştığımıza memnun oldum.",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-4.mp3",
+   "promptAudio": "audio/turkish/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "What's your name?",
+   "target": "Adınız ne?",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-5.mp3",
+   "promptAudio": "audio/turkish/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "Where are you from?",
+   "target": "Nerelisiniz?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/turkish/t-6.mp3",
+   "promptAudio": "audio/turkish/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "How was your day?",
+   "target": "Gününüz nasıl geçti?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/turkish/t-7.mp3",
+   "promptAudio": "audio/turkish/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Glad to be here (the reply to \"welcome\").",
+   "target": "Hoş bulduk!",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-8.mp3",
+   "promptAudio": "audio/turkish/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Hope your work goes well (to someone working).",
+   "target": "Kolay gelsin!",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-9.mp3",
+   "promptAudio": "audio/turkish/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Goodbye, see you!",
+   "target": "Hoşça kalın, görüşürüz!",
+   "topic": "greetings",
+   "audio": "audio/turkish/t-10.mp3",
+   "promptAudio": "audio/turkish/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Could you speak a bit more slowly, please?",
+   "target": "Biraz daha yavaş konuşur musunuz, lütfen?",
+   "topic": "learning",
+   "audio": "audio/turkish/t-11.mp3",
+   "promptAudio": "audio/turkish/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that again?",
+   "target": "Tekrar eder misiniz?",
+   "topic": "learning",
+   "audio": "audio/turkish/t-12.mp3",
+   "promptAudio": "audio/turkish/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does \"kolay gelsin\" mean?",
+   "target": "\"Kolay gelsin\" ne demek?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/turkish/t-13.mp3",
+   "promptAudio": "audio/turkish/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say \"awkward\" in Turkish?",
+   "target": "Türkçede \"awkward\" nasıl denir?",
+   "topic": "learning",
+   "audio": "audio/turkish/t-14.mp3",
+   "promptAudio": "audio/turkish/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Turkish so I can talk with you.",
+   "target": "Sizinle konuşabilmek için Türkçe öğreniyorum.",
+   "topic": "learning",
+   "audio": "audio/turkish/t-15.mp3",
+   "promptAudio": "audio/turkish/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "Please correct me if I make a mistake.",
+   "target": "Hata yaparsam lütfen düzeltin.",
+   "topic": "learning",
+   "audio": "audio/turkish/t-16.mp3",
+   "promptAudio": "audio/turkish/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I only understood a little.",
+   "target": "Sadece biraz anladım.",
+   "topic": "learning",
+   "audio": "audio/turkish/t-17.mp3",
+   "promptAudio": "audio/turkish/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Sorry, I didn't understand.",
+   "target": "Pardon, anlamadım.",
+   "topic": "learning",
+   "audio": "audio/turkish/t-18.mp3",
+   "promptAudio": "audio/turkish/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Did I say it right?",
+   "target": "Doğru söyledim mi?",
+   "topic": "learning",
+   "audio": "audio/turkish/t-19.mp3",
+   "promptAudio": "audio/turkish/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "What's this called in Turkish?",
+   "target": "Bunun Türkçesi ne?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/turkish/t-20.mp3",
+   "promptAudio": "audio/turkish/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm American.",
+   "target": "Amerikalıyım.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-21.mp3",
+   "promptAudio": "audio/turkish/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I live in California.",
+   "target": "Kaliforniya'da yaşıyorum.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-22.mp3",
+   "promptAudio": "audio/turkish/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I work in tech.",
+   "target": "Teknoloji sektöründe çalışıyorum.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-23.mp3",
+   "promptAudio": "audio/turkish/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "In my free time, I like to read.",
+   "target": "Boş zamanlarımda kitap okumayı severim.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-24.mp3",
+   "promptAudio": "audio/turkish/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "This is my first time in Turkey.",
+   "target": "Türkiye'ye ilk kez geliyorum.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-25.mp3",
+   "promptAudio": "audio/turkish/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I'm on vacation for two weeks.",
+   "target": "İki haftalığına tatildeyim.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-26.mp3",
+   "promptAudio": "audio/turkish/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I'm traveling alone.",
+   "target": "Yalnız seyahat ediyorum.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-27.mp3",
+   "promptAudio": "audio/turkish/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Do you have children?",
+   "target": "Çocuklarınız var mı?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/turkish/t-28.mp3",
+   "promptAudio": "audio/turkish/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "What do you do in your free time?",
+   "target": "Boş zamanlarınızda ne yaparsınız?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/turkish/t-29.mp3",
+   "promptAudio": "audio/turkish/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "I really love Turkish music.",
+   "target": "Türk müziğini çok seviyorum.",
+   "topic": "about-me",
+   "audio": "audio/turkish/t-30.mp3",
+   "promptAudio": "audio/turkish/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "What do you recommend?",
+   "target": "Ne tavsiye edersiniz?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/turkish/t-31.mp3",
+   "promptAudio": "audio/turkish/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "Could I have some water?",
+   "target": "Bir su alabilir miyim?",
+   "topic": "food",
+   "audio": "audio/turkish/t-32.mp3",
+   "promptAudio": "audio/turkish/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "I don't eat meat.",
+   "target": "Et yemiyorum.",
+   "topic": "food",
+   "audio": "audio/turkish/t-33.mp3",
+   "promptAudio": "audio/turkish/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Is this spicy?",
+   "target": "Bu acı mı?",
+   "topic": "food",
+   "audio": "audio/turkish/t-34.mp3",
+   "promptAudio": "audio/turkish/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "This is delicious!",
+   "target": "Bu çok lezzetli!",
+   "topic": "food",
+   "audio": "audio/turkish/t-35.mp3",
+   "promptAudio": "audio/turkish/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "What's in this dish?",
+   "target": "Bu yemeğin içinde ne var?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/turkish/t-36.mp3",
+   "promptAudio": "audio/turkish/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "Enjoy your meal!",
+   "target": "Afiyet olsun!",
+   "topic": "food",
+   "audio": "audio/turkish/t-37.mp3",
+   "promptAudio": "audio/turkish/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "What's your favorite Turkish dish?",
+   "target": "En sevdiğiniz Türk yemeği hangisi?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/turkish/t-38.mp3",
+   "promptAudio": "audio/turkish/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "The check, please.",
+   "target": "Hesap, lütfen.",
+   "topic": "food",
+   "audio": "audio/turkish/t-39.mp3",
+   "promptAudio": "audio/turkish/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "Bless your hands, it was wonderful (to the cook).",
+   "target": "Elinize sağlık, harikaydı.",
+   "topic": "food",
+   "audio": "audio/turkish/t-40.mp3",
+   "promptAudio": "audio/turkish/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where's the metro?",
+   "target": "Affedersiniz, metro nerede?",
+   "topic": "directions",
+   "audio": "audio/turkish/t-41.mp3",
+   "promptAudio": "audio/turkish/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How can I get to Taksim?",
+   "target": "Taksim'e nasıl gidebilirim?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/turkish/t-42.mp3",
+   "promptAudio": "audio/turkish/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "Buraya uzak mı?",
+   "topic": "directions",
+   "audio": "audio/turkish/t-43.mp3",
+   "promptAudio": "audio/turkish/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "What's the easiest way to get there?",
+   "target": "Oraya en kolay nasıl gidilir?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/turkish/t-44.mp3",
+   "promptAudio": "audio/turkish/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Go straight, then turn left.",
+   "target": "Düz gidin, sonra sola dönün.",
+   "topic": "directions",
+   "audio": "audio/turkish/t-45.mp3",
+   "promptAudio": "audio/turkish/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "It's on the right, next to the bank.",
+   "target": "Sağda, bankanın yanında.",
+   "topic": "directions",
+   "audio": "audio/turkish/t-46.mp3",
+   "promptAudio": "audio/turkish/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Which bus goes to the center?",
+   "target": "Hangi otobüs merkeze gidiyor?",
+   "topic": "directions",
+   "audio": "audio/turkish/t-47.mp3",
+   "promptAudio": "audio/turkish/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "I think I'm lost.",
+   "target": "Galiba kayboldum.",
+   "topic": "directions",
+   "audio": "audio/turkish/t-48.mp3",
+   "promptAudio": "audio/turkish/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Could you show me on the map?",
+   "target": "Haritada gösterebilir misiniz?",
+   "topic": "directions",
+   "audio": "audio/turkish/t-49.mp3",
+   "promptAudio": "audio/turkish/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Is there a pharmacy nearby?",
+   "target": "Yakınlarda eczane var mı?",
+   "topic": "directions",
+   "audio": "audio/turkish/t-50.mp3",
+   "promptAudio": "audio/turkish/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "Bu ne kadar?",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-51.mp3",
+   "promptAudio": "audio/turkish/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "I'm just looking, thanks.",
+   "target": "Sadece bakıyorum, teşekkürler.",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-52.mp3",
+   "promptAudio": "audio/turkish/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Do you have a bigger size?",
+   "target": "Daha büyük beden var mı?",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-53.mp3",
+   "promptAudio": "audio/turkish/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Can I try this on?",
+   "target": "Bunu deneyebilir miyim?",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-54.mp3",
+   "promptAudio": "audio/turkish/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "That's a bit expensive.",
+   "target": "Bu biraz pahalı.",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-55.mp3",
+   "promptAudio": "audio/turkish/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Could you give me a little discount?",
+   "target": "Biraz indirim yapar mısınız?",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-56.mp3",
+   "promptAudio": "audio/turkish/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Can I pay by card?",
+   "target": "Kartla ödeyebilir miyim?",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-57.mp3",
+   "promptAudio": "audio/turkish/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Which one would you recommend?",
+   "target": "Hangisini tavsiye edersiniz?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/turkish/t-58.mp3",
+   "promptAudio": "audio/turkish/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where do people buy souvenirs?",
+   "target": "Hediyelik eşya nereden alınır?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/turkish/t-59.mp3",
+   "promptAudio": "audio/turkish/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Could I have a bag?",
+   "target": "Poşet alabilir miyim?",
+   "topic": "shopping",
+   "audio": "audio/turkish/t-60.mp3",
+   "promptAudio": "audio/turkish/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "Excuse me, what time is it?",
+   "target": "Affedersiniz, saat kaç?",
+   "topic": "time",
+   "audio": "audio/turkish/t-61.mp3",
+   "promptAudio": "audio/turkish/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's half past three.",
+   "target": "Saat üç buçuk.",
+   "topic": "time",
+   "audio": "audio/turkish/t-62.mp3",
+   "promptAudio": "audio/turkish/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time does the museum open?",
+   "target": "Müze kaçta açılıyor?",
+   "topic": "time",
+   "audio": "audio/turkish/t-63.mp3",
+   "promptAudio": "audio/turkish/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Until what time is the shop open?",
+   "target": "Market kaça kadar açık?",
+   "topic": "time",
+   "audio": "audio/turkish/t-64.mp3",
+   "promptAudio": "audio/turkish/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "I'll be there in ten minutes.",
+   "target": "On dakikaya oradayım.",
+   "topic": "time",
+   "audio": "audio/turkish/t-65.mp3",
+   "promptAudio": "audio/turkish/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "I'm sorry, I'm late.",
+   "target": "Kusura bakmayın, geç kaldım.",
+   "topic": "time",
+   "audio": "audio/turkish/t-66.mp3",
+   "promptAudio": "audio/turkish/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "Are you free tomorrow?",
+   "target": "Yarın müsait misiniz?",
+   "topic": "time",
+   "audio": "audio/turkish/t-67.mp3",
+   "promptAudio": "audio/turkish/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "How long have you lived here?",
+   "target": "Ne zamandır burada yaşıyorsunuz?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/turkish/t-68.mp3",
+   "promptAudio": "audio/turkish/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "What do you usually do on weekends?",
+   "target": "Hafta sonları genelde ne yaparsınız?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/turkish/t-69.mp3",
+   "promptAudio": "audio/turkish/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "See you on Saturday, then.",
+   "target": "O zaman cumartesi görüşürüz.",
+   "topic": "time",
+   "audio": "audio/turkish/t-70.mp3",
+   "promptAudio": "audio/turkish/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing tonight?",
+   "target": "Bu akşam ne yapıyorsun?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/turkish/t-71.mp3",
+   "promptAudio": "audio/turkish/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Let's get coffee sometime.",
+   "target": "Bir ara kahve içelim.",
+   "topic": "plans",
+   "audio": "audio/turkish/t-72.mp3",
+   "promptAudio": "audio/turkish/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Shall we meet tomorrow?",
+   "target": "Yarın buluşalım mı?",
+   "topic": "plans",
+   "audio": "audio/turkish/t-73.mp3",
+   "promptAudio": "audio/turkish/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Where shall we meet?",
+   "target": "Nerede buluşalım?",
+   "topic": "plans",
+   "audio": "audio/turkish/t-74.mp3",
+   "promptAudio": "audio/turkish/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "I'd love to come.",
+   "target": "Seve seve gelirim.",
+   "topic": "plans",
+   "audio": "audio/turkish/t-75.mp3",
+   "promptAudio": "audio/turkish/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Sorry, I can't make it tomorrow.",
+   "target": "Kusura bakma, yarın gelemiyorum.",
+   "topic": "plans",
+   "audio": "audio/turkish/t-76.mp3",
+   "promptAudio": "audio/turkish/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "What do you feel like doing?",
+   "target": "Ne yapmak istersin?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/turkish/t-77.mp3",
+   "promptAudio": "audio/turkish/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "I'm going to Cappadocia next week.",
+   "target": "Gelecek hafta Kapadokya'ya gidiyorum.",
+   "topic": "plans",
+   "audio": "audio/turkish/t-78.mp3",
+   "promptAudio": "audio/turkish/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Text me when you get there.",
+   "target": "Varınca bana mesaj at.",
+   "topic": "plans",
+   "audio": "audio/turkish/t-79.mp3",
+   "promptAudio": "audio/turkish/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Do you have plans for the weekend?",
+   "target": "Hafta sonu için planın var mı?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/turkish/t-80.mp3",
+   "promptAudio": "audio/turkish/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm really tired.",
+   "target": "Çok yorgunum.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-81.mp3",
+   "promptAudio": "audio/turkish/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm so happy to be here.",
+   "target": "Burada olduğum için çok mutluyum.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-82.mp3",
+   "promptAudio": "audio/turkish/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a bit nervous.",
+   "target": "Biraz gerginim.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-83.mp3",
+   "promptAudio": "audio/turkish/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I really miss my family.",
+   "target": "Ailemi çok özledim.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-84.mp3",
+   "promptAudio": "audio/turkish/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I'm bored.",
+   "target": "Canım sıkılıyor.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-85.mp3",
+   "promptAudio": "audio/turkish/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "Don't worry, it's no problem.",
+   "target": "Merak etmeyin, sorun yok.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-86.mp3",
+   "promptAudio": "audio/turkish/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I'm starving.",
+   "target": "Çok acıktım.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-87.mp3",
+   "promptAudio": "audio/turkish/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "How are you feeling?",
+   "target": "Kendinizi nasıl hissediyorsunuz?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/turkish/t-88.mp3",
+   "promptAudio": "audio/turkish/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Get well soon.",
+   "target": "Geçmiş olsun.",
+   "topic": "feelings",
+   "audio": "audio/turkish/t-89.mp3",
+   "promptAudio": "audio/turkish/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "What makes you happiest?",
+   "target": "Sizi en çok ne mutlu eder?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/turkish/t-90.mp3",
+   "promptAudio": "audio/turkish/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for a living?",
+   "target": "Ne iş yapıyorsunuz?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/turkish/t-91.mp3",
+   "promptAudio": "audio/turkish/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work on artificial intelligence.",
+   "target": "Yapay zekâ üzerine çalışıyorum.",
+   "topic": "work",
+   "audio": "audio/turkish/t-92.mp3",
+   "promptAudio": "audio/turkish/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I work from home.",
+   "target": "Evden çalışıyorum.",
+   "topic": "work",
+   "audio": "audio/turkish/t-93.mp3",
+   "promptAudio": "audio/turkish/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "Do you like your job?",
+   "target": "İşinizi seviyor musunuz?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/turkish/t-94.mp3",
+   "promptAudio": "audio/turkish/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "How long have you worked here?",
+   "target": "Ne zamandır burada çalışıyorsunuz?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/turkish/t-95.mp3",
+   "promptAudio": "audio/turkish/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I have a meeting at ten.",
+   "target": "Saat onda bir toplantım var.",
+   "topic": "work",
+   "audio": "audio/turkish/t-96.mp3",
+   "promptAudio": "audio/turkish/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "I'm very busy this week.",
+   "target": "Bu hafta çok yoğunum.",
+   "topic": "work",
+   "audio": "audio/turkish/t-97.mp3",
+   "promptAudio": "audio/turkish/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I'm on vacation, no work this week!",
+   "target": "Tatildeyim, bu hafta iş yok!",
+   "topic": "work",
+   "audio": "audio/turkish/t-98.mp3",
+   "promptAudio": "audio/turkish/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "Good luck at your new job!",
+   "target": "Yeni işinizde başarılar!",
+   "topic": "work",
+   "audio": "audio/turkish/t-99.mp3",
+   "promptAudio": "audio/turkish/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "What's a normal workday like for you?",
+   "target": "Normal bir iş gününüz nasıl geçer?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/turkish/t-100.mp3",
+   "promptAudio": "audio/turkish/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "A ticket to Izmir, please.",
+   "target": "İzmir'e bir bilet, lütfen.",
+   "topic": "travel",
+   "audio": "audio/turkish/t-101.mp3",
+   "promptAudio": "audio/turkish/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "What time does the train leave?",
+   "target": "Tren kaçta kalkıyor?",
+   "topic": "travel",
+   "audio": "audio/turkish/t-102.mp3",
+   "promptAudio": "audio/turkish/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Hello, I have a reservation.",
+   "target": "Merhaba, rezervasyonum var.",
+   "topic": "travel",
+   "audio": "audio/turkish/t-103.mp3",
+   "promptAudio": "audio/turkish/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Is breakfast included?",
+   "target": "Kahvaltı dahil mi?",
+   "topic": "travel",
+   "audio": "audio/turkish/t-104.mp3",
+   "promptAudio": "audio/turkish/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Where can I leave my suitcase?",
+   "target": "Bavulumu nereye bırakabilirim?",
+   "topic": "travel",
+   "audio": "audio/turkish/t-105.mp3",
+   "promptAudio": "audio/turkish/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Could you call me a taxi?",
+   "target": "Bana bir taksi çağırır mısınız?",
+   "topic": "travel",
+   "audio": "audio/turkish/t-106.mp3",
+   "promptAudio": "audio/turkish/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "Can we go to this address?",
+   "target": "Bu adrese gidebilir miyiz?",
+   "topic": "travel",
+   "audio": "audio/turkish/t-107.mp3",
+   "promptAudio": "audio/turkish/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Which places should I see here?",
+   "target": "Burada hangi yerleri görmeliyim?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/turkish/t-108.mp3",
+   "promptAudio": "audio/turkish/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Is it safe to walk here at night?",
+   "target": "Gece burada yürümek güvenli mi?",
+   "topic": "travel",
+   "audio": "audio/turkish/t-109.mp3",
+   "promptAudio": "audio/turkish/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Where's the best place to watch the sunset?",
+   "target": "Gün batımı için en güzel yer neresi?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/turkish/t-110.mp3",
+   "promptAudio": "audio/turkish/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "What's new, how are you?",
+   "target": "Ne haber, nasılsın?",
+   "topic": "small-talk",
+   "audio": "audio/turkish/t-111.mp3",
+   "promptAudio": "audio/turkish/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "How are things going?",
+   "target": "İşler nasıl gidiyor?",
+   "topic": "small-talk",
+   "audio": "audio/turkish/t-112.mp3",
+   "promptAudio": "audio/turkish/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "What did you do this weekend?",
+   "target": "Hafta sonu ne yaptın?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/turkish/t-113.mp3",
+   "promptAudio": "audio/turkish/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Which team do you support?",
+   "target": "Hangi takımı tutuyorsun?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/turkish/t-114.mp3",
+   "promptAudio": "audio/turkish/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "The weather is lovely today, isn't it?",
+   "target": "Bugün hava çok güzel, değil mi?",
+   "topic": "small-talk",
+   "audio": "audio/turkish/t-115.mp3",
+   "promptAudio": "audio/turkish/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "I really loved Istanbul.",
+   "target": "İstanbul'u çok sevdim.",
+   "topic": "small-talk",
+   "audio": "audio/turkish/t-116.mp3",
+   "promptAudio": "audio/turkish/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "Have you ever been to America?",
+   "target": "Hiç Amerika'ya gittin mi?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/turkish/t-117.mp3",
+   "promptAudio": "audio/turkish/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Exactly, you're so right!",
+   "target": "Aynen öyle, çok haklısın!",
+   "topic": "small-talk",
+   "audio": "audio/turkish/t-118.mp3",
+   "promptAudio": "audio/turkish/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Shall we have another tea?",
+   "target": "Bir çay daha içelim mi?",
+   "topic": "small-talk",
+   "audio": "audio/turkish/t-119.mp3",
+   "promptAudio": "audio/turkish/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Let's keep in touch, okay?",
+   "target": "Haberleşelim, olur mu?",
+   "topic": "small-talk",
+   "audio": "audio/turkish/t-120.mp3",
+   "promptAudio": "audio/turkish/e-120.mp3"
+  }
+ ]
+}

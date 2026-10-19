@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,bir,,num,"one; a, an","Bir çay, lütfen.",,"One tea, please."
+2,olmak,,verb,"to be, become; happen (ol-; oldu = it happened)",Doktor olmak istiyorum.,,I want to become a doctor.
+3,mi,,part,"question particle (mı, mu, mü by vowel harmony)",Bu ekmek taze mi?,,Is this bread fresh?
+4,bu,,pron,"this (bunu = this, object; bunlar = these)",Bu benim için mi?,,Is this for me?
+5,ben,,pron,"I, me (bana = to me; beni = me)",Ben Kaliforniya'dan geliyorum.,,I'm from California.
+6,sen,,pron,"you, informal (sana = to you; seni = you)","Ben iyiyim, sen nasılsın?",,"I'm fine, how are you?"
+7,o,,pron,"he, she, it; that (ona = to him or her)",O benim arkadaşım.,,He's my friend.
+8,de,,conj,"too, also (da after back vowels)",Ben de geliyorum.,,I'm coming too.
+9,ne,,pron,what (ne zaman = when),Bu akşam ne yapıyorsun?,,What are you doing tonight?
+10,ve,,conj,and,"Çay ve simit, lütfen.",,"Tea and a simit, please."
+11,etmek,,verb,"to do, make (et-; teşekkür ederim = thank you)",Yardım etmek istiyorum.,,I want to help.
+12,yapmak,,verb,"to do, make (yap-)",Bugün ne yapmak istiyorsun?,,What do you want to do today?
+13,şey,,noun,thing (bir şey = something),Bir şey sorabilir miyim?,,Can I ask something?
+14,için,,prep,"for; in order to (postposition, after the noun)",Bu senin için.,,This is for you.
+15,var,,adj,there is; exists (bende var = I have),Burada wifi var mı?,,Is there wifi here?
+16,istemek,,verb,to want; ask for (iste-; istiyorum = I want),Yardım istemek zor değil.,,Asking for help isn't hard.
+17,değil,,part,not (negates nouns and adjectives),Bu benim değil.,,This isn't mine.
+18,çok,,adv,"very; a lot, many",Bu çok güzel!,,This is really nice!
+19,bilmek,,verb,to know (bil-; bilmiyorum = I don't know),Bunu bilmek istiyorum.,,I want to know this.
+20,ama,,conj,but,Türkçe biliyorum ama çok az.,,"I know Turkish, but very little."
+21,gelmek,,verb,to come (gel-; geliyorum = I'm coming),Sizinle gelmek istiyorum.,,I want to come with you.
+22,evet,,interj,yes,"Evet, tabii ki.",,"Yes, of course."
+23,gitmek,,verb,"to go (git-, gid- before vowels)",Eve gitmek istiyorum.,,I want to go home.
+24,iyi,,adj,"good, well (iyiyim = I'm fine)","İyi geceler, yarın görüşürüz!",,"Good night, see you tomorrow!"
+25,burada,,adv,here (buraya = to here; burası = this place),Burada oturabilir miyim?,,Can I sit here?
+26,söylemek,,verb,"to say, tell (söyle-)",Bunu Türkçe söylemek zor.,,It's hard to say this in Turkish.
+27,hayır,,interj,no,"Hayır, teşekkür ederim.",,"No, thank you."
+28,daha,,adv,"more; still, yet (daha değil = not yet)",Biraz daha çay?,,A little more tea?
+29,demek,,verb,to say; mean (ne demek = what does it mean),"""Kolay gelsin"" ne demek?",,"What does ""kolay gelsin"" mean?"
+30,almak,,verb,"to take; buy, get (al-)",Bir bilet almak istiyorum.,,I'd like to buy a ticket.
+31,vermek,,verb,to give (ver-),Bahşiş vermek gerekiyor mu?,,Do you need to tip?
+32,yok,,adj,"there isn't; no, none",Hiç sorun yok.,,No problem at all.
+33,kadar,,prep,until; as much as (ne kadar = how much),Bu ne kadar?,,How much is this?
+34,zaman,,noun,time (ne zaman = when),Ne zaman geliyorsun?,,When are you coming?
+35,bakmak,,verb,to look (bak-; bakar mısınız = excuse me),"Bakar mısınız, hesap lütfen!",,"Excuse me, the check please!"
+36,gibi,,prep,"like, as (postposition)",Rüya gibi bir gün.,,A day like a dream.
+37,görmek,,verb,to see (gör-),Seni görmek güzel.,,It's nice to see you.
+38,biz,,pron,"we, us (bize = to us; bizim = our)",Biz Amerika'dan geliyoruz.,,We're from America.
+39,tamam,,interj,"okay, alright","Tamam, şimdi anladım.",,"Okay, now I get it."
+40,her,,adj,"every, each (her şey = everything)",Her gün kahve içerim.,,I drink coffee every day.
+41,iş,,noun,"work, job; business",İş nasıl gidiyor?,,How's work going?
+42,siz,,pron,"you, plural or polite (size = to you)",Peki siz nerelisiniz?,,And where are you from?
+43,biri,,pron,"someone, one of them (birisi)",Biri kapıyı çaldı.,,Someone knocked on the door.
+44,neden,,adv,why,Neden Türkçe öğreniyorsun?,,Why are you learning Turkish?
+45,ki,,conj,that; so (links clauses),"Dedim ki, yarın gelirim.",,I said I'd come tomorrow.
+46,nasıl,,adv,how (nasılsın = how are you),Oraya nasıl gidebilirim?,,How can I get there?
+47,kendi,,pron,own; self (kendim = myself),Kendi işim var.,,I have my own business.
+48,şu,,pron,"that, this here (pointing; şunu = that one)",Şu kitap kaç lira?,,How much is that book?
+49,ya,,conj,"or; well, so (ya ... ya = either ... or)","Çay mı, kahve mi? Ya da su?",,Tea or coffee? Or water?
+50,sadece,,adv,"only, just","Sadece bakıyorum, teşekkürler.",,"I'm just looking, thanks."
+51,öyle,,adv,"like that, so (öyle mi = is that so)",Öyle mi? Bilmiyordum.,,Is that so? I didn't know.
+52,bulmak,,verb,to find (bul-),Otel bulmak kolay mı?,,Is it easy to find a hotel?
+53,kalmak,,verb,"to stay, remain (kal-)",Üç gece kalmak istiyorum.,,I'd like to stay three nights.
+54,sonra,,adv,"after, later, then","Tamam, sonra görüşürüz.",,"Okay, see you later."
+55,adam,,noun,"man, guy",Çok iyi bir adam.,,He's a really nice man.
+56,düşünmek,,verb,to think (düşün-),Biraz düşünmek istiyorum.,,I'd like to think about it a bit.
+57,hadi,,interj,"come on, let's (haydi)","Hadi, geç kalıyoruz!",,"Come on, we're running late!"
+58,yer,,noun,"place, spot; floor",Burada boş yer var mı?,,Is there a free seat here?
+59,peki,,interj,"okay, well then; so","Peki, ne zaman?",,"Okay, when then?"
+60,şimdi,,adv,now,Şimdi müsait misiniz?,,Are you free now?
+61,hiç,,adv,"never, (not) at all; ever (in questions)",Hiç İstanbul'a gittin mi?,,Have you ever been to Istanbul?
+62,onlar,,pron,"they, them (onları = them; onların = their)",Onlar da geliyor mu?,,Are they coming too?
+63,nerede,,adv,where (nereye = to where; nereden = from where),"Affedersiniz, tuvalet nerede?",,"Excuse me, where's the restroom?"
+64,çalışmak,,verb,"to work; study, try (çalış-)",Bugün çalışmak zorundayım.,,I have to work today.
+65,en,,adv,most (forms superlatives: en iyi = best),En yakın eczane nerede?,,Where's the nearest pharmacy?
+66,ev,,noun,"house, home (eve = home, to the house)",Ev çok yakın.,,The house is very close.
+67,kim,,pron,who,Şu adam kim?,,Who's that man?
+68,önce,,adv,before; first; ago,Önce çay içelim.,,Let's have tea first.
+69,konuşmak,,verb,"to talk, speak (konuş-)",Seninle konuşmak güzel.,,It's nice talking with you.
+70,sanmak,,verb,"to think, suppose (san-; sanırım = I think)",Sanırım biraz kayboldum.,,I think I'm a bit lost.
+71,çocuk,,noun,"child, kid",Çocuk kaç yaşında?,,How old is the child?
+72,baba,,noun,"father, dad (babam = my dad)",Arkadaşım yeni baba oldu.,,My friend just became a dad.
+73,güzel,,adj,"beautiful, nice, good",Hava çok güzel.,,The weather is lovely.
+74,iki,,num,two,Biz iki kişiyiz.,,There are two of us.
+75,kız,,noun,girl; daughter,Kız kardeşim öğretmen.,,My sister is a teacher.
+76,çıkmak,,verb,"to go out, leave; come out (çık-)",Dışarı çıkmak ister misin?,,Do you want to go out?
+77,orada,,adv,there (oraya = to there),Orada bir kafe var.,,There's a café there.
+78,anlamak,,verb,to understand (anla-; anlamadım = I didn't understand),Seni anlamak istiyorum.,,I want to understand you.
+79,biraz,,adv,"a little, a bit",Biraz Türkçe konuşuyorum.,,I speak a little Turkish.
+80,anne,,noun,"mother, mom (annem = my mom)","Anne, ben geldim!",,"Mom, I'm home!"
+81,gerekmek,,verb,to be necessary (gerekiyor = it's needed),Bilet almak gerekiyor mu?,,Do you need to buy a ticket?
+82,ölmek,,verb,to die (öl-; also used in idioms),"Açlıktan ölüyorum, yemek yiyelim!",,"I'm starving, let's eat!"
+83,teşekkürler,,interj,thanks (teşekkür ederim = thank you),"Teşekkürler, çok naziksiniz.",,"Thanks, you're very kind."
+84,gün,,noun,day (iyi günler = have a nice day),Güzel bir gün!,,What a nice day!
+85,insan,,noun,"person, human; people",Burada çok insan var.,,There are lots of people here.
+86,bırakmak,,verb,"to leave, let go; quit (bırak-)",Sigarayı bırakmak istiyorum.,,I want to quit smoking.
+87,böyle,,adv,"like this, this way",Böyle mi söyleniyor?,,Is this how you say it?
+88,yemek,,noun,"food, meal; also verb to eat (ye-)",Yemek çok lezzetli.,,The food is delicious.
+89,yani,,adv,"I mean, that is, so","Yani, biraz zor.",,"I mean, it's a bit hard."
+90,son,,adj,"last, final; end (sonunda = finally)",Son otobüs kaçta?,,What time is the last bus?
+91,hayat,,noun,life,Burada hayat nasıl?,,What's life like here?
+92,geri,,adv,"back, backward (geri gelmek = come back)",Yarın geri gelirim.,,I'll come back tomorrow.
+93,başka,,adj,"other, another, else",Başka bir şey?,,Anything else?
+94,sevmek,,verb,"to love, like (sev-; seviyorum = I love)",Türk yemeklerini çok seviyorum.,,I really love Turkish food.
+95,lütfen,,adv,please,"Bir su, lütfen.",,"A water, please."
+96,işte,,part,here it is; there you go; just,İşte otobüs geliyor.,,Here comes the bus.
+97,bile,,adv,even,Bunu çocuklar bile biliyor.,,Even kids know this.
+98,beklemek,,verb,"to wait, expect (bekle-)",Burada beklemek sorun mu?,,Is it a problem to wait here?
+99,aramak,,verb,to look for; to call (ara-),Seni yarın ararım.,,I'll call you tomorrow.
+100,el,,noun,hand,"Ellerinize sağlık, çok lezzetli!",,"Bless your hands, it's delicious!"
+101,durmak,,verb,"to stop; stand, stay (dur-)",Burada durabilir misiniz?,,Can you stop here?
+102,çünkü,,conj,because,Geç kaldım çünkü otobüs gelmedi.,,I'm late because the bus didn't come.
+103,eğer,,conj,if (with -se: eğer istersen = if you want),Eğer istersen yarın buluşalım.,,"If you want, let's meet tomorrow."
+104,artık,,adv,"now, anymore; finally",Artık gitmem lazım.,,I have to go now.
+105,gerçekten,,adv,"really, truly",Gerçekten mi? Harika!,,Really? Great!
+106,tek,,adj,"only, single (tek kişilik = for one)",Tek kişilik oda var mı?,,Is there a single room?
+107,doğru,,adj,"right, correct, true; straight (doğru gitmek)",Doğru mu söyledim?,,Did I say it right?
+108,iç,,noun,"inside, interior (içinde = in, inside)",Çantanın içinde ne var?,,What's in the bag?
+109,yol,,noun,"road, way (yol nerede = which way)",Yol uzun mu?,,Is it a long way?
+110,gece,,noun,night (iyi geceler = good night),Dün gece eve geç döndüm.,,I got home late last night.
+111,zor,,adj,"hard, difficult",Türkçe zor ama güzel.,,Turkish is hard but beautiful.
+112,belki,,adv,"maybe, perhaps",Belki yarın gelirim.,,Maybe I'll come tomorrow.
+113,yardım,,noun,help (yardım etmek = to help),Yardım edebilir misiniz?,,Can you help?
+114,büyük,,adj,"big, large; great",Bu biraz büyük.,,This is a bit big.
+115,para,,noun,money,Para üstü kalsın.,,Keep the change.
+116,arkadaş,,noun,friend (arkadaşım = my friend),Yeni arkadaş edinmek istiyorum.,,I want to make new friends.
+117,dönmek,,verb,to turn; return (dön-),Sağa dönmek lazım.,,You need to turn right.
+118,duymak,,verb,to hear (duy-),Sesini duymak güzel.,,It's good to hear your voice.
+119,başlamak,,verb,"to start, begin (başla-)",Yeni bir işe başlamak heyecanlı.,,Starting a new job is exciting.
+120,üst,,noun,"top, upper part (üstünde = on; üst kat = upstairs)",Tuvalet üst katta.,,The restroom is upstairs.
+121,sorun,,noun,problem (sorun değil = no problem),"Sorun değil, merak etme.",,"It's no problem, don't worry."
+122,hiçbir,,adj,"no, not any (hiçbir şey = nothing)",Hiçbir şey anlamadım.,,I didn't understand anything.
+123,an,,noun,moment (şu anda = right now),Şu an biraz meşgulüm.,,I'm a bit busy right now.
+124,baş,,noun,head; beginning (başım ağrıyor = I have a headache),Başım çok ağrıyor.,,I have a bad headache.
+125,fazla,,adv,"too much, more; extra",Bu bana fazla.,,This is too much for me.
+126,ile,,conj,"with, and (often a suffix: -le, -la)",Annem ile babam geliyor.,,My mom and dad are coming.
+127,girmek,,verb,"to enter, go in (gir-)",İçeri girmek ücretli mi?,,Is there a fee to go in?
+128,ara,,noun,"gap, interval; between (arasında = between)",Ara sıra buraya gelirim.,,I come here now and then.
+129,yüzden,,conj,"because of (bu yüzden = that's why, so)","Hastaydım, o yüzden gelmedim.",,"I was sick, so I didn't come."
+130,ihtiyaç,,noun,need (ihtiyacım var = I need),İhtiyaç olursa beni ara.,,Call me if you need anything.
+131,kimse,,pron,"nobody, anyone (with a negative verb)",Burada kimse yok.,,There's nobody here.
+132,tabii,,adv,"of course, sure","Tabii, buyurun, oturun.",,"Of course, please have a seat."
+133,getirmek,,verb,to bring (getir-),Bir çay daha getirir misiniz?,,Could you bring another tea?
+134,kötü,,adj,bad,Hava bugün çok kötü.,,The weather is really bad today.
+135,hep,,adv,always; all (hepimiz = all of us),Hep birlikte gidelim.,,Let's all go together.
+136,kadın,,noun,woman,O kadın benim öğretmenim.,,That woman is my teacher.
+137,hâlâ,,adv,still (often typed hala; hala = aunt),Hâlâ seni bekliyorum.,,I'm still waiting for you.
+138,yeni,,adj,new,Yeni bir telefon aldım.,,I bought a new phone.
+139,tüm,,adj,"all, whole",Tüm gün yürüdük.,,We walked all day.
+140,harika,,adj,"wonderful, great",Harika bir fikir!,,What a great idea!
+141,dışarı,,adv,"outside, out (dışarıda = outside)",Dışarı çok sıcak.,,It's very hot outside.
+142,ad,,noun,name (adın ne = what's your name),"Pardon, adınız neydi?",,"Sorry, what was your name?"
+143,merhaba,,interj,"hello, hi","Merhaba, burası boş mu?",,"Hi, is this seat free?"
+144,yıl,,noun,year,Bu yıl Türkiye'ye gidiyorum.,,I'm going to Turkey this year.
+145,herkes,,pron,"everyone, everybody",Herkes çok nazik.,,Everyone is very kind.
+146,efendim,,interj,"sir, madam; pardon? (answering a call)",Efendim? Sizi duyamadım.,,Pardon? I couldn't hear you.
+147,emin,,adj,"sure, certain (eminim = I'm sure)",Bundan emin misin?,,Are you sure about that?
+148,gerek,,adj,"necessary, needed (gerek yok = no need)","Gerek yok, teşekkürler.",,"No need, thanks."
+149,durum,,noun,"situation, state","Durum nasıl, her şey yolunda mı?",,"How are things, is everything okay?"
+150,izin,,noun,permission; time off (izin vermek = to allow),Yarın izin günüm.,,Tomorrow is my day off.
+151,üzgün,,adj,"sad, sorry (üzgünüm = I'm sorry)",Bugün biraz üzgün görünüyorsun.,,You look a bit sad today.
+152,gerçek,,adj,"real, true (gerçekten = really)",Bu gerçek bir hikâye.,,This is a true story.
+153,saat,,noun,"hour; clock, watch (saat kaç = what time is it)","Pardon, saat kaç?",,"Excuse me, what time is it?"
+154,yaşamak,,verb,to live (yaşa-),Burada yaşamak nasıl?,,What's it like to live here?
+155,fark,,noun,difference (fark etmez = it doesn't matter),"Fark etmez, sen seç.",,"It doesn't matter, you choose."
+156,ilk,,adj,first,İlk kez buradayım.,,I'm here for the first time.
+157,konu,,noun,"topic, subject, matter",Bu konu çok ilginç.,,This topic is very interesting.
+158,tam,,adv,"exactly, just; full, complete",Tam zamanında geldin.,,You came right on time.
+159,bütün,,adj,"whole, all, entire",Bütün gün evdeydim.,,I was home all day.
+160,aynı,,adj,same,Aynı şeyden ben de istiyorum.,,I'll have the same thing.
+161,dünya,,noun,world,Dünya çok küçük!,,It's a small world!
+162,geçmek,,verb,"to pass, cross; go by (geç-)",Karşıya geçmek istiyorum.,,I want to cross to the other side.
+163,küçük,,adj,"small, little; young","Küçük bir kahve, lütfen.",,"A small coffee, please."
+164,diye,,conj,so that; saying (quotes speech or reason),Geç kalmayayım diye taksiye bindim.,,I took a taxi so I wouldn't be late.
+165,önemli,,adj,important (önemli değil = it doesn't matter),"Önemli değil, sorun yok.",,"It's nothing, no problem."
+166,hemen,,adv,"right away, immediately","Bir dakika, hemen geliyorum.",,"One minute, I'm coming right away."
+167,kullanmak,,verb,to use; drive (kullan-),Kart kullanmak mümkün mü?,,Is it possible to use a card?
+168,çekmek,,verb,to pull; take (a photo); withdraw (çek-),Fotoğraf çekmek yasak mı?,,Is taking photos forbidden?
+169,göz,,noun,eye (gözlük = glasses),Göz doktoruna gitmem lazım.,,I need to go to the eye doctor.
+170,yan,,noun,side (yanında = next to; yanımda = with me),Banka hemen yan tarafta.,,The bank is right next door.
+171,taraf,,noun,"side, direction (bu tarafta = on this side)",Hangi taraf daha yakın?,,Which way is closer?
+172,dinlemek,,verb,to listen (dinle-),Türk müziği dinlemek hoşuma gidiyor.,,I like listening to Turkish music.
+173,aile,,noun,family,Bizim için aile çok önemli.,,Family is very important to us.
+174,araba,,noun,car,Araba kiralamak istiyorum.,,I'd like to rent a car.
+175,devam,,noun,continuation (devam etmek = to continue),Lütfen devam edin.,,Please go on.
+176,hakkında,,prep,about (postposition: bu konu hakkında),Bu şehir hakkında ne düşünüyorsun?,,What do you think about this city?
+177,hepsi,,pron,"all of it, all of them",Hepsi ne kadar?,,How much for all of it?
+178,inanmak,,verb,to believe (inan-; inanamıyorum = I can't believe it),İnanmak zor ama doğru.,,"It's hard to believe, but it's true."
+179,kişi,,noun,person (kaç kişi = how many people),Kaç kişi geliyor?,,How many people are coming?
+180,az,,adv,"little, few; less","Az şekerli, lütfen.",,"With a little sugar, please."
+181,görünmek,,verb,"to seem, look; be seen (görün-)",Bu restoran güzel görünüyor.,,This restaurant looks nice.
+182,karşı,,adj,opposite; against (karşısında = across from),Eczane karşı tarafta.,,The pharmacy is on the other side.
+183,hoş,,adj,"nice, pleasant (hoş geldiniz = welcome)","Hoş geldiniz, buyurun!",,"Welcome, come on in!"
+184,dakika,,noun,minute,Beş dakika bekler misiniz?,,Could you wait five minutes?
+185,sormak,,verb,to ask (sor-),Bir şey sormak istiyorum.,,I'd like to ask something.
+186,bugün,,adv,today,Bugün çok yorgunum.,,I'm very tired today.
+187,selam,,interj,hi; greetings (selam söyle = say hi),Annene selam söyle.,,Say hi to your mom.
+188,hissetmek,,verb,to feel (hisset-; iyi hissediyorum = I feel good),Bugün kendimi iyi hissediyorum.,,I feel good today.
+189,dilemek,,verb,to wish; ask (özür dilerim = I'm sorry),"Özür dilerim, geç kaldım.",,"I'm sorry, I'm late."
+190,haklı,,adj,"right, justified (haklısın = you're right)",Bu konuda haklı olabilirsin.,,You might be right about this.
+191,hazır,,adj,ready,Hazır mısın? Gidelim.,,Are you ready? Let's go.
+192,göstermek,,verb,to show (göster-),Haritada gösterebilir misiniz?,,Could you show me on the map?
+193,göre,,prep,according to (bana göre = in my view),Sana göre hangisi daha iyi?,,"Which one is better, in your view?"
+194,şans,,noun,luck; chance (iyi şanslar = good luck),"İyi şanslar, görüşürüz!",,"Good luck, see you!"
+195,diğer,,adj,other,Diğer renk var mı?,,Do you have the other color?
+196,oda,,noun,room,Boş oda var mı?,,Do you have a free room?
+197,yaş,,noun,age (kaç yaşındasın = how old are you),Yaş sadece bir sayı.,,Age is just a number.
+198,tekrar,,adv,again (tekrar eder misiniz = could you repeat),Tekrar eder misiniz?,,Could you repeat that?
+199,üç,,num,three,Üç gün kalacağım.,,I'll stay three days.
+200,özür,,noun,apology (özür dilerim = I'm sorry),"Özür dilerim, anlamadım.",,"Sorry, I didn't understand."
+201,birlikte,,adv,together,Birlikte yemek yiyelim.,,Let's eat together.
+202,asla,,adv,never,Bu günü asla unutmam.,,I'll never forget this day.
+203,söz,,noun,word; promise (söz veriyorum = I promise),"Söz veriyorum, yarın gelirim.",,"I promise, I'll come tomorrow."
+204,haber,,noun,news (haberin var mı = do you know about it),Bu güzel bir haber!,,That's good news!
+205,aslında,,adv,"actually, in fact",Aslında ben de yeni geldim.,,"Actually, I just got here too."
+206,lazım,,adj,"needed, necessary (gitmem lazım = I have to go)",Bana bir taksi lazım.,,I need a taxi.
+207,bitmek,,verb,"to end, be finished; run out (bit-)",Maalesef ekmek bitti.,,"Sorry, we're out of bread."
+208,alt,,noun,"bottom, underside (altında = under; alt kat = downstairs)",Alt katta bir market var.,,There's a shop downstairs.
+209,yoksa,,conj,"or else, otherwise; or (in questions)","Çay mı istersin, yoksa kahve mi?",,"Do you want tea, or coffee?"
+210,içeri,,adv,"in, inside (içeri gel = come in)","İçeri gelin, lütfen.",,Please come in.
+211,kardeş,,noun,sibling (erkek kardeş = brother),"Erkek kardeş mi, kız kardeş mi?",,A brother or a sister?
+212,yine,,adv,"again; still, anyway",Yine görüşmek üzere!,,Hope to see you again!
+213,görüşmek,,verb,"to meet, see each other (görüşürüz = see you)",Seninle tekrar görüşmek isterim.,,I'd love to see you again.
+214,bence,,adv,"in my opinion, I think",Bence bu çok güzel.,,I think this is really nice.
+215,hatırlamak,,verb,to remember (hatırla-),"Adını hatırlamıyorum, özür dilerim.",,"I don't remember your name, sorry."
+216,erkek,,noun,"man, male; boy",Erkek kardeşim Ankara'da.,,My brother is in Ankara.
+217,uzun,,adj,long; tall,Uzun bir gün oldu.,,It's been a long day.
+218,sağ,,adj,right (side); alive (sağ ol = thanks),"Sağ ol, çok naziksin.",,"Thanks, that's very kind of you."
+219,bebek,,noun,baby,Bebek çok tatlı!,,The baby is so cute!
+220,kafa,,noun,"head, mind (kafam karıştı = I'm confused)",Kafam biraz karıştı.,,I'm a bit confused.
+221,zaten,,adv,"already; anyway, in any case",Ben zaten biliyordum.,,I already knew.
+222,oğul,,noun,son (oğlum = my son),Oğlunuz kaç yaşında?,,How old is your son?
+223,polis,,noun,"police, police officer",Polis çağırır mısınız?,,Could you call the police?
+224,gelecek,,adj,"next, coming; future (noun)",Gelecek hafta görüşürüz.,,See you next week.
+225,öğrenmek,,verb,to learn (öğren-),Türkçe öğrenmek istiyorum.,,I want to learn Turkish.
+226,birkaç,,adj,"a few, several",Birkaç gün buradayım.,,I'm here for a few days.
+227,tatlı,,adj,sweet; cute; dessert (noun),Tatlı olarak ne var?,,What do you have for dessert?
+228,ses,,noun,"voice, sound","Ses çok yüksek, kısar mısın?",,"It's too loud, can you turn it down?"
+229,unutmak,,verb,to forget (unut-),Şifreyi unutmak çok kolay.,,It's very easy to forget the password.
+230,tanımak,,verb,"to know (a person), recognize (tanı-)",Seni tanımak güzel.,,It's nice to get to know you.
+231,tutmak,,verb,to hold; keep; rent (tut-),Bunu bir dakika tutar mısın?,,Can you hold this for a minute?
+232,götürmek,,verb,to take (someone or something) to (götür-),Beni bu adrese götürür müsünüz?,,Could you take me to this address?
+233,hafta,,noun,week (hafta sonu = weekend),Bu hafta sonu ne yapıyorsun?,,What are you doing this weekend?
+234,pek,,adv,very; (with negative) not really,Pek iyi değilim.,,I'm not so good.
+235,akıl,,noun,"mind, reason (aklıma geldi = it occurred to me)",Akıl almaz bir manzara!,,An unbelievable view!
+236,bahsetmek,,verb,"to talk about, mention (bahset-)",Bana biraz şehirden bahseder misin?,,Could you tell me a bit about the city?
+237,oturmak,,verb,to sit; live (somewhere) (otur-),Siz nerede oturuyorsunuz?,,Where do you live?
+238,can,,noun,dear; soul (canım sıkılıyor = I'm bored),"Canım sıkılıyor, dışarı çıkalım.",,"I'm bored, let's go out."
+239,telefon,,noun,phone,Telefon numaran ne?,,What's your phone number?
+240,fikir,,noun,"idea, opinion (bence iyi fikir)",Bu çok iyi bir fikir!,,That's a really good idea!
+241,ilgili,,adj,"related, about; interested",Bu konuyla ilgili bir sorum var.,,I have a question about this.
+242,tane,,noun,piece; counter word (iki tane = two of them),"İki tane simit, lütfen.",,"Two simits, please."
+243,süre,,noun,"period, length of time (ne kadar süre = how long)",Ne kadar süre kalacaksın?,,How long will you stay?
+244,eski,,adj,"old (things, not people); former",Bu çok eski bir bina.,,This is a very old building.
+245,kapı,,noun,"door, gate",Kapı açık mı?,,Is the door open?
+246,korkmak,,verb,to be afraid (kork-; korkarım = I'm afraid),Köpeklerden biraz korkarım.,,I'm a little afraid of dogs.
+247,değişmek,,verb,to change (değiş-),Burası çok değişmiş.,,This place has changed a lot.
+248,orta,,adj,"middle, medium (ortada = in the middle)","Orta boy bir pizza, lütfen.",,"A medium pizza, please."
+249,doktor,,noun,doctor,Burada İngilizce bilen doktor var mı?,,Is there a doctor here who speaks English?
+250,kaç,,adv,"how many, how much (kaç para = how much money)",Bu kaç para?,,How much is this?
+251,mutlu,,adj,happy,Seni mutlu görmek güzel.,,It's nice to see you happy.
+252,kaybetmek,,verb,to lose (kaybet-),"Cüzdanımı kaybettim, yardım eder misiniz?",,"I lost my wallet, can you help?"
+253,oyun,,noun,game; play,Tavla güzel bir oyun.,,Backgammon is a great game.
+254,geçirmek,,verb,to spend (time); get over (geçir-),Seninle vakit geçirmek çok güzel.,,It's lovely spending time with you.
+255,kontrol,,noun,"check, control (kontrol etmek = to check)",Kontrol eder misiniz?,,Could you check?
+256,su,,noun,water,"Bir şişe su, lütfen.",,"A bottle of water, please."
+257,fakat,,conj,"but, however",Güzel fakat biraz pahalı.,,"It's nice, but a bit pricey."
+258,bazı,,adj,"some, certain (bazen = sometimes)",Bazı kelimeleri anlamadım.,,I didn't understand some words.
+259,ön,,noun,front (önünde = in front of),Ön kapıdan inebilir miyim?,,Can I get off at the front door?
+260,arka,,noun,"back, rear (arkasında = behind)",Arka kapıdan girin.,,Go in through the back door.
+261,ummak,,verb,to hope (um-; umarım = I hope),Umarım yine görüşürüz.,,I hope we meet again.
+262,yarın,,adv,tomorrow,O zaman yarın görüşürüz!,,"See you tomorrow, then!"
+263,kesinlikle,,adv,"definitely, absolutely",Bunu kesinlikle denemelisin!,,You definitely have to try this!
+264,akşam,,noun,evening (iyi akşamlar = good evening),Bu akşam boş musun?,,Are you free this evening?
+265,kesmek,,verb,to cut (kes-),Ekmeği kesmek için bıçak var mı?,,Is there a knife to cut the bread?
+266,yüz,,num,hundred; also face (noun),Yüz lira yeter mi?,,Is a hundred lira enough?
+267,karar,,noun,decision (karar vermek = to decide),Henüz karar vermedim.,,I haven't decided yet.
+268,kazanmak,,verb,to win; earn (kazan-),Para kazanmak kolay değil.,,Earning money isn't easy.
+269,rahat,,adj,"comfortable, at ease (rahat ol = relax)",Bu ayakkabı çok rahat.,,These shoes are very comfortable.
+270,açık,,adj,open; light (color); clear,Market saat kaça kadar açık?,,Until what time is the shop open?
+271,oynamak,,verb,to play (oyna-),Tavla oynamak ister misin?,,Do you want to play backgammon?
+272,dikkat,,noun,"attention, care (dikkat et = be careful)","Dikkat et, yer ıslak.",,"Careful, the floor is wet."
+273,kabul,,noun,acceptance (kabul etmek = to accept),Kredi kartı kabul ediyor musunuz?,,Do you accept credit cards?
+274,niye,,adv,"why (spoken, like neden)",Niye bu kadar gülüyorsun?,,Why are you laughing so much?
+275,anlam,,noun,meaning (anlamı ne = what does it mean),Bu kelimenin anlamı ne?,,What does this word mean?
+276,okul,,noun,school,Okul kaçta bitiyor?,,What time does school finish?
+277,yeter,,verb,"it's enough, that's enough (yetmek)","Bu kadar yeter, teşekkürler.",,"That's enough, thanks."
+278,yanlış,,adj,"wrong, mistaken",Yanlış otobüse bindim.,,I got on the wrong bus.
+279,aman,,interj,"oh!, oh dear; please (aman dikkat = be careful)","Aman, çok sıcak!",,"Oh, it's so hot!"
+280,dolar,,noun,dollar,Dolar kabul ediyor musunuz?,,Do you take dollars?
+281,koymak,,verb,"to put, place (koy-)",Bavulumu buraya koyabilir miyim?,,Can I put my suitcase here?
+282,kez,,noun,"time, occurrence (ilk kez = for the first time)",Bir kez daha söyler misiniz?,,Could you say it one more time?
+283,elbette,,adv,"of course, certainly","Elbette, hiç sorun değil.",,"Of course, no problem at all."
+284,anlaşmak,,verb,to agree; get along (anlaş-; anlaştık = deal),"Tamam, o zaman anlaştık!",,"Okay, it's a deal then!"
+285,isim,,noun,name (ismim = my name),Güzel bir isim.,,That's a lovely name.
+286,falan,,part,"and so on, or something (spoken filler)",Saat beş falan gelirim.,,I'll come around five or so.
+287,hem,,conj,both; also (hem ... hem = both ... and),Hem ucuz hem lezzetli.,,Both cheap and tasty.
+288,soru,,noun,question,Bir soru sorabilir miyim?,,May I ask a question?
+289,yalnız,,adj,alone; lonely; only,Yalnız mı seyahat ediyorsun?,,Are you traveling alone?
+290,aşk,,noun,love (romantic),İlk görüşte aşk!,,Love at first sight!
+291,açmak,,verb,to open; turn on (aç-),Pencereyi açabilir miyim?,,May I open the window?
+292,özel,,adj,special; private,Bugün özel bir gün.,,Today is a special day.
+293,koca,,noun,husband; also huge (adj),"Kocası Türk, kendisi Amerikalı.",,Her husband is Turkish; she's American.
+294,hava,,noun,weather; air,Bugün hava nasıl?,,What's the weather like today?
+295,affedersiniz,,interj,"excuse me, sorry (affetmek, to forgive)","Affedersiniz, metro nerede?",,"Excuse me, where's the metro?"
+296,uzak,,adj,"far, distant",Buraya uzak mı?,,Is it far from here?
+297,numara,,noun,number; size (shoes),Kırk iki numara var mı?,,Do you have a size 42?
+298,geç,,adv,late (geç kaldım = I'm late),"Geç oldu, gitmem lazım.",,"It's late, I have to go."
+299,hangi,,adj,which,Hangi otobüs merkeze gidiyor?,,Which bus goes to the center?
+300,anlatmak,,verb,"to tell, explain (anlat-)",Biraz kendini anlatır mısın?,,Could you tell me a bit about yourself?
+301,yazmak,,verb,to write (yaz-),Buraya yazar mısınız?,,Could you write it here?
+302,sakin,,adj,"calm, quiet",Bu mahalle çok sakin.,,This neighborhood is very quiet.
+303,merak,,noun,curiosity; worry (merak etme = don't worry),"Merak etme, her şey yolunda.",,"Don't worry, everything's fine."
+304,denemek,,verb,"to try, try on (dene-)",Bunu denemek istiyorum.,,I'd like to try this on.
+305,sıra,,noun,"line, queue; turn (sıra sizde = your turn)",Burada sıra var mı?,,Is there a line here?
+306,ayrıca,,adv,"also, besides, in addition",Ayrıca kahvaltı da dahil.,,Breakfast is also included.
+307,vakit,,noun,time (vaktin var mı = do you have time),"Vakit var, acele etme.",,"There's time, don't rush."
+308,ateş,,noun,fire; fever (ateşim var = I have a fever),"Ateşim var, eczane nerede?",,"I have a fever, where's a pharmacy?"
+309,beri,,prep,since (o zamandan beri = since then),Pazartesiden beri buradayım.,,I've been here since Monday.
+310,sabah,,noun,morning (sabahleyin = in the morning),Sabah erken kalkarım.,,I get up early in the morning.
+311,yürümek,,verb,to walk (yürü-),Oraya yürümek ne kadar sürer?,,How long does it take to walk there?
+312,parça,,noun,"piece, part",Bir parça ekmek alabilir miyim?,,Can I have a piece of bread?
+313,tanışmak,,verb,"to meet, get acquainted (tanış-)",Tanıştığımıza memnun oldum.,,Nice to meet you.
+314,dün,,adv,yesterday,Dün çok yürüdük.,,We walked a lot yesterday.
+315,cevap,,noun,"answer, reply",Mesajıma cevap vermedi.,,He didn't answer my message.
+316,ciddi,,adj,serious (ciddi misin = are you serious),Ciddi misin? İnanamıyorum!,,Are you serious? I can't believe it!
+317,şehir,,noun,city,Şehir merkezi uzak mı?,,Is the city center far?
+318,ay,,noun,month; moon,Gelecek ay geri döneceğim.,,I'll be back next month.
+319,izlemek,,verb,to watch (izle-),Akşam film izlemek ister misin?,,Do you want to watch a movie tonight?
+320,birbiri,,pron,"each other (birbirimizi = each other, us)",Birbirimizi yıllardır tanıyoruz.,,We've known each other for years.
+321,sebep,,noun,"reason, cause","Sebep ne, biliyor musun?",,Do you know the reason?
+322,yeterli,,adj,"enough, sufficient",Bu kadar para yeterli mi?,,Is this much money enough?
+323,film,,noun,"movie, film",Bu film çok güzel.,,This movie is very good.
+324,genç,,adj,young; young person (noun),Çok genç görünüyorsun.,,You look very young.
+325,aşağı,,adv,"down, downstairs (aşağıda = below)",Ben aşağı iniyorum.,,I'm going downstairs.
+326,geçen,,adj,"last, past (geçen hafta = last week)",Geçen yıl Antalya'ya gittim.,,I went to Antalya last year.
+327,düşmek,,verb,"to fall, drop (düş-)",Telefonum yere düştü.,,My phone fell on the floor.
+328,göndermek,,verb,to send (gönder-),Konumunu gönderir misin?,,Can you send me your location?
+329,beş,,num,five,Beş dakikaya oradayım.,,I'll be there in five minutes.
+330,hata,,noun,"mistake, error (benim hatam = my fault)","Hata yaparsam düzelt, lütfen.",,"Correct me if I make a mistake, please."
+331,parti,,noun,party,Cumartesi bir parti var.,,There's a party on Saturday.
+332,kolay,,adj,easy (kolay gelsin = hope your work goes easy),"Kolay gelsin, usta!",,"Hope the work goes well, boss!"
+333,sanki,,adv,"as if, it's like",Sanki yağmur yağacak.,,It looks like it's going to rain.
+334,yardımcı,,adj,helpful; assistant (noun),Yardımcı olabilir miyim?,,Can I help you?
+335,veya,,conj,or,Bugün veya yarın gelirim.,,I'll come today or tomorrow.
+336,okumak,,verb,to read; study (oku-),Kitap okumak en sevdiğim şey.,,Reading books is my favorite thing.
+337,endişelenmek,,verb,to worry (endişelen-),Endişelenmek için bir sebep yok.,,There's no reason to worry.
+338,yerine,,prep,instead of,Kahve yerine çay içelim.,,Let's have tea instead of coffee.
+339,çabuk,,adv,"quick, quickly","Çabuk gel, otobüs geldi!",,"Come quick, the bus is here!"
+340,plan,,noun,plan,Hafta sonu için bir plan yapalım.,,Let's make a plan for the weekend.
+341,dört,,num,four,"Dört kişilik bir masa, lütfen.",,"A table for four, please."
+342,tamamen,,adv,"completely, totally","Tamamen unuttum, özür dilerim!",,"I completely forgot, sorry!"
+343,oldukça,,adv,"quite, rather",Oldukça iyi konuşuyorsun.,,You speak quite well.
+344,boyunca,,prep,"throughout, along (yol boyunca = along the way)",Bütün gün boyunca yağmur yağdı.,,It rained all day long.
+345,ayak,,noun,"foot, leg (ayakkabı = shoe)",Ayaklarım çok ağrıyor.,,My feet really hurt.
+346,yakın,,adj,"near, close (yakında = soon; nearby)",Otel buraya yakın mı?,,Is the hotel close to here?
+347,hikâye,,noun,story (also written hikaye),Bu hikâye çok komik.,,This story is really funny.
+348,neyse,,interj,"anyway, whatever; never mind","Neyse, önemli değil.",,"Anyway, it's not important."
+349,kitap,,noun,book,Bu kitap çok güzel.,,This book is very good.
+350,bilgi,,noun,"information, knowledge",Daha fazla bilgi alabilir miyim?,,Can I get more information?
+351,beraber,,adv,together (like birlikte),Beraber gidelim mi?,,Shall we go together?
+352,sevgili,,noun,"boyfriend, girlfriend; dear (adj)",Sevgilin var mı?,,Do you have a boyfriend or girlfriend?
+353,satmak,,verb,to sell (sat-),Pul satıyor musunuz?,,Do you sell stamps?
+354,köpek,,noun,dog,Köpek ısırır mı?,,Does the dog bite?
+355,sefer,,noun,"time, occasion; trip (bu sefer = this time)",Bu sefer ben ödüyorum.,,This time I'm paying.
+356,bey,,noun,"Mr., sir (after a first name: Ahmet Bey)",Mehmet Bey burada mı?,,Is Mr. Mehmet here?
+357,halletmek,,verb,"to sort out, handle (hallet-)","Merak etme, ben hallederim.",,"Don't worry, I'll take care of it."
+358,saniye,,noun,second (bir saniye = just a second),"Bir saniye, lütfen.",,"Just a second, please."
+359,sonuç,,noun,result (sonuçta = after all),"Sonuç önemli değil, eğlendik.",,"The result doesn't matter, we had fun."
+360,gülmek,,verb,"to laugh, smile (gül-)",Gülmek sağlığa iyi gelir.,,Laughing is good for your health.
+361,benzemek,,verb,"to look like, resemble (benze-)",Annene çok benziyorsun.,,You look a lot like your mom.
+362,içmek,,verb,to drink; smoke (iç-),Bir şey içmek ister misiniz?,,Would you like something to drink?
+363,bazen,,adv,sometimes,Bazen kelimeleri unutuyorum.,,Sometimes I forget words.
+364,uyumak,,verb,to sleep (uyu-),Erken uyumak istiyorum.,,I want to sleep early.
+365,hızlı,,adj,"fast, quick; quickly",Çok hızlı konuşuyorsunuz.,,You're speaking very fast.
+366,henüz,,adv,"yet, still; just (henüz değil = not yet)",Henüz yemek yemedim.,,I haven't eaten yet.
+367,yatak,,noun,bed,Çift kişilik yatak var mı?,,Is there a double bed?
+368,kalkmak,,verb,"to get up; leave, depart (kalk-)",Tren kaçta kalkıyor?,,What time does the train leave?
+369,tür,,noun,"kind, type, sort (ne tür = what kind)",Ne tür müzik seversin?,,What kind of music do you like?
+370,saçma,,adj,"silly, nonsense",Saçma bir soru olabilir ama...,,"This might be a silly question, but..."
+371,mükemmel,,adj,"perfect, excellent",Yemek gerçekten mükemmel!,,The food is really perfect!
+372,muhtemelen,,adv,probably,Muhtemelen geç kalacağım.,,I'll probably be late.
+373,neredeyse,,adv,"almost, nearly","Neredeyse geldik, az kaldı.",,"We're almost there, not far now."
+374,kaçırmak,,verb,"to miss (a bus, a chance) (kaçır-)",Otobüsü yine kaçırdım.,,I missed the bus again.
+375,bitirmek,,verb,to finish (bitir-),İşi bitirmek üzereyim.,,I'm about to finish work.
+376,acı,,adj,"spicy, hot; bitter; pain (noun)",Acı mı? Ben acı sevmem.,,Is it spicy? I don't like spicy food.
+377,takım,,noun,team; set,En sevdiğin takım hangisi?,,What's your favorite team?
+378,yeniden,,adv,"again, anew","Hadi, yeniden başlayalım.",,"Come on, let's start again."
+379,ikinci,,num,second (ordinal),İkinci sokaktan sola dönün.,,Turn left at the second street.
+380,vay,,interj,"wow, oh (vay be = wow)","Vay, çok güzel!",,"Wow, so beautiful!"
+381,garip,,adj,"strange, odd",Garip bir ses var.,,There's a strange noise.
+382,boş,,adj,"empty, free, vacant",Bu masa boş mu?,,Is this table free?
+383,dans,,noun,dance (dans etmek = to dance),Dans etmeyi sever misin?,,Do you like dancing?
+384,çalmak,,verb,to steal; ring; play (an instrument) (çal-),Telefonun çalıyor galiba.,,I think your phone is ringing.
+385,eğlence,,noun,"fun, entertainment",Akşamları eğlence için nereye gidilir?,,Where do people go for fun at night?
+386,şarkı,,noun,song (şarkı söylemek = to sing),Bu şarkı çok güzel.,,This song is beautiful.
+387,zarar,,noun,"harm, damage (zararı yok = no harm done)","Zararı yok, olur böyle şeyler.",,"No harm done, these things happen."
+388,yukarı,,adv,"up, upstairs (yukarıda = above)",Yukarı çıkabilir miyiz?,,Can we go up?
+389,şaka,,noun,joke (şaka yapıyorum = I'm kidding),"Şaka yapıyorum, merak etme!",,"I'm kidding, don't worry!"
+390,kere,,noun,"time, occurrence (bir kere = once)","Bir kere daha, lütfen.",,"One more time, please."
+391,acele,,noun,"hurry, rush (acelem var = I'm in a hurry)","Acele etme, zaman var.",,"Don't rush, there's time."
+392,sürü,,noun,herd; (bir sürü) lots of,Bir sürü sorum var.,,I have lots of questions.
+393,ödemek,,verb,to pay (öde-),Kartla ödemek istiyorum.,,I'd like to pay by card.
+394,mesaj,,noun,"message, text",Sana mesaj atarım.,,I'll text you.
+395,aç,,adj,"hungry; also ""open!"" (açmak)",Aç mısın? Yemek hazır.,,Are you hungry? Food's ready.
+396,on,,num,ten,On dakika sonra gelirim.,,I'll come in ten minutes.
+397,komik,,adj,funny,Çok komik birisin.,,You're a really funny person.
+398,eş,,noun,"spouse, partner",Eşim de burada.,,My spouse is here too.
+399,yatmak,,verb,to lie down; go to bed (yat-),Erken yatmak istiyorum.,,I want to go to bed early.
+400,galiba,,adv,"I guess, probably",Galiba yanlış yerdeyim.,,I think I'm in the wrong place.
+401,alo,,interj,hello (on the phone),"Alo, beni duyuyor musun?",,"Hello, can you hear me?"
+402,ilgilenmek,,verb,to be interested in; take care of (ilgilen-),Tarihle ilgilenir misin?,,Are you interested in history?
+403,deli,,adj,"crazy, mad",Deli misin sen?,,Are you crazy?
+404,memnun,,adj,"pleased, glad (memnun oldum = nice to meet you)",Ben de memnun oldum!,,Nice to meet you too!
+405,normal,,adj,"normal, regular",Bu normal mi?,,Is this normal?
+406,hoşlanmak,,verb,"to like, enjoy (hoşlan-)",Futboldan hoşlanır mısın?,,Do you like soccer?
+407,uygun,,adj,"suitable, convenient; reasonably priced",Sizin için uygun mu?,,Does that work for you?
+408,kulak,,noun,ear,Kulağım çok ağrıyor.,,My ear really hurts.
+409,kısa,,adj,short,Kısa bir mola verelim.,,Let's take a short break.
+410,hastane,,noun,hospital,En yakın hastane nerede?,,Where's the nearest hospital?
+411,şirket,,noun,"company, firm",Bir yazılım şirketinde çalışıyorum.,,I work at a software company.
+412,ayrılmak,,verb,"to leave, part; break up (ayrıl-)",Yarın sabah ayrılıyoruz.,,We're leaving tomorrow morning.
+413,kusur,,noun,"fault, flaw (kusura bakmayın = I'm sorry)","Kusura bakmayın, geç kaldım.",,"I'm sorry, I'm late."
+414,altı,,num,six,Saat altı uygun mu?,,Is six o'clock okay?
+415,yüksek,,adj,"high, tall; loud",Müzik çok yüksek.,,The music is too loud.
+416,hatta,,adv,even; in fact,"Çok güzel, hatta mükemmel!",,"It's lovely, perfect even!"
+417,kelime,,noun,word,Bu kelime ne demek?,,What does this word mean?
+418,bin,,num,thousand,Bin lira çok pahalı.,,A thousand lira is too expensive.
+419,hasta,,adj,"sick, ill; patient (noun)",Hasta mısın? Geçmiş olsun.,,Are you sick? Get well soon.
+420,kesin,,adj,"certain, definite (kesin mi = is it certain)","Kesin değil, belki.",,"It's not certain, maybe."
+421,sevinmek,,verb,to be glad (sevin-; sevindim = I'm glad),Buna çok sevindim!,,I'm so glad about that!
+422,sessiz,,adj,"quiet, silent",Sessiz bir oda istiyorum.,,I'd like a quiet room.
+423,dolu,,adj,"full; busy, booked",Bu koltuk dolu mu?,,Is this seat taken?
+424,böylece,,adv,"so, thus, that way","Erken çıkalım, böylece trafik olmaz.",,"Let's leave early, that way there's no traffic."
+425,acaba,,adv,I wonder (softens a question),Acaba yarın açık mı?,,I wonder if it's open tomorrow?
+426,ülke,,noun,country,Türkiye çok güzel bir ülke.,,Turkey is a beautiful country.
+427,geçmiş,,noun,past (geçmiş olsun = get well soon),Çok geçmiş olsun!,,Get well soon!
+428,sürekli,,adv,"constantly, all the time",Sürekli yağmur yağıyor.,,It rains all the time.
+429,fotoğraf,,noun,photo (fotoğraf çekmek = to take a photo),Fotoğraf çekebilir miyim?,,May I take a photo?
+430,çağırmak,,verb,"to call, summon; invite (çağır-)",Bir taksi çağırır mısınız?,,Could you call a taxi?
+431,kapatmak,,verb,to close; turn off; hang up (kapat-),Klimayı kapatabilir misiniz?,,Could you turn off the AC?
+432,aynen,,adv,"exactly, right (spoken agreement)","Aynen öyle, katılıyorum!",,"Exactly, I agree!"
+433,tuhaf,,adj,"strange, weird",Tuhaf bir tat var.,,It tastes strange.
+434,tahmin,,noun,"guess, estimate (tahmin et = guess)","Tahmin et, kim geldi!",,Guess who's here!
+435,korkunç,,adj,"terrible, awful",Trafik bugün korkunç.,,The traffic is terrible today.
+436,içki,,noun,alcoholic drink,"İçki içmiyorum, teşekkürler.",,"I don't drink, thank you."
+437,mümkün,,adj,possible (mümkün mü = is it possible),Bu mümkün mü?,,Is this possible?
+438,patron,,noun,boss,Patronum çok iyi biri.,,My boss is a really nice person.
+439,beyaz,,adj,white,Beyaz peynir var mı?,,Do you have white cheese?
+440,müzik,,noun,music,Ne tür müzik dinlersin?,,What kind of music do you listen to?
+441,yavaş,,adj,slow; slowly (yavaş yavaş = little by little),Daha yavaş konuşur musunuz?,,Could you speak more slowly?
+442,günaydın,,interj,good morning,Günaydın! İyi uyudun mu?,,Good morning! Did you sleep well?
+443,uçak,,noun,airplane,Uçak kaçta iniyor?,,What time does the plane land?
+444,sokak,,noun,street,Bu sokak nereye çıkıyor?,,Where does this street lead?
+445,belli,,adj,"clear, obvious; certain (belli değil = not sure yet)",Henüz belli değil.,,It's not certain yet.
+446,borç,,noun,debt (borcum ne kadar = how much do I owe),Borcum ne kadar?,,How much do I owe?
+447,ofis,,noun,office,Ofis buraya yakın.,,The office is close to here.
+448,berbat,,adj,"awful, terrible",Bugün berbat bir gündü.,,Today was an awful day.
+449,seçmek,,verb,"to choose, pick (seç-)","Sen seç, bana fark etmez.",,"You choose, it doesn't matter to me."
+450,kaybolmak,,verb,to get lost (kaybol-),Galiba biraz kayboldum.,,I think I'm a little lost.
+451,dikkatli,,adj,careful (dikkatli ol = be careful),"Dikkatli ol, yol kaygan.",,"Be careful, the road is slippery."
+452,şurada,,adv,"over there, right there (pointing)",Şurada bir taksi durağı var.,,There's a taxi stand over there.
+453,yakında,,adv,soon; nearby,Yakında yine görüşürüz!,,See you again soon!
+454,ders,,noun,"lesson, class",Ders kaçta başlıyor?,,What time does class start?
+455,giymek,,verb,"to wear, put on (giy-)",Ne giymek lazım?,,What should I wear?
+456,şöyle,,adv,"like this, this way (şöyle bir = sort of)","Şöyle gidin, sonra sağa dönün.",,"Go this way, then turn right."
+457,deniz,,noun,sea,Deniz çok temiz.,,The sea is very clean.
+458,resim,,noun,"picture, painting; photo",Resim yapmayı severim.,,I like painting.
+459,hayvan,,noun,animal,Evcil hayvan sever misin?,,Do you like pets?
+460,temiz,,adj,clean,Temiz havlu alabilir miyim?,,Could I get a clean towel?
+461,saç,,noun,hair,Saç kesimi ne kadar?,,How much is a haircut?
+462,ışık,,noun,light; traffic light,"Işık kırmızı, bekle!",,"The light's red, wait!"
+463,kol,,noun,arm,Kolum çok ağrıyor.,,My arm really hurts.
+464,avukat,,noun,lawyer,"Annem avukat, babam doktor.",,"My mom is a lawyer, my dad is a doctor."
+465,kahve,,noun,coffee (Türk kahvesi = Turkish coffee),Kahve içmek ister misin?,,Do you want to get a coffee?
+466,hediye,,noun,"gift, present",Bu senin için küçük bir hediye.,,This is a little gift for you.
+467,değer,,noun,"value, worth (değer mi = is it worth it)",Görmeye değer mi?,,Is it worth seeing?
+468,balık,,noun,fish,Balık taze mi?,,Is the fish fresh?
+469,masa,,noun,table,"İki kişilik bir masa, lütfen.",,"A table for two, please."
+470,anahtar,,noun,key,Anahtar resepsiyonda mı?,,Is the key at reception?
+471,tren,,noun,train,Tren istasyonu nerede?,,Where's the train station?
+472,tuvalet,,noun,"toilet, restroom",Tuvalet ne tarafta?,,Which way is the restroom?
+473,hesap,,noun,"bill, check; account",Hesap alabilir miyiz?,,Could we get the check?
+474,abi,,noun,"older brother; friendly ""bro"" for an older man","Abi, bu otobüs Kadıköy'e gider mi?",,"Excuse me, does this bus go to Kadıköy?"
+475,sekiz,,num,eight,Saat sekiz uygun mu?,,Is eight o'clock okay?
+476,sol,,noun,left (sola = to the left),"Sol tarafta, bankanın yanında.",,"On the left, next to the bank."
+477,çay,,noun,tea,Çay ister misiniz?,,Would you like some tea?
+478,rica,,noun,request (rica ederim = you're welcome),"Rica ederim, ne demek!",,"You're welcome, not at all!"
+479,bilet,,noun,ticket,Bilet nereden alınıyor?,,Where do you buy tickets?
+480,dil,,noun,language; tongue,Kaç dil konuşuyorsun?,,How many languages do you speak?
+481,otobüs,,noun,bus,Otobüs durağı nerede?,,Where's the bus stop?
+482,tatil,,noun,"vacation, holiday",Tatil için buradayım.,,I'm here on vacation.
+483,köşe,,noun,corner,Köşe başında bir fırın var.,,There's a bakery on the corner.
+484,yorgun,,adj,tired,Çok yorgun görünüyorsun.,,You look very tired.
+485,kahvaltı,,noun,breakfast,Kahvaltı saat kaçta?,,What time is breakfast?
+486,dokuz,,num,nine,Dokuz numaralı odadayım.,,I'm in room nine.
+487,taksi,,noun,taxi,Taksi durağı nerede?,,Where's the taxi stand?
+488,pahalı,,adj,expensive,Bu biraz pahalı.,,This is a bit expensive.
+489,maalesef,,adv,unfortunately,Maalesef yarın gelemem.,,"Unfortunately, I can't come tomorrow."
+490,istasyon,,noun,station,İstasyon buraya uzak mı?,,Is the station far from here?
+491,ucuz,,adj,"cheap, inexpensive",Daha ucuz bir şey var mı?,,Is there something cheaper?
+492,ekmek,,noun,bread,Biraz daha ekmek alabilir miyim?,,Could I have a bit more bread?
+493,restoran,,noun,restaurant (also lokanta),Yakınlarda iyi bir restoran var mı?,,Is there a good restaurant nearby?
+494,yirmi,,num,twenty,"Yirmi lira, değil mi?",,"Twenty lira, right?"
+495,İngilizce,,noun,English (the language),İngilizce biliyor musunuz?,,Do you speak English?
+496,fiyat,,noun,price,Fiyat ne kadar?,,What's the price?
+497,havaalanı,,noun,airport (also havalimanı),Havaalanı şehre uzak mı?,,Is the airport far from the city?
+498,inşallah,,interj,"hopefully, God willing",Yarın hava güzel olur inşallah.,,Hopefully the weather will be nice tomorrow.
+499,afiyet,,noun,good health (afiyet olsun = enjoy your meal),"Afiyet olsun, buyurun!",,"Enjoy your meal, help yourself!"
+500,Türkçe,,noun,Turkish (the language),Türkçe çok güzel bir dil.,,Turkish is a beautiful language.

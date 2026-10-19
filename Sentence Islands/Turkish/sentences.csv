@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Hello, how are you?","Merhaba, nasılsınız?",,0,,0,SEED
+2,greetings,"I'm fine, thank you. How are you?","İyiyim, teşekkür ederim. Siz nasılsınız?",,0,,0,SEED
+3,greetings,Good morning!,Günaydın!,,0,,0,SEED
+4,greetings,Nice to meet you.,Tanıştığımıza memnun oldum.,,0,,0,SEED
+5,greetings,What's your name?,Adınız ne?,,0,,0,SEED
+6,greetings,Where are you from?,Nerelisiniz?,,0,,0,ASK
+7,greetings,How was your day?,Gününüz nasıl geçti?,,0,,0,ASK
+8,greetings,"Glad to be here (the reply to ""welcome"").",Hoş bulduk!,,0,,0,SEED
+9,greetings,Hope your work goes well (to someone working).,Kolay gelsin!,,0,,0,SEED
+10,greetings,"Goodbye, see you!","Hoşça kalın, görüşürüz!",,0,,0,SEED
+11,learning,"Could you speak a bit more slowly, please?","Biraz daha yavaş konuşur musunuz, lütfen?",,0,,0,SEED
+12,learning,Could you say that again?,Tekrar eder misiniz?,,0,,0,SEED
+13,learning,"What does ""kolay gelsin"" mean?","""Kolay gelsin"" ne demek?",,0,,0,ASK
+14,learning,"How do you say ""awkward"" in Turkish?","Türkçede ""awkward"" nasıl denir?",,0,,0,SEED
+15,learning,I'm learning Turkish so I can talk with you.,Sizinle konuşabilmek için Türkçe öğreniyorum.,,0,,0,SEED
+16,learning,Please correct me if I make a mistake.,Hata yaparsam lütfen düzeltin.,,0,,0,SEED
+17,learning,I only understood a little.,Sadece biraz anladım.,,0,,0,SEED
+18,learning,"Sorry, I didn't understand.","Pardon, anlamadım.",,0,,0,SEED
+19,learning,Did I say it right?,Doğru söyledim mi?,,0,,0,SEED
+20,learning,What's this called in Turkish?,Bunun Türkçesi ne?,,0,,0,ASK
+21,about-me,I'm American.,Amerikalıyım.,,0,,0,SEED
+22,about-me,I live in California.,Kaliforniya'da yaşıyorum.,,0,,0,SEED
+23,about-me,I work in tech.,Teknoloji sektöründe çalışıyorum.,,0,,0,SEED
+24,about-me,"In my free time, I like to read.",Boş zamanlarımda kitap okumayı severim.,,0,,0,SEED
+25,about-me,This is my first time in Turkey.,Türkiye'ye ilk kez geliyorum.,,0,,0,SEED
+26,about-me,I'm on vacation for two weeks.,İki haftalığına tatildeyim.,,0,,0,SEED
+27,about-me,I'm traveling alone.,Yalnız seyahat ediyorum.,,0,,0,SEED
+28,about-me,Do you have children?,Çocuklarınız var mı?,,0,,0,ASK
+29,about-me,What do you do in your free time?,Boş zamanlarınızda ne yaparsınız?,,0,,0,ASK
+30,about-me,I really love Turkish music.,Türk müziğini çok seviyorum.,,0,,0,SEED
+31,food,What do you recommend?,Ne tavsiye edersiniz?,,0,,0,ASK
+32,food,Could I have some water?,Bir su alabilir miyim?,,0,,0,SEED
+33,food,I don't eat meat.,Et yemiyorum.,,0,,0,SEED
+34,food,Is this spicy?,Bu acı mı?,,0,,0,SEED
+35,food,This is delicious!,Bu çok lezzetli!,,0,,0,SEED
+36,food,What's in this dish?,Bu yemeğin içinde ne var?,,0,,0,ASK
+37,food,Enjoy your meal!,Afiyet olsun!,,0,,0,SEED
+38,food,What's your favorite Turkish dish?,En sevdiğiniz Türk yemeği hangisi?,,0,,0,ASK
+39,food,"The check, please.","Hesap, lütfen.",,0,,0,SEED
+40,food,"Bless your hands, it was wonderful (to the cook).","Elinize sağlık, harikaydı.",,0,,0,SEED
+41,directions,"Excuse me, where's the metro?","Affedersiniz, metro nerede?",,0,,0,SEED
+42,directions,How can I get to Taksim?,Taksim'e nasıl gidebilirim?,,0,,0,ASK
+43,directions,Is it far from here?,Buraya uzak mı?,,0,,0,SEED
+44,directions,What's the easiest way to get there?,Oraya en kolay nasıl gidilir?,,0,,0,ASK
+45,directions,"Go straight, then turn left.","Düz gidin, sonra sola dönün.",,0,,0,SEED
+46,directions,"It's on the right, next to the bank.","Sağda, bankanın yanında.",,0,,0,SEED
+47,directions,Which bus goes to the center?,Hangi otobüs merkeze gidiyor?,,0,,0,SEED
+48,directions,I think I'm lost.,Galiba kayboldum.,,0,,0,SEED
+49,directions,Could you show me on the map?,Haritada gösterebilir misiniz?,,0,,0,SEED
+50,directions,Is there a pharmacy nearby?,Yakınlarda eczane var mı?,,0,,0,SEED
+51,shopping,How much is this?,Bu ne kadar?,,0,,0,SEED
+52,shopping,"I'm just looking, thanks.","Sadece bakıyorum, teşekkürler.",,0,,0,SEED
+53,shopping,Do you have a bigger size?,Daha büyük beden var mı?,,0,,0,SEED
+54,shopping,Can I try this on?,Bunu deneyebilir miyim?,,0,,0,SEED
+55,shopping,That's a bit expensive.,Bu biraz pahalı.,,0,,0,SEED
+56,shopping,Could you give me a little discount?,Biraz indirim yapar mısınız?,,0,,0,SEED
+57,shopping,Can I pay by card?,Kartla ödeyebilir miyim?,,0,,0,SEED
+58,shopping,Which one would you recommend?,Hangisini tavsiye edersiniz?,,0,,0,ASK
+59,shopping,Where do people buy souvenirs?,Hediyelik eşya nereden alınır?,,0,,0,ASK
+60,shopping,Could I have a bag?,Poşet alabilir miyim?,,0,,0,SEED
+61,time,"Excuse me, what time is it?","Affedersiniz, saat kaç?",,0,,0,SEED
+62,time,It's half past three.,Saat üç buçuk.,,0,,0,SEED
+63,time,What time does the museum open?,Müze kaçta açılıyor?,,0,,0,SEED
+64,time,Until what time is the shop open?,Market kaça kadar açık?,,0,,0,SEED
+65,time,I'll be there in ten minutes.,On dakikaya oradayım.,,0,,0,SEED
+66,time,"I'm sorry, I'm late.","Kusura bakmayın, geç kaldım.",,0,,0,SEED
+67,time,Are you free tomorrow?,Yarın müsait misiniz?,,0,,0,SEED
+68,time,How long have you lived here?,Ne zamandır burada yaşıyorsunuz?,,0,,0,ASK
+69,time,What do you usually do on weekends?,Hafta sonları genelde ne yaparsınız?,,0,,0,ASK
+70,time,"See you on Saturday, then.",O zaman cumartesi görüşürüz.,,0,,0,SEED
+71,plans,What are you doing tonight?,Bu akşam ne yapıyorsun?,,0,,0,ASK
+72,plans,Let's get coffee sometime.,Bir ara kahve içelim.,,0,,0,SEED
+73,plans,Shall we meet tomorrow?,Yarın buluşalım mı?,,0,,0,SEED
+74,plans,Where shall we meet?,Nerede buluşalım?,,0,,0,SEED
+75,plans,I'd love to come.,Seve seve gelirim.,,0,,0,SEED
+76,plans,"Sorry, I can't make it tomorrow.","Kusura bakma, yarın gelemiyorum.",,0,,0,SEED
+77,plans,What do you feel like doing?,Ne yapmak istersin?,,0,,0,ASK
+78,plans,I'm going to Cappadocia next week.,Gelecek hafta Kapadokya'ya gidiyorum.,,0,,0,SEED
+79,plans,Text me when you get there.,Varınca bana mesaj at.,,0,,0,SEED
+80,plans,Do you have plans for the weekend?,Hafta sonu için planın var mı?,,0,,0,ASK
+81,feelings,I'm really tired.,Çok yorgunum.,,0,,0,SEED
+82,feelings,I'm so happy to be here.,Burada olduğum için çok mutluyum.,,0,,0,SEED
+83,feelings,I'm a bit nervous.,Biraz gerginim.,,0,,0,SEED
+84,feelings,I really miss my family.,Ailemi çok özledim.,,0,,0,SEED
+85,feelings,I'm bored.,Canım sıkılıyor.,,0,,0,SEED
+86,feelings,"Don't worry, it's no problem.","Merak etmeyin, sorun yok.",,0,,0,SEED
+87,feelings,I'm starving.,Çok acıktım.,,0,,0,SEED
+88,feelings,How are you feeling?,Kendinizi nasıl hissediyorsunuz?,,0,,0,ASK
+89,feelings,Get well soon.,Geçmiş olsun.,,0,,0,SEED
+90,feelings,What makes you happiest?,Sizi en çok ne mutlu eder?,,0,,0,ASK
+91,work,What do you do for a living?,Ne iş yapıyorsunuz?,,0,,0,ASK
+92,work,I work on artificial intelligence.,Yapay zekâ üzerine çalışıyorum.,,0,,0,SEED
+93,work,I work from home.,Evden çalışıyorum.,,0,,0,SEED
+94,work,Do you like your job?,İşinizi seviyor musunuz?,,0,,0,ASK
+95,work,How long have you worked here?,Ne zamandır burada çalışıyorsunuz?,,0,,0,ASK
+96,work,I have a meeting at ten.,Saat onda bir toplantım var.,,0,,0,SEED
+97,work,I'm very busy this week.,Bu hafta çok yoğunum.,,0,,0,SEED
+98,work,"I'm on vacation, no work this week!","Tatildeyim, bu hafta iş yok!",,0,,0,SEED
+99,work,Good luck at your new job!,Yeni işinizde başarılar!,,0,,0,SEED
+100,work,What's a normal workday like for you?,Normal bir iş gününüz nasıl geçer?,,0,,0,ASK
+101,travel,"A ticket to Izmir, please.","İzmir'e bir bilet, lütfen.",,0,,0,SEED
+102,travel,What time does the train leave?,Tren kaçta kalkıyor?,,0,,0,SEED
+103,travel,"Hello, I have a reservation.","Merhaba, rezervasyonum var.",,0,,0,SEED
+104,travel,Is breakfast included?,Kahvaltı dahil mi?,,0,,0,SEED
+105,travel,Where can I leave my suitcase?,Bavulumu nereye bırakabilirim?,,0,,0,SEED
+106,travel,Could you call me a taxi?,Bana bir taksi çağırır mısınız?,,0,,0,SEED
+107,travel,Can we go to this address?,Bu adrese gidebilir miyiz?,,0,,0,SEED
+108,travel,Which places should I see here?,Burada hangi yerleri görmeliyim?,,0,,0,ASK
+109,travel,Is it safe to walk here at night?,Gece burada yürümek güvenli mi?,,0,,0,SEED
+110,travel,Where's the best place to watch the sunset?,Gün batımı için en güzel yer neresi?,,0,,0,ASK
+111,small-talk,"What's new, how are you?","Ne haber, nasılsın?",,0,,0,SEED
+112,small-talk,How are things going?,İşler nasıl gidiyor?,,0,,0,SEED
+113,small-talk,What did you do this weekend?,Hafta sonu ne yaptın?,,0,,0,ASK
+114,small-talk,Which team do you support?,Hangi takımı tutuyorsun?,,0,,0,ASK
+115,small-talk,"The weather is lovely today, isn't it?","Bugün hava çok güzel, değil mi?",,0,,0,SEED
+116,small-talk,I really loved Istanbul.,İstanbul'u çok sevdim.,,0,,0,SEED
+117,small-talk,Have you ever been to America?,Hiç Amerika'ya gittin mi?,,0,,0,ASK
+118,small-talk,"Exactly, you're so right!","Aynen öyle, çok haklısın!",,0,,0,SEED
+119,small-talk,Shall we have another tea?,Bir çay daha içelim mi?,,0,,0,SEED
+120,small-talk,"Let's keep in touch, okay?","Haberleşelim, olur mu?",,0,,0,SEED
