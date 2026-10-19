@@ -35,7 +35,11 @@ def cache_key(text: str, voice: str) -> str:
     return hashlib.sha1(f"{text}|{voice}".encode("utf-8")).hexdigest()
 
 
-async def synth_all(jobs: list[tuple[Path, str, str]]) -> list[str]:
+async def synth_all(jobs: list[tuple[Path, str, str]],
+                    fallbacks: list[str] = ()) -> tuple[list[str], dict[str, str]]:
+    """Returns (names that failed in every voice, {name: stand-in voice used}).
+    A voice that gives nothing after retries (the service sometimes drops one
+    for hours) is skipped for the rest of the run in favour of the others."""
     try:
         import edge_tts
     except ImportError:
@@ -45,28 +49,40 @@ async def synth_all(jobs: list[tuple[Path, str, str]]) -> list[str]:
     done = 0
     total = len(jobs)
     failed: list[str] = []
+    stand_ins: dict[str, str] = {}
+    dead: set[str] = set()
+
+    async def say(text: str, voice: str, tmp: Path) -> bool:
+        for attempt in range(4):
+            try:
+                await asyncio.wait_for(
+                    edge_tts.Communicate(text, voice).save(str(tmp)), timeout=45)
+                return True
+            except Exception:
+                if attempt < 3:
+                    await asyncio.sleep(2 ** attempt)
+        return False
 
     async def one(path: Path, text: str, voice: str) -> None:
         nonlocal done
         async with sem:
             tmp = path.with_suffix(".part")
-            for attempt in range(4):
-                try:
-                    await asyncio.wait_for(
-                        edge_tts.Communicate(text, voice).save(str(tmp)), timeout=45)
+            order = [voice, *(v for v in fallbacks if v != voice)]
+            for v in [x for x in order if x not in dead] or order:
+                if await say(text, v, tmp):
                     tmp.replace(path)
+                    if v != voice:
+                        stand_ins[path.name] = v
                     break
-                except Exception:
-                    if attempt == 3:
-                        failed.append(path.name)
-                        break
-                    await asyncio.sleep(2 ** attempt)
+                dead.add(v)
+            else:
+                failed.append(path.name)
             done += 1
             print(f"\r  synthesizing {done}/{total}", end="", flush=True)
 
     await asyncio.gather(*(one(*job) for job in jobs))
     print()
-    return failed
+    return failed, stand_ins
 
 
 def main() -> None:
@@ -103,13 +119,21 @@ def main() -> None:
 
     print(f"{len(deck['words'])} words, {len(jobs)} clips to synthesize")
     failed: list[str] = []
+    stand_ins: dict[str, str] = {}
     try:
         if jobs:
-            failed = asyncio.run(synth_all(jobs))
+            failed, stand_ins = asyncio.run(synth_all(jobs, voices))
     finally:
         # Pop failed names from manifest before writing, so interruption still persists credit for completed clips
         for name in failed:
             manifest.pop(name, None)
+        # Cached under the voice that spoke it, so the next build retries the intended one.
+        texts = {path.name: text for path, text, _ in jobs}
+        for name, used in stand_ins.items():
+            manifest[name] = cache_key(texts[name], used)
+        if stand_ins:
+            print(f"warning: {len(stand_ins)} clips used a stand-in voice ({', '.join(sorted(set(stand_ins.values())))}); "
+                  "a later build retries their own voice")
         if jobs:
             manifest_path.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
 

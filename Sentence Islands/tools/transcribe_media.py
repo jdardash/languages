@@ -14,10 +14,13 @@ import json
 import re
 from pathlib import Path
 
+from build_site_data import LANGS
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "docs" / "data"
 
-LANG_CODES = {"spanish": "es", "french": "fr"}
+# Every registered language, keyed by app id (spanish, farsi, hindi-urdu, ...).
+LANG_CODES = {m["id"]: m["whisper"] for m in LANGS.values()}
 
 
 def main():

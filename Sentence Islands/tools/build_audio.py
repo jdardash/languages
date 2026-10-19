@@ -68,8 +68,12 @@ def cache_key(text: str, voice: str, rate: str) -> str:
     return hashlib.sha1(f"{text}|{voice}|{rate}".encode("utf-8")).hexdigest()
 
 
-async def synth_all(jobs: list[tuple[Path, str, str]], rate: str) -> None:
-    """jobs: (output path, text, voice). Runs a few at a time."""
+async def synth_all(jobs: list[tuple[Path, str, str]], rate: str,
+                    fallbacks: list[str] = ()) -> dict[Path, str]:
+    """jobs: (output path, text, voice). Runs a few at a time. When a voice
+    gives no audio even after retries (the service sometimes drops one voice
+    for hours), another voice from `fallbacks` with the same locale stands in.
+    Returns {path: voice used} for those stand-ins."""
     try:
         import edge_tts
     except ImportError:
@@ -78,18 +82,42 @@ async def synth_all(jobs: list[tuple[Path, str, str]], rate: str) -> None:
     sem = asyncio.Semaphore(4)
     done = 0
     total = len(jobs)
+    stand_ins: dict[Path, str] = {}
+    dead: set[str] = set()  # voices that gave nothing after retries; skipped for the rest of the run
+
+    async def say(text: str, voice: str, tmp: Path) -> bool:
+        # The service drops the odd request under load; retry before giving up.
+        for attempt in range(4):
+            try:
+                await edge_tts.Communicate(text, voice, rate=rate).save(str(tmp))
+                return True
+            except edge_tts.exceptions.NoAudioReceived:
+                if attempt < 3:
+                    await asyncio.sleep(2 ** attempt)
+        return False
 
     async def one(path: Path, text: str, voice: str) -> None:
         nonlocal done
         async with sem:
             tmp = path.with_suffix(".part")
-            await edge_tts.Communicate(text, voice, rate=rate).save(str(tmp))
+            locale = "-".join(voice.split("-")[:2])
+            spare = [v for v in fallbacks if v != voice and v.startswith(locale + "-")]
+            order = [voice, *spare]
+            for v in [x for x in order if x not in dead] or order:
+                if await say(text, v, tmp):
+                    break
+                dead.add(v)
+            else:
+                die(f"no audio for {path.name} ({voice}): {text!r}")
+            if v != voice:
+                stand_ins[path] = v
             tmp.replace(path)
             done += 1
             print(f"\r  synthesizing {done}/{total}", end="", flush=True)
 
     await asyncio.gather(*(one(*job) for job in jobs))
     print()
+    return stand_ins
 
 
 def make_silence(audio_dir: Path, seconds: float) -> Path:
@@ -197,7 +225,12 @@ def main() -> None:
 
     print(f"{len(rows)} sentences, {len(jobs)} to synthesize ({len(rows) * (2 if want_english else 1) - len(jobs)} cached)")
     if jobs:
-        asyncio.run(synth_all(jobs, args.rate))
+        stand_ins = asyncio.run(synth_all(jobs, args.rate, voices))
+        texts = {path: text for path, text, _ in jobs}
+        for path, used in sorted(stand_ins.items()):
+            # Cached under the voice that spoke it, so the next build retries the intended one.
+            manifest[path.stem] = cache_key(texts[path], used, args.rate)
+            print(f"warning: {path.name} used {used}; its own voice gave no audio (a later build retries it)")
         manifest_path.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
 
     short_gap = make_silence(audio_dir, 0.8)

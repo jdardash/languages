@@ -20,6 +20,8 @@ venv/
 # time by `python tools/build_audio.py <Language> --voice <voice>`.
 # Delete this line if you want them served by the live site.
 Sentence Islands/*/out/
+# Half-written clips from an interrupted synthesis run; the next build replaces them.
+*.part
 
 # Windows, OneDrive and editor cruft
 Thumbs.db
