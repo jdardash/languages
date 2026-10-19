@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Hi, Grandma!",سلام مامان‌بزرگ!,salâm mâmân-bozorg!,0,,0,SEED
+2,greetings,"Hi, Grandpa, how are you?",سلام بابابزرگ، خوبین؟,"salâm bâbâ-bozorg, khubin?",0,,0,SEED
+3,greetings,"I'm good, thanks. How about you?",خوبم، ممنون. شما چطورین؟,"khubam, mamnun. shomâ chetorin?",0,,0,SEED
+4,greetings,Sorry I'm late.,ببخشید دیر کردم.,bebakhshid dir kardam.,0,,0,SEED
+5,greetings,I missed you so much.,خیلی دلم براتون تنگ شده بود.,kheyli delam barâtun tang shode bud.,0,,0,SEED
+6,greetings,I'm so happy to see you.,چقدر خوشحالم که می‌بینمتون.,cheghadr khoshhâlam ke mibinametun.,0,,0,SEED
+7,greetings,Please don't get up.,بلند نشین، خواهش می‌کنم.,"boland nashin, khâhesh mikonam.",0,,0,SEED
+8,greetings,What's new?,چه خبر؟,che khabar?,0,,0,ASK
+9,greetings,How was your week?,این هفته چطور گذشت؟,in hafte chetor gozasht?,0,,0,ASK
+10,greetings,"Bye, see you next month.",خداحافظ، ماه دیگه می‌بینمتون.,"khodâhâfez, mâh-e dige mibinametun.",0,,0,SEED
+11,learning,Please speak a little more slowly.,لطفاً یه کم آروم‌تر حرف بزنین.,lotfan ye kam ârumtar harf bezanin.,0,,0,SEED
+12,learning,Could you say that again?,می‌شه دوباره بگین؟,mishe dobâre begin?,0,,0,SEED
+13,learning,What does this word mean?,این کلمه یعنی چی؟,in kalame ya'ni chi?,0,,0,SEED
+14,learning,What do you call this in Farsi?,به این فارسی چی می‌گن؟,be in fârsi chi migan?,0,,0,SEED
+15,learning,I'm learning Farsi so I can talk with you.,دارم فارسی یاد می‌گیرم که بتونم باهاتون حرف بزنم.,dâram fârsi yâd migiram ke betunam bâhâtun harf bezanam.,0,,0,SEED
+16,learning,Please speak Farsi with me.,لطفاً با من فارسی حرف بزنین.,lotfan bâ man fârsi harf bezanin.,0,,0,SEED
+17,learning,I understood a little.,یه کم فهمیدم.,ye kam fahmidam.,0,,0,SEED
+18,learning,"Sorry, I didn't understand.",ببخشید، متوجه نشدم.,"bebakhshid, motavajje nashodam.",0,,0,SEED
+19,learning,Correct me if I say it wrong.,اگه اشتباه گفتم، درستش کنین.,"age eshtebâh goftam, dorostesh konin.",0,,0,SEED
+20,learning,How did you learn English?,شما انگلیسی رو چطوری یاد گرفتین؟,shomâ engilisi ro chetori yâd gereftin?,0,,0,ASK
+21,family,Dad says hi.,بابام سلام رسوند.,bâbâm salâm resund.,0,,0,SEED
+22,family,Mom sent this for you.,مامانم اینو براتون فرستاد.,mâmânam ino barâtun ferestâd.,0,,0,SEED
+23,family,How many brothers and sisters did you have?,چند تا خواهر و برادر داشتین؟,chand tâ khâhar o barâdar dâshtin?,0,,0,ASK
+24,family,Where did you and Grandpa meet?,شما و بابابزرگ کجا با هم آشنا شدین؟,shomâ o bâbâ-bozorg kojâ bâ ham âshnâ shodin?,0,,0,ASK
+25,family,What was my dad like as a kid?,بابام بچه که بود چطوری بود؟,bâbâm bachche ke bud chetori bud?,0,,0,ASK
+26,family,My brother is in college now.,داداشم الان دانشگاه می‌ره.,dâdâsham alân dâneshgâh mire.,0,,0,SEED
+27,family,Is Uncle coming today too?,عمو هم امروز میاد؟,amu ham emruz miyâd?,0,,0,SEED
+28,family,Auntie's kids have gotten so big!,بچه‌های عمه چقدر بزرگ شدن!,bachchehâ-ye amme cheghadr bozorg shodan!,0,,0,SEED
+29,family,What were your parents' names?,اسم پدر و مادرتون چی بود؟,esm-e pedar o mâdaretun chi bud?,0,,0,ASK
+30,family,"I look like my dad, don't I?",من شبیه بابامم، نه؟,"man shabih-e bâbâmam, na?",0,,0,SEED
+31,about-me,I've been really busy this month.,این ماه خیلی سرم شلوغ بود.,in mâh kheyli saram sholugh bud.,0,,0,SEED
+32,about-me,I work a lot these days.,این روزا خیلی کار می‌کنم.,in ruzâ kheyli kâr mikonam.,0,,0,SEED
+33,about-me,I found a new job.,یه کار جدید پیدا کردم.,ye kâr-e jadid peydâ kardam.,0,,0,SEED
+34,about-me,Work is going well.,کارم خوب پیش می‌ره.,kâram khub pish mire.,0,,0,SEED
+35,about-me,I'm learning to cook.,دارم آشپزی یاد می‌گیرم.,dâram âshpazi yâd migiram.,0,,0,SEED
+36,about-me,I went hiking last weekend.,آخر هفته رفتم کوه.,âkhar-e hafte raftam kuh.,0,,0,SEED
+37,about-me,I'd love to go to Iran someday.,دوست دارم یه روز برم ایران.,dust dâram ye ruz beram Irân.,0,,0,SEED
+38,about-me,I want to tell you something.,می‌خوام یه چیزی بهتون بگم.,mikhâm ye chizi behetun begam.,0,,0,SEED
+39,about-me,"When you were my age, what were you doing?",شما هم‌سن من که بودین، چی‌کار می‌کردین؟,"shomâ hamsen-e man ke budin, chikâr mikardin?",0,,0,ASK
+40,about-me,What would you do in my place?,شما جای من بودین چی‌کار می‌کردین؟,shomâ jâ-ye man budin chikâr mikardin?,0,,0,ASK
+41,wellbeing,Did you sleep well last night?,دیشب خوب خوابیدین؟,dishab khub khâbidin?,0,,0,SEED
+42,wellbeing,Does your knee still hurt?,زانوتون هنوز درد می‌کنه؟,zânutun hanuz dard mikone?,0,,0,SEED
+43,wellbeing,Did you take your pills?,قرصاتون رو خوردین؟,ghorsâtun ro khordin?,0,,0,SEED
+44,wellbeing,What did the doctor say?,دکتر چی گفت؟,doktor chi goft?,0,,0,ASK
+45,wellbeing,Did you go for a walk today?,امروز رفتین پیاده‌روی؟,emruz raftin piyâderavi?,0,,0,SEED
+46,wellbeing,What are you up to these days?,این روزا چی‌کار می‌کنین؟,in ruzâ chikâr mikonin?,0,,0,ASK
+47,wellbeing,Do you need anything?,چیزی لازم ندارین؟,chizi lâzem nadârin?,0,,0,SEED
+48,wellbeing,"You sit, I'll do it.",شما بشینین، من انجامش می‌دم.,"shomâ beshinin, man anjâmesh midam.",0,,0,SEED
+49,wellbeing,Don't tire yourself out.,خودتون رو خسته نکنین.,khodetun ro khaste nakonin.,0,,0,SEED
+50,wellbeing,Take care of yourself.,مواظب خودتون باشین.,movâzeb-e khodetun bâshin.,0,,0,SEED
+51,food,This is delicious!,خیلی خوشمزه‌ست!,kheyli khoshmazast!,0,,0,SEED
+52,food,How do you make ghormeh sabzi?,قورمه‌سبزی رو چطوری درست می‌کنین؟,ghorme sabzi ro chetori dorost mikonin?,0,,0,ASK
+53,food,Who taught you to cook?,آشپزی رو کی یادتون داد؟,âshpazi ro ki yâdetun dâd?,0,,0,ASK
+54,food,Can you teach me to make tahdig?,می‌شه ته‌دیگ درست کردن رو یادم بدین؟,mishe tahdig dorost kardan ro yâdam bedin?,0,,0,ASK
+55,food,"As a kid, what food did you love most?",بچگی چه غذایی رو از همه بیشتر دوست داشتین؟,bachchegi che ghazâyi ro az hame bishtar dust dâshtin?,0,,0,ASK
+56,food,How did your mom make this?,مامانتون اینو چطوری درست می‌کرد؟,mâmânetun ino chetori dorost mikard?,0,,0,ASK
+57,food,What did you put in this?,توی این چی ریختین؟,tu-ye in chi rikhtin?,0,,0,ASK
+58,food,"I'm full, thank you.",سیر شدم، مرسی.,"sir shodam, mersi.",0,,0,SEED
+59,food,"Just a little, please.",فقط یه کم، لطفاً.,"faghat ye kam, lotfan.",0,,0,SEED
+60,food,"I'll have a tea, thanks.",یه چایی می‌خورم، مرسی.,"ye châyi mikhoram, mersi.",0,,0,SEED
+61,childhood,Where did you grow up?,کجا بزرگ شدین؟,kojâ bozorg shodin?,0,,0,ASK
+62,childhood,What games did you play as a kid?,بچگی چه بازی‌هایی می‌کردین؟,bachchegi che bâzihâyi mikardin?,0,,0,ASK
+63,childhood,What was school like back then?,اون موقع مدرسه چطوری بود؟,un moghe madrese chetori bud?,0,,0,ASK
+64,childhood,Tell me about your childhood.,از بچگیتون برام تعریف کنین.,az bachchegitun barâm ta'rif konin.,0,,0,ASK
+65,childhood,Were you a naughty kid?,بچه‌ی شیطونی بودین؟,bachche-ye sheytuni budin?,0,,0,ASK
+66,childhood,Who was your best friend?,بهترین دوستتون کی بود؟,behtarin dustetun ki bud?,0,,0,ASK
+67,childhood,"As a kid, what did you want to be?",بچه که بودین، دوست داشتین چی‌کاره بشین؟,"bachche ke budin, dust dâshtin chikâre beshin?",0,,0,ASK
+68,childhood,"When I was little, you always told me stories.",بچه که بودم، همیشه برام قصه می‌گفتین.,"bachche ke budam, hamishe barâm ghesse migoftin.",0,,0,SEED
+69,childhood,I remember your garden.,باغچه‌تون یادمه.,bâghchatun yâdame.,0,,0,SEED
+70,childhood,"When I was little, I loved your house.",بچه که بودم، عاشق خونه‌تون بودم.,"bachche ke budam, âshegh-e khunatun budam.",0,,0,SEED
+71,photos,Who is this?,این کیه؟,in kiye?,0,,0,ASK
+72,photos,Is this you?,این شمایین؟,in shomâyin?,0,,0,ASK
+73,photos,Where did you take this photo?,این عکس رو کجا گرفتین؟,in aks ro kojâ gereftin?,0,,0,ASK
+74,photos,How old were you here?,اینجا چند سالتون بود؟,injâ chand sâletun bud?,0,,0,ASK
+75,photos,What year is this from?,این مال چه سالیه؟,in mâl-e che sâliye?,0,,0,ASK
+76,photos,What's the story behind this photo?,داستان این عکس چیه؟,dâstân-e in aks chiye?,0,,0,ASK
+77,photos,You look so young here!,اینجا چقدر جوونین!,injâ cheghadr javunin!,0,,0,SEED
+78,photos,Dad looks just like you here.,بابام اینجا خیلی شبیه شماست.,bâbâm injâ kheyli shabih-e shomâst.,0,,0,SEED
+79,photos,Can I take a picture of this photo?,می‌شه از این عکس یه عکس بگیرم؟,mishe az in aks ye aks begiram?,0,,0,SEED
+80,photos,Let's take a photo together!,بیاین با هم یه عکس بگیریم!,biyâyn bâ ham ye aks begirim!,0,,0,SEED
+81,home,Something smells great!,چه بوی خوبی میاد!,che bu-ye khubi miyâd!,0,,0,SEED
+82,home,Where should I put my shoes?,کفشام رو کجا بذارم؟,kafshâm ro kojâ bezâram?,0,,0,SEED
+83,home,Let me do the dishes.,بذارین ظرفا رو من بشورم.,bezârin zarfâ ro man beshuram.,0,,0,SEED
+84,home,Where are the glasses?,لیوانا کجان؟,livânâ kojân?,0,,0,SEED
+85,home,Your home is so lovely.,خونه‌تون خیلی باصفاست.,khunatun kheyli bâsafâst.,0,,0,SEED
+86,home,What's this flower called?,اسم این گل چیه؟,esm-e in gol chiye?,0,,0,ASK
+87,home,When did you buy this house?,این خونه رو کی خریدین؟,in khune ro key kharidin?,0,,0,ASK
+88,home,Should I turn on the light?,چراغ رو روشن کنم؟,cherâgh ro roshan konam?,0,,0,SEED
+89,home,It's cold. Should I close the window?,سرده، پنجره رو ببندم؟,"sarde, panjere ro bebandam?",0,,0,SEED
+90,home,Where did you get this rug?,این فرش رو از کجا آوردین؟,in farsh ro az kojâ âvordin?,0,,0,ASK
+91,calls,Hello? Can you hear me?,الو؟ صدام رو دارین؟,alo? sedâm ro dârin?,0,,0,SEED
+92,calls,I can't hear you well.,صداتون خوب نمیاد.,sedâtun khub nemiyâd.,0,,0,SEED
+93,calls,Can you see me?,منو می‌بینین؟,mano mibinin?,0,,0,SEED
+94,calls,I'll call you on Sunday.,یکشنبه بهتون زنگ می‌زنم.,yekshanbe behetun zang mizanam.,0,,0,SEED
+95,calls,I just called to say hi.,زنگ زدم فقط یه سلامی بکنم.,zang zadam faghat ye salâmi bokonam.,0,,0,SEED
+96,calls,Did you see my message?,پیامم رو دیدین؟,payâmam ro didin?,0,,0,SEED
+97,calls,The connection keeps cutting out.,اینترنت قطع و وصل می‌شه.,internet ghat' o vasl mishe.,0,,0,SEED
+98,calls,I'll call you right back.,الان دوباره زنگ می‌زنم.,alân dobâre zang mizanam.,0,,0,SEED
+99,calls,What did you do today?,امروز چی‌کار کردین؟,emruz chikâr kardin?,0,,0,ASK
+100,calls,Bye for now!,فعلاً خداحافظ!,fe'lan khodâhâfez!,0,,0,SEED
+101,love-thanks,Thank you so much (for the meal).,دستتون درد نکنه.,dastetun dard nakone.,0,,0,SEED
+102,love-thanks,"I love you, Grandma.",مامان‌بزرگ، دوستتون دارم.,"mâmân-bozorg, dustetun dâram.",0,,0,SEED
+103,love-thanks,You mean so much to me.,شما برام خیلی عزیزین.,shomâ barâm kheyli azizin.,0,,0,SEED
+104,love-thanks,Thank you for all your hard work!,خسته نباشین!,khaste nabâshin!,0,,0,SEED
+105,love-thanks,Thank you for everything.,بابت همه‌چی ممنونم.,bâbat-e hamechi mamnunam.,0,,0,SEED
+106,love-thanks,I'm so lucky to have you.,خیلی خوش‌شانسم که شما رو دارم.,kheyli khoshshânsam ke shomâ ro dâram.,0,,0,SEED
+107,love-thanks,I brought this for you.,اینو براتون آوردم.,ino barâtun âvordam.,0,,0,SEED
+108,love-thanks,It's just a little something (when giving a gift).,قابل شما رو نداره.,ghâbel-e shomâ ro nadâre.,0,,0,SEED
+109,love-thanks,You're welcome.,خواهش می‌کنم.,khâhesh mikonam.,0,,0,SEED
+110,love-thanks,What did you first like about Grandpa?,اولش از چی بابابزرگ خوشتون اومد؟,avvalesh az chi-ye bâbâ-bozorg khoshetun umad?,0,,0,ASK
+111,celebrations,Happy Nowruz!,عید نوروز مبارک!,eyd-e Nowruz mobârak!,0,,0,SEED
+112,celebrations,Happy birthday!,تولدتون مبارک!,tavallodetun mobârak!,0,,0,SEED
+113,celebrations,Happy New Year!,سال نو مبارک!,sâl-e no mobârak!,0,,0,SEED
+114,celebrations,"When you were a kid, what did you do for Nowruz?",بچه که بودین، عید چی‌کار می‌کردین؟,"bachche ke budin, eyd chikâr mikardin?",0,,0,ASK
+115,celebrations,What goes on the haft-sin spread?,سر سفره‌ی هفت‌سین چی می‌ذاریم؟,sar-e sofre-ye haftsin chi mizârim?,0,,0,ASK
+116,celebrations,Are we doing Yalda night at your place this year?,امسال شب یلدا خونه‌ی شماییم؟,emsâl shab-e Yaldâ khune-ye shomâyim?,0,,0,SEED
+117,celebrations,Will you read us a Hafez fortune?,برامون فال حافظ می‌گیرین؟,barâmun fâl-e Hâfez migirin?,0,,0,SEED
+118,celebrations,What was your wedding like?,عروسیتون چطوری بود؟,arusitun chetori bud?,0,,0,ASK
+119,celebrations,Should I bring pastries?,شیرینی بیارم؟,shirini biyâram?,0,,0,SEED
+120,celebrations,Happy Yalda!,یلداتون مبارک!,Yaldâtun mobârak!,0,,0,SEED

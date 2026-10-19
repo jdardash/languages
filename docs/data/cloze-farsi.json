@@ -1,0 +1,3342 @@
+{
+ "language": "farsi",
+ "bcp47": "fa-IR",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "بذارین من کمک ____.",
+   "answer": "کنم",
+   "en": "Let me help.",
+   "gloss": "(that) I do (kardan, to do, make)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "غذایی ____ درست کردین عالیه.",
+   "answer": "که",
+   "en": "The food you made is great.",
+   "gloss": "that, which, who"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ دارم فارسی یاد می‌گیرم.",
+   "answer": "من",
+   "en": "I'm learning Farsi.",
+   "gloss": "I, me (mano = me + object marker)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "چایی ____ بیارم؟",
+   "answer": "رو",
+   "en": "Shall I bring the tea?",
+   "gloss": "object marker (colloquial of را râ)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "____ بابام زنگ زدم.",
+   "answer": "به",
+   "en": "I called my dad.",
+   "gloss": "to, at"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "نون ____ پنیر می‌خوری؟",
+   "answer": "و",
+   "en": "Do you want bread and cheese?",
+   "gloss": "and (va when stressed)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "مامان‌بزرگ یه باغچه‌ی قشنگ ____.",
+   "answer": "داره",
+   "en": "Grandma has a pretty garden.",
+   "gloss": "has (dâshtan, to have)"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "____ عکس مال کیه؟",
+   "answer": "این",
+   "en": "Whose photo is this?",
+   "gloss": "this"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "____ چی می‌خوری؟",
+   "answer": "تو",
+   "en": "What are you having?",
+   "gloss": "you (informal singular); also \"in\" (tu)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "____ کجا اومدین؟",
+   "answer": "از",
+   "en": "Where did you come from?",
+   "gloss": "from, of, than"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "چقدر بزرگ ____!",
+   "answer": "شده",
+   "en": "Look how big they've gotten!",
+   "gloss": "to become (shodan); mishe = it's possible"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "____ چایی براتون بریزم؟",
+   "answer": "یه",
+   "en": "Shall I pour you a tea?",
+   "gloss": "a, one (colloquial of یک yek)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "____ خونه خیلی قشنگ بود.",
+   "answer": "اون",
+   "en": "That house was very pretty.",
+   "gloss": "that; he, she (colloquial of ân, u)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "اون موقع خونه‌مون کوچیک ____.",
+   "answer": "بود",
+   "en": "Back then our house was small.",
+   "gloss": "was (budan, to be)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____ مامان‌بزرگ چایی خوردم.",
+   "answer": "با",
+   "en": "I had tea with Grandma.",
+   "gloss": "with"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "____ یه کم استراحت کن.",
+   "answer": "برو",
+   "en": "Go rest for a bit.",
+   "gloss": "go! (raftan, to go)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "____ که امروز میام.",
+   "answer": "گفتم",
+   "en": "I said I'd come today.",
+   "gloss": "I said, I told (goftan, to say)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "اون بشقاب رو ____ به من.",
+   "answer": "بده",
+   "en": "Pass me that plate.",
+   "gloss": "give! (dâdan, to give)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ آشپزی یاد بگیرم.",
+   "answer": "می‌خوام",
+   "en": "I want to learn to cook.",
+   "gloss": "I want (khâstan, to want)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "شام ____ داریم؟",
+   "answer": "چی",
+   "en": "What's for dinner?",
+   "gloss": "what (colloquial of چه che)"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "لطفاً ____ رو ببندین.",
+   "answer": "در",
+   "en": "Please close the door.",
+   "gloss": "door; also \"in\" (formal)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "____، مرسی، سیر شدم.",
+   "answer": "نه",
+   "en": "No thanks, I'm full.",
+   "gloss": "no"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "توی قوری چایی ____؟",
+   "answer": "هست",
+   "en": "Is there tea in the teapot?",
+   "gloss": "is, there is (budan; formal است ast)"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "____ کمکتون کنم؟",
+   "answer": "می‌تونم",
+   "en": "Can I help you?",
+   "gloss": "I can (tunestan, colloquial of tavânestan)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "____ اینجا بشین.",
+   "answer": "بیا",
+   "en": "Come sit here.",
+   "gloss": "come! (umadan, colloquial of âmadan, to come)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "____ فردا میایم خونه‌تون.",
+   "answer": "ما",
+   "en": "We're coming to your place tomorrow.",
+   "gloss": "we, us"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____ زود برم خونه.",
+   "answer": "باید",
+   "en": "I have to go home early.",
+   "gloss": "must, have to (nabâyad = must not)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "بعداً ____ زنگ می‌زنم.",
+   "answer": "بهت",
+   "en": "I'll call you later.",
+   "gloss": "to you (behem to me, behesh to him/her)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "____ اسم این گل چیه؟",
+   "answer": "می‌دونی",
+   "en": "Do you know what this flower is called?",
+   "gloss": "you know (dunestan, colloquial of dânestan, to know)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "امروز خیلی ____ داشتم.",
+   "answer": "کار",
+   "en": "I had a lot of work today.",
+   "gloss": "work, job; thing to do"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "____ دلم براتون تنگ شده.",
+   "answer": "خیلی",
+   "en": "I miss you a lot.",
+   "gloss": "very, a lot"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "____ لازم ندارین؟",
+   "answer": "چیزی",
+   "en": "Do you need anything?",
+   "gloss": "something, anything (chiz = thing)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "بابام ____ سلام رسوند.",
+   "answer": "هم",
+   "en": "Dad says hi too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "اینو ____ شما آوردم.",
+   "answer": "برای",
+   "en": "I brought this for you.",
+   "gloss": "for (often shortened to barâ)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "بابابزرگ خونه ____؟",
+   "answer": "نیست",
+   "en": "Isn't Grandpa home?",
+   "gloss": "isn't, there isn't (budan, to be)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "____، فردا زنگ می‌زنم.",
+   "answer": "باشه",
+   "en": "Okay, I'll call tomorrow.",
+   "gloss": "okay, all right"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "____ شام بمونین.",
+   "answer": "تا",
+   "en": "Stay until dinner.",
+   "gloss": "until; (counter) do tâ = two of"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____ خیلی خوش می‌گذره.",
+   "answer": "اینجا",
+   "en": "It's really nice here.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "____ کنم بارون میاد.",
+   "answer": "فکر",
+   "en": "I think it's going to rain.",
+   "gloss": "thought (fekr kardan = to think; colloquial fek)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "____ چه عکس قشنگیه!",
+   "answer": "ببین",
+   "en": "Look what a lovely photo!",
+   "gloss": "look! see (didan, to see)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "یه چایی ____ می‌خورین؟",
+   "answer": "دیگه",
+   "en": "Would you like another tea?",
+   "gloss": "else, other; anymore (colloquial of دیگر digar)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "یه کم صبور ____.",
+   "answer": "باش",
+   "en": "Be a little patient.",
+   "gloss": "be! (budan; subjunctive bâsham, bâshi)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "____، خیلی خوشمزه بود.",
+   "answer": "آره",
+   "en": "Yeah, it was really tasty.",
+   "gloss": "yeah, yes (informal)"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "____ سلام رسوندن.",
+   "answer": "همه",
+   "en": "Everyone says hello.",
+   "gloss": "everyone, all"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____ خسته شدین، بشینین.",
+   "answer": "اگه",
+   "en": "If you're tired, sit down.",
+   "gloss": "if (colloquial of اگر agar)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "____ چی میل دارین؟",
+   "answer": "شما",
+   "en": "What would you like?",
+   "gloss": "you (plural, or polite singular)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "یه زنگ به عمو ____.",
+   "answer": "بزن",
+   "en": "Give Uncle a call.",
+   "gloss": "hit, strike! (zadan; in zang zadan, harf zadan)"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "____، دیگه باید برم.",
+   "answer": "خب",
+   "en": "Well, I should go now.",
+   "gloss": "well, okay, so"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____ یه کم، لطفاً.",
+   "answer": "فقط",
+   "en": "Just a little, please.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "بیا، این چایی رو ____.",
+   "answer": "بگیر",
+   "en": "Here, take this tea.",
+   "gloss": "take! get (gereftan, to take, get)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "سخته، ____ دوستش دارم.",
+   "answer": "ولی",
+   "en": "It's hard, but I love it.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "کلید ____ کیفمه.",
+   "answer": "توی",
+   "en": "The key is in my bag.",
+   "gloss": "in, inside (colloquial of در dar)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "____ کی میان؟",
+   "answer": "اونا",
+   "en": "When are they coming?",
+   "gloss": "they, those (colloquial of آنها ânhâ)"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "____، دو، سه، بخندین!",
+   "answer": "یک",
+   "en": "One, two, three, smile!",
+   "gloss": "one"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "____ هوای خوبیه!",
+   "answer": "چه",
+   "en": "What nice weather!",
+   "gloss": "what; what a (che khub = how nice)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____ کی میاین؟",
+   "answer": "پس",
+   "en": "So when are you coming?",
+   "gloss": "so, then"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "خسته‌م، ____ خوشحالم.",
+   "answer": "اما",
+   "en": "I'm tired, but happy.",
+   "gloss": "but (a bit more formal than vali)"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ زودتر نگفتین؟",
+   "answer": "چرا",
+   "en": "Why didn't you say so earlier?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "این کلمه رو ____ گفتم؟",
+   "answer": "درست",
+   "en": "Did I say this word right?",
+   "gloss": "right, correct (dorost kardan = to make, fix)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "____ بچه بودم، اینجا زندگی می‌کردیم.",
+   "answer": "وقتی",
+   "en": "When I was a kid, we lived here.",
+   "gloss": "when (vaghti ke)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "____ میام، یه لحظه صبر کنین.",
+   "answer": "الان",
+   "en": "I'm coming now, wait a moment.",
+   "gloss": "now, right now"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "____ چی‌کار کنیم؟",
+   "answer": "حالا",
+   "en": "Now what should we do?",
+   "gloss": "now; well (filler)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "قورمه‌سبزی رو خیلی ____ دارم.",
+   "answer": "دوست",
+   "en": "I really love ghormeh sabzi.",
+   "gloss": "friend (dust dâshtan = to like, love)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____ ماه میام پیشتون.",
+   "answer": "هر",
+   "en": "I come see you every month.",
+   "gloss": "every, each"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "چایی ____ قهوه؟",
+   "answer": "یا",
+   "en": "Tea or coffee?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "____ الان رسیدم.",
+   "answer": "همین",
+   "en": "I just arrived this minute.",
+   "gloss": "this very, this same; just this"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "____ از شام چایی می‌خوریم.",
+   "answer": "بعد",
+   "en": "We'll have tea after dinner.",
+   "gloss": "after, later, then"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "عینکتون رو ____ کردم.",
+   "answer": "پیدا",
+   "en": "I found your glasses.",
+   "gloss": "found (peydâ kardan = to find)"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "خوشحالم از ____ اینجام.",
+   "answer": "اینکه",
+   "en": "I'm glad that I'm here.",
+   "gloss": "that, the fact that"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____، چقدر دیر شد!",
+   "answer": "اوه",
+   "en": "Oh, it got so late!",
+   "gloss": "oh, oh wow"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "____ خوشم میاد.",
+   "answer": "ازش",
+   "en": "I like it.",
+   "gloss": "from/of him, her, it (az + -esh)"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "____ که بودم، شیطون بودم.",
+   "answer": "بچه",
+   "en": "I was naughty as a kid.",
+   "gloss": "child, kid"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "بابام ____ شما می‌خنده.",
+   "answer": "مثل",
+   "en": "Dad laughs just like you.",
+   "gloss": "like, as (mesl-e; often said mese)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "این غذا رو ____ درست می‌کنین؟",
+   "answer": "چطور",
+   "en": "How do you make this dish?",
+   "gloss": "how"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "یه چیزی ____ آوردم.",
+   "answer": "برات",
+   "en": "I brought you something.",
+   "gloss": "for you (barâm for me, barâsh for him/her)"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "____ نرین، الان میام.",
+   "answer": "جایی",
+   "en": "Don't go anywhere, I'm coming now.",
+   "gloss": "somewhere, anywhere (jâ = place)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "____ من ظرفا رو بشورم.",
+   "answer": "بذار",
+   "en": "Let me wash the dishes.",
+   "gloss": "let; put! (gozâshtan, to put, let)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "____ مشکلی نیست.",
+   "answer": "هیچ",
+   "en": "There's no problem at all.",
+   "gloss": "no, any (with a negative verb)"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "____ خونه نیست؟",
+   "answer": "کسی",
+   "en": "Is anyone home?",
+   "gloss": "someone, anyone"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "____ در می‌زنه.",
+   "answer": "یکی",
+   "en": "Someone's knocking.",
+   "gloss": "one, someone"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "اینو ____ شما خریدم.",
+   "answer": "واسه",
+   "en": "I bought this for you.",
+   "gloss": "for (colloquial)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "دیروز با عمه ____ زدم.",
+   "answer": "حرف",
+   "en": "I talked with Auntie yesterday.",
+   "gloss": "word, talk (harf zadan = to talk)"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "____، ببین کی اومده!",
+   "answer": "هی",
+   "en": "Hey, look who's here!",
+   "gloss": "hey"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____‌تون خیلی باصفاست.",
+   "answer": "خونه",
+   "en": "Your home is so lovely.",
+   "gloss": "house, home (colloquial of خانه khâne)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "این خورش ____ خوشمزه‌ست!",
+   "answer": "واقعاً",
+   "en": "This stew is really delicious!",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "____ رو شکر، همه خوبن.",
+   "answer": "خدا",
+   "en": "Thank goodness, everyone's well.",
+   "gloss": "God (in everyday phrases)"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "____ به دنیا اومدین؟",
+   "answer": "اونجا",
+   "en": "Were you born there?",
+   "gloss": "there"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "بیاین، ____ ناهاره!",
+   "answer": "وقت",
+   "en": "Come on, it's lunchtime!",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "دیر کردم ____ ترافیک بود.",
+   "answer": "چون",
+   "en": "I'm late because there was traffic.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "بریم ____ قدم بزنیم؟",
+   "answer": "بیرون",
+   "en": "Shall we go out for a walk?",
+   "gloss": "out, outside"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "یه لیوان آب برام ____.",
+   "answer": "بیار",
+   "en": "Bring me a glass of water.",
+   "gloss": "bring! (âvordan, colloquial of âvardan, to bring)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "____ تا چایی، لطفاً.",
+   "answer": "دو",
+   "en": "Two teas, please.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____، حتماً کمکتون می‌کنم.",
+   "answer": "بله",
+   "en": "Yes, of course I'll help you.",
+   "gloss": "yes (polite)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "توی آشپزخونه ____ می‌خواین؟",
+   "answer": "کمک",
+   "en": "Do you need help in the kitchen?",
+   "gloss": "help (komak kardan = to help)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "____ مامان‌بزرگ، خوبین؟",
+   "answer": "سلام",
+   "en": "Hi Grandma, how are you?",
+   "gloss": "hello, hi"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "____ فردا بیام.",
+   "answer": "شاید",
+   "en": "Maybe I'll come tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "کجا ____ می‌کردین؟",
+   "answer": "زندگی",
+   "en": "Where did you live?",
+   "gloss": "life (zendegi kardan = to live)"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "دیروز ____ حرف زدم.",
+   "answer": "باهاش",
+   "en": "I talked with him yesterday.",
+   "gloss": "with him, her, it (bâ + -sh)"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "____ رضایی همسایه‌مونه.",
+   "answer": "آقای",
+   "en": "Mr. Rezaei is our neighbor.",
+   "gloss": "Mr., sir (âghâ = gentleman)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "یه ____ آروم‌تر حرف بزنین.",
+   "answer": "کم",
+   "en": "Speak a little more slowly.",
+   "gloss": "little, few, less"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "خیلی ____، خوشمزه بود.",
+   "answer": "ممنون",
+   "en": "Thanks so much, it was delicious.",
+   "gloss": "thank you, thanks"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "بابابزرگ ناهار ____؟",
+   "answer": "خورده",
+   "en": "Has Grandpa had lunch?",
+   "gloss": "has eaten (khordan, to eat, drink)"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "____ درد می‌کنه؟",
+   "answer": "هنوز",
+   "en": "Does it still hurt?",
+   "gloss": "still, yet"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "به ____ شما فارسی یاد می‌گیرم.",
+   "answer": "خاطر",
+   "en": "I'm learning Farsi because of you.",
+   "gloss": "sake (be khâter-e = because of)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "____ خوبی بود.",
+   "answer": "روز",
+   "en": "It was a good day.",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "کلید رو ____ میز گذاشتم.",
+   "answer": "روی",
+   "en": "I put the key on the table.",
+   "gloss": "on, on top of (colloquial ru)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "دو سال ____ رفتیم شمال.",
+   "answer": "قبل",
+   "en": "Two years ago we went up north.",
+   "gloss": "before; ago"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "بابام ____ بزرگتونه؟",
+   "answer": "پسر",
+   "en": "Is my dad your oldest son?",
+   "gloss": "boy, son"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "____ خیلی شلوغ بود.",
+   "answer": "راه",
+   "en": "The road was really busy.",
+   "gloss": "way, road, path"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "یه کم ____ بمونین.",
+   "answer": "بیشتر",
+   "en": "Stay a little longer.",
+   "gloss": "more, most"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "عمه ____ بزرگتونه؟",
+   "answer": "دختر",
+   "en": "Is Auntie your oldest daughter?",
+   "gloss": "girl, daughter"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "امروز ____ کردین؟",
+   "answer": "چی‌کار",
+   "en": "What did you do today?",
+   "gloss": "what (to do), as in chikâr mikonin?"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "اون ____ کیه توی عکس؟",
+   "answer": "مرد",
+   "en": "Who's that man in the photo?",
+   "gloss": "man"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "____ زندگی می‌کنین؟",
+   "answer": "تنها",
+   "en": "Do you live alone?",
+   "gloss": "alone; only"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "خیلی ____ گذشت.",
+   "answer": "خوش",
+   "en": "I had a great time.",
+   "gloss": "pleasant, happy (khosham miyâd = I like it)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "____ دیگه میریم ایران.",
+   "answer": "سال",
+   "en": "Next year we're going to Iran.",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "____ سالتون بود؟",
+   "answer": "چند",
+   "en": "How old were you?",
+   "gloss": "how many; a few"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "____ غذا ریختین!",
+   "answer": "زیادی",
+   "en": "You served way too much food!",
+   "gloss": "too much (ziyâd = a lot, much)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "____ برام قصه می‌گفتین.",
+   "answer": "همیشه",
+   "en": "You always told me stories.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "امروز ____ افتاده؟",
+   "answer": "اتفاقی",
+   "en": "Did something happen today?",
+   "gloss": "something happening; by chance (ettefâgh = event)"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "کارم ____ شد.",
+   "answer": "تموم",
+   "en": "I'm done with my work.",
+   "gloss": "finished, over (colloquial of tamâm)"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "____ روز منتظرتون بودم.",
+   "answer": "تمام",
+   "en": "I waited for you all day.",
+   "gloss": "whole, all; complete"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "یه کم چایی ____.",
+   "answer": "مونده",
+   "en": "There's a little tea left.",
+   "gloss": "left, remained (mundan, colloquial of mândan, to stay)"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "اون ____ مادرتونه؟",
+   "answer": "زن",
+   "en": "Is that woman your mother?",
+   "gloss": "woman, wife"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "اگه ____ بود، زنگ بزنین.",
+   "answer": "مشکلی",
+   "en": "If there is any problem, call me.",
+   "gloss": "a problem, any problem (moshkel = problem)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "چه اتفاقی ____؟",
+   "answer": "افتاده",
+   "en": "What happened?",
+   "gloss": "has fallen, happened (oftâdan, to fall)"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "فردا صبح ____ میام.",
+   "answer": "زود",
+   "en": "I'll come early tomorrow morning.",
+   "gloss": "early, soon, quickly (zud bâsh = hurry up)"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "به این عکس ____ کنین.",
+   "answer": "نگاه",
+   "en": "Look at this photo.",
+   "gloss": "look (negâh kardan = to look)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ این غذا چیه؟",
+   "answer": "اسم",
+   "en": "What's this dish called?",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "این ____ کیه توی عکس؟",
+   "answer": "خانم",
+   "en": "Who's this lady in the photo?",
+   "gloss": "lady, Mrs.; wife (colloquial khânum)"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "می‌شه ____ بگین؟",
+   "answer": "دوباره",
+   "en": "Could you say it again?",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "کجا ____ شدین؟",
+   "answer": "بزرگ",
+   "en": "Where did you grow up?",
+   "gloss": "big, great; grown up"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "____ درست می‌کنین؟",
+   "answer": "اینطوری",
+   "en": "Is this how you make it?",
+   "gloss": "like this, this way (also injuri)"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ بابام هم نمی‌دونست.",
+   "answer": "حتی",
+   "en": "Even my dad didn't know.",
+   "gloss": "even"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "مرسی ____، خیلی لطف کردی.",
+   "answer": "عزیزم",
+   "en": "Thanks, my dear, that's so kind.",
+   "gloss": "my dear (aziz = dear)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "____ یه کم دیر برسم.",
+   "answer": "ممکنه",
+   "en": "I might arrive a little late.",
+   "gloss": "it's possible, maybe (momken = possible)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "____ این بود که خیلی خوشمزه‌ست.",
+   "answer": "منظورم",
+   "en": "What I meant was it's really tasty.",
+   "gloss": "what I mean (manzur = meaning, intention)"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "بابام ساعت پنج ____.",
+   "answer": "می‌رسه",
+   "en": "Dad arrives at five.",
+   "gloss": "arrives, reaches (residan, to arrive)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "بچگی چه ____‌هایی می‌کردین؟",
+   "answer": "بازی",
+   "en": "What games did you play as a kid?",
+   "gloss": "game, play (bâzi kardan = to play)"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "____ غذای همیشگی رو درست کنین.",
+   "answer": "همون",
+   "en": "Make that same usual dish.",
+   "gloss": "that same (colloquial of همان hamân)"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "دارم ____ می‌دم.",
+   "answer": "گوش",
+   "en": "I'm listening.",
+   "gloss": "ear (gush dâdan = to listen)"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "اون موقع ____ کم بود.",
+   "answer": "پول",
+   "en": "Back then money was tight.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "دوست دارم باهاتون ____ کنم.",
+   "answer": "صحبت",
+   "en": "I like talking with you.",
+   "gloss": "talk, conversation (sohbat kardan = to talk)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ شما مدرسه چطوری بود؟",
+   "answer": "زمان",
+   "en": "What was school like in your day?",
+   "gloss": "time, era"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "____ عینکتون می‌گردین؟",
+   "answer": "دنبال",
+   "en": "Are you looking for your glasses?",
+   "gloss": "after, following; donbâl gashtan = to look for"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "چه ____ از عمو؟",
+   "answer": "خبر",
+   "en": "Any news from Uncle?",
+   "gloss": "news (che khabar = what's new)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "کی آشپزی رو ____ کردین؟",
+   "answer": "شروع",
+   "en": "When did you start cooking?",
+   "gloss": "start (shoru kardan = to begin)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "____ دیر کردم.",
+   "answer": "ببخشید",
+   "en": "Sorry I'm late.",
+   "gloss": "excuse me, sorry (bakhshidan, to forgive)"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "____ که مریض شدین.",
+   "answer": "متأسفم",
+   "en": "I'm sorry you got sick.",
+   "gloss": "I'm sorry (mota'assef = sorry)"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "امشب چند ____ میان؟",
+   "answer": "نفر",
+   "en": "How many people are coming tonight?",
+   "gloss": "person (counter: se nafar = three people)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "اولین ____ کی دیدینش؟",
+   "answer": "بار",
+   "en": "When did you first see him?",
+   "gloss": "time, occasion; load"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "این ته‌دیگ ____!",
+   "answer": "عالیه",
+   "en": "This tahdig is amazing!",
+   "gloss": "it's great (âli = great, excellent)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "____ شما شمال بزرگ شدین؟",
+   "answer": "مگه",
+   "en": "Wait, you grew up in the north?",
+   "gloss": "really? isn't it? (colloquial of مگر magar)"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "یه لحظه ____ کنین.",
+   "answer": "صبر",
+   "en": "Wait a moment.",
+   "gloss": "patience (sabr kon = wait)"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "____‌ی بابابزرگ بگین.",
+   "answer": "درباره",
+   "en": "Tell me about Grandpa.",
+   "gloss": "about"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "____ حالتون چطوره؟",
+   "answer": "امروز",
+   "en": "How are you feeling today?",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "____ خسته نیستم.",
+   "answer": "اصلاً",
+   "en": "I'm not tired at all.",
+   "gloss": "at all; actually"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "اون موقع تلفن ____ نداشت؟",
+   "answer": "وجود",
+   "en": "Weren't there phones back then?",
+   "gloss": "existence (vojud dâre = there is)"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "____ با من فارسی حرف بزنین.",
+   "answer": "لطفاً",
+   "en": "Please speak Farsi with me.",
+   "gloss": "please"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "____ بخیر، مامان‌بزرگ.",
+   "answer": "شب",
+   "en": "Good night, Grandma.",
+   "gloss": "night"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "از این ادویه ____ می‌کنین؟",
+   "answer": "استفاده",
+   "en": "Do you use this spice?",
+   "gloss": "use (estefâde kardan = to use)"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "چه ____ غذایی دوست دارین؟",
+   "answer": "جور",
+   "en": "What kind of food do you like?",
+   "gloss": "kind, type, way (che jur = what kind)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "____ اون موقع مهربون‌تر بودن.",
+   "answer": "مردم",
+   "en": "People were kinder back then.",
+   "gloss": "people"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "«قند» ____ چی؟",
+   "answer": "یعنی",
+   "en": "What does \"ghand\" mean?",
+   "gloss": "that is, I mean; means"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "این غذا رو برای مامانت ____.",
+   "answer": "ببر",
+   "en": "Take this food to your mom.",
+   "gloss": "take (away)! (bordan, to take, carry)"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "چایی رو ____ شکر می‌خورم.",
+   "answer": "بدون",
+   "en": "I drink tea without sugar.",
+   "gloss": "without"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "____ که میام!",
+   "answer": "البته",
+   "en": "Of course I'll come!",
+   "gloss": "of course; though"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "____ کی هستن توی عکس؟",
+   "answer": "اینا",
+   "en": "Who are these people in the photo?",
+   "gloss": "these, these ones (colloquial of اینها inhâ)"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "____ سلام رسوند.",
+   "answer": "بابا",
+   "en": "Dad says hi.",
+   "gloss": "dad"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "____ تا نوه دارین؟",
+   "answer": "سه",
+   "en": "You have three grandchildren?",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "ببخشید، ____ چنده؟",
+   "answer": "ساعت",
+   "en": "Excuse me, what time is it?",
+   "gloss": "hour; clock, watch"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "____ جوون بودین!",
+   "answer": "چقدر",
+   "en": "How young you were!",
+   "gloss": "how much; how (exclamatory)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "____ می‌کنم، بشینین.",
+   "answer": "خواهش",
+   "en": "Please, have a seat.",
+   "gloss": "request (khâhesh mikonam = please; you're welcome)"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "____ چایی، بعد شیرینی.",
+   "answer": "اول",
+   "en": "Tea first, then sweets.",
+   "gloss": "first; at first"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "____ می‌کنم فارسی حرف بزنم.",
+   "answer": "سعی",
+   "en": "I'm trying to speak Farsi.",
+   "gloss": "try (sa'y kardan = to try)"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "____ نیست، دوباره درست می‌کنیم.",
+   "answer": "مهم",
+   "en": "It doesn't matter, we'll make it again.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "شما هم ____!",
+   "answer": "همین‌طور",
+   "en": "Same to you!",
+   "gloss": "likewise, the same way; also"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "____ چیزی ندیده بودم!",
+   "answer": "همچین",
+   "en": "I'd never seen anything like it!",
+   "gloss": "such, like this (formal chonin)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "بچه‌ها، شام ____‌ست!",
+   "answer": "آماده",
+   "en": "Kids, dinner's ready!",
+   "gloss": "ready"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "با ____ اومدم.",
+   "answer": "ماشین",
+   "en": "I came by car.",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "یکشنبه بهتون ____ می‌زنم.",
+   "answer": "زنگ",
+   "en": "I'll call you on Sunday.",
+   "gloss": "bell, ring (zang zadan = to call)"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "____ ما بمونه!",
+   "answer": "بین",
+   "en": "Just between us!",
+   "gloss": "between, among"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "این گل هنوز ____‌ست؟",
+   "answer": "زنده",
+   "en": "Is this plant still alive?",
+   "gloss": "alive"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "این عکسا رو ____ داشتین؟",
+   "answer": "نگه",
+   "en": "You kept these photos?",
+   "gloss": "keeping (negah dâshtan = to keep, hold)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "مامان‌بزرگ ____، خسته نباشین!",
+   "answer": "جون",
+   "en": "Grandma dear, thank you for all your work!",
+   "gloss": "life, soul; dear (after a name: mâmân jun)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "____ نمی‌خوام، مرسی.",
+   "answer": "هیچی",
+   "en": "I don't want anything, thanks.",
+   "gloss": "nothing"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "بیا ____ من بشین.",
+   "answer": "کنار",
+   "en": "Come sit next to me.",
+   "gloss": "side, beside (kenâr-e = next to)"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "____ یادم نمی‌ره.",
+   "answer": "هیچ‌وقت",
+   "en": "I'll never forget.",
+   "gloss": "never"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "چیزی ____ دارین؟",
+   "answer": "لازم",
+   "en": "Do you need anything?",
+   "gloss": "necessary, needed"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "____ که اینجام.",
+   "answer": "خوشحالم",
+   "en": "I'm glad I'm here.",
+   "gloss": "I'm glad (khoshhâl = happy, glad)"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "خونه‌تون از ما ____ نیست.",
+   "answer": "دور",
+   "en": "Your house isn't far from us.",
+   "gloss": "far; around"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "حالتون ____ نیست؟",
+   "answer": "بد",
+   "en": "You're not feeling bad?",
+   "gloss": "bad"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "____ چی گفت؟",
+   "answer": "دکتر",
+   "en": "What did the doctor say?",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "اگه ____ گفتم، بگین.",
+   "answer": "اشتباه",
+   "en": "If I say it wrong, tell me.",
+   "gloss": "mistake; wrong"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "امروز ____ خستگی می‌کنین؟",
+   "answer": "احساس",
+   "en": "Do you feel tired today?",
+   "gloss": "feeling (ehsâs kardan = to feel)"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "بابابزرگ ____ بود؟",
+   "answer": "پلیس",
+   "en": "Was Grandpa a police officer?",
+   "gloss": "police"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "توی کدوم ____ به دنیا اومدین؟",
+   "answer": "شهر",
+   "en": "Which city were you born in?",
+   "gloss": "city"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "مواظب باشین، ____ خیسه.",
+   "answer": "زمین",
+   "en": "Careful, the floor is wet.",
+   "gloss": "ground, earth, land"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "____ خونه پارک کردم.",
+   "answer": "جلوی",
+   "en": "I parked in front of the house.",
+   "gloss": "in front of (jelo = front, forward)"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "____‌تر بگین، لطفاً.",
+   "answer": "آروم",
+   "en": "Say it more slowly, please.",
+   "gloss": "calm, quiet, slow (colloquial of ârâm)"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "ده ____ دیگه می‌رسم.",
+   "answer": "دقیقه",
+   "en": "I'll be there in ten minutes.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "شما ____ شدین فارسی یاد بگیرم.",
+   "answer": "باعث",
+   "en": "You're the reason I'm learning Farsi.",
+   "gloss": "cause (bâ'es shodan = to cause)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "____ هست یه عکس بگیرم؟",
+   "answer": "اجازه",
+   "en": "May I take a photo?",
+   "gloss": "permission (ejâze hast? = may I?)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "بیاین ____، شام حاضره.",
+   "answer": "پایین",
+   "en": "Come downstairs, dinner's ready.",
+   "gloss": "down, below"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "____ برای عید میام.",
+   "answer": "حتماً",
+   "en": "I'll definitely come for Nowruz.",
+   "gloss": "definitely, surely"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "____ مریض بودین.",
+   "answer": "شنیدم",
+   "en": "I heard you were sick.",
+   "gloss": "I heard (shenidan, to hear)"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "____‌تون بزرگ بود؟",
+   "answer": "خانواده",
+   "en": "Was your family big?",
+   "gloss": "family (colloquial also khunevâde)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "____ بچه‌ها، شام سرد شد!",
+   "answer": "یالا",
+   "en": "Come on, kids, dinner's getting cold!",
+   "gloss": "come on, hurry up"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "این گل ____؟",
+   "answer": "مرده",
+   "en": "Is this plant dead?",
+   "gloss": "dead (mordan, to die)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "اون روز رو ____ یادمه.",
+   "answer": "کاملاً",
+   "en": "I remember that day completely.",
+   "gloss": "completely"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "یه ____ گوشی رو نگه دارین.",
+   "answer": "لحظه",
+   "en": "Hold the phone a moment.",
+   "gloss": "moment"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "____ زود خوب بشین.",
+   "answer": "امیدوارم",
+   "en": "I hope you feel better soon.",
+   "gloss": "I hope (omidvâr = hopeful)"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "تلفن رو ____ ندادین.",
+   "answer": "جواب",
+   "en": "You didn't answer the phone.",
+   "gloss": "answer (javâb dâdan = to answer)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "____ خونه‌تون کجا بود؟",
+   "answer": "اولین",
+   "en": "Where was your first home?",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "کفشا رو ____ در گذاشتم.",
+   "answer": "پشت",
+   "en": "I left the shoes behind the door.",
+   "gloss": "back, behind (posht-e = behind)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "گربه از خونه ____ کرد.",
+   "answer": "فرار",
+   "en": "The cat ran out of the house.",
+   "gloss": "escape (farâr kardan = to run away)"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "____ خوبی دارم.",
+   "answer": "حس",
+   "en": "I have a good feeling.",
+   "gloss": "sense, feeling"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "یه لیوان ____ می‌خواین؟",
+   "answer": "آب",
+   "en": "Would you like a glass of water?",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "____ براتون تنگ شده بود.",
+   "answer": "دلم",
+   "en": "I missed you.",
+   "gloss": "my heart (delam tang shode = I miss)"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "شما منو ____ دادین!",
+   "answer": "نجات",
+   "en": "You saved me!",
+   "gloss": "rescue (nejât dâdan = to save)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "____ بخیر، بابابزرگ!",
+   "answer": "صبح",
+   "en": "Good morning, Grandpa!",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "چرا ____ زحمت کشیدین؟",
+   "answer": "اینقدر",
+   "en": "Why did you go to so much trouble?",
+   "gloss": "this much, so (much)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____‌ی دیگه میام.",
+   "answer": "هفته",
+   "en": "I'll come next week.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "این عینک ____ کیه؟",
+   "answer": "مال",
+   "en": "Whose glasses are these?",
+   "gloss": "property (mâl-e man = mine)"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "اون ____ چند سالتون بود؟",
+   "answer": "موقع",
+   "en": "How old were you back then?",
+   "gloss": "time, moment (un moghe = back then)"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "شما ____ آشپز دنیایین.",
+   "answer": "بهترین",
+   "en": "You're the best cook in the world.",
+   "gloss": "best"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "____ کی میان؟",
+   "answer": "بقیه",
+   "en": "When are the others coming?",
+   "gloss": "the rest, the others"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "____ همینو می‌خواستم.",
+   "answer": "دقیقاً",
+   "en": "That's exactly what I wanted.",
+   "gloss": "exactly"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "بعدش چی شد؟ ____ بدین!",
+   "answer": "ادامه",
+   "en": "Then what happened? Keep going!",
+   "gloss": "continuation (edâme dâdan = to continue)"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "____ من کدومه؟",
+   "answer": "اتاق",
+   "en": "Which room is mine?",
+   "gloss": "room"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "بفرمایین ____، بیرون سرده.",
+   "answer": "داخل",
+   "en": "Please come in, it's cold outside.",
+   "gloss": "inside"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "____ من نباشین.",
+   "answer": "نگران",
+   "en": "Don't worry about me.",
+   "gloss": "worried"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "____ شام چی داریم؟",
+   "answer": "امشب",
+   "en": "What's for dinner tonight?",
+   "gloss": "tonight"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "هفته‌ی ____ کجا بودین؟",
+   "answer": "گذشته",
+   "en": "Where were you last week?",
+   "gloss": "past, last (gozashtan, to pass)"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "وقتی ____ شدم، همه خواب بودن.",
+   "answer": "وارد",
+   "en": "When I came in, everyone was asleep.",
+   "gloss": "entering (vâred shodan = to enter)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "شما ____ کنین.",
+   "answer": "انتخاب",
+   "en": "You choose.",
+   "gloss": "choice (entekhâb kardan = to choose)"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "کی ____ کردین؟",
+   "answer": "ازدواج",
+   "en": "When did you get married?",
+   "gloss": "marriage (ezdevâj kardan = to marry)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "____، چه روزایی بود!",
+   "answer": "آه",
+   "en": "Ah, those were the days!",
+   "gloss": "ah, oh (sigh)"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "____‌تون برای عید چیه؟",
+   "answer": "برنامه",
+   "en": "What are your plans for Nowruz?",
+   "gloss": "plan, program; TV show"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "____ عکس رو بیشتر دوست دارین؟",
+   "answer": "کدوم",
+   "en": "Which photo do you like most?",
+   "gloss": "which (colloquial of کدام kodâm)"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "این ترافیک آدمو ____ می‌کنه!",
+   "answer": "دیوونه",
+   "en": "This traffic drives you crazy!",
+   "gloss": "crazy (colloquial of divâne)"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "____ پله‌ها باشین.",
+   "answer": "مراقب",
+   "en": "Watch the stairs.",
+   "gloss": "careful (morâgheb bâshin = take care)"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "یه کار ____ پیدا کردم.",
+   "answer": "جدید",
+   "en": "I found a new job.",
+   "gloss": "new"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "هر ____ راحتین.",
+   "answer": "طور",
+   "en": "Whatever is comfortable for you.",
+   "gloss": "way, manner (che tor = how)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "____ دیگه می‌بینمتون.",
+   "answer": "ماه",
+   "en": "See you next month.",
+   "gloss": "month; moon"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "کی ____ می‌کنیم؟",
+   "answer": "حرکت",
+   "en": "When are we leaving?",
+   "gloss": "movement (harekat kardan = to set off)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "____ با شماست.",
+   "answer": "حق",
+   "en": "You're right.",
+   "gloss": "right; truth (hagh bâ shomâst = you're right)"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "____ زنگ می‌زنم.",
+   "answer": "فردا",
+   "en": "I'll call tomorrow.",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "چه ____ برنج بریزم؟",
+   "answer": "اندازه",
+   "en": "How much rice should I put in?",
+   "gloss": "size, amount (be andâze-ye = as much as)"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "کفشا ____ میزه.",
+   "answer": "زیر",
+   "en": "The shoes are under the table.",
+   "gloss": "under"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "____ بار کی رفتین ایران؟",
+   "answer": "آخرین",
+   "en": "When did you last go to Iran?",
+   "gloss": "last"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "ببخشید، ____ نشدم.",
+   "answer": "متوجه",
+   "en": "Sorry, I didn't understand.",
+   "gloss": "aware (motavajje shodan = to understand, notice)"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "بعد از ____ پدرش اومد اینجا.",
+   "answer": "مرگ",
+   "en": "He came here after his father died.",
+   "gloss": "death"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "روی ____ نشونم بدین.",
+   "answer": "نقشه",
+   "en": "Show me on the map.",
+   "gloss": "map; plan"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "اینجا خیلی ____ شده.",
+   "answer": "عوض",
+   "en": "This place has changed a lot.",
+   "gloss": "changed (avaz kardan = to change)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "به شما ____ دارم.",
+   "answer": "اعتماد",
+   "en": "I trust you.",
+   "gloss": "trust (e'temâd kardan = to trust)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "____‌ی این عکس چیه؟",
+   "answer": "قضیه",
+   "en": "What's the story with this photo?",
+   "gloss": "matter, story"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "____ می‌دم ماه دیگه بیام.",
+   "answer": "قول",
+   "en": "I promise I'll come next month.",
+   "gloss": "promise (ghol dâdan = to promise)"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "____؟ اینو نمی‌دونستم!",
+   "answer": "جدی",
+   "en": "Really? I didn't know that!",
+   "gloss": "serious (jeddi? = really?)"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "نون ____ خریدم.",
+   "answer": "تازه",
+   "en": "I bought fresh bread.",
+   "gloss": "fresh, new; just now"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "زمان ____ کجا بودین؟",
+   "answer": "جنگ",
+   "en": "Where were you during the war?",
+   "gloss": "war"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "عمو باهاتون ____ گرفت؟",
+   "answer": "تماس",
+   "en": "Did Uncle get in touch with you?",
+   "gloss": "contact (tamâs gereftan = to call)"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "____ دیروز بود!",
+   "answer": "انگار",
+   "en": "It's like it was yesterday!",
+   "gloss": "as if, it seems"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "بیاین با هم ____ ببینیم.",
+   "answer": "فیلم",
+   "en": "Let's watch a movie together.",
+   "gloss": "film, movie"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "____ نمی‌گم، خیلی خوشمزه‌ست!",
+   "answer": "دروغ",
+   "en": "I'm not lying, it's really tasty!",
+   "gloss": "lie (dorugh goftan = to lie)"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "____ آماده‌ست، بفرمایین!",
+   "answer": "غذا",
+   "en": "Food's ready, please help yourselves!",
+   "gloss": "food"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "چه ____ اونجا زندگی کردین؟",
+   "answer": "مدت",
+   "en": "How long did you live there?",
+   "gloss": "period, while"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "من ____ بابامم؟",
+   "answer": "شبیه",
+   "en": "Do I look like my dad?",
+   "gloss": "similar, alike (shabih-e = like)"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "____ کلمه‌ها رو نمی‌فهمم.",
+   "answer": "بعضی",
+   "en": "I don't understand some words.",
+   "gloss": "some"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "کلیدم ____ شده.",
+   "answer": "گم",
+   "en": "I've lost my key.",
+   "gloss": "lost (gom shodan = to get lost)"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "____ گرم بپوشین.",
+   "answer": "لباس",
+   "en": "Wear warm clothes.",
+   "gloss": "clothes"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "____ اول بابابزرگ بودین؟",
+   "answer": "عشق",
+   "en": "Were you Grandpa's first love?",
+   "gloss": "love"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "____ فراموشتون نمی‌کنم.",
+   "answer": "هرگز",
+   "en": "I'll never forget you.",
+   "gloss": "never (more formal than hichvaght)"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "دعوتتون رو ____ می‌کنم.",
+   "answer": "قبول",
+   "en": "I accept your invitation.",
+   "gloss": "acceptance (ghabul kardan = to accept)"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "____ خوب، فردا میام.",
+   "answer": "بسیار",
+   "en": "Very well, I'll come tomorrow.",
+   "gloss": "very (formal; speech uses kheyli)"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "____ چیه؟ چرا ناراحتین؟",
+   "answer": "موضوع",
+   "en": "What's the matter? Why are you upset?",
+   "gloss": "subject, topic, matter"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "اینو به ____ هدیه آوردم.",
+   "answer": "عنوان",
+   "en": "I brought this as a gift.",
+   "gloss": "title (be onvân-e = as)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "____ از شما کی اونجا بود؟",
+   "answer": "غیر",
+   "en": "Who was there besides you?",
+   "gloss": "other than, except (gheyr az)"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "____، چه خوشمزه!",
+   "answer": "وای",
+   "en": "Wow, how delicious!",
+   "gloss": "oh no; wow"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "خیلی ____ حرف می‌زنین.",
+   "answer": "سریع",
+   "en": "You're talking very fast.",
+   "gloss": "fast, quick"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "____‌ی عمه رو دارین؟",
+   "answer": "شماره",
+   "en": "Do you have Auntie's number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____ یکشنبه میام.",
+   "answer": "احتمالاً",
+   "en": "I'll probably come Sunday.",
+   "gloss": "probably"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "شب ____، خوب بخوابین.",
+   "answer": "بخیر",
+   "en": "Good night, sleep well.",
+   "gloss": "good (in greetings: sobh bekheyr)"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "____، کلیدم رو برنداشتم!",
+   "answer": "وایسا",
+   "en": "Wait, I didn't grab my key!",
+   "gloss": "wait! stop! (vâysâdan, to stand)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "بذارین سفره رو من ____ کنم.",
+   "answer": "جمع",
+   "en": "Let me clear the table.",
+   "gloss": "gathering (jam kardan = to collect, tidy up)"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "____ دستپخت شمام.",
+   "answer": "عاشق",
+   "en": "I love your cooking.",
+   "gloss": "in love (âshegh-e ... budan = to love)"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "____ خانواده اومده بودن.",
+   "answer": "کل",
+   "en": "The whole family had come.",
+   "gloss": "whole, all (kol-e)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "خونه‌ی خودتونه، ____ باشین.",
+   "answer": "راحت",
+   "en": "It's your own home, make yourself comfortable.",
+   "gloss": "comfortable, easy"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "کی ____ گرفتین بیاین آمریکا؟",
+   "answer": "تصمیم",
+   "en": "When did you decide to come to America?",
+   "gloss": "decision (tasmim gereftan = to decide)"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "____‌تون دور بود؟",
+   "answer": "مدرسه",
+   "en": "Was your school far?",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "محله خیلی ____ کرده.",
+   "answer": "تغییر",
+   "en": "The neighborhood has changed a lot.",
+   "gloss": "change (taghyir kardan = to change)"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "توی ترافیک ____ کردم.",
+   "answer": "گیر",
+   "en": "I got stuck in traffic.",
+   "gloss": "stuck (gir oftâdan = to get stuck)"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "خونه‌ی اولتون ____ بود؟",
+   "answer": "کوچیک",
+   "en": "Was your first house small?",
+   "gloss": "small (colloquial of kuchak)"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "____ نشین، خواهش می‌کنم.",
+   "answer": "بلند",
+   "en": "Please don't get up.",
+   "gloss": "tall, long, loud (boland shodan = get up)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "____ تا تخم‌مرغ لازمه.",
+   "answer": "ده",
+   "en": "We need ten eggs.",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "لیوان ____، ببخشید!",
+   "answer": "شکست",
+   "en": "The glass broke, sorry!",
+   "gloss": "defeat (shekastan = to break)"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "ببخشید، از کنارتون ____ شم.",
+   "answer": "رد",
+   "en": "Excuse me, let me get past you.",
+   "gloss": "passed; rejected (rad shodan = to pass by)"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "بشینین صندلی ____.",
+   "answer": "عقب",
+   "en": "Sit in the back seat.",
+   "gloss": "back, behind"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "____ این عکس چیه؟",
+   "answer": "داستان",
+   "en": "What's the story behind this photo?",
+   "gloss": "story"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "زانوتون هنوز ____ می‌کنه؟",
+   "answer": "درد",
+   "en": "Does your knee still hurt?",
+   "gloss": "pain (dard kardan = to hurt)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "____، الان میارم.",
+   "answer": "چشم",
+   "en": "Sure, I'll bring it right now.",
+   "gloss": "eye; cheshm! = sure, will do (polite)"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "____ هنوز داره حرف می‌زنه!",
+   "answer": "یارو",
+   "en": "That guy is still talking!",
+   "gloss": "that guy (slang; not for elders)"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "اسمش رو ____ کردم.",
+   "answer": "فراموش",
+   "en": "I forgot her name.",
+   "gloss": "forgotten (farâmush kardan = to forget)"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "نون شده پنج ____!",
+   "answer": "دلار",
+   "en": "Bread costs five dollars now!",
+   "gloss": "dollar"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "کی اومدین ____؟",
+   "answer": "خارج",
+   "en": "When did you come abroad?",
+   "gloss": "outside; abroad"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "چه ____، اصلاً نمی‌دونستم!",
+   "answer": "عجیب",
+   "en": "How strange, I had no idea!",
+   "gloss": "strange"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "می‌شه یه ____ بپرسم؟",
+   "answer": "سوال",
+   "en": "Can I ask a question?",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "____، مهم نیست.",
+   "answer": "بی‌خیال",
+   "en": "Never mind, it's not important.",
+   "gloss": "forget it, never mind"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "____ که دوستتون دارم!",
+   "answer": "معلومه",
+   "en": "Of course I love you!",
+   "gloss": "it's clear, obviously (ma'lum = clear)"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "____ به بچگیتون بگین.",
+   "answer": "راجع",
+   "en": "Tell me about your childhood.",
+   "gloss": "about (râje be)"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "توی یه ____ کار می‌کنم.",
+   "answer": "شرکت",
+   "en": "I work at a company.",
+   "gloss": "company; taking part (sherkat kardan = to attend)"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "____ عکس قدیمی دارین!",
+   "answer": "کلی",
+   "en": "You have tons of old photos!",
+   "gloss": "a lot of, tons (colloquial)"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "____ تلویزیون کجاست؟",
+   "answer": "کنترل",
+   "en": "Where's the TV remote?",
+   "gloss": "control; remote (kontrol-e televiziyon)"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "این ____ رو دوباره بخونین.",
+   "answer": "بخش",
+   "en": "Read this part again.",
+   "gloss": "part, section"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "____‌ی بعد من آشپزی می‌کنم.",
+   "answer": "دفعه",
+   "en": "Next time I'll cook.",
+   "gloss": "time, occasion"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "راه دو ساعت ____ کشید.",
+   "answer": "طول",
+   "en": "The drive took two hours.",
+   "gloss": "length (tul keshidan = to take time)"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "____ شما بگین.",
+   "answer": "هرچی",
+   "en": "Whatever you say.",
+   "gloss": "whatever, everything"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "بیاین یه ____ بگیریم.",
+   "answer": "عکس",
+   "en": "Let's take a photo.",
+   "gloss": "photo, picture"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "به چیزی ____ دارین؟",
+   "answer": "احتیاج",
+   "en": "Do you need anything?",
+   "gloss": "need (ehtiyâj dâshtan = to need)"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "کجا ____ رو دیدین؟",
+   "answer": "همدیگه",
+   "en": "Where did you meet each other?",
+   "gloss": "each other"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "____ تا خواهر و برادر داشتین؟",
+   "answer": "پنج",
+   "en": "You had five brothers and sisters?",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "____، بازم بارون!",
+   "answer": "اه",
+   "en": "Ugh, rain again!",
+   "gloss": "ugh (annoyance)"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "____ مثل شما آشپزی نمی‌کنه.",
+   "answer": "هیچ‌کس",
+   "en": "Nobody cooks like you.",
+   "gloss": "nobody"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "بیا پیش من ____.",
+   "answer": "بشین",
+   "en": "Come sit by me.",
+   "gloss": "sit! (neshastan, to sit)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "دیشب ____ خوبی داشتین؟",
+   "answer": "خواب",
+   "en": "Did you sleep well last night?",
+   "gloss": "sleep; dream (khâbam miyâd = I'm sleepy)"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "می‌شه یه چیزی ____؟",
+   "answer": "بپرسم",
+   "en": "Can I ask you something?",
+   "gloss": "(that) I ask (porsidan, to ask)"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "این ____ شعر مال کیه؟",
+   "answer": "کتاب",
+   "en": "Whose poetry book is this?",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "____ رسیدم، پنج دقیقه دیگه.",
+   "answer": "تقریباً",
+   "en": "I'm almost there, five more minutes.",
+   "gloss": "almost, about"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "____ رو من می‌دم!",
+   "answer": "حساب",
+   "en": "I'll pay the bill!",
+   "gloss": "account; bill"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "____ باشی، عزیزم!",
+   "answer": "موفق",
+   "en": "Good luck, my dear!",
+   "gloss": "successful (movaffagh bâshi = good luck)"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "اینجا چقدر ____ بودین!",
+   "answer": "کوچولو",
+   "en": "You were so little here!",
+   "gloss": "little, tiny (cute)"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "____ یه چایی بخورین.",
+   "answer": "حداقل",
+   "en": "At least have a tea.",
+   "gloss": "at least"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "____ وقته، باید برم.",
+   "answer": "دیر",
+   "en": "It's late, I have to go.",
+   "gloss": "late"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "این نقاشی رو کی ____؟",
+   "answer": "کشیده",
+   "en": "Who drew this picture?",
+   "gloss": "pulled, drawn (keshidan, to pull, draw)"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "برنج رو ____ بپزین؟",
+   "answer": "جدا",
+   "en": "Do you cook the rice separately?",
+   "gloss": "separate (jodâ shodan = to separate)"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "برای ____ چه نصیحتی دارین؟",
+   "answer": "آینده",
+   "en": "What advice do you have for the future?",
+   "gloss": "future"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "به این قسمت ____ کن.",
+   "answer": "توجه",
+   "en": "Pay attention to this part.",
+   "gloss": "attention (tavajjoh kardan = to pay attention)"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "____ تا نوه دارین.",
+   "answer": "چهار",
+   "en": "You have four grandchildren.",
+   "gloss": "four (careful speech chahâr)"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "این ____‌ها رو کی نوشته؟",
+   "answer": "نامه",
+   "en": "Who wrote these letters?",
+   "gloss": "letter"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "یه ____ دارم: بریم پارک!",
+   "answer": "پیشنهاد",
+   "en": "I have an idea: let's go to the park!",
+   "gloss": "suggestion, offer"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "____ پروازتون رو دارین؟",
+   "answer": "اطلاعات",
+   "en": "Do you have your flight information?",
+   "gloss": "information"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "مغازه امروز ____‌ست.",
+   "answer": "بسته",
+   "en": "The store is closed today.",
+   "gloss": "closed; (noun) package"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "با خواهرتون ____‌تون خوب بود؟",
+   "answer": "رابطه",
+   "en": "Did you get along with your sister?",
+   "gloss": "relationship"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "بیاین ____ آشپزی کنیم.",
+   "answer": "با هم",
+   "en": "Let's cook together.",
+   "gloss": "together"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "دارین ____ می‌کنین، نه؟",
+   "answer": "شوخی",
+   "en": "You're joking, right?",
+   "gloss": "joke (shukhi kardan = to joke)"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "دفعه‌ی ____ من شیرینی میارم.",
+   "answer": "بعدی",
+   "en": "Next time I'll bring pastries.",
+   "gloss": "next"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "یه شیرینی ____.",
+   "answer": "بردار",
+   "en": "Take a pastry.",
+   "gloss": "pick up, take! (bardâshtan, to pick up)"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "____ زنگ می‌زنه!",
+   "answer": "تلفن",
+   "en": "The phone's ringing!",
+   "gloss": "phone"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "____ نخورین، عکس می‌گیرم!",
+   "answer": "تکون",
+   "en": "Don't move, I'm taking a picture!",
+   "gloss": "movement (tekun khordan = to move)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "____ می‌خوام، دیر شد.",
+   "answer": "معذرت",
+   "en": "I apologize, it got late.",
+   "gloss": "apology (ma'zerat mikhâm = I apologize)"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "صبح کی ____ می‌شین؟",
+   "answer": "بیدار",
+   "en": "When do you wake up in the morning?",
+   "gloss": "awake (bidâr shodan = to wake up)"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "سلام! ____ رسیدم!",
+   "answer": "بالاخره",
+   "en": "Hi! I finally made it!",
+   "gloss": "finally"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "به چی ____ داشتین؟",
+   "answer": "علاقه",
+   "en": "What were you interested in?",
+   "gloss": "interest, fondness"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "این عکس ____‌سفیده.",
+   "answer": "سیاه",
+   "en": "This photo is black and white.",
+   "gloss": "black"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "این غذا ____‌ست!",
+   "answer": "فوق‌العاده",
+   "en": "This food is amazing!",
+   "gloss": "amazing, extraordinary"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "همسایه‌تون ____ داره؟",
+   "answer": "سگ",
+   "en": "Does your neighbor have a dog?",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "امروز خیلی ____ شدین؟",
+   "answer": "خسته",
+   "en": "Did you get very tired today?",
+   "gloss": "tired (khaste nabâshin = thanks for your work)"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "بهترین ____ عید چی بود؟",
+   "answer": "قسمت",
+   "en": "What was the best part of Nowruz?",
+   "gloss": "part; fate"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "دستورش رو ____ بنویسین.",
+   "answer": "کامل",
+   "en": "Write out the full recipe.",
+   "gloss": "complete, full"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "به شما ____ می‌کنم.",
+   "answer": "افتخار",
+   "en": "I'm proud of you.",
+   "gloss": "honor, pride"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "____ بار گفتم!",
+   "answer": "هزار",
+   "en": "I've said it a thousand times!",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "تلویزیون ____ شده؟",
+   "answer": "خراب",
+   "en": "Is the TV broken?",
+   "gloss": "broken, ruined"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "____، خیلی خوشمزه بود.",
+   "answer": "مرسی",
+   "en": "Thanks, it was very tasty.",
+   "gloss": "thanks"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "____، ماه دیگه می‌بینمتون.",
+   "answer": "خداحافظ",
+   "en": "Bye, see you next month.",
+   "gloss": "goodbye"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "این خانم رو ____؟",
+   "answer": "می‌شناسم",
+   "en": "Do I know this lady?",
+   "gloss": "I know (a person) (shenâkhtan, to know, recognize)"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "می‌شه بیشتر ____ بدین؟",
+   "answer": "توضیح",
+   "en": "Could you explain a bit more?",
+   "gloss": "explanation (tozih dâdan = to explain)"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "چه ____! بیشتر بگین.",
+   "answer": "جالب",
+   "en": "How interesting! Tell me more.",
+   "gloss": "interesting"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "____ خونه چطوره؟",
+   "answer": "اوضاع",
+   "en": "How are things at home?",
+   "gloss": "situation, how things are"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "اینجا چی ____؟",
+   "answer": "نوشته",
+   "en": "What does it say here?",
+   "gloss": "written (neveshtan, to write)"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "____ نکنین، وقت داریم.",
+   "answer": "عجله",
+   "en": "Don't rush, we have time.",
+   "gloss": "hurry (ajale kardan = to hurry)"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "____ شما رو نداره.",
+   "answer": "قابل",
+   "en": "It's just a little something.",
+   "gloss": "worthy (ghâbel-e shomâ ro nadâre = it's nothing)"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "چند تا ____ رفتین؟",
+   "answer": "کشور",
+   "en": "How many countries have you been to?",
+   "gloss": "country"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "لهجه‌م رو ____ نکنین!",
+   "answer": "مسخره",
+   "en": "Don't make fun of my accent!",
+   "gloss": "ridiculous, silly (maskhare kardan = to tease)"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "____ زانوتون کی هست؟",
+   "answer": "عمل",
+   "en": "When is your knee surgery?",
+   "gloss": "action; surgery (amal kardan = to operate)"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "این ____ رو بخونین.",
+   "answer": "خط",
+   "en": "Read this line.",
+   "gloss": "line; handwriting"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "____ خوب خوابیدین؟",
+   "answer": "دیشب",
+   "en": "Did you sleep well last night?",
+   "gloss": "last night"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "____ خونه‌ی ما اینه!",
+   "answer": "قانون",
+   "en": "That's the rule in our house!",
+   "gloss": "law"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "یه بار ____ کنین.",
+   "answer": "امتحان",
+   "en": "Give it a try.",
+   "gloss": "exam, test (emtehân kardan = to try)"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "____ نشد زنگ بزنم.",
+   "answer": "فرصت",
+   "en": "I didn't get a chance to call.",
+   "gloss": "chance, opportunity"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "چراغ رو ____ کنم؟",
+   "answer": "روشن",
+   "en": "Should I turn on the light?",
+   "gloss": "on (light), bright, clear"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "بیاین ____ پیش من بشینین.",
+   "answer": "همین‌جا",
+   "en": "Come sit right here by me.",
+   "gloss": "right here"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "____ ماشین شین.",
+   "answer": "سوار",
+   "en": "Get in the car.",
+   "gloss": "riding (savâr shodan = to get in, ride)"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____ این خورش رو بهم می‌دین؟",
+   "answer": "دستور",
+   "en": "Will you give me the recipe for this stew?",
+   "gloss": "order; recipe (dastur-e pokht)"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "____ چرا زحمت کشیدین؟",
+   "answer": "آخه",
+   "en": "But why did you go to the trouble?",
+   "gloss": "but, after all, because"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "____ بمونین پیش ما.",
+   "answer": "شام",
+   "en": "Stay for dinner with us.",
+   "gloss": "dinner"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "خیلی ____ بردم.",
+   "answer": "لذت",
+   "en": "I really enjoyed it.",
+   "gloss": "pleasure (lezzat bordan = to enjoy)"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "دارم ____ می‌کنم.",
+   "answer": "تلاش",
+   "en": "I'm trying hard.",
+   "gloss": "effort (talâsh kardan = to try hard)"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "این ____ یعنی چی؟",
+   "answer": "کلمه",
+   "en": "What does this word mean?",
+   "gloss": "word"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "____، دستم خالیه.",
+   "answer": "شرمنده",
+   "en": "Sorry, I came empty-handed.",
+   "gloss": "embarrassed; sorry (polite)"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "کی از ____ اومدین؟",
+   "answer": "بیمارستان",
+   "en": "When did you come home from the hospital?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "____، لطف کردین.",
+   "answer": "متشکرم",
+   "en": "Thank you, that was kind.",
+   "gloss": "thank you (formal)"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "خونه‌ها اینجا یه ____ دلاره!",
+   "answer": "میلیون",
+   "en": "Houses here cost a million dollars!",
+   "gloss": "million"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____ بزنین چی آوردم!",
+   "answer": "حدس",
+   "en": "Guess what I brought!",
+   "gloss": "guess (hads zadan = to guess)"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "دلم برای غذاتون ____ شده.",
+   "answer": "تنگ",
+   "en": "I've missed your cooking.",
+   "gloss": "tight, narrow (delam tang shode = I miss)"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "____ درستش کردین؟",
+   "answer": "چه‌جوری",
+   "en": "How did you make it?",
+   "gloss": "how (colloquial)"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "بابابزرگ ____ شد؟",
+   "answer": "عصبانی",
+   "en": "Did Grandpa get angry?",
+   "gloss": "angry"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "برنج رو کی ____ می‌کنین؟",
+   "answer": "دم",
+   "en": "When do you put the rice to steam?",
+   "gloss": "steaming (rice: dam kardan); near (dam-e dar)"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "____ شما چی گفتین؟",
+   "answer": "اون‌وقت",
+   "en": "And then what did you say?",
+   "gloss": "then, in that case"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "مشکل ____ شد.",
+   "answer": "حل",
+   "en": "The problem's solved.",
+   "gloss": "solving (hal kardan = to solve)"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "توی کدوم ____ زندگی می‌کردین؟",
+   "answer": "خیابون",
+   "en": "Which street did you live on?",
+   "gloss": "street (colloquial of khiyâbân)"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "کی ____ شد؟",
+   "answer": "برنده",
+   "en": "Who won?",
+   "gloss": "winner"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "یه ____ عمیق بکشین.",
+   "answer": "نفس",
+   "en": "Take a deep breath.",
+   "gloss": "breath (nafas keshidan = to breathe)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "____ این شعر چیه؟",
+   "answer": "معنی",
+   "en": "What does this poem mean?",
+   "gloss": "meaning"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "____ یا چایی؟",
+   "answer": "قهوه",
+   "en": "Coffee or tea?",
+   "gloss": "coffee"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "این عکسا خیلی ____ دارن.",
+   "answer": "ارزش",
+   "en": "These photos are really precious.",
+   "gloss": "value, worth"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "____ می‌بندم بابام شیطون بود!",
+   "answer": "شرط",
+   "en": "I bet Dad was naughty!",
+   "gloss": "condition; bet"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "____ خودتون باشین.",
+   "answer": "مواظب",
+   "en": "Take care of yourself.",
+   "gloss": "careful (movâzeb-e khodetun bâshin = take care)"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "____ تولدتون کجاست؟",
+   "answer": "جشن",
+   "en": "Where's your birthday party?",
+   "gloss": "celebration, party"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "اون ____ چه شکلی بود؟",
+   "answer": "منطقه",
+   "en": "What was that area like?",
+   "gloss": "area, region"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "____ من بود.",
+   "answer": "تقصیر",
+   "en": "It was my fault.",
+   "gloss": "fault, blame"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "خدا رو شکر ____ ندیدین.",
+   "answer": "صدمه",
+   "en": "Thank goodness you didn't get hurt.",
+   "gloss": "injury, harm (sadame didan = to get hurt)"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "زانوتون ____ دیده؟",
+   "answer": "آسیب",
+   "en": "Did you injure your knee?",
+   "gloss": "harm, damage"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "____ رو با هم ببینیم؟",
+   "answer": "مسابقه",
+   "en": "Shall we watch the match together?",
+   "gloss": "competition, match"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "دستور این غذا ____‌ست؟",
+   "answer": "ساده",
+   "en": "Is the recipe for this dish simple?",
+   "gloss": "simple, plain"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "خونه‌تون ____‌ی چندمه؟",
+   "answer": "طبقه",
+   "en": "Which floor is your apartment on?",
+   "gloss": "floor, story (of a building)"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "____ تا استکان بیارم؟",
+   "answer": "شش",
+   "en": "Shall I bring six tea glasses?",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "____ مادربزرگ من هستن.",
+   "answer": "ایشون",
+   "en": "She is my grandmother.",
+   "gloss": "he, she (polite, respectful)"
+  }
+ ]
+}

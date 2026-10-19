@@ -1,0 +1,1321 @@
+{
+ "language": "farsi",
+ "label": "Farsi",
+ "bcp47": "fa-IR",
+ "resources": [
+  {
+   "label": "Pimsleur Farsi Persian - 30-minute spoken lessons, 7-day trial",
+   "url": "https://www.pimsleur.com/learn-farsi-persian/",
+   "kind": "listening"
+  },
+  {
+   "label": "Chai and Conversation - spoken vs written Persian explained, free YouTube channel",
+   "url": "https://www.chaiandconversation.com/",
+   "kind": "listening"
+  },
+  {
+   "label": "Easy Persian - free lessons in Persian as spoken in Iran",
+   "url": "https://www.easypersian.com/",
+   "kind": "reading"
+  },
+  {
+   "label": "italki - Persian tutors (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Pimsleur Farsi Persian, or Mango Persian free through a library card",
+  "free": "Easy Persian (easypersian.com, free lessons)"
+ },
+ "dir": "rtl",
+ "fsiHours": 1760,
+ "soundCheck": "Self-check: do kh and gh, and â and a, sound different to you now, and can you sound out a short word in Persian script? There is no pairs trainer for Farsi; the audio course and your grandparents carry the sounds. Ask one of them to say five words from the family list and repeat each one back.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-fa-kh",
+    "text": "I hear kh and gh apart: khâb (sleep), ghâb (frame)"
+   },
+   {
+    "id": "p0-fa-aa",
+    "text": "I hear â and a apart: kâr (work), kar (deaf)"
+   },
+   {
+    "id": "p0-fa-script",
+    "text": "I can sound out a short word written in Persian script, slowly"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "target": "C1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Family sentences - say them aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "family",
+    "label": "Rehearse the next visit's phrases",
+    "href": "family.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "family",
+    "label": "One voice note or call in the language",
+    "href": "family.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "family",
+    "label": "A call in the language, or this week's visit topic",
+    "href": "family.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Say the family sentences"
+  }
+ },
+ "topics": [
+  {
+   "id": "greetings",
+   "title": "Hellos and goodbyes",
+   "activity": "At the door, let them greet you first and copy their exact words back; record their hello and goodbye on your phone and replay it on the drive home."
+  },
+  {
+   "id": "learning",
+   "title": "Learning out loud",
+   "activity": "Agree on a Farsi-only half hour over tea; when you get stuck, use only these phrases to ask for help, and have them say each new word three times while you record."
+  },
+  {
+   "id": "family",
+   "title": "The family tree",
+   "activity": "Draw the family tree together on paper; ask them to name each person, say how they are related (amu, amme, khâle, dâyi) and tell one short story about them, all in Farsi."
+  },
+  {
+   "id": "about-me",
+   "title": "News from my month",
+   "activity": "Prepare three sentences about your month before the visit, tell them in Farsi, then ask them how they would say it and record their version."
+  },
+  {
+   "id": "wellbeing",
+   "title": "Checking in",
+   "activity": "Over tea, ask how they slept, what hurts and what they did this week; let them answer at length while you only nod and reply with short follow-ups like \"vâghe'an?\" and \"ba'desh chi shod?\"."
+  },
+  {
+   "id": "food",
+   "title": "Cooking together",
+   "activity": "Cook one of their dishes with them; ask them to name every ingredient and step in Farsi, repeat each one back, and write the recipe down in their words."
+  },
+  {
+   "id": "childhood",
+   "title": "Their childhood",
+   "activity": "Ask one childhood question per visit and record the answer (with their permission); at home pick two sentences you understood and say them back to them next time."
+  },
+  {
+   "id": "photos",
+   "title": "The photo album",
+   "activity": "Go through an old album; for each photo ask who, where and what year, and have them tell the story out loud while you record a one-minute clip."
+  },
+  {
+   "id": "home",
+   "title": "House and garden tour",
+   "activity": "Have them walk you through the house and garden; point at objects and ask \"esm-e in chiye?\", repeat each name, and stick paper labels on five things."
+  },
+  {
+   "id": "calls",
+   "title": "Calls between visits",
+   "activity": "Make one five-minute phone or video call between visits in Farsi only, using the call phrases, and write down one new word they used."
+  },
+  {
+   "id": "love-thanks",
+   "title": "Saying it out loud",
+   "activity": "Before you leave, thank them in Farsi for one specific thing from the visit, and ask them to teach you the loving phrases they used with your dad when he was small."
+  },
+  {
+   "id": "celebrations",
+   "title": "Holidays together",
+   "activity": "Before Nowruz or Yalda, ask them to walk you through how they prepare (the haft-sin, the food, the poems) and help set it up while they name every item in Farsi."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hi, Grandma!",
+   "target": "سلام مامان‌بزرگ!",
+   "topic": "greetings",
+   "roman": "salâm mâmân-bozorg!",
+   "audio": "audio/farsi/t-1.mp3",
+   "promptAudio": "audio/farsi/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Hi, Grandpa, how are you?",
+   "target": "سلام بابابزرگ، خوبین؟",
+   "topic": "greetings",
+   "roman": "salâm bâbâ-bozorg, khubin?",
+   "audio": "audio/farsi/t-2.mp3",
+   "promptAudio": "audio/farsi/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "I'm good, thanks. How about you?",
+   "target": "خوبم، ممنون. شما چطورین؟",
+   "topic": "greetings",
+   "roman": "khubam, mamnun. shomâ chetorin?",
+   "audio": "audio/farsi/t-3.mp3",
+   "promptAudio": "audio/farsi/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Sorry I'm late.",
+   "target": "ببخشید دیر کردم.",
+   "topic": "greetings",
+   "roman": "bebakhshid dir kardam.",
+   "audio": "audio/farsi/t-4.mp3",
+   "promptAudio": "audio/farsi/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "I missed you so much.",
+   "target": "خیلی دلم براتون تنگ شده بود.",
+   "topic": "greetings",
+   "roman": "kheyli delam barâtun tang shode bud.",
+   "audio": "audio/farsi/t-5.mp3",
+   "promptAudio": "audio/farsi/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "I'm so happy to see you.",
+   "target": "چقدر خوشحالم که می‌بینمتون.",
+   "topic": "greetings",
+   "roman": "cheghadr khoshhâlam ke mibinametun.",
+   "audio": "audio/farsi/t-6.mp3",
+   "promptAudio": "audio/farsi/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Please don't get up.",
+   "target": "بلند نشین، خواهش می‌کنم.",
+   "topic": "greetings",
+   "roman": "boland nashin, khâhesh mikonam.",
+   "audio": "audio/farsi/t-7.mp3",
+   "promptAudio": "audio/farsi/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "What's new?",
+   "target": "چه خبر؟",
+   "topic": "greetings",
+   "roman": "che khabar?",
+   "ask": true,
+   "audio": "audio/farsi/t-8.mp3",
+   "promptAudio": "audio/farsi/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "How was your week?",
+   "target": "این هفته چطور گذشت؟",
+   "topic": "greetings",
+   "roman": "in hafte chetor gozasht?",
+   "ask": true,
+   "audio": "audio/farsi/t-9.mp3",
+   "promptAudio": "audio/farsi/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Bye, see you next month.",
+   "target": "خداحافظ، ماه دیگه می‌بینمتون.",
+   "topic": "greetings",
+   "roman": "khodâhâfez, mâh-e dige mibinametun.",
+   "audio": "audio/farsi/t-10.mp3",
+   "promptAudio": "audio/farsi/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak a little more slowly.",
+   "target": "لطفاً یه کم آروم‌تر حرف بزنین.",
+   "topic": "learning",
+   "roman": "lotfan ye kam ârumtar harf bezanin.",
+   "audio": "audio/farsi/t-11.mp3",
+   "promptAudio": "audio/farsi/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that again?",
+   "target": "می‌شه دوباره بگین؟",
+   "topic": "learning",
+   "roman": "mishe dobâre begin?",
+   "audio": "audio/farsi/t-12.mp3",
+   "promptAudio": "audio/farsi/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this word mean?",
+   "target": "این کلمه یعنی چی؟",
+   "topic": "learning",
+   "roman": "in kalame ya'ni chi?",
+   "audio": "audio/farsi/t-13.mp3",
+   "promptAudio": "audio/farsi/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "What do you call this in Farsi?",
+   "target": "به این فارسی چی می‌گن؟",
+   "topic": "learning",
+   "roman": "be in fârsi chi migan?",
+   "audio": "audio/farsi/t-14.mp3",
+   "promptAudio": "audio/farsi/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Farsi so I can talk with you.",
+   "target": "دارم فارسی یاد می‌گیرم که بتونم باهاتون حرف بزنم.",
+   "topic": "learning",
+   "roman": "dâram fârsi yâd migiram ke betunam bâhâtun harf bezanam.",
+   "audio": "audio/farsi/t-15.mp3",
+   "promptAudio": "audio/farsi/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "Please speak Farsi with me.",
+   "target": "لطفاً با من فارسی حرف بزنین.",
+   "topic": "learning",
+   "roman": "lotfan bâ man fârsi harf bezanin.",
+   "audio": "audio/farsi/t-16.mp3",
+   "promptAudio": "audio/farsi/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I understood a little.",
+   "target": "یه کم فهمیدم.",
+   "topic": "learning",
+   "roman": "ye kam fahmidam.",
+   "audio": "audio/farsi/t-17.mp3",
+   "promptAudio": "audio/farsi/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Sorry, I didn't understand.",
+   "target": "ببخشید، متوجه نشدم.",
+   "topic": "learning",
+   "roman": "bebakhshid, motavajje nashodam.",
+   "audio": "audio/farsi/t-18.mp3",
+   "promptAudio": "audio/farsi/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Correct me if I say it wrong.",
+   "target": "اگه اشتباه گفتم، درستش کنین.",
+   "topic": "learning",
+   "roman": "age eshtebâh goftam, dorostesh konin.",
+   "audio": "audio/farsi/t-19.mp3",
+   "promptAudio": "audio/farsi/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "How did you learn English?",
+   "target": "شما انگلیسی رو چطوری یاد گرفتین؟",
+   "topic": "learning",
+   "roman": "shomâ engilisi ro chetori yâd gereftin?",
+   "ask": true,
+   "audio": "audio/farsi/t-20.mp3",
+   "promptAudio": "audio/farsi/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "Dad says hi.",
+   "target": "بابام سلام رسوند.",
+   "topic": "family",
+   "roman": "bâbâm salâm resund.",
+   "audio": "audio/farsi/t-21.mp3",
+   "promptAudio": "audio/farsi/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "Mom sent this for you.",
+   "target": "مامانم اینو براتون فرستاد.",
+   "topic": "family",
+   "roman": "mâmânam ino barâtun ferestâd.",
+   "audio": "audio/farsi/t-22.mp3",
+   "promptAudio": "audio/farsi/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "How many brothers and sisters did you have?",
+   "target": "چند تا خواهر و برادر داشتین؟",
+   "topic": "family",
+   "roman": "chand tâ khâhar o barâdar dâshtin?",
+   "ask": true,
+   "audio": "audio/farsi/t-23.mp3",
+   "promptAudio": "audio/farsi/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "Where did you and Grandpa meet?",
+   "target": "شما و بابابزرگ کجا با هم آشنا شدین؟",
+   "topic": "family",
+   "roman": "shomâ o bâbâ-bozorg kojâ bâ ham âshnâ shodin?",
+   "ask": true,
+   "audio": "audio/farsi/t-24.mp3",
+   "promptAudio": "audio/farsi/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "What was my dad like as a kid?",
+   "target": "بابام بچه که بود چطوری بود؟",
+   "topic": "family",
+   "roman": "bâbâm bachche ke bud chetori bud?",
+   "ask": true,
+   "audio": "audio/farsi/t-25.mp3",
+   "promptAudio": "audio/farsi/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "My brother is in college now.",
+   "target": "داداشم الان دانشگاه می‌ره.",
+   "topic": "family",
+   "roman": "dâdâsham alân dâneshgâh mire.",
+   "audio": "audio/farsi/t-26.mp3",
+   "promptAudio": "audio/farsi/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "Is Uncle coming today too?",
+   "target": "عمو هم امروز میاد؟",
+   "topic": "family",
+   "roman": "amu ham emruz miyâd?",
+   "audio": "audio/farsi/t-27.mp3",
+   "promptAudio": "audio/farsi/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Auntie's kids have gotten so big!",
+   "target": "بچه‌های عمه چقدر بزرگ شدن!",
+   "topic": "family",
+   "roman": "bachchehâ-ye amme cheghadr bozorg shodan!",
+   "audio": "audio/farsi/t-28.mp3",
+   "promptAudio": "audio/farsi/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "What were your parents' names?",
+   "target": "اسم پدر و مادرتون چی بود؟",
+   "topic": "family",
+   "roman": "esm-e pedar o mâdaretun chi bud?",
+   "ask": true,
+   "audio": "audio/farsi/t-29.mp3",
+   "promptAudio": "audio/farsi/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "I look like my dad, don't I?",
+   "target": "من شبیه بابامم، نه؟",
+   "topic": "family",
+   "roman": "man shabih-e bâbâmam, na?",
+   "audio": "audio/farsi/t-30.mp3",
+   "promptAudio": "audio/farsi/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I've been really busy this month.",
+   "target": "این ماه خیلی سرم شلوغ بود.",
+   "topic": "about-me",
+   "roman": "in mâh kheyli saram sholugh bud.",
+   "audio": "audio/farsi/t-31.mp3",
+   "promptAudio": "audio/farsi/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "I work a lot these days.",
+   "target": "این روزا خیلی کار می‌کنم.",
+   "topic": "about-me",
+   "roman": "in ruzâ kheyli kâr mikonam.",
+   "audio": "audio/farsi/t-32.mp3",
+   "promptAudio": "audio/farsi/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "I found a new job.",
+   "target": "یه کار جدید پیدا کردم.",
+   "topic": "about-me",
+   "roman": "ye kâr-e jadid peydâ kardam.",
+   "audio": "audio/farsi/t-33.mp3",
+   "promptAudio": "audio/farsi/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Work is going well.",
+   "target": "کارم خوب پیش می‌ره.",
+   "topic": "about-me",
+   "roman": "kâram khub pish mire.",
+   "audio": "audio/farsi/t-34.mp3",
+   "promptAudio": "audio/farsi/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "I'm learning to cook.",
+   "target": "دارم آشپزی یاد می‌گیرم.",
+   "topic": "about-me",
+   "roman": "dâram âshpazi yâd migiram.",
+   "audio": "audio/farsi/t-35.mp3",
+   "promptAudio": "audio/farsi/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "I went hiking last weekend.",
+   "target": "آخر هفته رفتم کوه.",
+   "topic": "about-me",
+   "roman": "âkhar-e hafte raftam kuh.",
+   "audio": "audio/farsi/t-36.mp3",
+   "promptAudio": "audio/farsi/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "I'd love to go to Iran someday.",
+   "target": "دوست دارم یه روز برم ایران.",
+   "topic": "about-me",
+   "roman": "dust dâram ye ruz beram Irân.",
+   "audio": "audio/farsi/t-37.mp3",
+   "promptAudio": "audio/farsi/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "I want to tell you something.",
+   "target": "می‌خوام یه چیزی بهتون بگم.",
+   "topic": "about-me",
+   "roman": "mikhâm ye chizi behetun begam.",
+   "audio": "audio/farsi/t-38.mp3",
+   "promptAudio": "audio/farsi/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "When you were my age, what were you doing?",
+   "target": "شما هم‌سن من که بودین، چی‌کار می‌کردین؟",
+   "topic": "about-me",
+   "roman": "shomâ hamsen-e man ke budin, chikâr mikardin?",
+   "ask": true,
+   "audio": "audio/farsi/t-39.mp3",
+   "promptAudio": "audio/farsi/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "What would you do in my place?",
+   "target": "شما جای من بودین چی‌کار می‌کردین؟",
+   "topic": "about-me",
+   "roman": "shomâ jâ-ye man budin chikâr mikardin?",
+   "ask": true,
+   "audio": "audio/farsi/t-40.mp3",
+   "promptAudio": "audio/farsi/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Did you sleep well last night?",
+   "target": "دیشب خوب خوابیدین؟",
+   "topic": "wellbeing",
+   "roman": "dishab khub khâbidin?",
+   "audio": "audio/farsi/t-41.mp3",
+   "promptAudio": "audio/farsi/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Does your knee still hurt?",
+   "target": "زانوتون هنوز درد می‌کنه؟",
+   "topic": "wellbeing",
+   "roman": "zânutun hanuz dard mikone?",
+   "audio": "audio/farsi/t-42.mp3",
+   "promptAudio": "audio/farsi/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Did you take your pills?",
+   "target": "قرصاتون رو خوردین؟",
+   "topic": "wellbeing",
+   "roman": "ghorsâtun ro khordin?",
+   "audio": "audio/farsi/t-43.mp3",
+   "promptAudio": "audio/farsi/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "What did the doctor say?",
+   "target": "دکتر چی گفت؟",
+   "topic": "wellbeing",
+   "roman": "doktor chi goft?",
+   "ask": true,
+   "audio": "audio/farsi/t-44.mp3",
+   "promptAudio": "audio/farsi/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Did you go for a walk today?",
+   "target": "امروز رفتین پیاده‌روی؟",
+   "topic": "wellbeing",
+   "roman": "emruz raftin piyâderavi?",
+   "audio": "audio/farsi/t-45.mp3",
+   "promptAudio": "audio/farsi/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "What are you up to these days?",
+   "target": "این روزا چی‌کار می‌کنین؟",
+   "topic": "wellbeing",
+   "roman": "in ruzâ chikâr mikonin?",
+   "ask": true,
+   "audio": "audio/farsi/t-46.mp3",
+   "promptAudio": "audio/farsi/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Do you need anything?",
+   "target": "چیزی لازم ندارین؟",
+   "topic": "wellbeing",
+   "roman": "chizi lâzem nadârin?",
+   "audio": "audio/farsi/t-47.mp3",
+   "promptAudio": "audio/farsi/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "You sit, I'll do it.",
+   "target": "شما بشینین، من انجامش می‌دم.",
+   "topic": "wellbeing",
+   "roman": "shomâ beshinin, man anjâmesh midam.",
+   "audio": "audio/farsi/t-48.mp3",
+   "promptAudio": "audio/farsi/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Don't tire yourself out.",
+   "target": "خودتون رو خسته نکنین.",
+   "topic": "wellbeing",
+   "roman": "khodetun ro khaste nakonin.",
+   "audio": "audio/farsi/t-49.mp3",
+   "promptAudio": "audio/farsi/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Take care of yourself.",
+   "target": "مواظب خودتون باشین.",
+   "topic": "wellbeing",
+   "roman": "movâzeb-e khodetun bâshin.",
+   "audio": "audio/farsi/t-50.mp3",
+   "promptAudio": "audio/farsi/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "This is delicious!",
+   "target": "خیلی خوشمزه‌ست!",
+   "topic": "food",
+   "roman": "kheyli khoshmazast!",
+   "audio": "audio/farsi/t-51.mp3",
+   "promptAudio": "audio/farsi/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "How do you make ghormeh sabzi?",
+   "target": "قورمه‌سبزی رو چطوری درست می‌کنین؟",
+   "topic": "food",
+   "roman": "ghorme sabzi ro chetori dorost mikonin?",
+   "ask": true,
+   "audio": "audio/farsi/t-52.mp3",
+   "promptAudio": "audio/farsi/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Who taught you to cook?",
+   "target": "آشپزی رو کی یادتون داد؟",
+   "topic": "food",
+   "roman": "âshpazi ro ki yâdetun dâd?",
+   "ask": true,
+   "audio": "audio/farsi/t-53.mp3",
+   "promptAudio": "audio/farsi/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Can you teach me to make tahdig?",
+   "target": "می‌شه ته‌دیگ درست کردن رو یادم بدین؟",
+   "topic": "food",
+   "roman": "mishe tahdig dorost kardan ro yâdam bedin?",
+   "ask": true,
+   "audio": "audio/farsi/t-54.mp3",
+   "promptAudio": "audio/farsi/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "As a kid, what food did you love most?",
+   "target": "بچگی چه غذایی رو از همه بیشتر دوست داشتین؟",
+   "topic": "food",
+   "roman": "bachchegi che ghazâyi ro az hame bishtar dust dâshtin?",
+   "ask": true,
+   "audio": "audio/farsi/t-55.mp3",
+   "promptAudio": "audio/farsi/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "How did your mom make this?",
+   "target": "مامانتون اینو چطوری درست می‌کرد؟",
+   "topic": "food",
+   "roman": "mâmânetun ino chetori dorost mikard?",
+   "ask": true,
+   "audio": "audio/farsi/t-56.mp3",
+   "promptAudio": "audio/farsi/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "What did you put in this?",
+   "target": "توی این چی ریختین؟",
+   "topic": "food",
+   "roman": "tu-ye in chi rikhtin?",
+   "ask": true,
+   "audio": "audio/farsi/t-57.mp3",
+   "promptAudio": "audio/farsi/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "I'm full, thank you.",
+   "target": "سیر شدم، مرسی.",
+   "topic": "food",
+   "roman": "sir shodam, mersi.",
+   "audio": "audio/farsi/t-58.mp3",
+   "promptAudio": "audio/farsi/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Just a little, please.",
+   "target": "فقط یه کم، لطفاً.",
+   "topic": "food",
+   "roman": "faghat ye kam, lotfan.",
+   "audio": "audio/farsi/t-59.mp3",
+   "promptAudio": "audio/farsi/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "I'll have a tea, thanks.",
+   "target": "یه چایی می‌خورم، مرسی.",
+   "topic": "food",
+   "roman": "ye châyi mikhoram, mersi.",
+   "audio": "audio/farsi/t-60.mp3",
+   "promptAudio": "audio/farsi/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "Where did you grow up?",
+   "target": "کجا بزرگ شدین؟",
+   "topic": "childhood",
+   "roman": "kojâ bozorg shodin?",
+   "ask": true,
+   "audio": "audio/farsi/t-61.mp3",
+   "promptAudio": "audio/farsi/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "What games did you play as a kid?",
+   "target": "بچگی چه بازی‌هایی می‌کردین؟",
+   "topic": "childhood",
+   "roman": "bachchegi che bâzihâyi mikardin?",
+   "ask": true,
+   "audio": "audio/farsi/t-62.mp3",
+   "promptAudio": "audio/farsi/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What was school like back then?",
+   "target": "اون موقع مدرسه چطوری بود؟",
+   "topic": "childhood",
+   "roman": "un moghe madrese chetori bud?",
+   "ask": true,
+   "audio": "audio/farsi/t-63.mp3",
+   "promptAudio": "audio/farsi/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Tell me about your childhood.",
+   "target": "از بچگیتون برام تعریف کنین.",
+   "topic": "childhood",
+   "roman": "az bachchegitun barâm ta'rif konin.",
+   "ask": true,
+   "audio": "audio/farsi/t-64.mp3",
+   "promptAudio": "audio/farsi/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "Were you a naughty kid?",
+   "target": "بچه‌ی شیطونی بودین؟",
+   "topic": "childhood",
+   "roman": "bachche-ye sheytuni budin?",
+   "ask": true,
+   "audio": "audio/farsi/t-65.mp3",
+   "promptAudio": "audio/farsi/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Who was your best friend?",
+   "target": "بهترین دوستتون کی بود؟",
+   "topic": "childhood",
+   "roman": "behtarin dustetun ki bud?",
+   "ask": true,
+   "audio": "audio/farsi/t-66.mp3",
+   "promptAudio": "audio/farsi/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "As a kid, what did you want to be?",
+   "target": "بچه که بودین، دوست داشتین چی‌کاره بشین؟",
+   "topic": "childhood",
+   "roman": "bachche ke budin, dust dâshtin chikâre beshin?",
+   "ask": true,
+   "audio": "audio/farsi/t-67.mp3",
+   "promptAudio": "audio/farsi/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "When I was little, you always told me stories.",
+   "target": "بچه که بودم، همیشه برام قصه می‌گفتین.",
+   "topic": "childhood",
+   "roman": "bachche ke budam, hamishe barâm ghesse migoftin.",
+   "audio": "audio/farsi/t-68.mp3",
+   "promptAudio": "audio/farsi/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "I remember your garden.",
+   "target": "باغچه‌تون یادمه.",
+   "topic": "childhood",
+   "roman": "bâghchatun yâdame.",
+   "audio": "audio/farsi/t-69.mp3",
+   "promptAudio": "audio/farsi/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "When I was little, I loved your house.",
+   "target": "بچه که بودم، عاشق خونه‌تون بودم.",
+   "topic": "childhood",
+   "roman": "bachche ke budam, âshegh-e khunatun budam.",
+   "audio": "audio/farsi/t-70.mp3",
+   "promptAudio": "audio/farsi/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "Who is this?",
+   "target": "این کیه؟",
+   "topic": "photos",
+   "roman": "in kiye?",
+   "ask": true,
+   "audio": "audio/farsi/t-71.mp3",
+   "promptAudio": "audio/farsi/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Is this you?",
+   "target": "این شمایین؟",
+   "topic": "photos",
+   "roman": "in shomâyin?",
+   "ask": true,
+   "audio": "audio/farsi/t-72.mp3",
+   "promptAudio": "audio/farsi/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Where did you take this photo?",
+   "target": "این عکس رو کجا گرفتین؟",
+   "topic": "photos",
+   "roman": "in aks ro kojâ gereftin?",
+   "ask": true,
+   "audio": "audio/farsi/t-73.mp3",
+   "promptAudio": "audio/farsi/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "How old were you here?",
+   "target": "اینجا چند سالتون بود؟",
+   "topic": "photos",
+   "roman": "injâ chand sâletun bud?",
+   "ask": true,
+   "audio": "audio/farsi/t-74.mp3",
+   "promptAudio": "audio/farsi/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "What year is this from?",
+   "target": "این مال چه سالیه؟",
+   "topic": "photos",
+   "roman": "in mâl-e che sâliye?",
+   "ask": true,
+   "audio": "audio/farsi/t-75.mp3",
+   "promptAudio": "audio/farsi/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "What's the story behind this photo?",
+   "target": "داستان این عکس چیه؟",
+   "topic": "photos",
+   "roman": "dâstân-e in aks chiye?",
+   "ask": true,
+   "audio": "audio/farsi/t-76.mp3",
+   "promptAudio": "audio/farsi/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "You look so young here!",
+   "target": "اینجا چقدر جوونین!",
+   "topic": "photos",
+   "roman": "injâ cheghadr javunin!",
+   "audio": "audio/farsi/t-77.mp3",
+   "promptAudio": "audio/farsi/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Dad looks just like you here.",
+   "target": "بابام اینجا خیلی شبیه شماست.",
+   "topic": "photos",
+   "roman": "bâbâm injâ kheyli shabih-e shomâst.",
+   "audio": "audio/farsi/t-78.mp3",
+   "promptAudio": "audio/farsi/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Can I take a picture of this photo?",
+   "target": "می‌شه از این عکس یه عکس بگیرم؟",
+   "topic": "photos",
+   "roman": "mishe az in aks ye aks begiram?",
+   "audio": "audio/farsi/t-79.mp3",
+   "promptAudio": "audio/farsi/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Let's take a photo together!",
+   "target": "بیاین با هم یه عکس بگیریم!",
+   "topic": "photos",
+   "roman": "biyâyn bâ ham ye aks begirim!",
+   "audio": "audio/farsi/t-80.mp3",
+   "promptAudio": "audio/farsi/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "Something smells great!",
+   "target": "چه بوی خوبی میاد!",
+   "topic": "home",
+   "roman": "che bu-ye khubi miyâd!",
+   "audio": "audio/farsi/t-81.mp3",
+   "promptAudio": "audio/farsi/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "Where should I put my shoes?",
+   "target": "کفشام رو کجا بذارم؟",
+   "topic": "home",
+   "roman": "kafshâm ro kojâ bezâram?",
+   "audio": "audio/farsi/t-82.mp3",
+   "promptAudio": "audio/farsi/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "Let me do the dishes.",
+   "target": "بذارین ظرفا رو من بشورم.",
+   "topic": "home",
+   "roman": "bezârin zarfâ ro man beshuram.",
+   "audio": "audio/farsi/t-83.mp3",
+   "promptAudio": "audio/farsi/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Where are the glasses?",
+   "target": "لیوانا کجان؟",
+   "topic": "home",
+   "roman": "livânâ kojân?",
+   "audio": "audio/farsi/t-84.mp3",
+   "promptAudio": "audio/farsi/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "Your home is so lovely.",
+   "target": "خونه‌تون خیلی باصفاست.",
+   "topic": "home",
+   "roman": "khunatun kheyli bâsafâst.",
+   "audio": "audio/farsi/t-85.mp3",
+   "promptAudio": "audio/farsi/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "What's this flower called?",
+   "target": "اسم این گل چیه؟",
+   "topic": "home",
+   "roman": "esm-e in gol chiye?",
+   "ask": true,
+   "audio": "audio/farsi/t-86.mp3",
+   "promptAudio": "audio/farsi/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "When did you buy this house?",
+   "target": "این خونه رو کی خریدین؟",
+   "topic": "home",
+   "roman": "in khune ro key kharidin?",
+   "ask": true,
+   "audio": "audio/farsi/t-87.mp3",
+   "promptAudio": "audio/farsi/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "Should I turn on the light?",
+   "target": "چراغ رو روشن کنم؟",
+   "topic": "home",
+   "roman": "cherâgh ro roshan konam?",
+   "audio": "audio/farsi/t-88.mp3",
+   "promptAudio": "audio/farsi/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "It's cold. Should I close the window?",
+   "target": "سرده، پنجره رو ببندم؟",
+   "topic": "home",
+   "roman": "sarde, panjere ro bebandam?",
+   "audio": "audio/farsi/t-89.mp3",
+   "promptAudio": "audio/farsi/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "Where did you get this rug?",
+   "target": "این فرش رو از کجا آوردین؟",
+   "topic": "home",
+   "roman": "in farsh ro az kojâ âvordin?",
+   "ask": true,
+   "audio": "audio/farsi/t-90.mp3",
+   "promptAudio": "audio/farsi/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "Hello? Can you hear me?",
+   "target": "الو؟ صدام رو دارین؟",
+   "topic": "calls",
+   "roman": "alo? sedâm ro dârin?",
+   "audio": "audio/farsi/t-91.mp3",
+   "promptAudio": "audio/farsi/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I can't hear you well.",
+   "target": "صداتون خوب نمیاد.",
+   "topic": "calls",
+   "roman": "sedâtun khub nemiyâd.",
+   "audio": "audio/farsi/t-92.mp3",
+   "promptAudio": "audio/farsi/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "Can you see me?",
+   "target": "منو می‌بینین؟",
+   "topic": "calls",
+   "roman": "mano mibinin?",
+   "audio": "audio/farsi/t-93.mp3",
+   "promptAudio": "audio/farsi/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I'll call you on Sunday.",
+   "target": "یکشنبه بهتون زنگ می‌زنم.",
+   "topic": "calls",
+   "roman": "yekshanbe behetun zang mizanam.",
+   "audio": "audio/farsi/t-94.mp3",
+   "promptAudio": "audio/farsi/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I just called to say hi.",
+   "target": "زنگ زدم فقط یه سلامی بکنم.",
+   "topic": "calls",
+   "roman": "zang zadam faghat ye salâmi bokonam.",
+   "audio": "audio/farsi/t-95.mp3",
+   "promptAudio": "audio/farsi/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "Did you see my message?",
+   "target": "پیامم رو دیدین؟",
+   "topic": "calls",
+   "roman": "payâmam ro didin?",
+   "audio": "audio/farsi/t-96.mp3",
+   "promptAudio": "audio/farsi/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "The connection keeps cutting out.",
+   "target": "اینترنت قطع و وصل می‌شه.",
+   "topic": "calls",
+   "roman": "internet ghat' o vasl mishe.",
+   "audio": "audio/farsi/t-97.mp3",
+   "promptAudio": "audio/farsi/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I'll call you right back.",
+   "target": "الان دوباره زنگ می‌زنم.",
+   "topic": "calls",
+   "roman": "alân dobâre zang mizanam.",
+   "audio": "audio/farsi/t-98.mp3",
+   "promptAudio": "audio/farsi/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "What did you do today?",
+   "target": "امروز چی‌کار کردین؟",
+   "topic": "calls",
+   "roman": "emruz chikâr kardin?",
+   "ask": true,
+   "audio": "audio/farsi/t-99.mp3",
+   "promptAudio": "audio/farsi/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "Bye for now!",
+   "target": "فعلاً خداحافظ!",
+   "topic": "calls",
+   "roman": "fe'lan khodâhâfez!",
+   "audio": "audio/farsi/t-100.mp3",
+   "promptAudio": "audio/farsi/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "Thank you so much (for the meal).",
+   "target": "دستتون درد نکنه.",
+   "topic": "love-thanks",
+   "roman": "dastetun dard nakone.",
+   "audio": "audio/farsi/t-101.mp3",
+   "promptAudio": "audio/farsi/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "I love you, Grandma.",
+   "target": "مامان‌بزرگ، دوستتون دارم.",
+   "topic": "love-thanks",
+   "roman": "mâmân-bozorg, dustetun dâram.",
+   "audio": "audio/farsi/t-102.mp3",
+   "promptAudio": "audio/farsi/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "You mean so much to me.",
+   "target": "شما برام خیلی عزیزین.",
+   "topic": "love-thanks",
+   "roman": "shomâ barâm kheyli azizin.",
+   "audio": "audio/farsi/t-103.mp3",
+   "promptAudio": "audio/farsi/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Thank you for all your hard work!",
+   "target": "خسته نباشین!",
+   "topic": "love-thanks",
+   "roman": "khaste nabâshin!",
+   "audio": "audio/farsi/t-104.mp3",
+   "promptAudio": "audio/farsi/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Thank you for everything.",
+   "target": "بابت همه‌چی ممنونم.",
+   "topic": "love-thanks",
+   "roman": "bâbat-e hamechi mamnunam.",
+   "audio": "audio/farsi/t-105.mp3",
+   "promptAudio": "audio/farsi/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "I'm so lucky to have you.",
+   "target": "خیلی خوش‌شانسم که شما رو دارم.",
+   "topic": "love-thanks",
+   "roman": "kheyli khoshshânsam ke shomâ ro dâram.",
+   "audio": "audio/farsi/t-106.mp3",
+   "promptAudio": "audio/farsi/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "I brought this for you.",
+   "target": "اینو براتون آوردم.",
+   "topic": "love-thanks",
+   "roman": "ino barâtun âvordam.",
+   "audio": "audio/farsi/t-107.mp3",
+   "promptAudio": "audio/farsi/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "It's just a little something (when giving a gift).",
+   "target": "قابل شما رو نداره.",
+   "topic": "love-thanks",
+   "roman": "ghâbel-e shomâ ro nadâre.",
+   "audio": "audio/farsi/t-108.mp3",
+   "promptAudio": "audio/farsi/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "You're welcome.",
+   "target": "خواهش می‌کنم.",
+   "topic": "love-thanks",
+   "roman": "khâhesh mikonam.",
+   "audio": "audio/farsi/t-109.mp3",
+   "promptAudio": "audio/farsi/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "What did you first like about Grandpa?",
+   "target": "اولش از چی بابابزرگ خوشتون اومد؟",
+   "topic": "love-thanks",
+   "roman": "avvalesh az chi-ye bâbâ-bozorg khoshetun umad?",
+   "ask": true,
+   "audio": "audio/farsi/t-110.mp3",
+   "promptAudio": "audio/farsi/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "Happy Nowruz!",
+   "target": "عید نوروز مبارک!",
+   "topic": "celebrations",
+   "roman": "eyd-e Nowruz mobârak!",
+   "audio": "audio/farsi/t-111.mp3",
+   "promptAudio": "audio/farsi/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Happy birthday!",
+   "target": "تولدتون مبارک!",
+   "topic": "celebrations",
+   "roman": "tavallodetun mobârak!",
+   "audio": "audio/farsi/t-112.mp3",
+   "promptAudio": "audio/farsi/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Happy New Year!",
+   "target": "سال نو مبارک!",
+   "topic": "celebrations",
+   "roman": "sâl-e no mobârak!",
+   "audio": "audio/farsi/t-113.mp3",
+   "promptAudio": "audio/farsi/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "When you were a kid, what did you do for Nowruz?",
+   "target": "بچه که بودین، عید چی‌کار می‌کردین؟",
+   "topic": "celebrations",
+   "roman": "bachche ke budin, eyd chikâr mikardin?",
+   "ask": true,
+   "audio": "audio/farsi/t-114.mp3",
+   "promptAudio": "audio/farsi/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "What goes on the haft-sin spread?",
+   "target": "سر سفره‌ی هفت‌سین چی می‌ذاریم؟",
+   "topic": "celebrations",
+   "roman": "sar-e sofre-ye haftsin chi mizârim?",
+   "ask": true,
+   "audio": "audio/farsi/t-115.mp3",
+   "promptAudio": "audio/farsi/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Are we doing Yalda night at your place this year?",
+   "target": "امسال شب یلدا خونه‌ی شماییم؟",
+   "topic": "celebrations",
+   "roman": "emsâl shab-e Yaldâ khune-ye shomâyim?",
+   "audio": "audio/farsi/t-116.mp3",
+   "promptAudio": "audio/farsi/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "Will you read us a Hafez fortune?",
+   "target": "برامون فال حافظ می‌گیرین؟",
+   "topic": "celebrations",
+   "roman": "barâmun fâl-e Hâfez migirin?",
+   "audio": "audio/farsi/t-117.mp3",
+   "promptAudio": "audio/farsi/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "What was your wedding like?",
+   "target": "عروسیتون چطوری بود؟",
+   "topic": "celebrations",
+   "roman": "arusitun chetori bud?",
+   "ask": true,
+   "audio": "audio/farsi/t-118.mp3",
+   "promptAudio": "audio/farsi/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "Should I bring pastries?",
+   "target": "شیرینی بیارم؟",
+   "topic": "celebrations",
+   "roman": "shirini biyâram?",
+   "audio": "audio/farsi/t-119.mp3",
+   "promptAudio": "audio/farsi/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Happy Yalda!",
+   "target": "یلداتون مبارک!",
+   "topic": "celebrations",
+   "roman": "Yaldâtun mobârak!",
+   "audio": "audio/farsi/t-120.mp3",
+   "promptAudio": "audio/farsi/e-120.mp3"
+  }
+ ]
+}

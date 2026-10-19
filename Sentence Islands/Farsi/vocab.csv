@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,کنم,konam,verb,"(that) I do (kardan, to do, make)",بذارین من کمک کنم.,bezârin man komak konam.,Let me help.
+2,که,ke,conj,"that, which, who",غذایی که درست کردین عالیه.,ghazâyi ke dorost kardin âliye.,The food you made is great.
+3,من,man,pron,"I, me (mano = me + object marker)",من دارم فارسی یاد می‌گیرم.,man dâram fârsi yâd migiram.,I'm learning Farsi.
+4,رو,ro,part,object marker (colloquial of را râ),چایی رو بیارم؟,châyi ro biyâram?,Shall I bring the tea?
+5,به,be,prep,"to, at",به بابام زنگ زدم.,be bâbâm zang zadam.,I called my dad.
+6,و,o,conj,and (va when stressed),نون و پنیر می‌خوری؟,nun o panir mikhori?,Do you want bread and cheese?
+7,داره,dâre,verb,"has (dâshtan, to have)",مامان‌بزرگ یه باغچه‌ی قشنگ داره.,mâmân-bozorg ye bâghche-ye ghashang dâre.,Grandma has a pretty garden.
+8,این,in,pron,this,این عکس مال کیه؟,in aks mâl-e kiye?,Whose photo is this?
+9,تو,to,pron,"you (informal singular); also ""in"" (tu)",تو چی می‌خوری؟,to chi mikhori?,What are you having?
+10,از,az,prep,"from, of, than",از کجا اومدین؟,az kojâ umadin?,Where did you come from?
+11,شده,shode,verb,to become (shodan); mishe = it's possible,چقدر بزرگ شده!,cheghadr bozorg shode!,Look how big they've gotten!
+12,یه,ye,num,"a, one (colloquial of یک yek)",یه چایی براتون بریزم؟,ye châyi barâtun berizam?,Shall I pour you a tea?
+13,اون,un,pron,"that; he, she (colloquial of ân, u)",اون خونه خیلی قشنگ بود.,un khune kheyli ghashang bud.,That house was very pretty.
+14,بود,bud,verb,"was (budan, to be)",اون موقع خونه‌مون کوچیک بود.,un moghe khunamun kuchik bud.,Back then our house was small.
+15,با,bâ,prep,with,با مامان‌بزرگ چایی خوردم.,bâ mâmân-bozorg châyi khordam.,I had tea with Grandma.
+16,برو,boro,verb,"go! (raftan, to go)",برو یه کم استراحت کن.,boro ye kam esterâhat kon.,Go rest for a bit.
+17,گفتم,goftam,verb,"I said, I told (goftan, to say)",گفتم که امروز میام.,goftam ke emruz miyâm.,I said I'd come today.
+18,بده,bede,verb,"give! (dâdan, to give)",اون بشقاب رو بده به من.,un boshghâb ro bede be man.,Pass me that plate.
+19,می‌خوام,mikhâm,verb,"I want (khâstan, to want)",می‌خوام آشپزی یاد بگیرم.,mikhâm âshpazi yâd begiram.,I want to learn to cook.
+20,چی,chi,pron,what (colloquial of چه che),شام چی داریم؟,shâm chi dârim?,What's for dinner?
+21,در,dar,noun,"door; also ""in"" (formal)",لطفاً در رو ببندین.,lotfan dar ro bebandin.,Please close the door.
+22,نه,na,interj,no,نه، مرسی، سیر شدم.,"na, mersi, sir shodam.","No thanks, I'm full."
+23,هست,hast,verb,"is, there is (budan; formal است ast)",توی قوری چایی هست؟,tu-ye ghuri châyi hast?,Is there tea in the teapot?
+24,می‌تونم,mitunam,verb,"I can (tunestan, colloquial of tavânestan)",می‌تونم کمکتون کنم؟,mitunam komaketun konam?,Can I help you?
+25,بیا,biyâ,verb,"come! (umadan, colloquial of âmadan, to come)",بیا اینجا بشین.,biyâ injâ beshin.,Come sit here.
+26,ما,mâ,pron,"we, us",ما فردا میایم خونه‌تون.,mâ fardâ miyâyim khunatun.,We're coming to your place tomorrow.
+27,باید,bâyad,verb,"must, have to (nabâyad = must not)",باید زود برم خونه.,bâyad zud beram khune.,I have to go home early.
+28,بهت,behet,pron,"to you (behem to me, behesh to him/her)",بعداً بهت زنگ می‌زنم.,ba'dan behet zang mizanam.,I'll call you later.
+29,می‌دونی,miduni,verb,"you know (dunestan, colloquial of dânestan, to know)",می‌دونی اسم این گل چیه؟,miduni esm-e in gol chiye?,Do you know what this flower is called?
+30,کار,kâr,noun,"work, job; thing to do",امروز خیلی کار داشتم.,emruz kheyli kâr dâshtam.,I had a lot of work today.
+31,خیلی,kheyli,adv,"very, a lot",خیلی دلم براتون تنگ شده.,kheyli delam barâtun tang shode.,I miss you a lot.
+32,چیزی,chizi,noun,"something, anything (chiz = thing)",چیزی لازم ندارین؟,chizi lâzem nadârin?,Do you need anything?
+33,هم,ham,adv,"also, too",بابام هم سلام رسوند.,bâbâm ham salâm resund.,Dad says hi too.
+34,برای,barâ-ye,prep,for (often shortened to barâ),اینو برای شما آوردم.,ino barâ-ye shomâ âvordam.,I brought this for you.
+35,نیست,nist,verb,"isn't, there isn't (budan, to be)",بابابزرگ خونه نیست؟,bâbâ-bozorg khune nist?,Isn't Grandpa home?
+36,خوب,khub,adj,"good, well",غذاتون خیلی خوبه.,ghazâtun kheyli khube.,Your food is really good.
+37,باشه,bâshe,interj,"okay, all right",باشه، فردا زنگ می‌زنم.,"bâshe, fardâ zang mizanam.","Okay, I'll call tomorrow."
+38,تا,tâ,conj,until; (counter) do tâ = two of,تا شام بمونین.,tâ shâm bemunin.,Stay until dinner.
+39,اینجا,injâ,adv,here,اینجا خیلی خوش می‌گذره.,injâ kheyli khosh migzare.,It's really nice here.
+40,فکر,fekr,noun,thought (fekr kardan = to think; colloquial fek),فکر کنم بارون میاد.,fekr konam bârun miyâd.,I think it's going to rain.
+41,ببین,bebin,verb,"look! see (didan, to see)",ببین چه عکس قشنگیه!,bebin che aks-e ghashangiye!,Look what a lovely photo!
+42,دیگه,dige,adv,"else, other; anymore (colloquial of دیگر digar)",یه چایی دیگه می‌خورین؟,ye châyi-ye dige mikhorin?,Would you like another tea?
+43,باش,bâsh,verb,"be! (budan; subjunctive bâsham, bâshi)",یه کم صبور باش.,ye kam sabur bâsh.,Be a little patient.
+44,آره,âre,interj,"yeah, yes (informal)",آره، خیلی خوشمزه بود.,"âre, kheyli khoshmaze bud.","Yeah, it was really tasty."
+45,خودت,khodet,pron,"yourself (khodam myself, khodesh him/herself)",اینو خودتون درست کردین؟,ino khodetun dorost kardin?,Did you make this yourself?
+46,همه,hame,pron,"everyone, all",همه سلام رسوندن.,hame salâm resundan.,Everyone says hello.
+47,اگه,age,conj,if (colloquial of اگر agar),اگه خسته شدین، بشینین.,"age khaste shodin, beshinin.","If you're tired, sit down."
+48,شما,shomâ,pron,"you (plural, or polite singular)",شما چی میل دارین؟,shomâ chi meyl dârin?,What would you like?
+49,بزن,bezan,verb,"hit, strike! (zadan; in zang zadan, harf zadan)",یه زنگ به عمو بزن.,ye zang be amu bezan.,Give Uncle a call.
+50,خب,khob,interj,"well, okay, so",خب، دیگه باید برم.,"khob, dige bâyad beram.","Well, I should go now."
+51,فقط,faghat,adv,"only, just",فقط یه کم، لطفاً.,"faghat ye kam, lotfan.","Just a little, please."
+52,بگیر,begir,verb,"take! get (gereftan, to take, get)",بیا، این چایی رو بگیر.,"biyâ, in châyi ro begir.","Here, take this tea."
+53,ولی,vali,conj,but,سخته، ولی دوستش دارم.,"sakhte, vali dustesh dâram.","It's hard, but I love it."
+54,توی,tu-ye,prep,"in, inside (colloquial of در dar)",کلید توی کیفمه.,kelid tu-ye kifame.,The key is in my bag.
+55,اونا,unâ,pron,"they, those (colloquial of آنها ânhâ)",اونا کی میان؟,unâ key miyân?,When are they coming?
+56,یک,yek,num,one,یک، دو، سه، بخندین!,"yek, do, se, bekhandin!","One, two, three, smile!"
+57,چه,che,pron,what; what a (che khub = how nice),چه هوای خوبیه!,che havâ-ye khubiye!,What nice weather!
+58,پس,pas,conj,"so, then",پس کی میاین؟,pas key miyâyn?,So when are you coming?
+59,اما,ammâ,conj,but (a bit more formal than vali),خسته‌م، اما خوشحالم.,"khastam, ammâ khoshhâlam.","I'm tired, but happy."
+60,چرا,cherâ,adv,why,چرا زودتر نگفتین؟,cherâ zudtar nagoftin?,Why didn't you say so earlier?
+61,درست,dorost,adj,"right, correct (dorost kardan = to make, fix)",این کلمه رو درست گفتم؟,in kalame ro dorost goftam?,Did I say this word right?
+62,وقتی,vaghti,conj,when (vaghti ke),وقتی بچه بودم، اینجا زندگی می‌کردیم.,"vaghti bachche budam, injâ zendegi mikardim.","When I was a kid, we lived here."
+63,الان,alân,adv,"now, right now",الان میام، یه لحظه صبر کنین.,"alân miyâm, ye lahze sabr konin.","I'm coming now, wait a moment."
+64,حالا,hâlâ,adv,now; well (filler),حالا چی‌کار کنیم؟,hâlâ chikâr konim?,Now what should we do?
+65,دوست,dust,noun,"friend (dust dâshtan = to like, love)",قورمه‌سبزی رو خیلی دوست دارم.,ghorme sabzi ro kheyli dust dâram.,I really love ghormeh sabzi.
+66,هر,har,adj,"every, each",هر ماه میام پیشتون.,har mâh miyâm pishetun.,I come see you every month.
+67,یا,yâ,conj,or,چایی یا قهوه؟,châyi yâ ghahve?,Tea or coffee?
+68,همین,hamin,pron,"this very, this same; just this",همین الان رسیدم.,hamin alân residam.,I just arrived this minute.
+69,بعد,ba'd,adv,"after, later, then",بعد از شام چایی می‌خوریم.,ba'd az shâm châyi mikhorim.,We'll have tea after dinner.
+70,دست,dast,noun,hand,دستتون درد نکنه.,dastetun dard nakone.,Thank you (lit. may your hand not hurt).
+71,پیدا,peydâ,adj,found (peydâ kardan = to find),عینکتون رو پیدا کردم.,eynaketun ro peydâ kardam.,I found your glasses.
+72,اینکه,inke,conj,"that, the fact that",خوشحالم از اینکه اینجام.,khoshhâlam az inke injâm.,I'm glad that I'm here.
+73,اوه,uh,interj,"oh, oh wow",اوه، چقدر دیر شد!,"uh, cheghadr dir shod!","Oh, it got so late!"
+74,ازش,azash,pron,"from/of him, her, it (az + -esh)",ازش خوشم میاد.,azash khosham miyâd.,I like it.
+75,کی,ki,pron,who; when (said key),این آقا کیه؟,in âghâ kiye?,Who is this man?
+76,بچه,bachche,noun,"child, kid",بچه که بودم، شیطون بودم.,"bachche ke budam, sheytun budam.",I was naughty as a kid.
+77,کجا,kojâ,adv,where,مامان‌بزرگ، عینکتون کجاست؟,"mâmân-bozorg, eynaketun kojâst?","Grandma, where are your glasses?"
+78,مثل,mesl,prep,"like, as (mesl-e; often said mese)",بابام مثل شما می‌خنده.,bâbâm mesl-e shomâ mikhande.,Dad laughs just like you.
+79,چطور,chetor,adv,how,این غذا رو چطور درست می‌کنین؟,in ghazâ ro chetor dorost mikonin?,How do you make this dish?
+80,برات,barât,pron,"for you (barâm for me, barâsh for him/her)",یه چیزی برات آوردم.,ye chizi barât âvordam.,I brought you something.
+81,جایی,jâyi,noun,"somewhere, anywhere (jâ = place)",جایی نرین، الان میام.,"jâyi narin, alân miyâm.","Don't go anywhere, I'm coming now."
+82,بذار,bezâr,verb,"let; put! (gozâshtan, to put, let)",بذار من ظرفا رو بشورم.,bezâr man zarfâ ro beshuram.,Let me wash the dishes.
+83,هیچ,hich,adj,"no, any (with a negative verb)",هیچ مشکلی نیست.,hich moshkeli nist.,There's no problem at all.
+84,کسی,kasi,pron,"someone, anyone",کسی خونه نیست؟,kasi khune nist?,Is anyone home?
+85,یکی,yeki,pron,"one, someone",یکی در می‌زنه.,yeki dar mizane.,Someone's knocking.
+86,واسه,vâse,prep,for (colloquial),اینو واسه شما خریدم.,ino vâse shomâ kharidam.,I bought this for you.
+87,حرف,harf,noun,"word, talk (harf zadan = to talk)",دیروز با عمه حرف زدم.,diruz bâ amme harf zadam.,I talked with Auntie yesterday.
+88,هی,hey,interj,hey,هی، ببین کی اومده!,"hey, bebin ki umade!","Hey, look who's here!"
+89,خونه,khune,noun,"house, home (colloquial of خانه khâne)",خونه‌تون خیلی باصفاست.,khunatun kheyli bâsafâst.,Your home is so lovely.
+90,سر,sar,noun,head; top,سرم یه کم درد می‌کنه.,saram ye kam dard mikone.,My head hurts a little.
+91,واقعاً,vâghe'an,adv,"really, truly",این خورش واقعاً خوشمزه‌ست!,in khoresh vâghe'an khoshmazast!,This stew is really delicious!
+92,خدا,khodâ,noun,God (in everyday phrases),خدا رو شکر، همه خوبن.,"khodâ ro shokr, hame khuban.","Thank goodness, everyone's well."
+93,انجام,anjâm,noun,"doing (anjâm dâdan = to do, carry out)",بذارین من انجامش بدم.,bezârin man anjâmesh bedam.,Let me do it.
+94,حال,hâl,noun,"state, health (hâletun chetore = how are you)",حالتون چطوره، بابابزرگ؟,"hâletun chetore, bâbâ-bozorg?","How are you, Grandpa?"
+95,اونجا,unjâ,adv,there,اونجا به دنیا اومدین؟,unjâ be donyâ umadin?,Were you born there?
+96,وقت,vaght,noun,time,بیاین، وقت ناهاره!,"biyâyn, vaght-e nâhâre!","Come on, it's lunchtime!"
+97,چون,chon,conj,because,دیر کردم چون ترافیک بود.,dir kardam chon terâfik bud.,I'm late because there was traffic.
+98,بیرون,birun,adv,"out, outside",بریم بیرون قدم بزنیم؟,berim birun ghadam bezanim?,Shall we go out for a walk?
+99,بیار,biyâr,verb,"bring! (âvordan, colloquial of âvardan, to bring)",یه لیوان آب برام بیار.,ye livân âb barâm biyâr.,Bring me a glass of water.
+100,نظر,nazar,noun,"opinion, view (be nazar-am = I think)",شما نظرتون چیه، مامان‌بزرگ؟,"shomâ nazaretun chiye, mâmân-bozorg?","What do you think, Grandma?"
+101,دو,do,num,two,دو تا چایی، لطفاً.,"do tâ châyi, lotfan.","Two teas, please."
+102,بله,bale,interj,yes (polite),بله، حتماً کمکتون می‌کنم.,"bale, hatman komaketun mikonam.","Yes, of course I'll help you."
+103,کمک,komak,noun,help (komak kardan = to help),توی آشپزخونه کمک می‌خواین؟,tu-ye âshpazkhune komak mikhâyn?,Do you need help in the kitchen?
+104,سلام,salâm,interj,"hello, hi",سلام مامان‌بزرگ، خوبین؟,"salâm mâmân-bozorg, khubin?","Hi Grandma, how are you?"
+105,شاید,shâyad,adv,"maybe, perhaps",شاید فردا بیام.,shâyad fardâ biyâm.,Maybe I'll come tomorrow.
+106,زندگی,zendegi,noun,life (zendegi kardan = to live),کجا زندگی می‌کردین؟,kojâ zendegi mikardin?,Where did you live?
+107,باهاش,bâhâsh,pron,"with him, her, it (bâ + -sh)",دیروز باهاش حرف زدم.,diruz bâhâsh harf zadam.,I talked with him yesterday.
+108,آقای,âghâ-ye,noun,"Mr., sir (âghâ = gentleman)",آقای رضایی همسایه‌مونه.,âghâ-ye Rezâyi hamsâyamune.,Mr. Rezaei is our neighbor.
+109,کم,kam,adj,"little, few, less",یه کم آروم‌تر حرف بزنین.,ye kam ârumtar harf bezanin.,Speak a little more slowly.
+110,ممنون,mamnun,adj,"thank you, thanks",خیلی ممنون، خوشمزه بود.,"kheyli mamnun, khoshmaze bud.","Thanks so much, it was delicious."
+111,پیش,pish,prep,"with, at (someone's place); ago",آخر هفته میام پیشتون.,âkhar-e hafte miyâm pishetun.,I'll come see you this weekend.
+112,خورده,khorde,verb,"has eaten (khordan, to eat, drink)",بابابزرگ ناهار خورده؟,bâbâ-bozorg nâhâr khorde?,Has Grandpa had lunch?
+113,مورد,mored,noun,"case, matter (dar mored-e = about)",درمورد بچگیتون بگین.,darmored-e bachchegitun begin.,Tell me about your childhood.
+114,هنوز,hanuz,adv,"still, yet",هنوز درد می‌کنه؟,hanuz dard mikone?,Does it still hurt?
+115,خاطر,khâter,noun,sake (be khâter-e = because of),به خاطر شما فارسی یاد می‌گیرم.,be khâter-e shomâ fârsi yâd migiram.,I'm learning Farsi because of you.
+116,روز,ruz,noun,day,روز خوبی بود.,ruz-e khubi bud.,It was a good day.
+117,روی,ru-ye,prep,"on, on top of (colloquial ru)",کلید رو روی میز گذاشتم.,kelid ro ru-ye miz gozâshtam.,I put the key on the table.
+118,قبل,ghabl,adv,before; ago,دو سال قبل رفتیم شمال.,do sâl ghabl raftim shomâl.,Two years ago we went up north.
+119,قرار,gharâr,noun,"plan, appointment (gharâr-e = is supposed to)",قراره فردا بارون بیاد.,gharâre fardâ bârun biyâd.,It's supposed to rain tomorrow.
+120,پسر,pesar,noun,"boy, son",بابام پسر بزرگتونه؟,bâbâm pesar-e bozorgetune?,Is my dad your oldest son?
+121,راه,râh,noun,"way, road, path",راه خیلی شلوغ بود.,râh kheyli sholugh bud.,The road was really busy.
+122,بیشتر,bishtar,adv,"more, most",یه کم بیشتر بمونین.,ye kam bishtar bemunin.,Stay a little longer.
+123,دختر,dokhtar,noun,"girl, daughter",عمه دختر بزرگتونه؟,amme dokhtar-e bozorgetune?,Is Auntie your oldest daughter?
+124,چی‌کار,chikâr,pron,"what (to do), as in chikâr mikonin?",امروز چی‌کار کردین؟,emruz chikâr kardin?,What did you do today?
+125,مرد,mard,noun,man,اون مرد کیه توی عکس؟,un mard kiye tu-ye aks?,Who's that man in the photo?
+126,تنها,tanhâ,adj,alone; only,تنها زندگی می‌کنین؟,tanhâ zendegi mikonin?,Do you live alone?
+127,آدم,âdam,noun,"person, human",مادرتون چه جور آدمی بود؟,mâdaretun che jur âdami bud?,What kind of person was your mother?
+128,خوش,khosh,adj,"pleasant, happy (khosham miyâd = I like it)",خیلی خوش گذشت.,kheyli khosh gozasht.,I had a great time.
+129,سال,sâl,noun,year,سال دیگه میریم ایران.,sâl-e dige mirim Irân.,Next year we're going to Iran.
+130,چند,chand,adj,how many; a few,چند سالتون بود؟,chand sâletun bud?,How old were you?
+131,پدر,pedar,noun,father,پدرتون چی‌کاره بود؟,pedaretun chikâre bud?,What did your father do for work?
+132,یاد,yâd,noun,memory (yâd gereftan = to learn),اون روزا یادتونه؟,un ruzâ yâdetune?,Do you remember those days?
+133,زیادی,ziyâdi,adj,"too much (ziyâd = a lot, much)",زیادی غذا ریختین!,ziyâdi ghazâ rikhtin!,You served way too much food!
+134,بهتر,behtar,adj,better,امروز حالتون بهتره؟,emruz hâletun behtare?,Are you feeling better today?
+135,همیشه,hamishe,adv,always,همیشه برام قصه می‌گفتین.,hamishe barâm ghesse migoftin.,You always told me stories.
+136,اتفاقی,ettefâghi,noun,something happening; by chance (ettefâgh = event),امروز اتفاقی افتاده؟,emruz ettefâghi oftâde?,Did something happen today?
+137,تموم,tamum,adj,"finished, over (colloquial of tamâm)",کارم تموم شد.,kâram tamum shod.,I'm done with my work.
+138,تمام,tamâm,adj,"whole, all; complete",تمام روز منتظرتون بودم.,tamâm-e ruz montazeretun budam.,I waited for you all day.
+139,مونده,munde,verb,"left, remained (mundan, colloquial of mândan, to stay)",یه کم چایی مونده.,ye kam châyi munde.,There's a little tea left.
+140,زن,zan,noun,"woman, wife",اون زن مادرتونه؟,un zan mâdaretune?,Is that woman your mother?
+141,مشکلی,moshkeli,noun,"a problem, any problem (moshkel = problem)",اگه مشکلی بود، زنگ بزنین.,"age moshkeli bud, zang bezanin.","If there is any problem, call me."
+142,افتاده,oftâde,verb,"has fallen, happened (oftâdan, to fall)",چه اتفاقی افتاده؟,che ettefâghi oftâde?,What happened?
+143,زود,zud,adv,"early, soon, quickly (zud bâsh = hurry up)",فردا صبح زود میام.,fardâ sobh zud miyâm.,I'll come early tomorrow morning.
+144,نگاه,negâh,noun,look (negâh kardan = to look),به این عکس نگاه کنین.,be in aks negâh konin.,Look at this photo.
+145,اسم,esm,noun,name,اسم این غذا چیه؟,esm-e in ghazâ chiye?,What's this dish called?
+146,خانم,khânum,noun,"lady, Mrs.; wife (colloquial khânum)",این خانم کیه توی عکس؟,in khânum kiye tu-ye aks?,Who's this lady in the photo?
+147,دوباره,dobâre,adv,again,می‌شه دوباره بگین؟,mishe dobâre begin?,Could you say it again?
+148,بزرگ,bozorg,adj,"big, great; grown up",کجا بزرگ شدین؟,kojâ bozorg shodin?,Where did you grow up?
+149,اینطوری,intori,adv,"like this, this way (also injuri)",اینطوری درست می‌کنین؟,intori dorost mikonin?,Is this how you make it?
+150,حتی,hattâ,adv,even,حتی بابام هم نمی‌دونست.,hattâ bâbâm ham nemidunest.,Even my dad didn't know.
+151,عزیزم,azizam,noun,my dear (aziz = dear),مرسی عزیزم، خیلی لطف کردی.,"mersi azizam, kheyli lotf kardi.","Thanks, my dear, that's so kind."
+152,باز,bâz,adj,open; again (bâzam = again),پنجره بازه، سردتون نیست؟,"panjere bâze, sardetun nist?","The window's open, aren't you cold?"
+153,ممکنه,momkene,adj,"it's possible, maybe (momken = possible)",ممکنه یه کم دیر برسم.,momkene ye kam dir beresam.,I might arrive a little late.
+154,منظورم,manzuram,noun,"what I mean (manzur = meaning, intention)",منظورم این بود که خیلی خوشمزه‌ست.,manzuram in bud ke kheyli khoshmazast.,What I meant was it's really tasty.
+155,می‌رسه,mirese,verb,"arrives, reaches (residan, to arrive)",بابام ساعت پنج می‌رسه.,bâbâm sâ'at-e panj mirese.,Dad arrives at five.
+156,بازی,bâzi,noun,"game, play (bâzi kardan = to play)",بچگی چه بازی‌هایی می‌کردین؟,bachchegi che bâzihâyi mikardin?,What games did you play as a kid?
+157,همون,hamun,pron,that same (colloquial of همان hamân),همون غذای همیشگی رو درست کنین.,hamun ghazâ-ye hamishegi ro dorost konin.,Make that same usual dish.
+158,برگرد,bargard,verb,"come back! (bargashtan, to return)",کی از سفر برگشتین؟,key az safar bargashtin?,When did you get back from your trip?
+159,مطمئن,motma'en,adj,"sure, certain",مطمئنین خسته نیستین؟,motma'enin khaste nistin?,Are you sure you're not tired?
+160,گوش,gush,noun,ear (gush dâdan = to listen),دارم گوش می‌دم.,dâram gush midam.,I'm listening.
+161,پول,pul,noun,money,اون موقع پول کم بود.,un moghe pul kam bud.,Back then money was tight.
+162,صحبت,sohbat,noun,"talk, conversation (sohbat kardan = to talk)",دوست دارم باهاتون صحبت کنم.,dust dâram bâhâtun sohbat konam.,I like talking with you.
+163,زمان,zamân,noun,"time, era",زمان شما مدرسه چطوری بود؟,zamân-e shomâ madrese chetori bud?,What was school like in your day?
+164,دنبال,donbâl,noun,"after, following; donbâl gashtan = to look for",دنبال عینکتون می‌گردین؟,donbâl-e eynaketun migardin?,Are you looking for your glasses?
+165,خبر,khabar,noun,news (che khabar = what's new),چه خبر از عمو؟,che khabar az amu?,Any news from Uncle?
+166,شروع,shoru,noun,start (shoru kardan = to begin),کی آشپزی رو شروع کردین؟,key âshpazi ro shoru kardin?,When did you start cooking?
+167,مادر,mâdar,noun,mother,مادرتون اهل کجا بود؟,mâdaretun ahl-e kojâ bud?,Where was your mother from?
+168,ببخشید,bebakhshid,interj,"excuse me, sorry (bakhshidan, to forgive)",ببخشید دیر کردم.,bebakhshid dir kardam.,Sorry I'm late.
+169,متأسفم,mota'assefam,adj,I'm sorry (mota'assef = sorry),متأسفم که مریض شدین.,mota'assefam ke mariz shodin.,I'm sorry you got sick.
+170,نفر,nafar,noun,person (counter: se nafar = three people),امشب چند نفر میان؟,emshab chand nafar miyân?,How many people are coming tonight?
+171,بار,bâr,noun,"time, occasion; load",اولین بار کی دیدینش؟,avvalin bâr key didinesh?,When did you first see him?
+172,عالیه,âliye,adj,"it's great (âli = great, excellent)",این ته‌دیگ عالیه!,in tahdig âliye!,This tahdig is amazing!
+173,مگه,mage,part,really? isn't it? (colloquial of مگر magar),مگه شما شمال بزرگ شدین؟,mage shomâ shomâl bozorg shodin?,"Wait, you grew up in the north?"
+174,صبر,sabr,noun,patience (sabr kon = wait),یه لحظه صبر کنین.,ye lahze sabr konin.,Wait a moment.
+175,درباره,darbâre-ye,prep,about,درباره‌ی بابابزرگ بگین.,darbâre-ye bâbâ-bozorg begin.,Tell me about Grandpa.
+176,نیاز,niyâz,noun,need,نیازی نیست، خودم میارم.,"niyâzi nist, khodam miyâram.","No need, I'll bring it myself."
+177,امروز,emruz,adv,today,امروز حالتون چطوره؟,emruz hâletun chetore?,How are you feeling today?
+178,اصلاً,aslan,adv,at all; actually,اصلاً خسته نیستم.,aslan khaste nistam.,I'm not tired at all.
+179,قربان,ghorbân,noun,sir; ghorbunet beram = my dear (endearment),قربونتون برم، مامان‌بزرگ!,"ghorbunetun beram, mâmân-bozorg!","You're so dear to me, Grandma!"
+180,وجود,vojud,noun,existence (vojud dâre = there is),اون موقع تلفن وجود نداشت؟,un moghe telefon vojud nadâsht?,Weren't there phones back then?
+181,لطفاً,lotfan,adv,please,لطفاً با من فارسی حرف بزنین.,lotfan bâ man fârsi harf bezanin.,Please speak Farsi with me.
+182,شب,shab,noun,night,شب بخیر، مامان‌بزرگ.,"shab bekheyr, mâmân-bozorg.","Good night, Grandma."
+183,بالا,bâlâ,adv,"up, above",عکسا طبقه‌ی بالاست؟,aksâ tabaghe-ye bâlâst?,Are the photos upstairs?
+184,استفاده,estefâde,noun,use (estefâde kardan = to use),از این ادویه استفاده می‌کنین؟,az in adviye estefâde mikonin?,Do you use this spice?
+185,جور,jur,noun,"kind, type, way (che jur = what kind)",چه جور غذایی دوست دارین؟,che jur ghazâyi dust dârin?,What kind of food do you like?
+186,مردم,mardom,noun,people,مردم اون موقع مهربون‌تر بودن.,mardom un moghe mehrabuntar budan.,People were kinder back then.
+187,یعنی,ya'ni,conj,"that is, I mean; means",«قند» یعنی چی؟,«ghand» ya'ni chi?,"What does ""ghand"" mean?"
+188,ببر,bebar,verb,"take (away)! (bordan, to take, carry)",این غذا رو برای مامانت ببر.,in ghazâ ro barâ-ye mâmânet bebar.,Take this food to your mom.
+189,بدون,bedun-e,prep,without,چایی رو بدون شکر می‌خورم.,châyi ro bedun-e shekar mikhoram.,I drink tea without sugar.
+190,البته,albatte,adv,of course; though,البته که میام!,albatte ke miyâm!,Of course I'll come!
+191,اینا,inâ,pron,"these, these ones (colloquial of اینها inhâ)",اینا کی هستن توی عکس؟,inâ ki hastan tu-ye aks?,Who are these people in the photo?
+192,بابا,bâbâ,noun,dad,بابا سلام رسوند.,bâbâ salâm resund.,Dad says hi.
+193,سه,se,num,three,سه تا نوه دارین؟,se tâ nave dârin?,You have three grandchildren?
+194,ساعت,sâ'at,noun,"hour; clock, watch",ببخشید، ساعت چنده؟,"bebakhshid, sâ'at chande?","Excuse me, what time is it?"
+195,دنیا,donyâ,noun,world (be donyâ umadan = to be born),شما بهترین مامان‌بزرگ دنیایین.,shomâ behtarin mâmân-bozorg-e donyâyin.,You're the best grandma in the world.
+196,چقدر,cheghadr,adv,how much; how (exclamatory),چقدر جوون بودین!,cheghadr javun budin!,How young you were!
+197,نشون,neshun,noun,sign; neshun dâdan = to show,عکسای قدیمی رو نشونم بدین.,aksâ-ye ghadimi ro neshunam bedin.,Show me the old photos.
+198,خواهش,khâhesh,noun,request (khâhesh mikonam = please; you're welcome),خواهش می‌کنم، بشینین.,"khâhesh mikonam, beshinin.","Please, have a seat."
+199,اول,avval,adj,first; at first,اول چایی، بعد شیرینی.,"avval châyi, ba'd shirini.","Tea first, then sweets."
+200,مامان,mâmân,noun,mom,مامانم براتون سوپ فرستاد.,mâmânam barâtun sup ferestâd.,Mom sent you some soup.
+201,سعی,sa'y,noun,try (sa'y kardan = to try),سعی می‌کنم فارسی حرف بزنم.,sa'y mikonam fârsi harf bezanam.,I'm trying to speak Farsi.
+202,مهم,mohem,adj,important,مهم نیست، دوباره درست می‌کنیم.,"mohem nist, dobâre dorost mikonim.","It doesn't matter, we'll make it again."
+203,فهمیدم,fahmidam,verb,"I understood (fahmidan, to understand)",ببخشید، این رو نفهمیدم.,"bebakhshid, in ro nafahmidam.","Sorry, I didn't understand this."
+204,همین‌طور,hamintor,adv,"likewise, the same way; also",شما هم همین‌طور!,shomâ ham hamintor!,Same to you!
+205,همچین,hamchin,adj,"such, like this (formal chonin)",همچین چیزی ندیده بودم!,hamchin chizi nadide budam!,I'd never seen anything like it!
+206,آماده,âmâde,adj,ready,بچه‌ها، شام آماده‌ست!,"bachchehâ, shâm âmâdast!","Kids, dinner's ready!"
+207,ماشین,mâshin,noun,car,با ماشین اومدم.,bâ mâshin umadam.,I came by car.
+208,زنگ,zang,noun,"bell, ring (zang zadan = to call)",یکشنبه بهتون زنگ می‌زنم.,yekshanbe behetun zang mizanam.,I'll call you on Sunday.
+209,بین,beyn-e,prep,"between, among",بین ما بمونه!,beyn-e mâ bemune!,Just between us!
+210,زنده,zende,adj,alive,این گل هنوز زنده‌ست؟,in gol hanuz zendast?,Is this plant still alive?
+211,نگه,negah,noun,"keeping (negah dâshtan = to keep, hold)",این عکسا رو نگه داشتین؟,in aksâ ro negah dâshtin?,You kept these photos?
+212,جون,jun,noun,"life, soul; dear (after a name: mâmân jun)",مامان‌بزرگ جون، خسته نباشین!,"mâmân-bozorg jun, khaste nabâshin!","Grandma dear, thank you for all your work!"
+213,هیچی,hichi,pron,nothing,هیچی نمی‌خوام، مرسی.,"hichi nemikhâm, mersi.","I don't want anything, thanks."
+214,کنار,kenâr,noun,"side, beside (kenâr-e = next to)",بیا کنار من بشین.,biyâ kenâr-e man beshin.,Come sit next to me.
+215,هیچ‌وقت,hichvaght,adv,never,هیچ‌وقت یادم نمی‌ره.,hichvaght yâdam nemire.,I'll never forget.
+216,باور,bâvar,noun,belief (bâvar kardan = to believe),باورم نمی‌شه، چقدر بزرگ شدی!,"bâvaram nemishe, cheghadr bozorg shodi!",I can't believe how big you've gotten!
+217,سخت,sakht,adj,"hard, difficult",فارسی سخته، ولی دارم یاد می‌گیرم.,"fârsi sakhte, vali dâram yâd migiram.","Farsi is hard, but I'm learning."
+218,لازم,lâzem,adj,"necessary, needed",چیزی لازم دارین؟,chizi lâzem dârin?,Do you need anything?
+219,خوشحالم,khoshhâlam,adj,"I'm glad (khoshhâl = happy, glad)",خوشحالم که اینجام.,khoshhâlam ke injâm.,I'm glad I'm here.
+220,دور,dur,adj,far; around,خونه‌تون از ما دور نیست.,khunatun az mâ dur nist.,Your house isn't far from us.
+221,بد,bad,adj,bad,حالتون بد نیست؟,hâletun bad nist?,You're not feeling bad?
+222,دکتر,doktor,noun,doctor,دکتر چی گفت؟,doktor chi goft?,What did the doctor say?
+223,اشتباه,eshtebâh,noun,mistake; wrong,اگه اشتباه گفتم، بگین.,"age eshtebâh goftam, begin.","If I say it wrong, tell me."
+224,احساس,ehsâs,noun,feeling (ehsâs kardan = to feel),امروز احساس خستگی می‌کنین؟,emruz ehsâs-e khastegi mikonin?,Do you feel tired today?
+225,پلیس,polis,noun,police,بابابزرگ پلیس بود؟,bâbâ-bozorg polis bud?,Was Grandpa a police officer?
+226,شهر,shahr,noun,city,توی کدوم شهر به دنیا اومدین؟,tu-ye kodum shahr be donyâ umadin?,Which city were you born in?
+227,زمین,zamin,noun,"ground, earth, land",مواظب باشین، زمین خیسه.,"movâzeb bâshin, zamin khise.","Careful, the floor is wet."
+228,جلوی,jelo-ye,prep,"in front of (jelo = front, forward)",جلوی خونه پارک کردم.,jelo-ye khune pârk kardam.,I parked in front of the house.
+229,آروم,ârum,adj,"calm, quiet, slow (colloquial of ârâm)",آروم‌تر بگین، لطفاً.,"ârumtar begin, lotfan.","Say it more slowly, please."
+230,راست,râst,adj,right (direction); true (râstesh = honestly),راستش رو بگم، خیلی خسته‌م.,"râstesh ro begam, kheyli khastam.","To be honest, I'm very tired."
+231,دقیقه,daghighe,noun,minute,ده دقیقه دیگه می‌رسم.,dah daghighe-ye dige miresam.,I'll be there in ten minutes.
+232,باعث,bâ'es,noun,cause (bâ'es shodan = to cause),شما باعث شدین فارسی یاد بگیرم.,shomâ bâ'es shodin fârsi yâd begiram.,You're the reason I'm learning Farsi.
+233,اجازه,ejâze,noun,permission (ejâze hast? = may I?),اجازه هست یه عکس بگیرم؟,ejâze hast ye aks begiram?,May I take a photo?
+234,پایین,pâyin,adv,"down, below",بیاین پایین، شام حاضره.,"biyâyn pâyin, shâm hâzere.","Come downstairs, dinner's ready."
+235,حتماً,hatman,adv,"definitely, surely",حتماً برای عید میام.,hatman barâ-ye eyd miyâm.,I'll definitely come for Nowruz.
+236,طرف,taraf,noun,side; direction,خونه‌تون کدوم طرفه؟,khunatun kodum tarafe?,Which way is your house?
+237,شنیدم,shenidam,verb,"I heard (shenidan, to hear)",شنیدم مریض بودین.,shenidam mariz budin.,I heard you were sick.
+238,خانواده,khânevâde,noun,family (colloquial also khunevâde),خانواده‌تون بزرگ بود؟,khânevâdatun bozorg bud?,Was your family big?
+239,یالا,yâllâ,interj,"come on, hurry up",یالا بچه‌ها، شام سرد شد!,"yâllâ bachchehâ, shâm sard shod!","Come on, kids, dinner's getting cold!"
+240,صدا,sedâ,noun,"voice, sound",صدام رو دارین؟,sedâm ro dârin?,Can you hear me?
+241,رئیس,ra'is,noun,"boss, head",رئیسم آدم خوبیه.,ra'isam âdam-e khubiye.,My boss is a good person.
+242,مرده,morde,adj,"dead (mordan, to die)",این گل مرده؟,in gol morde?,Is this plant dead?
+243,کاملاً,kâmelan,adv,completely,اون روز رو کاملاً یادمه.,un ruz ro kâmelan yâdame.,I remember that day completely.
+244,کافی,kâfi,adj,enough,همین کافیه، خیلی مرسی!,"hamin kâfiye, kheyli mersi!","That's enough, thanks so much!"
+245,لحظه,lahze,noun,moment,یه لحظه گوشی رو نگه دارین.,ye lahze gushi ro negah dârin.,Hold the phone a moment.
+246,امیدوارم,omidvâram,adj,I hope (omidvâr = hopeful),امیدوارم زود خوب بشین.,omidvâram zud khub beshin.,I hope you feel better soon.
+247,رفیق,rafigh,noun,"friend, buddy",بابام با رفیقاش رفته کوه.,bâbâm bâ rafighâsh rafte kuh.,Dad went hiking with his buddies.
+248,جواب,javâb,noun,answer (javâb dâdan = to answer),تلفن رو جواب ندادین.,telefon ro javâb nadâdin.,You didn't answer the phone.
+249,اولین,avvalin,adj,first,اولین خونه‌تون کجا بود؟,avvalin khunatun kojâ bud?,Where was your first home?
+250,پشت,posht,noun,"back, behind (posht-e = behind)",کفشا رو پشت در گذاشتم.,kafshâ ro posht-e dar gozâshtam.,I left the shoes behind the door.
+251,فرار,farâr,noun,escape (farâr kardan = to run away),گربه از خونه فرار کرد.,gorbe az khune farâr kard.,The cat ran out of the house.
+252,حس,hes,noun,"sense, feeling",حس خوبی دارم.,hes-e khubi dâram.,I have a good feeling.
+253,آب,âb,noun,water,یه لیوان آب می‌خواین؟,ye livân âb mikhâyn?,Would you like a glass of water?
+254,خون,khun,noun,blood,فشار خونتون چطوره؟,feshâr-e khunetun chetore?,How's your blood pressure?
+255,دلم,delam,noun,my heart (delam tang shode = I miss),دلم براتون تنگ شده بود.,delam barâtun tang shode bud.,I missed you.
+256,نجات,nejât,noun,rescue (nejât dâdan = to save),شما منو نجات دادین!,shomâ mano nejât dâdin!,You saved me!
+257,صبح,sobh,noun,morning,صبح بخیر، بابابزرگ!,"sobh bekheyr, bâbâ-bozorg!","Good morning, Grandpa!"
+258,اینقدر,inghadr,adv,"this much, so (much)",چرا اینقدر زحمت کشیدین؟,cherâ inghadr zahmat keshidin?,Why did you go to so much trouble?
+259,هفته,hafte,noun,week,هفته‌ی دیگه میام.,hafte-ye dige miyâm.,I'll come next week.
+260,مال,mâl,noun,property (mâl-e man = mine),این عینک مال کیه؟,in eynak mâl-e kiye?,Whose glasses are these?
+261,موقع,moghe,noun,"time, moment (un moghe = back then)",اون موقع چند سالتون بود؟,un moghe chand sâletun bud?,How old were you back then?
+262,بهترین,behtarin,adj,best,شما بهترین آشپز دنیایین.,shomâ behtarin âshpaz-e donyâyin.,You're the best cook in the world.
+263,بقیه,baghiye,noun,"the rest, the others",بقیه کی میان؟,baghiye key miyân?,When are the others coming?
+264,دقیقاً,daghighan,adv,exactly,دقیقاً همینو می‌خواستم.,daghighan hamino mikhâstam.,That's exactly what I wanted.
+265,ادامه,edâme,noun,continuation (edâme dâdan = to continue),بعدش چی شد؟ ادامه بدین!,ba'desh chi shod? edâme bedin!,Then what happened? Keep going!
+266,اتاق,otâgh,noun,room,اتاق من کدومه؟,otâgh-e man kodume?,Which room is mine?
+267,داخل,dâkhel,adv,inside,بفرمایین داخل، بیرون سرده.,"befarmâyin dâkhel, birun sarde.","Please come in, it's cold outside."
+268,نگران,negarân,adj,worried,نگران من نباشین.,negarân-e man nabâshin.,Don't worry about me.
+269,سمت,samt,noun,"direction, side",دستشویی کدوم سمته؟,dastshuyi kodum samte?,Which way is the bathroom?
+270,امشب,emshab,adv,tonight,امشب شام چی داریم؟,emshab shâm chi dârim?,What's for dinner tonight?
+271,مجبور,majbur,adj,forced (majburam = I have to),مجبورم زود برم.,majburam zud beram.,I have to leave early.
+272,گذشته,gozashte,adj,"past, last (gozashtan, to pass)",هفته‌ی گذشته کجا بودین؟,hafte-ye gozashte kojâ budin?,Where were you last week?
+273,وارد,vâred,adj,entering (vâred shodan = to enter),وقتی وارد شدم، همه خواب بودن.,"vaghti vâred shodam, hame khâb budan.","When I came in, everyone was asleep."
+274,انتخاب,entekhâb,noun,choice (entekhâb kardan = to choose),شما انتخاب کنین.,shomâ entekhâb konin.,You choose.
+275,ازدواج,ezdevâj,noun,marriage (ezdevâj kardan = to marry),کی ازدواج کردین؟,key ezdevâj kardin?,When did you get married?
+276,آه,âh,interj,"ah, oh (sigh)",آه، چه روزایی بود!,"âh, che ruzâyi bud!","Ah, those were the days!"
+277,برنامه,barnâme,noun,"plan, program; TV show",برنامه‌تون برای عید چیه؟,barnâmatun barâ-ye eyd chiye?,What are your plans for Nowruz?
+278,نزدیک,nazdik,adj,"near, close",خونه‌ی عمه نزدیکه؟,khune-ye amme nazdike?,Is Auntie's house close?
+279,کدوم,kodum,pron,which (colloquial of کدام kodâm),کدوم عکس رو بیشتر دوست دارین؟,kodum aks ro bishtar dust dârin?,Which photo do you like most?
+280,بس,bas,adv,enough (base = that's enough),بسه، دیگه سیر شدم!,"base, dige sir shodam!","That's enough, I'm full now!"
+281,دیوونه,divune,adj,crazy (colloquial of divâne),این ترافیک آدمو دیوونه می‌کنه!,in terâfik âdamo divune mikone!,This traffic drives you crazy!
+282,مراقب,morâgheb,adj,careful (morâgheb bâshin = take care),مراقب پله‌ها باشین.,morâgheb-e pellehâ bâshin.,Watch the stairs.
+283,جدید,jadid,adj,new,یه کار جدید پیدا کردم.,ye kâr-e jadid peydâ kardam.,I found a new job.
+284,طور,tor,noun,"way, manner (che tor = how)",هر طور راحتین.,har tor râhatin.,Whatever is comfortable for you.
+285,ول,vel,adj,"loose (vel kon = let go, leave it)",ولش کنین، من می‌شورم.,"velesh konin, man mishuram.","Leave it, I'll wash it."
+286,ماه,mâh,noun,month; moon,ماه دیگه می‌بینمتون.,mâh-e dige mibinametun.,See you next month.
+287,حرکت,harekat,noun,movement (harekat kardan = to set off),کی حرکت می‌کنیم؟,key harekat mikonim?,When are we leaving?
+288,حق,hagh,noun,right; truth (hagh bâ shomâst = you're right),حق با شماست.,hagh bâ shomâst.,You're right.
+289,فردا,fardâ,adv,tomorrow,فردا زنگ می‌زنم.,fardâ zang mizanam.,I'll call tomorrow.
+290,اندازه,andâze,noun,"size, amount (be andâze-ye = as much as)",چه اندازه برنج بریزم؟,che andâze berenj berizam?,How much rice should I put in?
+291,زیر,zir,prep,under,کفشا زیر میزه.,kafshâ zir-e mize.,The shoes are under the table.
+292,آخرین,âkharin,adj,last,آخرین بار کی رفتین ایران؟,âkharin bâr key raftin Irân?,When did you last go to Iran?
+293,دلیل,dalil,noun,reason,دلیلش چی بود؟,dalilesh chi bud?,What was the reason?
+294,متوجه,motavajje,adj,"aware (motavajje shodan = to understand, notice)",ببخشید، متوجه نشدم.,"bebakhshid, motavajje nashodam.","Sorry, I didn't understand."
+295,مرگ,marg,noun,death,بعد از مرگ پدرش اومد اینجا.,ba'd az marg-e pedaresh umad injâ.,He came here after his father died.
+296,حقیقت,haghighat,noun,truth,حقیقتش رو بخواین، یادم رفت.,"haghighatesh ro bekhâyn, yâdam raft.","To tell the truth, I forgot."
+297,نقشه,naghshe,noun,map; plan,روی نقشه نشونم بدین.,ru-ye naghshe neshunam bedin.,Show me on the map.
+298,عوض,avaz,adj,changed (avaz kardan = to change),اینجا خیلی عوض شده.,injâ kheyli avaz shode.,This place has changed a lot.
+299,اعتماد,e'temâd,noun,trust (e'temâd kardan = to trust),به شما اعتماد دارم.,be shomâ e'temâd dâram.,I trust you.
+300,قضیه,ghaziye,noun,"matter, story",قضیه‌ی این عکس چیه؟,ghaziye-ye in aks chiye?,What's the story with this photo?
+301,قول,ghol,noun,promise (ghol dâdan = to promise),قول می‌دم ماه دیگه بیام.,ghol midam mâh-e dige biyâm.,I promise I'll come next month.
+302,جدی,jeddi,adj,serious (jeddi? = really?),جدی؟ اینو نمی‌دونستم!,jeddi? ino nemidunestam!,Really? I didn't know that!
+303,تازه,tâze,adj,"fresh, new; just now",نون تازه خریدم.,nun-e tâze kharidam.,I bought fresh bread.
+304,جنگ,jang,noun,war,زمان جنگ کجا بودین؟,zamân-e jang kojâ budin?,Where were you during the war?
+305,تماس,tamâs,noun,contact (tamâs gereftan = to call),عمو باهاتون تماس گرفت؟,amu bâhâtun tamâs gereft?,Did Uncle get in touch with you?
+306,انگار,engâr,adv,"as if, it seems",انگار دیروز بود!,engâr diruz bud!,It's like it was yesterday!
+307,فیلم,film,noun,"film, movie",بیاین با هم فیلم ببینیم.,biyâyn bâ ham film bebinim.,Let's watch a movie together.
+308,دروغ,dorugh,noun,lie (dorugh goftan = to lie),دروغ نمی‌گم، خیلی خوشمزه‌ست!,"dorugh nemigam, kheyli khoshmazast!","I'm not lying, it's really tasty!"
+309,غذا,ghazâ,noun,food,غذا آماده‌ست، بفرمایین!,"ghazâ âmâdast, befarmâyin!","Food's ready, please help yourselves!"
+310,مدت,moddat,noun,"period, while",چه مدت اونجا زندگی کردین؟,che moddat unjâ zendegi kardin?,How long did you live there?
+311,شبیه,shabih,adj,"similar, alike (shabih-e = like)",من شبیه بابامم؟,man shabih-e bâbâmam?,Do I look like my dad?
+312,بعضی,ba'zi,adj,some,بعضی کلمه‌ها رو نمی‌فهمم.,ba'zi kalamehâ ro nemifahmam.,I don't understand some words.
+313,گم,gom,adj,lost (gom shodan = to get lost),کلیدم گم شده.,kelidam gom shode.,I've lost my key.
+314,لباس,lebâs,noun,clothes,لباس گرم بپوشین.,lebâs-e garm bepushin.,Wear warm clothes.
+315,عشق,eshgh,noun,love,عشق اول بابابزرگ بودین؟,eshgh-e avval-e bâbâ-bozorg budin?,Were you Grandpa's first love?
+316,هرگز,hargez,adv,never (more formal than hichvaght),هرگز فراموشتون نمی‌کنم.,hargez farâmushetun nemikonam.,I'll never forget you.
+317,قبول,ghabul,noun,acceptance (ghabul kardan = to accept),دعوتتون رو قبول می‌کنم.,da'vatetun ro ghabul mikonam.,I accept your invitation.
+318,بسیار,besyâr,adv,very (formal; speech uses kheyli),بسیار خوب، فردا میام.,"besyâr khub, fardâ miyâm.","Very well, I'll come tomorrow."
+319,موضوع,mozu,noun,"subject, topic, matter",موضوع چیه؟ چرا ناراحتین؟,mozu chiye? cherâ nârâhatin?,What's the matter? Why are you upset?
+320,شانس,shâns,noun,"luck, chance",چه شانسی آوردم که شما رو دارم.,che shânsi âvordam ke shomâ ro dâram.,How lucky I am to have you.
+321,برادر,barâdar,noun,brother,برادرتون کجا زندگی می‌کنه؟,barâdaretun kojâ zendegi mikone?,Where does your brother live?
+322,عنوان,onvân,noun,title (be onvân-e = as),اینو به عنوان هدیه آوردم.,ino be onvân-e hediye âvordam.,I brought this as a gift.
+323,غیر,gheyr,prep,"other than, except (gheyr az)",غیر از شما کی اونجا بود؟,gheyr az shomâ ki unjâ bud?,Who was there besides you?
+324,پا,pâ,noun,"foot, leg",پاتون هنوز درد می‌کنه؟,pâtun hanuz dard mikone?,Does your leg still hurt?
+325,واقعی,vâghe'i,adj,real,این گل واقعیه؟,in gol vâghe'iye?,Is this flower real?
+326,وای,vây,interj,oh no; wow,وای، چه خوشمزه!,"vây, che khoshmaze!","Wow, how delicious!"
+327,سریع,sari,adj,"fast, quick",خیلی سریع حرف می‌زنین.,kheyli sari harf mizanin.,You're talking very fast.
+328,شماره,shomâre,noun,number,شماره‌ی عمه رو دارین؟,shomâre-ye amme ro dârin?,Do you have Auntie's number?
+329,منتظر,montazer,adj,waiting (montazer-e ... budan = to wait for),همه منتظرتون بودیم.,hame montazeretun budim.,We were all waiting for you.
+330,احتمالاً,ehtemâlan,adv,probably,احتمالاً یکشنبه میام.,ehtemâlan yekshanbe miyâm.,I'll probably come Sunday.
+331,بخیر,bekheyr,adj,good (in greetings: sobh bekheyr),شب بخیر، خوب بخوابین.,"shab bekheyr, khub bekhâbin.","Good night, sleep well."
+332,وایسا,vâysâ,verb,"wait! stop! (vâysâdan, to stand)",وایسا، کلیدم رو برنداشتم!,"vâysâ, kelidam ro barnadâshtam!","Wait, I didn't grab my key!"
+333,گروه,goruh,noun,group,یه عکس گروهی بگیریم!,ye aks-e goruhi begirim!,Let's take a group photo!
+334,آخر,âkhar,adj,"last, end (âkharesh = in the end)",آخرش چی شد؟,âkharesh chi shod?,What happened in the end?
+335,جمع,jam,noun,"gathering (jam kardan = to collect, tidy up)",بذارین سفره رو من جمع کنم.,bezârin sofre ro man jam konam.,Let me clear the table.
+336,عاشق,âshegh,adj,in love (âshegh-e ... budan = to love),عاشق دستپخت شمام.,âshegh-e dastpokht-e shomâm.,I love your cooking.
+337,کل,kol,adj,"whole, all (kol-e)",کل خانواده اومده بودن.,kol-e khânevâde umade budan.,The whole family had come.
+338,راحت,râhat,adj,"comfortable, easy",خونه‌ی خودتونه، راحت باشین.,"khune-ye khodetune, râhat bâshin.","It's your own home, make yourself comfortable."
+339,تصمیم,tasmim,noun,decision (tasmim gereftan = to decide),کی تصمیم گرفتین بیاین آمریکا؟,key tasmim gereftin biyâyn Âmrikâ?,When did you decide to come to America?
+340,مدرسه,madrese,noun,school,مدرسه‌تون دور بود؟,madrasatun dur bud?,Was your school far?
+341,تغییر,taghyir,noun,change (taghyir kardan = to change),محله خیلی تغییر کرده.,mahalle kheyli taghyir karde.,The neighborhood has changed a lot.
+342,گیر,gir,adj,stuck (gir oftâdan = to get stuck),توی ترافیک گیر کردم.,tu-ye terâfik gir kardam.,I got stuck in traffic.
+343,کوچیک,kuchik,adj,small (colloquial of kuchak),خونه‌ی اولتون کوچیک بود؟,khune-ye avvaletun kuchik bud?,Was your first house small?
+344,تیم,tim,noun,team,بابابزرگ طرفدار کدوم تیمه؟,bâbâ-bozorg tarafdâr-e kodum time?,Which team does Grandpa root for?
+345,بلند,boland,adj,"tall, long, loud (boland shodan = get up)",بلند نشین، خواهش می‌کنم.,"boland nashin, khâhesh mikonam.",Please don't get up.
+346,پر,por,adj,full,لیوانتون پره یا بریزم؟,livânetun pore yâ berizam?,"Is your glass full, or shall I pour?"
+347,ده,dah,num,ten,ده تا تخم‌مرغ لازمه.,dah tâ tokhm-e morgh lâzeme.,We need ten eggs.
+348,شکست,shekast,noun,defeat (shekastan = to break),لیوان شکست، ببخشید!,"livân shekast, bebakhshid!","The glass broke, sorry!"
+349,آزاد,âzâd,adj,free (âzâdi = freedom),فردا وقتتون آزاده؟,fardâ vaghtetun âzâde?,Are you free tomorrow?
+350,رد,rad,adj,passed; rejected (rad shodan = to pass by),ببخشید، از کنارتون رد شم.,"bebakhshid, az kenâretun rad sham.","Excuse me, let me get past you."
+351,عقب,aghab,adv,"back, behind",بشینین صندلی عقب.,beshinin sandali-ye aghab.,Sit in the back seat.
+352,داستان,dâstân,noun,story,داستان این عکس چیه؟,dâstân-e in aks chiye?,What's the story behind this photo?
+353,درد,dard,noun,pain (dard kardan = to hurt),زانوتون هنوز درد می‌کنه؟,zânutun hanuz dard mikone?,Does your knee still hurt?
+354,چشم,cheshm,noun,"eye; cheshm! = sure, will do (polite)",چشم، الان میارم.,"cheshm, alân miyâram.","Sure, I'll bring it right now."
+355,اهمیت,ahammiyat,noun,importance,اصلاً اهمیتی نداره.,aslan ahammiyati nadâre.,It doesn't matter at all.
+356,یارو,yâru,noun,that guy (slang; not for elders),یارو هنوز داره حرف می‌زنه!,yâru hanuz dâre harf mizane!,That guy is still talking!
+357,فراموش,farâmush,adj,forgotten (farâmush kardan = to forget),اسمش رو فراموش کردم.,esmesh ro farâmush kardam.,I forgot her name.
+358,دلار,dolâr,noun,dollar,نون شده پنج دلار!,nun shode panj dolâr!,Bread costs five dollars now!
+359,آتش,âtash,noun,fire; stove flame (colloquial âtish),آتیش رو کم کنین، ته نگیره.,"âtish ro kam konin, tah nagire.",Turn the heat down so it doesn't burn.
+360,خارج,khârej,noun,outside; abroad,کی اومدین خارج؟,key umadin khârej?,When did you come abroad?
+361,عجیب,ajib,adj,strange,چه عجیب، اصلاً نمی‌دونستم!,"che ajib, aslan nemidunestam!","How strange, I had no idea!"
+362,سوال,so'âl,noun,question,می‌شه یه سوال بپرسم؟,mishe ye so'âl beporsam?,Can I ask a question?
+363,بی‌خیال,bikhiyâl,interj,"forget it, never mind",بی‌خیال، مهم نیست.,"bikhiyâl, mohem nist.","Never mind, it's not important."
+364,معلومه,ma'lume,adj,"it's clear, obviously (ma'lum = clear)",معلومه که دوستتون دارم!,ma'lume ke dustetun dâram!,Of course I love you!
+365,راجع,râje,prep,about (râje be),راجع به بچگیتون بگین.,râje be bachchegitun begin.,Tell me about your childhood.
+366,بدن,badan,noun,body,بدنتون درد می‌کنه؟,badanetun dard mikone?,Does your body ache?
+367,شرکت,sherkat,noun,company; taking part (sherkat kardan = to attend),توی یه شرکت کار می‌کنم.,tu-ye ye sherkat kâr mikonam.,I work at a company.
+368,کلی,kolli,adj,"a lot of, tons (colloquial)",کلی عکس قدیمی دارین!,kolli aks-e ghadimi dârin!,You have tons of old photos!
+369,کنترل,kontrol,noun,control; remote (kontrol-e televiziyon),کنترل تلویزیون کجاست؟,kontrol-e televiziyon kojâst?,Where's the TV remote?
+370,بخش,bakhsh,noun,"part, section",این بخش رو دوباره بخونین.,in bakhsh ro dobâre bekhunin.,Read this part again.
+371,دفعه,daf'e,noun,"time, occasion",دفعه‌ی بعد من آشپزی می‌کنم.,daf'e-ye ba'd man âshpazi mikonam.,Next time I'll cook.
+372,طول,tul,noun,length (tul keshidan = to take time),راه دو ساعت طول کشید.,râh do sâ'at tul keshid.,The drive took two hours.
+373,صورت,surat,noun,face,صورتتون چقدر شبیه باباست!,suratetun cheghadr shabih-e bâbâst!,Your face looks so much like Dad's!
+374,هرچی,harchi,pron,"whatever, everything",هرچی شما بگین.,harchi shomâ begin.,Whatever you say.
+375,عکس,aks,noun,"photo, picture",بیاین یه عکس بگیریم.,biyâyn ye aks begirim.,Let's take a photo.
+376,احتیاج,ehtiyâj,noun,need (ehtiyâj dâshtan = to need),به چیزی احتیاج دارین؟,be chizi ehtiyâj dârin?,Do you need anything?
+377,همدیگه,hamdige,pron,each other,کجا همدیگه رو دیدین؟,kojâ hamdige ro didin?,Where did you meet each other?
+378,قدرت,ghodrat,noun,"power, strength",چه قدرتی دارین، بابابزرگ!,"che ghodrati dârin, bâbâ-bozorg!","You're so strong, Grandpa!"
+379,پنج,panj,num,five,پنج تا خواهر و برادر داشتین؟,panj tâ khâhar o barâdar dâshtin?,You had five brothers and sisters?
+380,اه,ah,interj,ugh (annoyance),اه، بازم بارون!,"ah, bâzam bârun!","Ugh, rain again!"
+381,هیچ‌کس,hichkas,pron,nobody,هیچ‌کس مثل شما آشپزی نمی‌کنه.,hichkas mesl-e shomâ âshpazi nemikone.,Nobody cooks like you.
+382,بشین,beshin,verb,"sit! (neshastan, to sit)",بیا پیش من بشین.,biyâ pish-e man beshin.,Come sit by me.
+383,درک,dark,noun,understanding (dark kardan = to understand),کاملاً درکتون می‌کنم.,kâmelan darketun mikonam.,I completely understand you.
+384,خواهر,khâhar,noun,sister,خواهرتون کجا زندگی می‌کنه؟,khâharetun kojâ zendegi mikone?,Where does your sister live?
+385,خواب,khâb,noun,sleep; dream (khâbam miyâd = I'm sleepy),دیشب خواب خوبی داشتین؟,dishab khâb-e khubi dâshtin?,Did you sleep well last night?
+386,بپرسم,beporsam,verb,"(that) I ask (porsidan, to ask)",می‌شه یه چیزی بپرسم؟,mishe ye chizi beporsam?,Can I ask you something?
+387,کتاب,ketâb,noun,book,این کتاب شعر مال کیه؟,in ketâb-e she'r mâl-e kiye?,Whose poetry book is this?
+388,تقریباً,taghriban,adv,"almost, about",تقریباً رسیدم، پنج دقیقه دیگه.,"taghriban residam, panj daghighe-ye dige.","I'm almost there, five more minutes."
+389,حساب,hesâb,noun,account; bill,حساب رو من می‌دم!,hesâb ro man midam!,I'll pay the bill!
+390,موفق,movaffagh,adj,successful (movaffagh bâshi = good luck),موفق باشی، عزیزم!,"movaffagh bâshi, azizam!","Good luck, my dear!"
+391,کوچولو,kuchulu,adj,"little, tiny (cute)",اینجا چقدر کوچولو بودین!,injâ cheghadr kuchulu budin!,You were so little here!
+392,حداقل,hadd-e aghal,adv,at least,حداقل یه چایی بخورین.,hadd-e aghal ye châyi bokhorin.,At least have a tea.
+393,دیر,dir,adj,late,دیر وقته، باید برم.,"dir vaghte, bâyad beram.","It's late, I have to go."
+394,کشیده,keshide,verb,"pulled, drawn (keshidan, to pull, draw)",این نقاشی رو کی کشیده؟,in naghghâshi ro ki keshide?,Who drew this picture?
+395,جدا,jodâ,adj,separate (jodâ shodan = to separate),برنج رو جدا بپزین؟,berenj ro jodâ bepazin?,Do you cook the rice separately?
+396,آینده,âyande,noun,future,برای آینده چه نصیحتی دارین؟,barâ-ye âyande che nasihati dârin?,What advice do you have for the future?
+397,توجه,tavajjoh,noun,attention (tavajjoh kardan = to pay attention),به این قسمت توجه کن.,be in ghesmat tavajjoh kon.,Pay attention to this part.
+398,چهار,châr,num,four (careful speech chahâr),چهار تا نوه دارین.,châr tâ nave dârin.,You have four grandchildren.
+399,نامه,nâme,noun,letter,این نامه‌ها رو کی نوشته؟,in nâmehâ ro ki neveshte?,Who wrote these letters?
+400,پیشنهاد,pishnahâd,noun,"suggestion, offer",یه پیشنهاد دارم: بریم پارک!,ye pishnahâd dâram: berim pârk!,I have an idea: let's go to the park!
+401,اطلاعات,ettelâ'ât,noun,information,اطلاعات پروازتون رو دارین؟,ettelâ'ât-e parvâzetun ro dârin?,Do you have your flight information?
+402,ملاقات,molâghât,noun,"visit, meeting",کی بیام ملاقاتتون؟,key biyâm molâghâtetun?,When should I come visit you?
+403,بسته,baste,adj,closed; (noun) package,مغازه امروز بسته‌ست.,maghâze emruz bastast.,The store is closed today.
+404,رابطه,râbete,noun,relationship,با خواهرتون رابطه‌تون خوب بود؟,bâ khâharetun râbetatun khub bud?,Did you get along with your sister?
+405,با هم,bâ ham,adv,together,بیاین با هم آشپزی کنیم.,biyâyn bâ ham âshpazi konim.,Let's cook together.
+406,شوخی,shukhi,noun,joke (shukhi kardan = to joke),دارین شوخی می‌کنین، نه؟,"dârin shukhi mikonin, na?","You're joking, right?"
+407,بعدی,ba'di,adj,next,دفعه‌ی بعدی من شیرینی میارم.,daf'e-ye ba'di man shirini miyâram.,Next time I'll bring pastries.
+408,بردار,bardâr,verb,"pick up, take! (bardâshtan, to pick up)",یه شیرینی بردار.,ye shirini bardâr.,Take a pastry.
+409,تلفن,telefon,noun,phone,تلفن زنگ می‌زنه!,telefon zang mizane!,The phone's ringing!
+410,تکون,tekun,noun,movement (tekun khordan = to move),تکون نخورین، عکس می‌گیرم!,"tekun nakhorin, aks migiram!","Don't move, I'm taking a picture!"
+411,رفتار,raftâr,noun,behavior,بابام بچگی رفتارش خوب بود؟,bâbâm bachchegi raftâresh khub bud?,Did Dad behave himself as a kid?
+412,معذرت,ma'zerat,noun,apology (ma'zerat mikhâm = I apologize),معذرت می‌خوام، دیر شد.,"ma'zerat mikhâm, dir shod.","I apologize, it got late."
+413,بیدار,bidâr,adj,awake (bidâr shodan = to wake up),صبح کی بیدار می‌شین؟,sobh key bidâr mishin?,When do you wake up in the morning?
+414,بالاخره,belâkhare,adv,finally,سلام! بالاخره رسیدم!,salâm! belâkhare residam!,Hi! I finally made it!
+415,علاقه,alâghe,noun,"interest, fondness",به چی علاقه داشتین؟,be chi alâghe dâshtin?,What were you interested in?
+416,سیاه,siyâh,adj,black,این عکس سیاه‌سفیده.,in aks siyâhsefide.,This photo is black and white.
+417,هدف,hadaf,noun,goal,هدفم اینه که فارسی حرف بزنم.,hadafam ine ke fârsi harf bezanam.,My goal is to speak Farsi.
+418,فوق‌العاده,fogholâde,adj,"amazing, extraordinary",این غذا فوق‌العاده‌ست!,in ghazâ fogholâdast!,This food is amazing!
+419,سگ,sag,noun,dog,همسایه‌تون سگ داره؟,hamsâyatun sag dâre?,Does your neighbor have a dog?
+420,خسته,khaste,adj,tired (khaste nabâshin = thanks for your work),امروز خیلی خسته شدین؟,emruz kheyli khaste shodin?,Did you get very tired today?
+421,قسمت,ghesmat,noun,part; fate,بهترین قسمت عید چی بود؟,behtarin ghesmat-e eyd chi bud?,What was the best part of Nowruz?
+422,کامل,kâmel,adj,"complete, full",دستورش رو کامل بنویسین.,dasturesh ro kâmel benevisin.,Write out the full recipe.
+423,افتخار,eftekhâr,noun,"honor, pride",به شما افتخار می‌کنم.,be shomâ eftekhâr mikonam.,I'm proud of you.
+424,هزار,hezâr,num,thousand,هزار بار گفتم!,hezâr bâr goftam!,I've said it a thousand times!
+425,خراب,kharâb,adj,"broken, ruined",تلویزیون خراب شده؟,televiziyon kharâb shode?,Is the TV broken?
+426,بو,bu,noun,smell,چه بوی خوبی میاد!,che bu-ye khubi miyâd!,Something smells great!
+427,بفرما,befarmâ,interj,here you go; go ahead (polite: befarmâyin),بفرمایین، چایی تازه‌ست.,"befarmâyin, châyi tâzast.","Here you go, the tea is fresh."
+428,مرسی,mersi,interj,thanks,مرسی، خیلی خوشمزه بود.,"mersi, kheyli khoshmaze bud.","Thanks, it was very tasty."
+429,خداحافظ,khodâhâfez,interj,goodbye,خداحافظ، ماه دیگه می‌بینمتون.,"khodâhâfez, mâh-e dige mibinametun.","Bye, see you next month."
+430,می‌شناسم,mishenâsam,verb,"I know (a person) (shenâkhtan, to know, recognize)",این خانم رو می‌شناسم؟,in khânum ro mishenâsam?,Do I know this lady?
+431,توضیح,tozih,noun,explanation (tozih dâdan = to explain),می‌شه بیشتر توضیح بدین؟,mishe bishtar tozih bedin?,Could you explain a bit more?
+432,جالب,jâleb,adj,interesting,چه جالب! بیشتر بگین.,che jâleb! bishtar begin.,How interesting! Tell me more.
+433,اوضاع,ozâ,noun,"situation, how things are",اوضاع خونه چطوره؟,ozâ-ye khune chetore?,How are things at home?
+434,نوشته,neveshte,verb,"written (neveshtan, to write)",اینجا چی نوشته؟,injâ chi neveshte?,What does it say here?
+435,بیماری,bimâri,noun,"illness (bimâr = sick, patient)",بیماریتون خوب شده؟,bimâritun khub shode?,Have you recovered from your illness?
+436,عجله,ajale,noun,hurry (ajale kardan = to hurry),عجله نکنین، وقت داریم.,"ajale nakonin, vaght dârim.","Don't rush, we have time."
+437,جوان,javân,adj,young (colloquial javun),اینجا چقدر جوونین!,injâ cheghadr javunin!,You look so young here!
+438,قابل,ghâbel,adj,worthy (ghâbel-e shomâ ro nadâre = it's nothing),قابل شما رو نداره.,ghâbel-e shomâ ro nadâre.,It's just a little something.
+439,قدیمی,ghadimi,adj,"old (things), old-fashioned",این عکس خیلی قدیمیه.,in aks kheyli ghadimiye.,This photo is very old.
+440,پرواز,parvâz,noun,flight,پروازتون کی می‌رسه؟,parvâzetun key mirese?,When does your flight land?
+441,کشور,keshvar,noun,country,چند تا کشور رفتین؟,chand tâ keshvar raftin?,How many countries have you been to?
+442,مسخره,maskhare,adj,"ridiculous, silly (maskhare kardan = to tease)",لهجه‌م رو مسخره نکنین!,lahjam ro maskhare nakonin!,Don't make fun of my accent!
+443,عمل,amal,noun,action; surgery (amal kardan = to operate),عمل زانوتون کی هست؟,amal-e zânutun key hast?,When is your knee surgery?
+444,خط,khat,noun,line; handwriting,این خط رو بخونین.,in khat ro bekhunin.,Read this line.
+445,دیشب,dishab,adv,last night,دیشب خوب خوابیدین؟,dishab khub khâbidin?,Did you sleep well last night?
+446,قانون,ghânun,noun,law,قانون خونه‌ی ما اینه!,ghânun-e khune-ye mâ ine!,That's the rule in our house!
+447,امتحان,emtehân,noun,"exam, test (emtehân kardan = to try)",یه بار امتحان کنین.,ye bâr emtehân konin.,Give it a try.
+448,فرصت,forsat,noun,"chance, opportunity",فرصت نشد زنگ بزنم.,forsat nashod zang bezanam.,I didn't get a chance to call.
+449,روشن,roshan,adj,"on (light), bright, clear",چراغ رو روشن کنم؟,cherâgh ro roshan konam?,Should I turn on the light?
+450,خطر,khatar,noun,danger,این دارو خطری نداره؟,in dâru khatari nadâre?,Is this medicine safe?
+451,همین‌جا,haminjâ,adv,right here,بیاین همین‌جا پیش من بشینین.,biyâyn haminjâ pish-e man beshinin.,Come sit right here by me.
+452,سوار,savâr,adj,"riding (savâr shodan = to get in, ride)",سوار ماشین شین.,savâr-e mâshin shin.,Get in the car.
+453,دستور,dastur,noun,order; recipe (dastur-e pokht),دستور این خورش رو بهم می‌دین؟,dastur-e in khoresh ro behem midin?,Will you give me the recipe for this stew?
+454,قلب,ghalb,noun,heart,دکتر درباره‌ی قلبتون چی گفت؟,doktor darbâre-ye ghalbetun chi goft?,What did the doctor say about your heart?
+455,آخه,âkhe,conj,"but, after all, because",آخه چرا زحمت کشیدین؟,âkhe cherâ zahmat keshidin?,But why did you go to the trouble?
+456,شام,shâm,noun,dinner,شام بمونین پیش ما.,shâm bemunin pish-e mâ.,Stay for dinner with us.
+457,لذت,lezzat,noun,pleasure (lezzat bordan = to enjoy),خیلی لذت بردم.,kheyli lezzat bordam.,I really enjoyed it.
+458,تلاش,talâsh,noun,effort (talâsh kardan = to try hard),دارم تلاش می‌کنم.,dâram talâsh mikonam.,I'm trying hard.
+459,کلمه,kalame,noun,word,این کلمه یعنی چی؟,in kalame ya'ni chi?,What does this word mean?
+460,شرمنده,sharmande,adj,embarrassed; sorry (polite),شرمنده، دستم خالیه.,"sharmande, dastam khâliye.","Sorry, I came empty-handed."
+461,همراه,hamrâh,adj,"along, with; (noun) mobile phone",تا دکتر همراهتون میام.,tâ doktor hamrâhetun miyâm.,I'll come with you to the doctor.
+462,بیمارستان,bimârestân,noun,hospital,کی از بیمارستان اومدین؟,key az bimârestân umadin?,When did you come home from the hospital?
+463,متشکرم,moteshakkeram,adj,thank you (formal),متشکرم، لطف کردین.,"moteshakkeram, lotf kardin.","Thank you, that was kind."
+464,خیال,khiyâl,noun,"imagination, mind (khiyâletun râhat = don't worry)",خیالتون راحت، می‌رسم.,"khiyâletun râhat, miresam.","Don't worry, I'll get there."
+465,فشار,feshâr,noun,pressure; blood pressure,فشارتون رو گرفتین؟,feshâretun ro gereftin?,Did you check your blood pressure?
+466,میلیون,miliyun,num,million,خونه‌ها اینجا یه میلیون دلاره!,khunehâ injâ ye miliyun dolâre!,Houses here cost a million dollars!
+467,خاص,khâs,adj,"special, particular",امشب مناسبت خاصیه؟,emshab monâsebat-e khâsiye?,Is tonight a special occasion?
+468,حاضر,hâzer,adj,ready; present,بیاین، شام حاضره!,"biyâyn, shâm hâzere!","Come on, dinner's ready!"
+469,قوی,ghavi,adj,strong,چاییتون همیشه قویه.,châyitun hamishe ghaviye.,Your tea is always strong.
+470,انتظار,entezâr,noun,expectation; waiting,انتظارش رو نداشتم!,entezâresh ro nadâshtam!,I didn't expect that!
+471,حدس,hads,noun,guess (hads zadan = to guess),حدس بزنین چی آوردم!,hads bezanin chi âvordam!,Guess what I brought!
+472,تنگ,tang,adj,"tight, narrow (delam tang shode = I miss)",دلم برای غذاتون تنگ شده.,delam barâ-ye ghazâtun tang shode.,I've missed your cooking.
+473,باقی,bâghi,adj,remaining (bâghi-ye = the rest of),باقیش رو فردا می‌خوریم.,bâghish ro fardâ mikhorim.,We'll eat the rest tomorrow.
+474,چه‌جوری,chejuri,adv,how (colloquial),چه‌جوری درستش کردین؟,chejuri dorostesh kardin?,How did you make it?
+475,ناراحت,nârâhat,adj,"upset, sad",از دست من ناراحتین؟,az dast-e man nârâhatin?,Are you upset with me?
+476,عصبانی,asabâni,adj,angry,بابابزرگ عصبانی شد؟,bâbâ-bozorg asabâni shod?,Did Grandpa get angry?
+477,دم,dam,noun,steaming (rice: dam kardan); near (dam-e dar),برنج رو کی دم می‌کنین؟,berenj ro key dam mikonin?,When do you put the rice to steam?
+478,اون‌وقت,unvaght,adv,"then, in that case",اون‌وقت شما چی گفتین؟,unvaght shomâ chi goftin?,And then what did you say?
+479,حل,hal,noun,solving (hal kardan = to solve),مشکل حل شد.,moshkel hal shod.,The problem's solved.
+480,خیابون,khiyâbun,noun,street (colloquial of khiyâbân),توی کدوم خیابون زندگی می‌کردین؟,tu-ye kodum khiyâbun zendegi mikardin?,Which street did you live on?
+481,برنده,barande,noun,winner,کی برنده شد؟,ki barande shod?,Who won?
+482,نفس,nafas,noun,breath (nafas keshidan = to breathe),یه نفس عمیق بکشین.,ye nafas-e amigh bekeshin.,Take a deep breath.
+483,داداش,dâdâsh,noun,brother (colloquial),داداشم الان دانشگاه می‌ره.,dâdâsham alân dâneshgâh mire.,My brother is in college now.
+484,سفر,safar,noun,"trip, travel",سفرتون چطور بود؟,safaretun chetor bud?,How was your trip?
+485,معنی,ma'ni,noun,meaning,معنی این شعر چیه؟,ma'ni-ye in she'r chiye?,What does this poem mean?
+486,قهوه,ghahve,noun,coffee,قهوه یا چایی؟,ghahve yâ châyi?,Coffee or tea?
+487,ارزش,arzesh,noun,"value, worth",این عکسا خیلی ارزش دارن.,in aksâ kheyli arzesh dâran.,These photos are really precious.
+488,شرط,shart,noun,condition; bet,شرط می‌بندم بابام شیطون بود!,shart mibandam bâbâm sheytun bud!,I bet Dad was naughty!
+489,مواظب,movâzeb,adj,careful (movâzeb-e khodetun bâshin = take care),مواظب خودتون باشین.,movâzeb-e khodetun bâshin.,Take care of yourself.
+490,جشن,jashn,noun,"celebration, party",جشن تولدتون کجاست؟,jashn-e tavallodetun kojâst?,Where's your birthday party?
+491,خالی,khâli,adj,empty,لیوانتون خالیه، بریزم؟,"livânetun khâliye, berizam?","Your glass is empty, shall I pour?"
+492,منطقه,mantaghe,noun,"area, region",اون منطقه چه شکلی بود؟,un mantaghe che shekli bud?,What was that area like?
+493,تقصیر,taghsir,noun,"fault, blame",تقصیر من بود.,taghsir-e man bud.,It was my fault.
+494,صدمه,sadame,noun,"injury, harm (sadame didan = to get hurt)",خدا رو شکر صدمه ندیدین.,khodâ ro shokr sadame nadidin.,Thank goodness you didn't get hurt.
+495,آسیب,âsib,noun,"harm, damage",زانوتون آسیب دیده؟,zânutun âsib dide?,Did you injure your knee?
+496,مسابقه,mosâbeghe,noun,"competition, match",مسابقه رو با هم ببینیم؟,mosâbeghe ro bâ ham bebinim?,Shall we watch the match together?
+497,ساده,sâde,adj,"simple, plain",دستور این غذا ساده‌ست؟,dastur-e in ghazâ sâdast?,Is the recipe for this dish simple?
+498,طبقه,tabaghe,noun,"floor, story (of a building)",خونه‌تون طبقه‌ی چندمه؟,khunatun tabaghe-ye chandome?,Which floor is your apartment on?
+499,شش,shesh,num,six,شش تا استکان بیارم؟,shesh tâ estekân biyâram?,Shall I bring six tea glasses?
+500,ایشون,ishun,pron,"he, she (polite, respectful)",ایشون مادربزرگ من هستن.,ishun mâdar-bozorg-e man hastan.,She is my grandmother.
