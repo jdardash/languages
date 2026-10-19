@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,کے,ke,prep,"of, 's (kā, kī, ke agree with the noun)",میرے دوست کے گھر چلیں؟,mere dost ke ghar chaleñ?,Shall we go to my friend's house?
+2,ہے,hai,verb,"is (honā, to be)",یہ بہت اچھا ہے۔,ye bahut achchhā hai.,This is very good.
+3,میں,maiñ,pron,"I; also meñ, in (same spelling)",میں گھر میں ہوں۔,maiñ ghar meñ hūñ.,I'm at home.
+4,کر,kar,verb,"do (karnā; karo, kareñ, kartā, karne)",آپ کیا کر رہے ہیں؟,āp kyā kar rahe haiñ?,What are you doing?
+5,نہیں,nahīñ,part,"no, not",مجھے نہیں پتہ۔,mujhe nahīñ patā.,I don't know.
+6,آپ,āp,pron,you (polite),آپ کہاں جا رہے ہیں؟,āp kahāñ jā rahe haiñ?,Where are you going?
+7,ایک,ek,num,"one, a",ایک چائے، پلیز۔,"ek chāy, plīz.","One tea, please."
+8,سے,se,prep,"from, with, than, since",یہ مجھ سے بڑا ہے۔,ye mujh se baṛā hai.,He's older than me.
+9,ہیں,haiñ,verb,"are (honā); also polite ""is"" with āp",آپ کہاں ہیں؟,āp kahāñ haiñ?,Where are you?
+10,کو,ko,prep,"to, for; marks a definite object",ماں کو فون کرو۔,māñ ko fon karo.,Call Mom.
+11,اس,is,pron,"this; us, that (before a postposition)",اس گھر میں کون رہتا ہے؟,is ghar meñ kaun rahtā hai?,Who lives in this house?
+12,گیا,gayā,verb,"went, gone (jānā, to go; jā, jāo, jāe)",وہ گھر چلا گیا۔,vo ghar chalā gayā.,He went home.
+13,نے,ne,part,marks the doer in the past tense,میں نے آپ کو فون کیا تھا۔,maiñ ne āp ko fon kiyā thā.,I called you.
+14,یہ,ye,pron,"this, these; he, she (written yah)",یہ میری کتاب ہے۔,ye merī kitāb hai.,This is my book.
+15,کیا,kyā,pron,"what; starts a yes-no question; also kiyā, did",آپ نے کیا کہا؟,āp ne kyā kahā?,What did you say?
+16,تم,tum,pron,"you (familiar, for friends)",تم کب آؤ گے؟,tum kab āo ge?,When will you come?
+17,رہے,rahe,verb,"-ing helper; stay, live (rahnā; rahā, rahī)",ہم کھانا کھا رہے ہیں۔,ham khānā khā rahe haiñ.,We're eating.
+18,اور,aur,conj,and; more,چائے اور بسکٹ لیں گے؟,chāy aur biskuṭ leñ ge?,Will you have tea and biscuits?
+19,تھا,thā,verb,"was (thī, the, thīñ)",کل موسم اچھا تھا۔,kal mausam achchhā thā.,The weather was nice yesterday.
+20,لیے,liye,prep,for (ke liye); also written لئے,یہ آپ کے لیے ہے۔,ye āp ke liye hai.,This is for you.
+21,وہ,vo,pron,"he, she, that, they (written voh)",وہ میرا بھائی ہے۔,vo merā bhāī hai.,He's my brother.
+22,ہو,ho,verb,are (with tum); be (honā),تم کیسے ہو؟,tum kaise ho?,How are you? (to a friend)
+23,ہم,ham,pron,we,ہم کل ملیں گے۔,ham kal mileñ ge.,We'll meet tomorrow.
+24,کہ,ki,conj,that (joins a clause),مجھے لگتا ہے کہ وہ ٹھیک ہے۔,mujhe lagtā hai ki vo ṭhīk hai.,I think he's fine.
+25,گا,gā,part,"will (future ending; ge, gī)",میں کل آؤں گا۔,maiñ kal āūñ gā.,I'll come tomorrow.
+26,پر,par,prep,"on, at",کتاب میز پر ہے۔,kitāb mez par hai.,The book is on the table.
+27,ہوں,hūñ,verb,"am (honā, to be)",میں تیار ہوں۔,maiñ tayyār hūñ.,I'm ready.
+28,مجھے,mujhe,pron,"me, to me",مجھے چائے پسند ہے۔,mujhe chāy pasand hai.,I like tea.
+29,سکتے,sakte,verb,"can, be able (saknā; saktā, saktī)",کیا آپ میری مدد کر سکتے ہیں؟,kyā āp merī madad kar sakte haiñ?,Can you help me?
+30,میرے,mere,pron,"my (merā, merī, mere)",میرے دوست آ رہے ہیں۔,mere dost ā rahe haiñ.,My friends are coming.
+31,دیا,diyā,verb,"gave (denā, to give; do, de, deñ)",اس نے مجھے تحفہ دیا۔,us ne mujhe tohfā diyā.,She gave me a present.
+32,بھی,bhī,part,"also, too, even",مجھے بھی چاہیے۔,mujhe bhī chāhiye.,I want one too.
+33,تو,to,part,"so, then; as for (also tū, you, very informal)",تو چلو، چلتے ہیں۔,"to chalo, chalte haiñ.","So come on, let's go."
+34,آ,ā,verb,"come (ānā; āyā, āo, āiye, āte)",وہ ابھی آ رہا ہے۔,vo abhī ā rahā hai.,He's coming now.
+35,ٹھیک,ṭhīk,adj,"okay, fine, right",سب ٹھیک ہے؟,sab ṭhīk hai?,Is everything okay?
+36,کچھ,kuchh,pron,"some, something",کچھ کھائیں گے؟,kuchh khāeñ ge?,Will you eat something?
+37,کوئی,koī,pron,"someone, any",کوئی بات نہیں۔,koī bāt nahīñ.,No problem.
+38,اپنے,apne,pron,"one's own (apnā, apnī)",اپنے گھر والوں کو سلام کہیے۔,apne ghar vāloñ ko salām kahiye.,Say hello to your family.
+39,سب,sab,pron,"all, everyone",سب لوگ آ گئے۔,sab log ā gaye.,Everyone has arrived.
+40,لے,le,verb,"take (lenā; liyā, lo, leñ)",یہ لے لو۔,ye le lo.,Take this.
+41,یہاں,yahāñ,adv,here,آپ یہاں بیٹھیے۔,āp yahāñ baiṭhiye.,Please sit here.
+42,چاہتے,chāhte,verb,"want (chāhnā; chāhtā, chāhtī)",آپ کیا چاہتے ہیں؟,āp kyā chāhte haiñ?,What do you want?
+43,ساتھ,sāth,adv,"with, together (ke sāth)",ہم ساتھ کھانا کھائیں گے۔,ham sāth khānā khāeñ ge.,We'll eat together.
+44,ہوا,huā,verb,"happened, became (honā); also havā, air",تمہیں کیا ہوا؟,tumheñ kyā huā?,What happened to you?
+45,ہاں,hāñ,interj,yes,ہاں، ٹھیک ہے۔,"hāñ, ṭhīk hai.","Yes, okay."
+46,ان,in,pron,"these; un, those, them (before a postposition)",ان کا گھر بہت بڑا ہے۔,un kā ghar bahut baṛā hai.,Their house is very big.
+47,اسے,use,pron,"him, her, it (also ise, this one)",اسے فون کرو۔,use fon karo.,Call him.
+48,کہا,kahā,verb,"said (kahnā, to say; kaho, kahte)",میں نے کہا تھا نا!,maiñ ne kahā thā nā!,I told you so!
+49,دیکھ,dekh,verb,"see, look (dekhnā; dekho, dekhā)",ذرا یہ دیکھو۔,zarā ye dekho.,Take a look at this.
+50,اب,ab,adv,now,اب کیا کریں؟,ab kyā kareñ?,What do we do now?
+51,طرح,tarah,noun,"way, manner (kī tarah, like)",اس طرح کیجیے۔,is tarah kījiye.,Do it like this.
+52,لیکن,lekin,conj,but,اچھا ہے، لیکن مہنگا ہے۔,"achchhā hai, lekin mahañgā hai.","It's good, but expensive."
+53,صرف,sirf,adv,"only, just",صرف پانچ منٹ۔,sirf pāñch minaṭ.,Just five minutes.
+54,جانتے,jānte,verb,"know (jānnā; jāntā, jāntī)",کیا آپ اسے جانتے ہیں؟,kyā āp use jānte haiñ?,Do you know him?
+55,بہت,bahut,adv,"very, a lot",آپ کا بہت شکریہ۔,āp kā bahut shukriyā.,Thank you very much.
+56,بات,bāt,noun,"thing said, matter, talk (plural bāteñ)",میری بات سنو۔,merī bāt suno.,Listen to me.
+57,زیادہ,zyādā,adv,"more, too much",آج زیادہ گرمی ہے۔,āj zyādā garmī hai.,It's hotter today.
+58,مل,mil,verb,"meet, get, be found (milnā)",مجھے چابی نہیں مل رہی۔,mujhe chābī nahīñ mil rahī.,I can't find the key.
+59,جی,jī,interj,yes (polite); respectful after names,جی ہاں، بالکل ٹھیک ہے۔,"jī hāñ, bilkul ṭhīk hai.","Yes, that's absolutely fine."
+60,اچھا,achchhā,adj,"good; okay, I see (achchhī, achchhe)",اچھا، پھر ملتے ہیں۔,"achchhā, phir milte haiñ.","Okay, see you later."
+61,کسی,kisī,pron,"some, any (form of koī)",کسی کو بتانا نہیں۔,kisī ko batānā nahīñ.,Don't tell anyone.
+62,لوگ,log,noun,people (logoñ before a postposition),یہاں بہت لوگ ہیں۔,yahāñ bahut log haiñ.,There are a lot of people here.
+63,ہمارے,hamāre,pron,"our (hamārā, hamārī)",یہ ہمارا گھر ہے۔,ye hamārā ghar hai.,This is our house.
+64,بارے,bāre,prep,about (ke bāre meñ),اس کے بارے میں بتائیے۔,us ke bāre meñ batāiye.,Tell me about it.
+65,دو,do,num,"two; also ""give!"" (denā)",دو چائے، پلیز۔,"do chāy, plīz.","Two teas, please."
+66,چلو,chalo,interj,"let's go, come on, okay then",چلو، کھانا کھاتے ہیں۔,"chalo, khānā khāte haiñ.","Come on, let's eat."
+67,لگتا,lagtā,verb,"seems, feels (lagnā; lagā, lagī)",یہ اچھا لگتا ہے۔,ye achchhā lagtā hai.,This looks good.
+68,تمہیں,tumheñ,pron,"you, to you (familiar)",تمہیں کیا چاہیے؟,tumheñ kyā chāhiye?,What do you need?
+69,باہر,bāhar,adv,"outside, out",باہر بارش ہو رہی ہے۔,bāhar bārish ho rahī hai.,It's raining outside.
+70,ضرورت,zarūrat,noun,need,مجھے آپ کی مدد کی ضرورت ہے۔,mujhe āp kī madad kī zarūrat hai.,I need your help.
+71,ہی,hī,part,"only, just, right (stresses the word before)",آج ہی کر دو۔,āj hī kar do.,"Do it today, not later."
+72,حاصل,hāsil,adj,"obtained (hāsil karnā, to get)",اس نے اچھے نمبر حاصل کیے۔,us ne achchhe nambar hāsil kiye.,She got good marks.
+73,جو,jo,pron,"who, which, what (relative)",جو چاہو، لے لو۔,"jo chāho, le lo.",Take whatever you want.
+74,طور,taur,noun,"manner (taur par, as; -ly)",میں عام طور پر چائے پیتا ہوں۔,maiñ ām taur par chāy pītā hūñ.,I usually drink tea.
+75,وہاں,vahāñ,adv,there,وہاں کون ہے؟,vahāñ kaun hai?,Who's there?
+76,وقت,vaqt,noun,time,میرے پاس وقت نہیں ہے۔,mere pās vaqt nahīñ hai.,I don't have time.
+77,پھر,phir,adv,"then, again",پھر ملیں گے۔,phir mileñ ge.,See you again.
+78,چلا,chalā,verb,"went, moved (chalnā, to go, walk, run)",وہ ابھی ابھی چلا گیا۔,vo abhī abhī chalā gayā.,He just left.
+79,کام,kām,noun,"work, job, task",یہ فون کام نہیں کر رہا۔,ye fon kām nahīñ kar rahā.,This phone isn't working.
+80,والا,vālā,part,"the one; -er (vālī, vāle)",نیلا والا دکھائیے۔,nīlā vālā dikhāiye.,Show me the blue one.
+81,تمہارے,tumhāre,pron,"your (familiar; tumhārā, tumhārī)",تمہارا فون کہاں ہے؟,tumhārā fon kahāñ hai?,Where's your phone?
+82,اگر,agar,conj,if,اگر وقت ملا تو آؤں گا۔,agar vaqt milā to āūñ gā.,"If I get time, I'll come."
+83,کیوں,kyoñ,adv,why,آپ کیوں ہنس رہے ہیں؟,āp kyoñ hañs rahe haiñ?,Why are you laughing?
+84,یا,yā,conj,or,چائے یا کافی؟,chāy yā kāfī?,Tea or coffee?
+85,رکھنے,rakhne,verb,"put, keep (rakhnā; rakho, rakhā)",بیگ یہاں رکھ دو۔,baig yahāñ rakh do.,Put the bag here.
+86,تک,tak,prep,"until, up to, as far as",کل تک انتظار کریں۔,kal tak intizār kareñ.,Wait until tomorrow.
+87,کس,kis,pron,"which, who, what (before a postposition)",یہ کس کا ہے؟,ye kis kā hai?,Whose is this?
+88,کبھی,kabhī,adv,"ever, sometimes; kabhī nahīñ, never",وہ کبھی دیر نہیں کرتی۔,vo kabhī der nahīñ kartī.,She's never late.
+89,انہوں,unhoñ,pron,"they, he, she (polite), only before ne",انہوں نے کیا کہا؟,unhoñ ne kyā kahā?,What did they say?
+90,پہلے,pahle,adv,"before, first, earlier",پہلے کھانا کھا لو۔,pahle khānā khā lo.,Eat first.
+91,ایسا,aisā,adj,"like this, such (aisī, aise)",ایسا مت کرو۔,aisā mat karo.,Don't do that.
+92,جب,jab,conj,when (not a question),جب تم آؤ، فون کرنا۔,"jab tum āo, fon karnā.",Call me when you come.
+93,پتہ,patā,noun,knowing; address (also written پتا),کیا آپ کو پتہ ہے؟,kyā āp ko patā hai?,Do you know?
+94,چاہیے,chāhiye,verb,"should, is needed (also written چاہئے)",مجھے تھوڑا آرام چاہیے۔,mujhe thoṛā ārām chāhiye.,I need a little rest.
+95,کہاں,kahāñ,adv,where,آپ کا ہوٹل کہاں ہے؟,āp kā hoṭal kahāñ hai?,Where's your hotel?
+96,بتا,batā,verb,"tell (batānā; batāo, batāiye)",مجھے سچ بتا دو۔,mujhe sach batā do.,Tell me the truth.
+97,واپس,vāpas,adv,back (returning),میں جلدی واپس آؤں گا۔,maiñ jaldī vāpas āūñ gā.,I'll be back soon.
+98,ہمیں,hameñ,pron,"us, to us",ہمیں دیر ہو گئی۔,hameñ der ho gaī.,We're late.
+99,نہ,na,part,"not (in requests); na ... na, neither ... nor",دیر نہ کرنا۔,der na karnā.,Don't be late.
+100,ہر,har,adj,"every, each",ہر روز بارش ہوتی ہے۔,har roz bārish hotī hai.,It rains every day.
+101,مجھ,mujh,pron,"me (before se, par, meñ)",مجھ سے بات کرو۔,mujh se bāt karo.,Talk to me.
+102,آدمی,ādmī,noun,"man, person",وہ آدمی کون ہے؟,vo ādmī kaun hai?,Who is that man?
+103,پاس,pās,adv,"near; ke pās, have (with you)",میرے پاس گاڑی نہیں ہے۔,mere pās gāṛī nahīñ hai.,I don't have a car.
+104,طرف,taraf,noun,"side, direction (kī taraf, toward)",دائیں طرف دیکھیے۔,dāeñ taraf dekhiye.,Look to the right.
+105,تمام,tamām,adj,"all, whole",تمام لوگ خوش تھے۔,tamām log xush the.,Everyone was happy.
+106,کون,kaun,pron,who,یہ کون ہے؟,ye kaun hai?,Who is this?
+107,چیز,chīz,noun,thing (plural chīzeñ),یہ کیا چیز ہے؟,ye kyā chīz hai?,What is this thing?
+108,سوچا,sochā,verb,"thought (sochnā, to think; soch, socho)",میں نے سوچا تم نہیں آؤ گے۔,maiñ ne sochā tum nahīñ āo ge.,I thought you weren't coming.
+109,بعد,bād,adv,"after, later (ke bād)",کھانے کے بعد چلیں گے۔,khāne ke bād chaleñ ge.,We'll go after the meal.
+110,بڑا,baṛā,adj,"big, older, great (baṛī, baṛe)",میرا بڑا بھائی ڈاکٹر ہے۔,merā baṛā bhāī ḍākṭar hai.,My older brother is a doctor.
+111,مدد,madad,noun,help,کیا میں آپ کی مدد کروں؟,kyā maiñ āp kī madad karūñ?,Can I help you?
+112,دوسرے,dūsre,adj,"other, second (dūsrā, dūsrī)",وہ دوسرے شہر میں رہتا ہے۔,vo dūsre shahr meñ rahtā hai.,He lives in another city.
+113,شکریہ,shukriyā,interj,thank you,مدد کے لیے شکریہ۔,madad ke liye shukriyā.,Thanks for the help.
+114,بن,ban,verb,"become, be made (bannā; banā)",وہ ڈاکٹر بن گیا۔,vo ḍākṭar ban gayā.,He became a doctor.
+115,گھر,ghar,noun,"home, house",میں گھر جا رہا ہوں۔,maiñ ghar jā rahā hūñ.,I'm going home.
+116,ہوگا,hogā,verb,will be; must be (hogī),وہ گھر پر ہوگا۔,vo ghar par hogā.,He must be at home.
+117,سمجھ,samajh,verb,"understand (samajhnā); also noun, understanding",میں سمجھ گیا۔,maiñ samajh gayā.,I get it.
+118,بند,band,adj,"closed, shut, off",دروازہ بند کر دو۔,darvāzā band kar do.,Close the door.
+119,ارے,are,interj,"hey, oh (surprise)",ارے، تم یہاں؟,"are, tum yahāñ?","Hey, you're here?"
+120,یقین,yaqīn,noun,"belief, certainty (yaqīn karnā, to believe)",مجھے یقین نہیں آتا۔,mujhe yaqīn nahīñ ātā.,I can't believe it.
+121,نام,nām,noun,name,آپ کے بیٹے کا نام کیا ہے؟,āp ke beṭe kā nām kyā hai?,What's your son's name?
+122,چھوڑ,chhoṛ,verb,"leave, let go, drop off (chhoṛnā)",مجھے اسٹیشن پر چھوڑ دیں۔,mujhe isṭeshan par chhoṛ deñ.,Drop me at the station.
+123,سی,sī,part,"-ish, a bit (sā, sī, se)",ایک چھوٹی سی بات ہے۔,ek chhoṭī sī bāt hai.,It's a small thing.
+124,اوہ,oh,interj,oh,اوہ، مجھے پتہ نہیں تھا۔,"oh, mujhe patā nahīñ thā.","Oh, I didn't know."
+125,دن,din,noun,day,آج کا دن اچھا تھا۔,āj kā din achchhā thā.,Today was a good day.
+126,کوشش,koshish,noun,"try, effort (koshish karnā, to try)",میں کوشش کروں گا۔,maiñ koshish karūñ gā.,I'll try.
+127,ماں,māñ,noun,mother,میری ماں بہت اچھا کھانا بناتی ہیں۔,merī māñ bahut achchhā khānā banātī haiñ.,My mother cooks really well.
+128,تلاش,talāsh,noun,"search (talāsh karnā, to look for)",میں نوکری کی تلاش میں ہوں۔,maiñ naukrī kī talāsh meñ hūñ.,I'm looking for a job.
+129,خیال,xayāl,noun,"thought, idea; care",اپنا خیال رکھنا۔,apnā xayāl rakhnā.,Take care of yourself.
+130,رات,rāt,noun,night,کل رات بہت ٹھنڈ تھی۔,kal rāt bahut ṭhanḍ thī.,It was very cold last night.
+131,بچے,bachche,noun,children; child (bachchā),بچے باہر کھیل رہے ہیں۔,bachche bāhar khel rahe haiñ.,The kids are playing outside.
+132,وجہ,vajah,noun,"reason (is vajah se, because of this)",اس کی کیا وجہ ہے؟,is kī kyā vajah hai?,What's the reason for that?
+133,بس,bas,adv,"enough, just; also bus",بس، بہت ہو گیا۔,"bas, bahut ho gayā.","Enough, that's too much."
+134,بار,bār,noun,"time, occurrence (ek bār, once)",ایک بار اور بتائیے۔,ek bār aur batāiye.,Tell me one more time.
+135,نیچے,nīche,adv,"down, below, downstairs",چابی نیچے گر گئی۔,chābī nīche gir gaī.,The key fell down.
+136,خدا,xudā,noun,"God (xudā hāfiz, goodbye)",خدا کا شکر ہے۔,xudā kā shukr hai.,Thank God.
+137,مار,mār,verb,"hit, beat (mārnā)",بچے کو مت مارو۔,bachche ko mat māro.,Don't hit the child.
+138,دور,dūr,adj,far,میرا گھر یہاں سے دور ہے۔,merā ghar yahāñ se dūr hai.,My house is far from here.
+139,جگہ,jagah,noun,"place, room, space",یہاں بیٹھنے کی جگہ ہے؟,yahāñ baiṭhne kī jagah hai?,Is there room to sit here?
+140,سال,sāl,noun,year,اگلے سال ہم پاکستان جائیں گے۔,agle sāl ham pākistān jāeñ ge.,Next year we'll go to Pakistan.
+141,انتظار,intizār,noun,"wait (intizār karnā, to wait)",میرا انتظار کرو۔,merā intizār karo.,Wait for me.
+142,سن,sun,verb,"hear, listen (sunnā; suno, sunā)",کیا آپ مجھے سن سکتے ہیں؟,kyā āp mujhe sun sakte haiñ?,Can you hear me?
+143,کیسے,kaise,adv,"how; kaisā, kaisī, what kind of",یہ کیسے ہوا؟,ye kaise huā?,How did this happen?
+144,مطلب,matlab,noun,"meaning; merā matlab, I mean",میرا مطلب ہے، کل چلیں؟,"merā matlab hai, kal chaleñ?","I mean, shall we go tomorrow?"
+145,دنیا,duniyā,noun,world,دنیا بہت چھوٹی ہے۔,duniyā bahut chhoṭī hai.,It's a small world.
+146,تیار,tayyār,adj,ready,کھانا تیار ہے۔,khānā tayyār hai.,The food is ready.
+147,صاحب,sāhab,noun,"sir, Mr. (after a name)",خان صاحب گھر پر ہیں؟,xān sāhab ghar par haiñ?,Is Mr. Khan at home?
+148,ابھی,abhī,adv,"right now, just now, still",ابھی نہیں، بعد میں۔,"abhī nahīñ, bād meñ.","Not now, later."
+149,استعمال,istemāl,noun,"use (istemāl karnā, to use)",یہ کیسے استعمال کرتے ہیں؟,ye kaise istemāl karte haiñ?,How do you use this?
+150,ہمیشہ,hameshā,adv,always,وہ ہمیشہ دیر سے آتا ہے۔,vo hameshā der se ātā hai.,He's always late.
+151,بالکل,bilkul,adv,"absolutely, exactly; at all",آپ بالکل ٹھیک کہتے ہیں۔,āp bilkul ṭhīk kahte haiñ.,You're absolutely right.
+152,پاگل,pāgal,adj,"crazy, silly",تم پاگل ہو کیا؟,tum pāgal ho kyā?,Are you crazy?
+153,والد,vālid,noun,father (formal; at home abbū),میرے والد ریٹائر ہو گئے ہیں۔,mere vālid riṭāir ho gaye haiñ.,My father has retired.
+154,پڑے,paṛe,verb,"have to (paṛnā; paṛā, paṛtā)",مجھے جانا پڑے گا۔,mujhe jānā paṛe gā.,I'll have to go.
+155,معلوم,mālūm,adj,"known (mālūm hai, I know)",مجھے معلوم نہیں۔,mujhe mālūm nahīñ.,I don't know.
+156,آج,āj,adv,today,آج بہت ٹھنڈ ہے۔,āj bahut ṭhanḍ hai.,It's very cold today.
+157,واقعی,vāqaī,adv,"really, truly",یہ واقعی بہت اچھا ہے۔,ye vāqaī bahut achchhā hai.,This is really good.
+158,کھانا,khānā,noun,"food, meal; to eat (khāo, khāte)",کھانا بہت مزیدار تھا۔,khānā bahut mazedār thā.,The food was delicious.
+159,اتنا,itnā,adj,"so much, this much (itnī, itne)",اتنا مہنگا کیوں ہے؟,itnā mahañgā kyoñ hai?,Why is it so expensive?
+160,مر,mar,verb,die (marnā),میرا پودا مر گیا۔,merā paudā mar gayā.,My plant died.
+161,راستہ,rāstā,noun,"way, road, path",یہ راستہ کہاں جاتا ہے؟,ye rāstā kahāñ jātā hai?,Where does this road go?
+162,بغیر,baġair,prep,without (ke baġair),چینی کے بغیر چائے، پلیز۔,"chīnī ke baġair chāy, plīz.","Tea without sugar, please."
+163,شاید,shāyad,adv,"maybe, perhaps",شاید کل بارش ہو۔,shāyad kal bārish ho.,Maybe it'll rain tomorrow.
+164,زندگی,zindagī,noun,life,زندگی بہت مصروف ہے۔,zindagī bahut masrūf hai.,Life is very busy.
+165,یاد,yād,noun,"memory (yād hai, remember; yād ānā, miss)",مجھے یاد نہیں۔,mujhe yād nahīñ.,I don't remember.
+166,رکو,ruko,verb,"wait! stop! (ruknā, to stop, stay)",ایک منٹ رکو۔,ek minaṭ ruko.,Wait a minute.
+167,چھوٹے,chhoṭe,adj,"small, younger (chhoṭā, chhoṭī)",میرا چھوٹا بھائی بہت شرارتی ہے۔,merā chhoṭā bhāī bahut sharārtī hai.,My little brother is very naughty.
+168,کیونکہ,kyoñki,conj,because,آج نہیں، کیونکہ بارش ہے۔,"āj nahīñ, kyoñki bārish hai.","Not today, because it's raining."
+169,پکڑ,pakaṛ,verb,"catch, hold (pakaṛnā; pakṛo)",یہ بیگ پکڑو۔,ye baig pakṛo.,Hold this bag.
+170,جیسے,jaise,adv,"like, as (jaisā, jaisī)",جیسے آپ کی مرضی۔,jaise āp kī marzī.,As you wish.
+171,کم,kam,adj,"less, little, low",چینی کم ڈالیں۔,chīnī kam ḍāleñ.,Put in less sugar.
+172,سر,sar,noun,head; also sir (English),میرے سر میں درد ہے۔,mere sar meñ dard hai.,I have a headache.
+173,ضروری,zarūrī,adj,"necessary, important",یہ بہت ضروری ہے۔,ye bahut zarūrī hai.,This is very important.
+174,پیچھے,pīchhe,adv,"behind, back (ke pīchhe)",دکان مسجد کے پیچھے ہے۔,dukān masjid ke pīchhe hai.,The shop is behind the mosque.
+175,پسند,pasand,adj,"liked (pasand hai, to like)",آپ کو کیا پسند ہے؟,āp ko kyā pasand hai?,What do you like?
+176,انہیں,unheñ,pron,"them; him, her (polite)",انہیں میرا سلام کہیے۔,unheñ merā salām kahiye.,Give them my regards.
+177,دوست,dost,noun,friend,یہ میرا دوست ہے۔,ye merā dost hai.,This is my friend.
+178,چکا,chukā,verb,"already (after a verb stem; chuke, chukī)",میں کھانا کھا چکا ہوں۔,maiñ khānā khā chukā hūñ.,I've already eaten.
+179,فون,fon,noun,phone,فون پر بات کریں گے۔,fon par bāt kareñ ge.,We'll talk on the phone.
+180,ختم,xatm,adj,"finished, over",کام ختم ہو گیا۔,kām xatm ho gayā.,The work is done.
+181,خود,xud,pron,"oneself, myself, yourself",میں نے خود بنایا۔,maiñ ne xud banāyā.,I made it myself.
+182,شروع,shurū,noun,"start (shurū karnā, to begin)",فلم شروع ہو گئی۔,film shurū ho gaī.,The movie has started.
+183,منٹ,minaṭ,noun,minute,پانچ منٹ میں آتا ہوں۔,pāñch minaṭ meñ ātā hūñ.,I'll be there in five minutes.
+184,اندر,andar,adv,"inside, in",اندر آ جائیے۔,andar ā jāiye.,Please come in.
+185,نمبر,nambar,noun,number,آپ کا نمبر کیا ہے؟,āp kā nambar kyā hai?,What's your number?
+186,قسم,qasam,noun,"oath, I swear; also qism, kind",قسم سے، میں نے نہیں کیا۔,"qasam se, maiñ ne nahīñ kiyā.","I swear, I didn't do it."
+187,مت,mat,part,don't (with commands),پریشان مت ہو۔,pareshān mat ho.,Don't worry.
+188,معاف,māf,adj,"forgiven (māf kījiye, excuse me, sorry)",مجھے معاف کر دو۔,mujhe māf kar do.,Forgive me.
+189,لڑکے,laṛke,noun,boys; boy (laṛkā),وہ لڑکا میرا بھتیجا ہے۔,vo laṛkā merā bhatījā hai.,That boy is my nephew.
+190,یہی,yahī,pron,"this very one, exactly this",یہی تو میں کہہ رہا تھا!,yahī to maiñ kah rahā thā!,That's just what I was saying!
+191,بنایا,banāyā,verb,"made (banānā, to make, cook)",یہ کھانا کس نے بنایا؟,ye khānā kis ne banāyā?,Who made this food?
+192,خوش,xush,adj,happy,وہ آج بہت خوش ہے۔,vo āj bahut xush hai.,She's very happy today.
+193,جس,jis,pron,"which, whom (relative, before a postposition)",جس کو چاہیے، لے لے۔,"jis ko chāhiye, le le.",Whoever needs it can take it.
+194,بہتر,behtar,adj,better,اب طبیعت بہتر ہے؟,ab tabīyat behtar hai?,Are you feeling better now?
+195,نظر,nazar,noun,"sight, glance (nazar ānā, to be seen)",مجھے کچھ نظر نہیں آ رہا۔,mujhe kuchh nazar nahīñ ā rahā.,I can't see anything.
+196,ہاتھ,hāth,noun,hand,ہاتھ دھو لو۔,hāth dho lo.,Wash your hands.
+197,پوچھا,pūchhā,verb,"asked (pūchhnā, to ask; pūchho)",اس نے آپ کا پوچھا۔,us ne āp kā pūchhā.,He asked about you.
+198,بھائی,bhāī,noun,"brother; also friendly ""bro""",بھائی، کیا حال ہے؟,"bhāī, kyā hāl hai?","Hey bro, how's it going?"
+199,لڑکی,laṛkī,noun,girl,وہ لڑکی بہت اچھا گاتی ہے۔,vo laṛkī bahut achchhā gātī hai.,That girl sings really well.
+200,تین,tīn,num,three,میرے تین بھائی ہیں۔,mere tīn bhāī haiñ.,I have three brothers.
+201,صحیح,sahī,adj,"right, correct",کیا یہ صحیح ہے؟,kyā ye sahī hai?,Is this right?
+202,شہر,shahr,noun,city,یہ شہر بہت خوبصورت ہے۔,ye shahr bahut xūbsūrat hai.,This city is very beautiful.
+203,کہیں,kahīñ,adv,"somewhere, anywhere",میری چابی کہیں نہیں مل رہی۔,merī chābī kahīñ nahīñ mil rahī.,I can't find my key anywhere.
+204,دروازہ,darvāzā,noun,"door (darvāze, doors or before a postposition)",دروازے پر کوئی ہے۔,darvāze par koī hai.,Someone's at the door.
+205,مسئلہ,maslā,noun,"problem, issue",کوئی مسئلہ نہیں۔,koī maslā nahīñ.,No problem.
+206,آخر,āxir,noun,"end; finally, after all",آخر کار ہم پہنچ گئے۔,āxir kār ham pahuñch gaye.,We finally made it.
+207,مہربانی,mehrbānī,noun,"kindness; (barāh-e) mehrbānī, please",آپ کی بہت مہربانی۔,āp kī bahut mehrbānī.,That's very kind of you.
+208,موجود,maujūd,adj,"present, available",کیا ڈاکٹر صاحب موجود ہیں؟,kyā ḍākṭar sāhab maujūd haiñ?,Is the doctor in?
+209,ویسے,vaise,adv,by the way; like that,ویسے، آپ کہاں سے ہیں؟,"vaise, āp kahāñ se haiñ?","By the way, where are you from?"
+210,طریقہ,tarīqā,noun,"way, method",یہ کرنے کا صحیح طریقہ کیا ہے؟,ye karne kā sahī tarīqā kyā hai?,What's the right way to do this?
+211,پوری,pūrī,adj,"whole, full (pūrā, pūre)",میں نے پوری فلم دیکھی۔,maiñ ne pūrī film dekhī.,I watched the whole movie.
+212,بھیجا,bhejā,verb,"sent (bhejnā, to send; bhej)",میں نے آپ کو میسج بھیجا ہے۔,maiñ ne āp ko mesij bhejā hai.,I've sent you a message.
+213,منتقل,muntaqil,adj,"moved, transferred (muntaqil honā, to move)",ہم نئے گھر میں منتقل ہو گئے۔,ham naye ghar meñ muntaqil ho gaye.,We moved to a new house.
+214,محبت,mohabbat,noun,love,ماں کی محبت سب سے بڑی ہے۔,māñ kī mohabbat sab se baṛī hai.,A mother's love is the greatest.
+215,سوال,savāl,noun,question,کیا میں ایک سوال پوچھوں؟,kyā maiñ ek savāl pūchhūñ?,Can I ask a question?
+216,تھوڑا,thoṛā,adj,"a little, a bit (thoṛī)",تھوڑا انتظار کریں۔,thoṛā intizār kareñ.,Please wait a little.
+217,کافی,kāfī,adv,"quite, enough; also coffee",یہ کافی ہے، شکریہ۔,"ye kāfī hai, shukriyā.","That's enough, thanks."
+218,قابل,qābil,adj,"able, capable; worth (ke qābil)",وہ بہت قابل ڈاکٹر ہے۔,vo bahut qābil ḍākṭar hai.,She's a very capable doctor.
+219,محفوظ,mahfūz,adj,safe,یہاں سب محفوظ ہیں۔,yahāñ sab mahfūz haiñ.,Everyone is safe here.
+220,نئے,naye,adj,"new (nayā, naī)",یہ میرا نیا فون ہے۔,ye merā nayā fon hai.,This is my new phone.
+221,جہاں,jahāñ,adv,where (not a question),جہاں آپ کہیں، وہاں ملیں گے۔,"jahāñ āp kaheñ, vahāñ mileñ ge.",We'll meet wherever you say.
+222,روکنے,rokne,verb,stop someone or something (roknā; roko),گاڑی یہاں روک دیں۔,gāṛī yahāñ rok deñ.,Please stop the car here.
+223,ڈال,ḍāl,verb,"put in, pour (ḍālnā)",چائے میں دودھ ڈال دو۔,chāy meñ dūdh ḍāl do.,Put milk in the tea.
+224,سچ,sach,noun,truth; true,کیا یہ سچ ہے؟,kyā ye sach hai?,Is that true?
+225,بیٹھ,baiṭh,verb,"sit (baiṭhnā; baiṭho, baiṭhiye)",آئیے، بیٹھ جائیے۔,"āiye, baiṭh jāiye.","Come, have a seat."
+226,وعدہ,vādā,noun,promise,میں وعدہ کرتا ہوں۔,maiñ vādā kartā hūñ.,I promise.
+227,جان,jān,noun,life; dear (affectionate),میری جان، کیسی ہو؟,"merī jān, kaisī ho?","My dear, how are you?"
+228,بیٹا,beṭā,noun,"son; also ""dear"" to a child",بیٹا، ادھر آؤ۔,"beṭā, idhar āo.","Come here, dear."
+229,ڈاکٹر,ḍākṭar,noun,doctor,مجھے ڈاکٹر کے پاس جانا ہے۔,mujhe ḍākṭar ke pās jānā hai.,I need to see a doctor.
+230,امریکہ,amrīkā,noun,"America, the US",میں امریکہ میں رہتا ہوں۔,maiñ amrīkā meñ rahtā hūñ.,I live in America.
+231,نظام,nizām,noun,system,یہاں بس کا نظام اچھا ہے۔,yahāñ bas kā nizām achchhā hai.,The bus system here is good.
+232,شخص,shaxs,noun,person (formal),وہ بہت اچھا شخص ہے۔,vo bahut achchhā shaxs hai.,He's a very good person.
+233,لانے,lāne,verb,"bring (lānā; lāo, lāyā)",میں آپ کے لیے کیک لایا ہوں۔,maiñ āp ke liye kek lāyā hūñ.,I brought you a cake.
+234,پروگرام,progrām,noun,"program, show; plan",آج رات کا کیا پروگرام ہے؟,āj rāt kā kyā progrām hai?,What's the plan for tonight?
+235,نا,nā,part,right? isn't it? (tag); softens a request,اچھا ہے نا؟,achchhā hai nā?,"It's nice, isn't it?"
+236,اہم,aham,adj,important,یہ بہت اہم بات ہے۔,ye bahut aham bāt hai.,This is a very important point.
+237,نکل,nikal,verb,"come out, set off (nikalnā)",ہم صبح جلدی نکل جائیں گے۔,ham subah jaldī nikal jāeñ ge.,We'll set off early in the morning.
+238,تبدیل,tabdīl,adj,"changed (tabdīl karnā, to change)",میں نے اپنا نمبر تبدیل کر لیا۔,maiñ ne apnā nambar tabdīl kar liyā.,I changed my number.
+239,ذریعے,zarīe,prep,"by means of, through (ke zarīe)",ای میل کے ذریعے بھیج دیں۔,ī mel ke zarīe bhej deñ.,Send it by email.
+240,ملک,mulk,noun,country,آپ کس ملک سے ہیں؟,āp kis mulk se haiñ?,Which country are you from?
+241,زمین,zamīn,noun,"ground, land, earth",زمین گیلی ہے۔,zamīn gīlī hai.,The ground is wet.
+242,کہانی,kahānī,noun,story,مجھے ایک کہانی سنائیں۔,mujhe ek kahānī sunāeñ.,Tell me a story.
+243,دوبارہ,dobārā,adv,again,دوبارہ کوشش کریں۔,dobārā koshish kareñ.,Try again.
+244,کل,kal,adv,yesterday; tomorrow,کل ملتے ہیں۔,kal milte haiñ.,See you tomorrow.
+245,جلدی,jaldī,adv,"quickly, early; hurry",جلدی کرو، دیر ہو رہی ہے۔,"jaldī karo, der ho rahī hai.","Hurry up, it's getting late."
+246,پانچ,pāñch,num,five,پانچ بجے ملیں گے۔,pāñch baje mileñ ge.,We'll meet at five.
+247,انسان,insān,noun,"human being, person",ہر انسان غلطی کرتا ہے۔,har insān ġaltī kartā hai.,Everyone makes mistakes.
+248,کتنے,kitne,adj,"how many, how much (kitnā, kitnī)",آپ کے کتنے بچے ہیں؟,āp ke kitne bachche haiñ?,How many children do you have?
+249,محسوس,mahsūs,adj,"felt (mahsūs karnā, to feel)",میں آج بہتر محسوس کر رہا ہوں۔,maiñ āj behtar mahsūs kar rahā hūñ.,I'm feeling better today.
+250,درمیان,darmiyān,prep,"between, among (ke darmiyān)",دکان دو گھروں کے درمیان ہے۔,dukān do gharoñ ke darmiyān hai.,The shop is between two houses.
+251,جنگل,jañgal,noun,"forest, jungle",جنگل میں بہت جانور ہیں۔,jañgal meñ bahut jānvar haiñ.,There are lots of animals in the forest.
+252,جناب,janāb,noun,sir (polite address),بہت شکریہ، جناب۔,"bahut shukriyā, janāb.","Thank you very much, sir."
+253,ہیلو,helo,interj,hello (also on the phone),ہیلو، کون بول رہا ہے؟,"helo, kaun bol rahā hai?","Hello, who's speaking?"
+254,پیسے,paise,noun,"money (paisā, a coin)",میرے پاس پیسے نہیں ہیں۔,mere pās paise nahīñ haiñ.,I don't have any money.
+255,اعتماد,etimād,noun,"trust, confidence",مجھے آپ پر اعتماد ہے۔,mujhe āp par etimād hai.,I trust you.
+256,خوبصورت,xūbsūrat,adj,beautiful,کتنا خوبصورت دن ہے!,kitnā xūbsūrat din hai!,What a beautiful day!
+257,پہ,pe,prep,"on, at (spoken form of par)",فون میز پہ ہے۔,fon mez pe hai.,The phone's on the table.
+258,ہٹو,haṭo,verb,move! out of the way (haṭnā; haṭā),راستے سے ہٹو۔,rāste se haṭo.,Get out of the way.
+259,اٹھو,uṭho,verb,"get up! (uṭhnā; uṭhā, lift)",اٹھو، صبح ہو گئی۔,"uṭho, subah ho gaī.","Get up, it's morning."
+260,مختلف,muxtalif,adj,"different, various",یہ دونوں مختلف ہیں۔,ye donoñ muxtalif haiñ.,These two are different.
+261,آگے,āge,adv,"ahead, forward, further on",تھوڑا آگے چلیں۔,thoṛā āge chaleñ.,Go a little further.
+262,پہلی,pahlī,adj,"first (pahlā, pahle)",پہلی گلی میں دائیں مڑیں۔,pahlī galī meñ dāeñ muṛeñ.,Turn right at the first street.
+263,اگلے,agle,adj,"next (aglā, aglī)",اگلے ہفتے ملتے ہیں۔,agle hafte milte haiñ.,See you next week.
+264,آخری,āxirī,adj,"last, final",یہ آخری بس ہے۔,ye āxirī bas hai.,This is the last bus.
+265,زندہ,zindā,adj,alive,میری دادی ابھی زندہ ہیں۔,merī dādī abhī zindā haiñ.,My grandmother is still alive.
+266,توڑ,toṛ,verb,break (toṛnā),کس نے گلاس توڑ دیا؟,kis ne glās toṛ diyā?,Who broke the glass?
+267,گاڑی,gāṛī,noun,"car, vehicle; train",گاڑی کہاں کھڑی کریں؟,gāṛī kahāñ khaṛī kareñ?,Where should we park the car?
+268,برا,burā,adj,"bad (burī, bure)",برا مت مانو۔,burā mat māno.,Don't take it the wrong way.
+269,بچانے,bachāne,verb,"save, rescue (bachānā; bachā)",مجھے پیسے بچانے ہیں۔,mujhe paise bachāne haiñ.,I need to save money.
+270,پولیس,polīs,noun,police,پولیس کو فون کریں۔,polīs ko fon kareñ.,Call the police.
+271,غیر,ġair,adj,"other, foreign; non-, un-",وہ غیر ملکی ہے۔,vo ġair mulkī hai.,He's a foreigner.
+272,غلطی,ġaltī,noun,mistake,معاف کیجیے، میری غلطی ہے۔,"māf kījiye, merī ġaltī hai.","Sorry, my mistake."
+273,غلط,ġalat,adj,wrong,یہ نمبر غلط ہے۔,ye nambar ġalat hai.,This number is wrong.
+274,آسان,āsān,adj,easy,یہ کام آسان ہے۔,ye kām āsān hai.,This job is easy.
+275,مکمل,mukammal,adj,complete,میرا کورس مکمل ہو گیا۔,merā kors mukammal ho gayā.,My course is finished.
+276,آنکھیں,āñkheñ,noun,"eyes (āñkh, eye)",میری آنکھیں تھک گئی ہیں۔,merī āñkheñ thak gaī haiñ.,My eyes are tired.
+277,خاندان,xāndān,noun,family,میرا خاندان بڑا ہے۔,merā xāndān baṛā hai.,I have a big family.
+278,واضح,vāzeh,adj,clear,بات بالکل واضح ہے۔,bāt bilkul vāzeh hai.,It's perfectly clear.
+279,بے,be,part,"without, un- (prefix)",وہ بے فکر ہے۔,vo be fikr hai.,He's carefree.
+280,مقصد,maqsad,noun,"aim, purpose",آپ کا مقصد کیا ہے؟,āp kā maqsad kyā hai?,What's your goal?
+281,امید,ummīd,noun,hope,امید ہے آپ ٹھیک ہیں۔,ummīd hai āp ṭhīk haiñ.,I hope you're well.
+282,مزید,mazīd,adj,"more, further",کیا آپ کو مزید چاہیے؟,kyā āp ko mazīd chāhiye?,Would you like more?
+283,جواب,javāb,noun,"answer, reply",اس نے جواب نہیں دیا۔,us ne javāb nahīñ diyā.,He didn't reply.
+284,حقیقی,haqīqī,adj,"real, actual",یہ حقیقی کہانی ہے۔,ye haqīqī kahānī hai.,This is a true story.
+285,اوپر,ūpar,adv,"up, above, upstairs",میرا کمرہ اوپر ہے۔,merā kamrā ūpar hai.,My room is upstairs.
+286,عورت,aurat,noun,woman,وہ عورت میری خالہ ہیں۔,vo aurat merī xālā haiñ.,That woman is my aunt.
+287,پیدا,paidā,adj,"born, produced (paidā honā, to be born)",میں کیلیفورنیا میں پیدا ہوا۔,maiñ kailīforniyā meñ paidā huā.,I was born in California.
+288,آرام,ārām,noun,"rest, comfort",آپ آرام کیجیے۔,āp ārām kījiye.,You get some rest.
+289,حق,haq,noun,"right, claim; truth",یہ آپ کا حق ہے۔,ye āp kā haq hai.,That's your right.
+290,معلومات,mālūmāt,noun,information,یہاں معلومات کہاں ملتی ہیں؟,yahāñ mālūmāt kahāñ miltī haiñ?,Where can I get information here?
+291,دونوں,donoñ,pron,both,ہم دونوں جائیں گے۔,ham donoñ jāeñ ge.,We'll both go.
+292,دیر,der,noun,"delay, a while (der honā, to be late)",مجھے دیر ہو گئی۔,mujhe der ho gaī.,I'm late.
+293,افسوس,afsos,noun,"regret, sorrow (afsos hai, I'm sorry)",یہ سن کر بہت افسوس ہوا۔,ye sun kar bahut afsos huā.,I'm very sorry to hear that.
+294,قریب,qarīb,adj,"near, close (ke qarīb)",کیا یہاں قریب کوئی ہوٹل ہے؟,kyā yahāñ qarīb koī hoṭal hai?,Is there a hotel nearby?
+295,جھوٹ,jhūṭ,noun,lie,جھوٹ مت بولو۔,jhūṭ mat bolo.,Don't lie.
+296,اتارنا,utārnā,verb,"take off, take down (utār)",جوتے اتارنا ضروری ہے؟,jūte utārnā zarūrī hai?,Do I need to take off my shoes?
+297,خلاف,xilāf,prep,against (ke xilāf),میں اس کے خلاف نہیں ہوں۔,maiñ is ke xilāf nahīñ hūñ.,I'm not against it.
+298,گھنٹہ,ghanṭā,noun,"hour (ghanṭe, hours)",دو گھنٹے لگیں گے۔,do ghanṭe lageñ ge.,It'll take two hours.
+299,مرد,mard,noun,"man (mardoñ, men, before a postposition)",یہ دروازہ مردوں کے لیے ہے۔,ye darvāzā mardoñ ke liye hai.,This door is for men.
+300,چار,chār,num,four,ہم چار لوگ ہیں۔,ham chār log haiñ.,There are four of us.
+301,سانس,sāñs,noun,breath,گہری سانس لیں۔,gahrī sāñs leñ.,Take a deep breath.
+302,دادی,dādī,noun,grandmother (father's mother),دادی جان، آپ کیسی ہیں؟,"dādī jān, āp kaisī haiñ?","Grandma, how are you?"
+303,معذرت,māzrat,noun,apology; sorry (polite),معذرت، مجھے دیر ہو گئی۔,"māzrat, mujhe der ho gaī.","Sorry, I'm late."
+304,یار,yār,noun,"buddy, man (among friends)",یار، بہت مزہ آیا!,"yār, bahut mazā āyā!","Man, that was so much fun!"
+305,ابو,abbū,noun,dad,ابو گھر پر ہیں۔,abbū ghar par haiñ.,Dad is at home.
+306,کھو,kho,verb,"lose, get lost (khonā)",میرا بٹوا کھو گیا۔,merā baṭuā kho gayā.,I lost my wallet.
+307,سامنے,sāmne,adv,"in front, opposite (ke sāmne)",ہوٹل اسٹیشن کے سامنے ہے۔,hoṭal isṭeshan ke sāmne hai.,The hotel is opposite the station.
+308,کار,kār,noun,car,آپ کی کار بہت اچھی ہے۔,āp kī kār bahut achchhī hai.,Your car is really nice.
+309,اصل,asl,adj,"real, original (asl meñ, actually)",اصل میں بات یہ ہے۔,asl meñ bāt ye hai.,"Actually, here's the thing."
+310,ثابت,sābit,adj,"proven (sābit karnā, to prove)",یہ ثابت ہو گیا۔,ye sābit ho gayā.,That's been proven.
+311,خون,xūn,noun,blood,اس کی ناک سے خون نکل رہا ہے۔,us kī nāk se xūn nikal rahā hai.,His nose is bleeding.
+312,امتحان,imtihān,noun,"exam, test",کل میرا امتحان ہے۔,kal merā imtihān hai.,I have an exam tomorrow.
+313,پرواہ,parvāh,noun,"care, concern (parvāh nahīñ, don't care)",مجھے پرواہ نہیں۔,mujhe parvāh nahīñ.,I don't care.
+314,امریکی,amrīkī,adj,American,میں امریکی ہوں۔,maiñ amrīkī hūñ.,I'm American.
+315,اجازت,ijāzat,noun,permission; leave to go,اب اجازت دیجیے۔,ab ijāzat dījiye.,I'll take my leave now.
+316,فکر,fikr,noun,"worry, concern",مجھے تمہاری فکر ہے۔,mujhe tumhārī fikr hai.,I'm worried about you.
+317,گر,gir,verb,fall (girnā),وہ سیڑھیوں سے گر گیا۔,vo sīṛhiyoñ se gir gayā.,He fell down the stairs.
+318,کال,kāl,noun,call (on the phone),آپ کی کال آئی تھی۔,āp kī kāl āī thī.,You had a call.
+319,مگر,magar,conj,but,اچھا ہے مگر چھوٹا ہے۔,achchhā hai magar chhoṭā hai.,It's nice but small.
+320,اسی,isī,pron,"this very, the same (is + hī)",میں اسی گلی میں رہتا ہوں۔,maiñ isī galī meñ rahtā hūñ.,I live on this very street.
+321,ہفتہ,haftā,noun,"week; Saturday (hafte, weeks)",یہ ہفتہ بہت مصروف تھا۔,ye haftā bahut masrūf thā.,This week was very busy.
+322,تباہ,tabāh,adj,"ruined, destroyed",بارش نے سب تباہ کر دیا۔,bārish ne sab tabāh kar diyā.,The rain ruined everything.
+323,عظیم,azīm,adj,"great, grand",وہ ایک عظیم شاعر تھے۔,vo ek azīm shāir the.,He was a great poet.
+324,لہذا,lihāzā,conj,"therefore, so (formal)",بارش ہے، لہذا ہم گھر پر ہیں۔,"bārish hai, lihāzā ham ghar par haiñ.","It's raining, so we're at home."
+325,خاص,xās,adj,"special, particular",آج کوئی خاص بات ہے؟,āj koī xās bāt hai?,Is something special happening today?
+326,گزشتہ,guzishtā,adj,"last, past (formal)",گزشتہ ہفتے بہت بارش ہوئی۔,guzishtā hafte bahut bārish huī.,It rained a lot last week.
+327,موت,maut,noun,death,موت سب کو آتی ہے۔,maut sab ko ātī hai.,Death comes to everyone.
+328,منصوبہ,mansūbā,noun,"plan, project",ہمارا منصوبہ کیا ہے؟,hamārā mansūbā kyā hai?,What's our plan?
+329,معافی,māfī,noun,"forgiveness, apology",میں معافی چاہتا ہوں۔,maiñ māfī chāhtā hūñ.,I apologize.
+330,ادا,adā,noun,"payment; grace (adā karnā, to pay)",میں بل ادا کروں گا۔,maiñ bil adā karūñ gā.,I'll pay the bill.
+331,کھڑے,khaṛe,adj,"standing (khaṛā, khaṛī)",آپ کیوں کھڑے ہیں؟ بیٹھیے۔,āp kyoñ khaṛe haiñ? baiṭhiye.,Why are you standing? Please sit.
+332,صاف,sāf,adj,"clean, clear",کمرہ صاف ہے۔,kamrā sāf hai.,The room is clean.
+333,لائن,lāin,noun,"line, queue",لائن بہت لمبی ہے۔,lāin bahut lambī hai.,The line is very long.
+334,ہوائی,havāī,adj,"air, by air (havāī jahāz, airplane)",ہوائی اڈہ کتنی دور ہے؟,havāī aḍḍā kitnī dūr hai?,How far is the airport?
+335,درست,durust,adj,"correct, right",آپ درست کہہ رہے ہیں۔,āp durust kah rahe haiñ.,You're right.
+336,توجہ,tavajjoh,noun,attention,ذرا توجہ دیجیے۔,zarā tavajjoh dījiye.,Please pay attention.
+337,حکومت,hukūmat,noun,government,حکومت نے نیا قانون بنایا۔,hukūmat ne nayā qānūn banāyā.,The government made a new law.
+338,دل,dil,noun,heart,میرا دل نہیں چاہ رہا۔,merā dil nahīñ chāh rahā.,I don't feel like it.
+339,باقی,bāqī,adj,"remaining, the rest",باقی کل کریں گے۔,bāqī kal kareñ ge.,We'll do the rest tomorrow.
+340,لمحہ,lamhā,noun,"moment (lamhe, moments)",ایک لمحہ، پلیز۔,"ek lamhā, plīz.","One moment, please."
+341,کمپیوٹر,kampyūṭar,noun,computer,میرا کمپیوٹر خراب ہے۔,merā kampyūṭar xarāb hai.,My computer is broken.
+342,تعلق,taalluq,noun,"connection, relation (se taalluq, to be from)",میرا تعلق کیلیفورنیا سے ہے۔,merā taalluq kailīforniyā se hai.,I'm from California.
+343,زبان,zabān,noun,language; tongue,اردو ایک خوبصورت زبان ہے۔,urdū ek xūbsūrat zabān hai.,Urdu is a beautiful language.
+344,فوری,faurī,adj,"immediate, urgent",مجھے فوری مدد چاہیے۔,mujhe faurī madad chāhiye.,I need help right away.
+345,چوری,chorī,noun,"theft (chorī honā, to be stolen)",میرا فون چوری ہو گیا۔,merā fon chorī ho gayā.,My phone was stolen.
+346,مذاق,mazāq,noun,"joke, fun",میں مذاق کر رہا ہوں۔,maiñ mazāq kar rahā hūñ.,I'm joking.
+347,شادی,shādī,noun,"wedding, marriage",ان کی شادی اگلے مہینے ہے۔,un kī shādī agle mahīne hai.,Their wedding is next month.
+348,ہوشیار,hoshiyār,adj,clever; careful,سڑک پر ہوشیار رہنا۔,saṛak par hoshiyār rahnā.,Be careful on the road.
+349,جلد,jald,adv,soon,جلد ملیں گے۔,jald mileñ ge.,See you soon.
+350,حل,hal,noun,solution,اس کا کوئی حل ہے؟,is kā koī hal hai?,Is there a solution to this?
+351,ناممکن,nāmumkin,adj,impossible,یہ ناممکن ہے۔,ye nāmumkin hai.,That's impossible.
+352,بینک,baiñk,noun,bank,بینک کتنے بجے کھلتا ہے؟,baiñk kitne baje khultā hai?,What time does the bank open?
+353,سو,sau,num,"hundred; also so, sleep (sonā)",یہ سو روپے کا ہے۔,ye sau rupaye kā hai.,It's a hundred rupees.
+354,کمرہ,kamrā,noun,"room (kamre, rooms or before a postposition)",آپ کا کمرہ تیار ہے۔,āp kā kamrā tayyār hai.,Your room is ready.
+355,خوشی,xushī,noun,"happiness, joy",بڑی خوشی کی بات ہے!,baṛī xushī kī bāt hai!,That's great news!
+356,خطرہ,xatrā,noun,"danger, risk",یہاں کوئی خطرہ نہیں۔,yahāñ koī xatrā nahīñ.,There's no danger here.
+357,کھولنے,kholne,verb,"open (kholnā; kholo, khol)",کھڑکی کھول دیں۔,khiṛkī khol deñ.,Open the window.
+358,تاکہ,tāki,conj,so that,جلدی چلو تاکہ ٹرین نہ چھوٹے۔,jaldī chalo tāki ṭren na chhūṭe.,Hurry so we don't miss the train.
+359,دھوکہ,dhokā,noun,"trick, deceit (dhokā denā, to cheat)",اس نے مجھے دھوکہ دیا۔,us ne mujhe dhokā diyā.,He cheated me.
+360,بہترین,behtarīn,adj,"best, excellent",یہ شہر کا بہترین ہوٹل ہے۔,ye shahr kā behtarīn hoṭal hai.,This is the best hotel in town.
+361,والدین,vālidain,noun,parents,میرے والدین کیلیفورنیا میں رہتے ہیں۔,mere vālidain kailīforniyā meñ rahte haiñ.,My parents live in California.
+362,لفظ,lafz,noun,word (plural alfāz),اس لفظ کا مطلب کیا ہے؟,is lafz kā matlab kyā hai?,What does this word mean?
+363,معمولی,māmūlī,adj,"minor, ordinary",یہ معمولی بات ہے۔,ye māmūlī bāt hai.,It's no big deal.
+364,تاریخ,tārīx,noun,date; history,آج کیا تاریخ ہے؟,āj kyā tārīx hai?,What's the date today?
+365,کھیل,khel,noun,"game, sport; play (khelnā)",آپ کو کون سا کھیل پسند ہے؟,āp ko kaun sā khel pasand hai?,Which sport do you like?
+366,ریکارڈ,rikārḍ,noun,"record (rikārḍ karnā, to record)",کیا میں یہ ریکارڈ کر لوں؟,kyā maiñ ye rikārḍ kar lūñ?,May I record this?
+367,یہیں,yahīñ,adv,right here,میں یہیں انتظار کروں گا۔,maiñ yahīñ intizār karūñ gā.,I'll wait right here.
+368,تقریباً,taqrīban,adv,"about, almost",تقریباً دس منٹ لگیں گے۔,taqrīban das minaṭ lageñ ge.,It'll take about ten minutes.
+369,جیت,jīt,verb,"win (jītnā); also noun, victory",ہماری ٹیم جیت گئی!,hamārī ṭīm jīt gaī!,Our team won!
+370,جوتا,jūtā,noun,"shoe (jūte, shoes)",یہ جوتا کتنے کا ہے؟,ye jūtā kitne kā hai?,How much is this shoe?
+371,جہاز,jahāz,noun,ship; plane (havāī jahāz),جہاز وقت پر ہے۔,jahāz vaqt par hai.,The plane is on time.
+372,پیغام,paiġām,noun,message,ان کے لیے کوئی پیغام ہے؟,un ke liye koī paiġām hai?,Is there a message for him?
+373,مشکل,mushkil,adj,"difficult; also noun, difficulty",اردو مشکل نہیں ہے۔,urdū mushkil nahīñ hai.,Urdu isn't hard.
+374,گروپ,grūp,noun,group,ہمارا گروپ بڑا ہے۔,hamārā grūp baṛā hai.,Our group is big.
+375,آہ,āh,interj,"ah, ow (pain or relief)",آہ، بہت درد ہے۔,"āh, bahut dard hai.","Ow, it really hurts."
+376,بھول,bhūl,verb,"forget (bhūlnā); also noun, slip",میں بھول گیا۔,maiñ bhūl gayā.,I forgot.
+377,ماہ,māh,noun,month (formal; mahīnā in speech),اگلے ماہ ملاقات ہوگی۔,agle māh mulāqāt hogī.,We'll meet next month.
+378,وہی,vahī,pron,"that very one, the same",یہ وہی آدمی ہے۔,ye vahī ādmī hai.,That's the same man.
+379,صبح,subah,noun,morning,صبح سات بجے ملیں گے۔,subah sāt baje mileñ ge.,We'll meet at seven in the morning.
+380,سیکنڈ,sekanḍ,noun,second,ایک سیکنڈ رکیں۔,ek sekanḍ rukeñ.,Wait a second.
+381,دوران,daurān,prep,during (ke daurān),کھانے کے دوران فون نہیں۔,khāne ke daurān fon nahīñ.,No phones during the meal.
+382,عجیب,ajīb,adj,"strange, weird",یہ بہت عجیب ہے۔,ye bahut ajīb hai.,This is really weird.
+383,حصہ,hissā,noun,"part, share",یہ آپ کا حصہ ہے۔,ye āp kā hissā hai.,This is your share.
+384,ظاہر,zāhir,adj,"evident (zāhir hai, obviously)",ظاہر ہے، میں آؤں گا۔,"zāhir hai, maiñ āūñ gā.",Obviously I'll come.
+385,بیوی,bīvī,noun,wife,ان کی بیوی ڈاکٹر ہیں۔,un kī bīvī ḍākṭar haiñ.,His wife is a doctor.
+386,پرواز,parvāz,noun,flight,پرواز کتنے بجے ہے؟,parvāz kitne baje hai?,What time is the flight?
+387,الوداع,alvidā,interj,"farewell, goodbye",الوداع، پھر ملیں گے۔,"alvidā, phir mileñ ge.","Goodbye, see you again."
+388,داخل,dāxil,adj,"entered (dāxil honā, to enter)",اندر داخل ہونا منع ہے۔,andar dāxil honā manā hai.,No entry.
+389,عام,ām,adj,"common, ordinary (ām taur par, usually)",یہ عام بات ہے۔,ye ām bāt hai.,That's normal.
+390,فیصلہ,faislā,noun,decision,آپ کا کیا فیصلہ ہے؟,āp kā kyā faislā hai?,What's your decision?
+391,پیش,pesh,adj,"presented (pesh karnā, to offer)",مہمانوں کو چائے پیش کریں۔,mehmānoñ ko chāy pesh kareñ.,Offer the guests tea.
+392,ذرا,zarā,adv,a little; just (softens a request),ذرا نمک دینا۔,zarā namak denā.,"Pass the salt, please."
+393,عمل,amal,noun,"action, practice",باتیں کم، عمل زیادہ۔,"bāteñ kam, amal zyādā.","Less talk, more action."
+394,مٹی,miṭṭī,noun,"soil, dust, mud",جوتوں پر مٹی لگی ہے۔,jūtoñ par miṭṭī lagī hai.,There's mud on the shoes.
+395,چند,chand,adj,a few,چند منٹ انتظار کریں۔,chand minaṭ intizār kareñ.,Wait a few minutes.
+396,اکیلے,akele,adv,"alone (akelā, akelī)",وہ اکیلے سفر کر رہی ہے۔,vo akele safar kar rahī hai.,She's traveling alone.
+397,ٹیم,ṭīm,noun,team,ہماری ٹیم آج کھیل رہی ہے۔,hamārī ṭīm āj khel rahī hai.,Our team is playing today.
+398,کمپنی,kampanī,noun,company,میں ایک چھوٹی کمپنی میں کام کرتا ہوں۔,maiñ ek chhoṭī kampanī meñ kām kartā hūñ.,I work at a small company.
+399,پہنچ,pahuñch,verb,"arrive, reach (pahuñchnā)",میں پہنچ گیا ہوں۔,maiñ pahuñch gayā hūñ.,I've arrived.
+400,باپ,bāp,noun,father,جیسا باپ، ویسا بیٹا۔,"jaisā bāp, vaisā beṭā.","Like father, like son."
+401,طاقت,tāqat,noun,"strength, power",مجھ میں طاقت نہیں ہے۔,mujh meñ tāqat nahīñ hai.,I have no strength left.
+402,ملین,milyan,num,million,شہر میں دو ملین لوگ رہتے ہیں۔,shahr meñ do milyan log rahte haiñ.,Two million people live in the city.
+403,تعمیر,tāmīr,noun,"construction (tāmīr karnā, to build)",یہاں نیا پل تعمیر ہو رہا ہے۔,yahāñ nayā pul tāmīr ho rahā hai.,A new bridge is being built here.
+404,خبر,xabar,noun,news,آج کی تازہ خبر کیا ہے؟,āj kī tāzā xabar kyā hai?,What's the latest news today?
+405,حکم,hukm,noun,"order, command",جو حکم، جناب۔,"jo hukm, janāb.","As you say, sir."
+406,لڑنے,laṛne,verb,"fight, argue (laṛnā; laṛ)",لڑنے کی کیا ضرورت ہے؟,laṛne kī kyā zarūrat hai?,What's the point of fighting?
+407,ساری,sārī,adj,"all, whole (sārā, sāre)",ساری رات بارش ہوئی۔,sārī rāt bārish huī.,It rained all night.
+408,ویڈیو,vīḍiyo,noun,video,یہ ویڈیو دیکھو۔,ye vīḍiyo dekho.,Watch this video.
+409,سودا,saudā,noun,"deal; groceries, shopping",یہ اچھا سودا ہے۔,ye achchhā saudā hai.,It's a good deal.
+410,سفر,safar,noun,"journey, trip, travel",آپ کا سفر کیسا رہا؟,āp kā safar kaisā rahā?,How was your trip?
+411,رابطہ,rābitā,noun,"contact (rābitā karnā, to get in touch)",مجھ سے رابطہ کریں۔,mujh se rābitā kareñ.,Get in touch with me.
+412,مردہ,murdā,adj,dead,یہ پودا مردہ لگتا ہے۔,ye paudā murdā lagtā hai.,This plant looks dead.
+413,ذمہ,zimma,noun,"charge, responsibility (zimmedār, responsible)",یہ کس کی ذمہ داری ہے؟,ye kis kī zimma dārī hai?,Whose responsibility is this?
+414,شامل,shāmil,adj,"included (shāmil honā, to join)",کیا ناشتہ شامل ہے؟,kyā nāshtā shāmil hai?,Is breakfast included?
+415,قبول,qabūl,adj,"accepted (qabūl karnā, to accept)",میری معافی قبول کریں۔,merī māfī qabūl kareñ.,Please accept my apology.
+416,مرکزی,markazī,adj,"central, main",مرکزی بازار کہاں ہے؟,markazī bāzār kahāñ hai?,Where's the main market?
+417,آگ,āg,noun,fire,آگ لگ گئی!,āg lag gaī!,There's a fire!
+418,دیوار,dīvār,noun,wall,تصویر دیوار پر لگا دو۔,tasvīr dīvār par lagā do.,Hang the picture on the wall.
+419,موقع,mauqā,noun,"chance, opportunity",یہ اچھا موقع ہے۔,ye achchhā mauqā hai.,This is a good chance.
+420,نکال,nikāl,verb,"take out, remove (nikālnā)",جیب سے فون نکال لو۔,jeb se fon nikāl lo.,Take the phone out of your pocket.
+421,پلیز,plīz,interj,please,پلیز، ایک منٹ رکیں۔,"plīz, ek minaṭ rukeñ.",Please wait a minute.
+422,مقابلہ,muqāblā,noun,"contest (ke muqāble meñ, compared to)",کل گانے کا مقابلہ ہے۔,kal gāne kā muqāblā hai.,There's a singing contest tomorrow.
+423,احساس,ehsās,noun,"feeling, realization",مجھے احساس ہے۔,mujhe ehsās hai.,I realize that.
+424,جاری,jārī,adj,"ongoing (jārī rakhnā, to continue)",بات جاری رکھیں۔,bāt jārī rakheñ.,Please go on.
+425,ڈر,ḍar,noun,"fear (ḍar lagnā, to be scared)",مجھے کتوں سے ڈر لگتا ہے۔,mujhe kuttoñ se ḍar lagtā hai.,I'm scared of dogs.
+426,کب,kab,adv,when (question),آپ کب آئیں گے؟,āp kab āeñ ge?,When will you come?
+427,انٹرنیٹ,inṭarneṭ,noun,internet,یہاں انٹرنیٹ ہے؟,yahāñ inṭarneṭ hai?,Is there internet here?
+428,اگرچہ,agarchi,conj,although,اگرچہ دیر ہو گئی، ہم پہنچ گئے۔,"agarchi der ho gaī, ham pahuñch gaye.","Although it got late, we made it."
+429,کارڈ,kārḍ,noun,card,کیا آپ کارڈ لیتے ہیں؟,kyā āp kārḍ lete haiñ?,Do you take cards?
+430,سروس,sarvis,noun,service,یہاں کی سروس بہت اچھی ہے۔,yahāñ kī sarvis bahut achchhī hai.,The service here is very good.
+431,پرسکون,pursukūn,adj,"calm, peaceful",یہ جگہ بہت پرسکون ہے۔,ye jagah bahut pursukūn hai.,This place is very peaceful.
+432,حقیقت,haqīqat,noun,"reality, truth (haqīqat meñ, in fact)",حقیقت یہ ہے کہ میں بھول گیا۔,haqīqat ye hai ki maiñ bhūl gayā.,"The truth is, I forgot."
+433,بال,bāl,noun,hair,آپ کے بال بہت اچھے ہیں۔,āp ke bāl bahut achchhe haiñ.,Your hair looks great.
+434,ہدایات,hidāyāt,noun,instructions (singular hidāyat),ہدایات غور سے پڑھیں۔,hidāyāt ġaur se paṛheñ.,Read the instructions carefully.
+435,قیادت,qiyādat,noun,leadership,ان کی قیادت میں ٹیم جیتی۔,un kī qiyādat meñ ṭīm jītī.,The team won under her leadership.
+436,نوجوان,naujavān,noun,young person; young,وہ ایک نوجوان ڈاکٹر ہے۔,vo ek naujavān ḍākṭar hai.,He's a young doctor.
+437,فروخت,faroxt,noun,"sale (faroxt karnā, to sell)",یہ گھر فروخت کے لیے ہے۔,ye ghar faroxt ke liye hai.,This house is for sale.
+438,حال,hāl,noun,"condition, state (kyā hāl hai, how are you)",آپ کا کیا حال ہے؟,āp kā kyā hāl hai?,How are you doing?
+439,ملاقات,mulāqāt,noun,"meeting, visit",آپ سے ملاقات اچھی رہی۔,āp se mulāqāt achchhī rahī.,It was good meeting you.
+440,دستخط,dastxat,noun,signature,یہاں دستخط کریں۔,yahāñ dastxat kareñ.,Sign here.
+441,مضبوط,mazbūt,adj,"strong, sturdy",یہ میز بہت مضبوط ہے۔,ye mez bahut mazbūt hai.,This table is very sturdy.
+442,نقصان,nuqsān,noun,"loss, harm, damage",کوئی نقصان نہیں ہوا۔,koī nuqsān nahīñ huā.,No harm done.
+443,تصویر,tasvīr,noun,"picture, photo",کیا میں تصویر لے سکتا ہوں؟,kyā maiñ tasvīr le saktā hūñ?,May I take a picture?
+444,بیگ,baig,noun,bag,میرا بیگ کہاں ہے؟,merā baig kahāñ hai?,Where's my bag?
+445,سامنا,sāmnā,noun,"facing (sāmnā karnā, to face)",ہمیں اس کا سامنا کرنا ہوگا۔,hameñ is kā sāmnā karnā hogā.,We'll have to face it.
+446,میل,mīl,noun,mile; also mail (ī mel),یہاں سے دو میل دور ہے۔,yahāñ se do mīl dūr hai.,It's two miles from here.
+447,دس,das,num,ten,دس روپے کم کر دیں۔,das rupaye kam kar deñ.,Take ten rupees off.
+448,بھر,bhar,adv,"full, all through (din bhar, all day)",میں دن بھر مصروف تھا۔,maiñ din bhar masrūf thā.,I was busy all day.
+449,ممکن,mumkin,adj,possible,کیا یہ ممکن ہے؟,kyā ye mumkin hai?,Is that possible?
+450,پانی,pānī,noun,water,ٹھنڈا پانی ہے؟,ṭhanḍā pānī hai?,Is there cold water?
+451,سفید,safed,adj,white,مجھے سفید والی قمیض چاہیے۔,mujhe safed vālī qamīz chāhiye.,I'd like the white shirt.
+452,محترم,mohtaram,adj,"respected, dear (formal)",محترم مہمانوں کا شکریہ۔,mohtaram mehmānoñ kā shukriyā.,Thanks to our respected guests.
+453,تیرے,tere,pron,"your (very informal; terā, terī)",تیرا نام کیا ہے؟,terā nām kyā hai?,What's your name? (very informal)
+454,قسمت,qismat,noun,"luck, fate",قسمت اچھی تھی۔,qismat achchhī thī.,We got lucky.
+455,مشین,mashīn,noun,machine,کپڑے دھونے کی مشین خراب ہے۔,kapṛe dhone kī mashīn xarāb hai.,The washing machine is broken.
+456,بکری,bakrī,noun,goat (female),گاؤں میں ہماری ایک بکری ہے۔,gāoñ meñ hamārī ek bakrī hai.,We have a goat in the village.
+457,جمع,jama,adj,"gathered (jama karnā, to collect)",سب لوگ یہاں جمع ہوں۔,sab log yahāñ jama hoñ.,Everyone gather here.
+458,چیک,chek,noun,"check (chek karnā, to check)",ذرا چیک کر لیں۔,zarā chek kar leñ.,Please check it.
+459,امن,aman,noun,peace,ہم سب امن چاہتے ہیں۔,ham sab aman chāhte haiñ.,We all want peace.
+460,ضرور,zarūr,adv,"of course, definitely",ضرور آئیے گا۔,zarūr āiye gā.,Please do come.
+461,چھ,chhe,num,six,ہم چھ بجے نکلیں گے۔,ham chhe baje nikleñ ge.,We'll leave at six.
+462,مطابق,mutābiq,prep,according to (ke mutābiq),آپ کے مطابق کیا بہتر ہے؟,āp ke mutābiq kyā behtar hai?,"In your view, what's better?"
+463,آزاد,āzād,adj,"free, independent",اب میں آزاد ہوں۔,ab maiñ āzād hūñ.,I'm free now.
+464,پیار,pyār,noun,love,مجھے تم سے پیار ہے۔,mujhe tum se pyār hai.,I love you.
+465,طویل,tavīl,adj,long (formal),یہ ایک طویل سفر تھا۔,ye ek tavīl safar thā.,It was a long journey.
+466,دفعہ,dafā,noun,"time, occurrence (ek dafā, once)",ایک دفعہ اور کوشش کریں۔,ek dafā aur koshish kareñ.,Try one more time.
+467,ریت,ret,noun,sand,جوتوں میں ریت بھر گئی۔,jūtoñ meñ ret bhar gaī.,The shoes are full of sand.
+468,پناہ,panāh,noun,"shelter, refuge",ہم نے درخت کے نیچے پناہ لی۔,ham ne daraxt ke nīche panāh lī.,We took shelter under a tree.
+469,بلایا,bulāyā,verb,"called, invited (bulānā)",اس نے ہمیں کھانے پر بلایا۔,us ne hameñ khāne par bulāyā.,She invited us to dinner.
+470,رنگ,rañg,noun,color,آپ کا پسندیدہ رنگ کیا ہے؟,āp kā pasandīdā rañg kyā hai?,What's your favorite color?
+471,لطف,lutf,noun,"pleasure, enjoyment",ہم نے بہت لطف اٹھایا۔,ham ne bahut lutf uṭhāyā.,We really enjoyed it.
+472,خدمت,xidmat,noun,"service (kyā xidmat karūñ, how can I help)",میں آپ کی کیا خدمت کروں؟,maiñ āp kī kyā xidmat karūñ?,How may I help you?
+473,مشہور,mash-hūr,adj,famous,یہ دکان اپنی چائے کے لیے مشہور ہے۔,ye dukān apnī chāy ke liye mash-hūr hai.,This shop is famous for its tea.
+474,صورت,sūrat,noun,"face, look; situation",اس صورت میں ہم نہیں جائیں گے۔,is sūrat meñ ham nahīñ jāeñ ge.,In that case we won't go.
+475,قدم,qadam,noun,"step, footstep",ایک قدم آگے آئیے۔,ek qadam āge āiye.,Take a step forward.
+476,چلانے,chalāne,verb,"drive, run, operate (chalānā)",گاڑی چلانے میں مزہ آتا ہے۔,gāṛī chalāne meñ mazā ātā hai.,Driving is fun.
+477,ذاتی,zātī,adj,"personal, private",یہ ذاتی سوال ہے۔,ye zātī savāl hai.,That's a personal question.
+478,ثبوت,sabūt,noun,"proof, evidence",آپ کے پاس کیا ثبوت ہے؟,āp ke pās kyā sabūt hai?,What proof do you have?
+479,ریاست,riyāsat,noun,state,کیلیفورنیا ایک بڑی ریاست ہے۔,kailīforniyā ek baṛī riyāsat hai.,California is a big state.
+480,چھو,chhū,verb,touch (chhūnā),اسے مت چھوؤ۔,ise mat chhūo.,Don't touch it.
+481,ناکام,nākām,adj,"unsuccessful, failed",پہلی کوشش ناکام رہی۔,pahlī koshish nākām rahī.,The first try didn't work.
+482,ڈالر,ḍālar,noun,dollar,یہ دس ڈالر کا ہے۔,ye das ḍālar kā hai.,It's ten dollars.
+483,فراہم,farāham,adj,"provided (farāham karnā, to provide)",ہوٹل ناشتہ فراہم کرتا ہے۔,hoṭal nāshtā farāham kartā hai.,The hotel provides breakfast.
+484,فرق,farq,noun,difference,ان دونوں میں کیا فرق ہے؟,in donoñ meñ kyā farq hai?,What's the difference between these two?
+485,نصف,nisf,noun,half (formal; ādhā in speech),نصف گھنٹہ لگے گا۔,nisf ghanṭā lage gā.,It'll take half an hour.
+486,رقم,raqam,noun,"amount, sum of money",کتنی رقم چاہیے؟,kitnī raqam chāhiye?,How much money do you need?
+487,شناخت,shanāxt,noun,"identity, identification",شناخت کے لیے پاسپورٹ دکھائیں۔,shanāxt ke liye pāsporṭ dikhāeñ.,Show your passport for ID.
+488,پایا,pāyā,verb,"found, got (pānā, to find, obtain)",ہم نے اسے گھر پر پایا۔,ham ne use ghar par pāyā.,We found him at home.
+489,شام,shām,noun,evening,شام کو کیا کر رہے ہو؟,shām ko kyā kar rahe ho?,What are you doing this evening?
+490,اقدام,iqdām,noun,"step, measure (formal)",یہ ایک اچھا اقدام ہے۔,ye ek achchhā iqdām hai.,That's a good step.
+491,تیزی,tezī,noun,"speed (tezī se, quickly)",وہ تیزی سے بھاگا۔,vo tezī se bhāgā.,He ran fast.
+492,بائیں,bāeñ,adj,left (bāyāñ),بائیں ہاتھ پر دکان ہے۔,bāeñ hāth par dukān hai.,The shop is on the left.
+493,جسم,jism,noun,body,پورے جسم میں درد ہے۔,pūre jism meñ dard hai.,My whole body aches.
+494,قائم,qāim,adj,"established, standing",یہ دکان سو سال سے قائم ہے۔,ye dukān sau sāl se qāim hai.,This shop has been here a hundred years.
+495,ہمت,himmat,noun,courage,ہمت نہ ہارو۔,himmat na hāro.,Don't lose heart.
+496,قوانین,qavānīn,noun,"laws, rules (singular qānūn)",یہاں کے قوانین سخت ہیں۔,yahāñ ke qavānīn saxt haiñ.,The rules here are strict.
+497,بدل,badal,verb,change (badalnā),موسم بدل رہا ہے۔,mausam badal rahā hai.,The weather is changing.
+498,کئی,kaī,adj,"several, many",کئی سال ہو گئے۔,kaī sāl ho gaye.,It's been several years.
+499,چوٹ,choṭ,noun,"injury, hurt (choṭ lagnā, to get hurt)",کیا آپ کو چوٹ لگی؟,kyā āp ko choṭ lagī?,Did you get hurt?
+500,درخواست,darxāst,noun,"request, application",میری ایک درخواست ہے۔,merī ek darxāst hai.,I have a request.

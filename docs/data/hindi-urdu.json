@@ -1,0 +1,1229 @@
+{
+ "language": "hindi-urdu",
+ "label": "Hindi-Urdu",
+ "bcp47": "ur-PK",
+ "resources": [
+  {
+   "label": "A Door Into Hindi - free 24-unit course, Hindi and Urdu subtitles",
+   "url": "https://tajhindi.unc.edu",
+   "kind": "listening"
+  },
+  {
+   "label": "UT Austin open Hindi textbooks (Creative Commons)",
+   "url": "https://hindi.la.utexas.edu/resources/textbooks/",
+   "kind": "reading"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Colloquial Urdu (2nd ed.) - Bhatia and Koul",
+  "free": "FSI Hindi Active Introduction"
+ },
+ "dir": "rtl",
+ "fsiHours": 1760,
+ "target": "B2",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello.",
+   "target": "السلام علیکم۔",
+   "topic": "greetings",
+   "roman": "assalāmu alaikum.",
+   "audio": "audio/hindi-urdu/t-1.mp3",
+   "promptAudio": "audio/hindi-urdu/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "How are you?",
+   "target": "آپ کیسے ہیں؟",
+   "topic": "greetings",
+   "roman": "āp kaise haiñ?",
+   "audio": "audio/hindi-urdu/t-2.mp3",
+   "promptAudio": "audio/hindi-urdu/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "I'm fine, thanks. And you?",
+   "target": "میں ٹھیک ہوں، شکریہ۔ آپ سنائیں؟",
+   "topic": "greetings",
+   "roman": "maiñ ṭhīk hūñ, shukriyā. āp sunāeñ?",
+   "audio": "audio/hindi-urdu/t-3.mp3",
+   "promptAudio": "audio/hindi-urdu/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Nice to meet you.",
+   "target": "آپ سے مل کر خوشی ہوئی۔",
+   "topic": "greetings",
+   "roman": "āp se mil kar xushī huī.",
+   "audio": "audio/hindi-urdu/t-4.mp3",
+   "promptAudio": "audio/hindi-urdu/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "What's your name?",
+   "target": "آپ کا نام کیا ہے؟",
+   "topic": "greetings",
+   "roman": "āp kā nām kyā hai?",
+   "audio": "audio/hindi-urdu/t-5.mp3",
+   "promptAudio": "audio/hindi-urdu/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "How's it going?",
+   "target": "کیا حال ہے؟",
+   "topic": "greetings",
+   "roman": "kyā hāl hai?",
+   "audio": "audio/hindi-urdu/t-6.mp3",
+   "promptAudio": "audio/hindi-urdu/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Sorry I'm late.",
+   "target": "معاف کیجیے، دیر ہو گئی۔",
+   "topic": "greetings",
+   "roman": "māf kījiye, der ho gaī.",
+   "audio": "audio/hindi-urdu/t-7.mp3",
+   "promptAudio": "audio/hindi-urdu/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Long time no see!",
+   "target": "بہت دنوں بعد ملے!",
+   "topic": "greetings",
+   "roman": "bahut dinoñ bād mile!",
+   "audio": "audio/hindi-urdu/t-8.mp3",
+   "promptAudio": "audio/hindi-urdu/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "How is everyone at home?",
+   "target": "گھر میں سب کیسے ہیں؟",
+   "topic": "greetings",
+   "roman": "ghar meñ sab kaise haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-9.mp3",
+   "promptAudio": "audio/hindi-urdu/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Bye, see you again.",
+   "target": "خدا حافظ، پھر ملیں گے۔",
+   "topic": "greetings",
+   "roman": "xudā hāfiz, phir mileñ ge.",
+   "audio": "audio/hindi-urdu/t-10.mp3",
+   "promptAudio": "audio/hindi-urdu/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak a little slower.",
+   "target": "ذرا آہستہ بولیے۔",
+   "topic": "learning",
+   "roman": "zarā āhistā boliye.",
+   "audio": "audio/hindi-urdu/t-11.mp3",
+   "promptAudio": "audio/hindi-urdu/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that again?",
+   "target": "ایک بار پھر کہیے؟",
+   "topic": "learning",
+   "roman": "ek bār phir kahiye?",
+   "audio": "audio/hindi-urdu/t-12.mp3",
+   "promptAudio": "audio/hindi-urdu/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this mean?",
+   "target": "اس کا کیا مطلب ہے؟",
+   "topic": "learning",
+   "roman": "is kā kyā matlab hai?",
+   "audio": "audio/hindi-urdu/t-13.mp3",
+   "promptAudio": "audio/hindi-urdu/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "What do you call this in Urdu?",
+   "target": "اسے اردو میں کیا کہتے ہیں؟",
+   "topic": "learning",
+   "roman": "ise urdū meñ kyā kahte haiñ?",
+   "audio": "audio/hindi-urdu/t-14.mp3",
+   "promptAudio": "audio/hindi-urdu/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Urdu.",
+   "target": "میں اردو سیکھ رہا ہوں۔",
+   "topic": "learning",
+   "roman": "maiñ urdū sīkh rahā hūñ.",
+   "audio": "audio/hindi-urdu/t-15.mp3",
+   "promptAudio": "audio/hindi-urdu/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I'm learning so I can talk with you.",
+   "target": "میں آپ سے بات کرنے کے لیے سیکھ رہا ہوں۔",
+   "topic": "learning",
+   "roman": "maiñ āp se bāt karne ke liye sīkh rahā hūñ.",
+   "audio": "audio/hindi-urdu/t-16.mp3",
+   "promptAudio": "audio/hindi-urdu/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "If I say something wrong, please tell me.",
+   "target": "اگر میں غلط بولوں تو بتائیے گا۔",
+   "topic": "learning",
+   "roman": "agar maiñ ġalat bolūñ to batāiye gā.",
+   "audio": "audio/hindi-urdu/t-17.mp3",
+   "promptAudio": "audio/hindi-urdu/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I didn't understand.",
+   "target": "میری سمجھ میں نہیں آیا۔",
+   "topic": "learning",
+   "roman": "merī samajh meñ nahīñ āyā.",
+   "audio": "audio/hindi-urdu/t-18.mp3",
+   "promptAudio": "audio/hindi-urdu/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Do you speak English?",
+   "target": "کیا آپ انگریزی بولتے ہیں؟",
+   "topic": "learning",
+   "roman": "kyā āp angrezī bolte haiñ?",
+   "audio": "audio/hindi-urdu/t-19.mp3",
+   "promptAudio": "audio/hindi-urdu/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "Which languages do you speak?",
+   "target": "آپ کو کون کون سی زبانیں آتی ہیں؟",
+   "topic": "learning",
+   "roman": "āp ko kaun kaun sī zabāneñ ātī haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-20.mp3",
+   "promptAudio": "audio/hindi-urdu/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "My name is Josh.",
+   "target": "میرا نام جوش ہے۔",
+   "topic": "about-me",
+   "roman": "merā nām josh hai.",
+   "audio": "audio/hindi-urdu/t-21.mp3",
+   "promptAudio": "audio/hindi-urdu/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I'm from California.",
+   "target": "میں کیلیفورنیا سے ہوں۔",
+   "topic": "about-me",
+   "roman": "maiñ kailīforniyā se hūñ.",
+   "audio": "audio/hindi-urdu/t-22.mp3",
+   "promptAudio": "audio/hindi-urdu/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I study computer science.",
+   "target": "میں کمپیوٹر سائنس پڑھتا ہوں۔",
+   "topic": "about-me",
+   "roman": "maiñ kampyūṭar sāins paṛhtā hūñ.",
+   "audio": "audio/hindi-urdu/t-23.mp3",
+   "promptAudio": "audio/hindi-urdu/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I speak a little Farsi.",
+   "target": "میں تھوڑی سی فارسی بولتا ہوں۔",
+   "topic": "about-me",
+   "roman": "maiñ thoṛī sī fārsī boltā hūñ.",
+   "audio": "audio/hindi-urdu/t-24.mp3",
+   "promptAudio": "audio/hindi-urdu/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I like reading books.",
+   "target": "مجھے کتابیں پڑھنا پسند ہے۔",
+   "topic": "about-me",
+   "roman": "mujhe kitābeñ paṛhnā pasand hai.",
+   "audio": "audio/hindi-urdu/t-25.mp3",
+   "promptAudio": "audio/hindi-urdu/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "On my day off I go for a walk.",
+   "target": "میں چھٹی کے دن سیر کو جاتا ہوں۔",
+   "topic": "about-me",
+   "roman": "maiñ chhuṭṭī ke din sair ko jātā hūñ.",
+   "audio": "audio/hindi-urdu/t-26.mp3",
+   "promptAudio": "audio/hindi-urdu/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "Where are you from?",
+   "target": "آپ کہاں سے ہیں؟",
+   "topic": "about-me",
+   "roman": "āp kahāñ se haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-27.mp3",
+   "promptAudio": "audio/hindi-urdu/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Where do you live?",
+   "target": "آپ کہاں رہتے ہیں؟",
+   "topic": "about-me",
+   "roman": "āp kahāñ rahte haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-28.mp3",
+   "promptAudio": "audio/hindi-urdu/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "What do you like to do?",
+   "target": "آپ کو کیا کرنا پسند ہے؟",
+   "topic": "about-me",
+   "roman": "āp ko kyā karnā pasand hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-29.mp3",
+   "promptAudio": "audio/hindi-urdu/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "I really like listening to songs.",
+   "target": "مجھے گانے سننا بہت پسند ہے۔",
+   "topic": "about-me",
+   "roman": "mujhe gāne sunnā bahut pasand hai.",
+   "audio": "audio/hindi-urdu/t-30.mp3",
+   "promptAudio": "audio/hindi-urdu/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm hungry.",
+   "target": "مجھے بھوک لگی ہے۔",
+   "topic": "food",
+   "roman": "mujhe bhūk lagī hai.",
+   "audio": "audio/hindi-urdu/t-31.mp3",
+   "promptAudio": "audio/hindi-urdu/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "This is really tasty.",
+   "target": "یہ بہت مزیدار ہے۔",
+   "topic": "food",
+   "roman": "ye bahut mazedār hai.",
+   "audio": "audio/hindi-urdu/t-32.mp3",
+   "promptAudio": "audio/hindi-urdu/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "Could I have some water?",
+   "target": "تھوڑا پانی مل سکتا ہے؟",
+   "topic": "food",
+   "roman": "thoṛā pānī mil saktā hai?",
+   "audio": "audio/hindi-urdu/t-33.mp3",
+   "promptAudio": "audio/hindi-urdu/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Not too spicy, please.",
+   "target": "زیادہ مرچ نہیں، پلیز۔",
+   "topic": "food",
+   "roman": "zyādā mirch nahīñ, plīz.",
+   "audio": "audio/hindi-urdu/t-34.mp3",
+   "promptAudio": "audio/hindi-urdu/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "What's your favorite food?",
+   "target": "آپ کا پسندیدہ کھانا کیا ہے؟",
+   "topic": "food",
+   "roman": "āp kā pasandīdā khānā kyā hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-35.mp3",
+   "promptAudio": "audio/hindi-urdu/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "How do you make this?",
+   "target": "یہ کیسے بناتے ہیں؟",
+   "topic": "food",
+   "roman": "ye kaise banāte haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-36.mp3",
+   "promptAudio": "audio/hindi-urdu/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "I'd like a cup of tea.",
+   "target": "مجھے ایک کپ چائے چاہیے۔",
+   "topic": "food",
+   "roman": "mujhe ek kap chāy chāhiye.",
+   "audio": "audio/hindi-urdu/t-37.mp3",
+   "promptAudio": "audio/hindi-urdu/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "I'm full, thank you.",
+   "target": "بس، میرا پیٹ بھر گیا، شکریہ۔",
+   "topic": "food",
+   "roman": "bas, merā peṭ bhar gayā, shukriyā.",
+   "audio": "audio/hindi-urdu/t-38.mp3",
+   "promptAudio": "audio/hindi-urdu/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "Where's a good place to eat around here?",
+   "target": "یہاں کھانے کی اچھی جگہ کہاں ہے؟",
+   "topic": "food",
+   "roman": "yahāñ khāne kī achchhī jagah kahāñ hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-39.mp3",
+   "promptAudio": "audio/hindi-urdu/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "Could you bring the bill, please?",
+   "target": "بل لے آئیے، پلیز۔",
+   "topic": "food",
+   "roman": "bil le āiye, plīz.",
+   "audio": "audio/hindi-urdu/t-40.mp3",
+   "promptAudio": "audio/hindi-urdu/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where is the restroom?",
+   "target": "معاف کیجیے، واش روم کہاں ہے؟",
+   "topic": "directions",
+   "roman": "māf kījiye, vāsh rūm kahāñ hai?",
+   "audio": "audio/hindi-urdu/t-41.mp3",
+   "promptAudio": "audio/hindi-urdu/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How do I get to the station?",
+   "target": "اسٹیشن کیسے جاؤں؟",
+   "topic": "directions",
+   "roman": "isṭeshan kaise jāūñ?",
+   "audio": "audio/hindi-urdu/t-42.mp3",
+   "promptAudio": "audio/hindi-urdu/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "کیا یہ یہاں سے دور ہے؟",
+   "topic": "directions",
+   "roman": "kyā ye yahāñ se dūr hai?",
+   "audio": "audio/hindi-urdu/t-43.mp3",
+   "promptAudio": "audio/hindi-urdu/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Go straight.",
+   "target": "سیدھے جائیں۔",
+   "topic": "directions",
+   "roman": "sīdhe jāeñ.",
+   "audio": "audio/hindi-urdu/t-44.mp3",
+   "promptAudio": "audio/hindi-urdu/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Turn left at the next corner.",
+   "target": "اگلے موڑ سے بائیں مڑیں۔",
+   "topic": "directions",
+   "roman": "agle moṛ se bāeñ muṛeñ.",
+   "audio": "audio/hindi-urdu/t-45.mp3",
+   "promptAudio": "audio/hindi-urdu/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "It's near the market.",
+   "target": "یہ بازار کے پاس ہے۔",
+   "topic": "directions",
+   "roman": "ye bāzār ke pās hai.",
+   "audio": "audio/hindi-urdu/t-46.mp3",
+   "promptAudio": "audio/hindi-urdu/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "I'm lost.",
+   "target": "میں راستہ بھول گیا ہوں۔",
+   "topic": "directions",
+   "roman": "maiñ rāstā bhūl gayā hūñ.",
+   "audio": "audio/hindi-urdu/t-47.mp3",
+   "promptAudio": "audio/hindi-urdu/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Can you show me on the map?",
+   "target": "مجھے نقشے پر دکھا سکتے ہیں؟",
+   "topic": "directions",
+   "roman": "mujhe naqshe par dikhā sakte haiñ?",
+   "audio": "audio/hindi-urdu/t-48.mp3",
+   "promptAudio": "audio/hindi-urdu/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "How long does it take on foot?",
+   "target": "پیدل کتنی دیر لگتی ہے؟",
+   "topic": "directions",
+   "roman": "paidal kitnī der lagtī hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-49.mp3",
+   "promptAudio": "audio/hindi-urdu/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "What's the best way to get there?",
+   "target": "وہاں جانے کا سب سے اچھا راستہ کون سا ہے؟",
+   "topic": "directions",
+   "roman": "vahāñ jāne kā sab se achchhā rāstā kaun sā hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-50.mp3",
+   "promptAudio": "audio/hindi-urdu/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "یہ کتنے کا ہے؟",
+   "topic": "shopping",
+   "roman": "ye kitne kā hai?",
+   "audio": "audio/hindi-urdu/t-51.mp3",
+   "promptAudio": "audio/hindi-urdu/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive.",
+   "target": "یہ بہت مہنگا ہے۔",
+   "topic": "shopping",
+   "roman": "ye bahut mahañgā hai.",
+   "audio": "audio/hindi-urdu/t-52.mp3",
+   "promptAudio": "audio/hindi-urdu/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Could you lower the price a bit?",
+   "target": "تھوڑا کم کر دیں؟",
+   "topic": "shopping",
+   "roman": "thoṛā kam kar deñ?",
+   "audio": "audio/hindi-urdu/t-53.mp3",
+   "promptAudio": "audio/hindi-urdu/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "I'm just looking.",
+   "target": "بس دیکھ رہا ہوں۔",
+   "topic": "shopping",
+   "roman": "bas dekh rahā hūñ.",
+   "audio": "audio/hindi-urdu/t-54.mp3",
+   "promptAudio": "audio/hindi-urdu/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Do you have a smaller size?",
+   "target": "کیا اس سے چھوٹا سائز ہے؟",
+   "topic": "shopping",
+   "roman": "kyā is se chhoṭā sāiz hai?",
+   "audio": "audio/hindi-urdu/t-55.mp3",
+   "promptAudio": "audio/hindi-urdu/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "I'll take this one.",
+   "target": "میں یہ والا لوں گا۔",
+   "topic": "shopping",
+   "roman": "maiñ ye vālā lūñ gā.",
+   "audio": "audio/hindi-urdu/t-56.mp3",
+   "promptAudio": "audio/hindi-urdu/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Can I pay by card?",
+   "target": "کیا میں کارڈ سے پیسے دے سکتا ہوں؟",
+   "topic": "shopping",
+   "roman": "kyā maiñ kārḍ se paise de saktā hūñ?",
+   "audio": "audio/hindi-urdu/t-57.mp3",
+   "promptAudio": "audio/hindi-urdu/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Which one do you think is good?",
+   "target": "آپ کے خیال میں کون سا اچھا ہے؟",
+   "topic": "shopping",
+   "roman": "āp ke xayāl meñ kaun sā achchhā hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-58.mp3",
+   "promptAudio": "audio/hindi-urdu/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where do you usually do your shopping?",
+   "target": "آپ عام طور پر سامان کہاں سے لیتے ہیں؟",
+   "topic": "shopping",
+   "roman": "āp ām taur par sāmān kahāñ se lete haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-59.mp3",
+   "promptAudio": "audio/hindi-urdu/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Could I get a bag?",
+   "target": "ایک تھیلا مل سکتا ہے؟",
+   "topic": "shopping",
+   "roman": "ek thailā mil saktā hai?",
+   "audio": "audio/hindi-urdu/t-60.mp3",
+   "promptAudio": "audio/hindi-urdu/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "کتنے بجے ہیں؟",
+   "topic": "time",
+   "roman": "kitne baje haiñ?",
+   "audio": "audio/hindi-urdu/t-61.mp3",
+   "promptAudio": "audio/hindi-urdu/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three o'clock.",
+   "target": "تین بجے ہیں۔",
+   "topic": "time",
+   "roman": "tīn baje haiñ.",
+   "audio": "audio/hindi-urdu/t-62.mp3",
+   "promptAudio": "audio/hindi-urdu/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "I'm free tomorrow.",
+   "target": "میں کل فارغ ہوں۔",
+   "topic": "time",
+   "roman": "maiñ kal fāriġ hūñ.",
+   "audio": "audio/hindi-urdu/t-63.mp3",
+   "promptAudio": "audio/hindi-urdu/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "What day is it today?",
+   "target": "آج کیا دن ہے؟",
+   "topic": "time",
+   "roman": "āj kyā din hai?",
+   "audio": "audio/hindi-urdu/t-64.mp3",
+   "promptAudio": "audio/hindi-urdu/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "Let's meet at seven in the evening.",
+   "target": "شام سات بجے ملتے ہیں۔",
+   "topic": "time",
+   "roman": "shām sāt baje milte haiñ.",
+   "audio": "audio/hindi-urdu/t-65.mp3",
+   "promptAudio": "audio/hindi-urdu/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "I'll be a little late.",
+   "target": "مجھے تھوڑی دیر ہو جائے گی۔",
+   "topic": "time",
+   "roman": "mujhe thoṛī der ho jāe gī.",
+   "audio": "audio/hindi-urdu/t-66.mp3",
+   "promptAudio": "audio/hindi-urdu/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "When does it open?",
+   "target": "یہ کب کھلتا ہے؟",
+   "topic": "time",
+   "roman": "ye kab khultā hai?",
+   "audio": "audio/hindi-urdu/t-67.mp3",
+   "promptAudio": "audio/hindi-urdu/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "I get up early every day.",
+   "target": "میں روز جلدی اٹھتا ہوں۔",
+   "topic": "time",
+   "roman": "maiñ roz jaldī uṭhtā hūñ.",
+   "audio": "audio/hindi-urdu/t-68.mp3",
+   "promptAudio": "audio/hindi-urdu/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "What time do you usually have dinner?",
+   "target": "آپ رات کا کھانا کتنے بجے کھاتے ہیں؟",
+   "topic": "time",
+   "roman": "āp rāt kā khānā kitne baje khāte haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-69.mp3",
+   "promptAudio": "audio/hindi-urdu/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "What do you do in the mornings?",
+   "target": "آپ صبح کیا کرتے ہیں؟",
+   "topic": "time",
+   "roman": "āp subah kyā karte haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-70.mp3",
+   "promptAudio": "audio/hindi-urdu/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing this weekend?",
+   "target": "اس ویک اینڈ پر کیا کر رہے ہیں؟",
+   "topic": "plans",
+   "roman": "is vīk enḍ par kyā kar rahe haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-71.mp3",
+   "promptAudio": "audio/hindi-urdu/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Shall we go for tea?",
+   "target": "چائے پینے چلیں؟",
+   "topic": "plans",
+   "roman": "chāy pīne chaleñ?",
+   "audio": "audio/hindi-urdu/t-72.mp3",
+   "promptAudio": "audio/hindi-urdu/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Let's go tomorrow.",
+   "target": "کل چلتے ہیں۔",
+   "topic": "plans",
+   "roman": "kal chalte haiñ.",
+   "audio": "audio/hindi-urdu/t-73.mp3",
+   "promptAudio": "audio/hindi-urdu/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "I'm busy today.",
+   "target": "میں آج مصروف ہوں۔",
+   "topic": "plans",
+   "roman": "maiñ āj masrūf hūñ.",
+   "audio": "audio/hindi-urdu/t-74.mp3",
+   "promptAudio": "audio/hindi-urdu/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "What time should we meet?",
+   "target": "کتنے بجے ملیں؟",
+   "topic": "plans",
+   "roman": "kitne baje mileñ?",
+   "audio": "audio/hindi-urdu/t-75.mp3",
+   "promptAudio": "audio/hindi-urdu/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I'll call you later.",
+   "target": "میں آپ کو بعد میں فون کروں گا۔",
+   "topic": "plans",
+   "roman": "maiñ āp ko bād meñ fon karūñ gā.",
+   "audio": "audio/hindi-urdu/t-76.mp3",
+   "promptAudio": "audio/hindi-urdu/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Maybe next week.",
+   "target": "شاید اگلے ہفتے۔",
+   "topic": "plans",
+   "roman": "shāyad agle hafte.",
+   "audio": "audio/hindi-urdu/t-77.mp3",
+   "promptAudio": "audio/hindi-urdu/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "That's a great idea!",
+   "target": "یہ تو بہت اچھا خیال ہے!",
+   "topic": "plans",
+   "roman": "ye to bahut achchhā xayāl hai!",
+   "audio": "audio/hindi-urdu/t-78.mp3",
+   "promptAudio": "audio/hindi-urdu/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "What would you like to do?",
+   "target": "آپ کیا کرنا چاہیں گے؟",
+   "topic": "plans",
+   "roman": "āp kyā karnā chāheñ ge?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-79.mp3",
+   "promptAudio": "audio/hindi-urdu/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Any plans for the holidays?",
+   "target": "چھٹیوں میں کیا ارادہ ہے؟",
+   "topic": "plans",
+   "roman": "chhuṭṭiyoñ meñ kyā irādā hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-80.mp3",
+   "promptAudio": "audio/hindi-urdu/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm tired.",
+   "target": "میں تھکا ہوا ہوں۔",
+   "topic": "feelings",
+   "roman": "maiñ thakā huā hūñ.",
+   "audio": "audio/hindi-urdu/t-81.mp3",
+   "promptAudio": "audio/hindi-urdu/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm very happy today.",
+   "target": "میں آج بہت خوش ہوں۔",
+   "topic": "feelings",
+   "roman": "maiñ āj bahut xush hūñ.",
+   "audio": "audio/hindi-urdu/t-82.mp3",
+   "promptAudio": "audio/hindi-urdu/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a little nervous.",
+   "target": "مجھے تھوڑی گھبراہٹ ہو رہی ہے۔",
+   "topic": "feelings",
+   "roman": "mujhe thoṛī ghabrāhaṭ ho rahī hai.",
+   "audio": "audio/hindi-urdu/t-83.mp3",
+   "promptAudio": "audio/hindi-urdu/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Don't worry.",
+   "target": "فکر نہ کریں۔",
+   "topic": "feelings",
+   "roman": "fikr na kareñ.",
+   "audio": "audio/hindi-urdu/t-84.mp3",
+   "promptAudio": "audio/hindi-urdu/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I'm feeling better now.",
+   "target": "اب میری طبیعت بہتر ہے۔",
+   "topic": "feelings",
+   "roman": "ab merī tabīyat behtar hai.",
+   "audio": "audio/hindi-urdu/t-85.mp3",
+   "promptAudio": "audio/hindi-urdu/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I'm bored.",
+   "target": "میں بور ہو رہا ہوں۔",
+   "topic": "feelings",
+   "roman": "maiñ bor ho rahā hūñ.",
+   "audio": "audio/hindi-urdu/t-86.mp3",
+   "promptAudio": "audio/hindi-urdu/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I miss home.",
+   "target": "مجھے گھر کی یاد آ رہی ہے۔",
+   "topic": "feelings",
+   "roman": "mujhe ghar kī yād ā rahī hai.",
+   "audio": "audio/hindi-urdu/t-87.mp3",
+   "promptAudio": "audio/hindi-urdu/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "Are you okay?",
+   "target": "آپ ٹھیک ہیں؟",
+   "topic": "feelings",
+   "roman": "āp ṭhīk haiñ?",
+   "audio": "audio/hindi-urdu/t-88.mp3",
+   "promptAudio": "audio/hindi-urdu/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "What makes you happy?",
+   "target": "آپ کو کس چیز سے خوشی ملتی ہے؟",
+   "topic": "feelings",
+   "roman": "āp ko kis chīz se xushī miltī hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-89.mp3",
+   "promptAudio": "audio/hindi-urdu/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "How was your day?",
+   "target": "آپ کا دن کیسا گزرا؟",
+   "topic": "feelings",
+   "roman": "āp kā din kaisā guzrā?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-90.mp3",
+   "promptAudio": "audio/hindi-urdu/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "آپ کیا کام کرتے ہیں؟",
+   "topic": "work",
+   "roman": "āp kyā kām karte haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-91.mp3",
+   "promptAudio": "audio/hindi-urdu/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work with computers.",
+   "target": "میں کمپیوٹر پر کام کرتا ہوں۔",
+   "topic": "work",
+   "roman": "maiñ kampyūṭar par kām kartā hūñ.",
+   "audio": "audio/hindi-urdu/t-92.mp3",
+   "promptAudio": "audio/hindi-urdu/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I'm working on a new project.",
+   "target": "میں ایک نئے پروجیکٹ پر کام کر رہا ہوں۔",
+   "topic": "work",
+   "roman": "maiñ ek naye projekṭ par kām kar rahā hūñ.",
+   "audio": "audio/hindi-urdu/t-93.mp3",
+   "promptAudio": "audio/hindi-urdu/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "My code isn't working again.",
+   "target": "میرا کوڈ پھر سے نہیں چل رہا۔",
+   "topic": "work",
+   "roman": "merā koḍ phir se nahīñ chal rahā.",
+   "audio": "audio/hindi-urdu/t-94.mp3",
+   "promptAudio": "audio/hindi-urdu/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I have a meeting today.",
+   "target": "آج میری میٹنگ ہے۔",
+   "topic": "work",
+   "roman": "āj merī mīṭing hai.",
+   "audio": "audio/hindi-urdu/t-95.mp3",
+   "promptAudio": "audio/hindi-urdu/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I have a lot of work today.",
+   "target": "آج بہت کام ہے۔",
+   "topic": "work",
+   "roman": "āj bahut kām hai.",
+   "audio": "audio/hindi-urdu/t-96.mp3",
+   "promptAudio": "audio/hindi-urdu/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "Do you like your job?",
+   "target": "کیا آپ کو اپنا کام پسند ہے؟",
+   "topic": "work",
+   "roman": "kyā āp ko apnā kām pasand hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-97.mp3",
+   "promptAudio": "audio/hindi-urdu/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "How long have you been working there?",
+   "target": "آپ وہاں کب سے کام کر رہے ہیں؟",
+   "topic": "work",
+   "roman": "āp vahāñ kab se kām kar rahe haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-98.mp3",
+   "promptAudio": "audio/hindi-urdu/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I'm looking for a job.",
+   "target": "میں نوکری ڈھونڈ رہا ہوں۔",
+   "topic": "work",
+   "roman": "maiñ naukrī ḍhūñḍ rahā hūñ.",
+   "audio": "audio/hindi-urdu/t-99.mp3",
+   "promptAudio": "audio/hindi-urdu/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I'll finish it tomorrow.",
+   "target": "میں اسے کل ختم کر دوں گا۔",
+   "topic": "work",
+   "roman": "maiñ ise kal xatm kar dūñ gā.",
+   "audio": "audio/hindi-urdu/t-100.mp3",
+   "promptAudio": "audio/hindi-urdu/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "Someday I want to go to Pakistan and India.",
+   "target": "میں کسی دن پاکستان اور ہندوستان جانا چاہتا ہوں۔",
+   "topic": "travel",
+   "roman": "maiñ kisī din pākistān aur hindustān jānā chāhtā hūñ.",
+   "audio": "audio/hindi-urdu/t-101.mp3",
+   "promptAudio": "audio/hindi-urdu/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "When does the train leave?",
+   "target": "ٹرین کب چلے گی؟",
+   "topic": "travel",
+   "roman": "ṭren kab chale gī?",
+   "audio": "audio/hindi-urdu/t-102.mp3",
+   "promptAudio": "audio/hindi-urdu/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "One ticket to Lahore, please.",
+   "target": "لاہور کا ایک ٹکٹ دیجیے۔",
+   "topic": "travel",
+   "roman": "lāhaur kā ek ṭikaṭ dījiye.",
+   "audio": "audio/hindi-urdu/t-103.mp3",
+   "promptAudio": "audio/hindi-urdu/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "I have a booking in my name.",
+   "target": "میرے نام پر بکنگ ہے۔",
+   "topic": "travel",
+   "roman": "mere nām par buking hai.",
+   "audio": "audio/hindi-urdu/t-104.mp3",
+   "promptAudio": "audio/hindi-urdu/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "How far is the hotel?",
+   "target": "ہوٹل کتنی دور ہے؟",
+   "topic": "travel",
+   "roman": "hoṭal kitnī dūr hai?",
+   "audio": "audio/hindi-urdu/t-105.mp3",
+   "promptAudio": "audio/hindi-urdu/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "This is my first time here.",
+   "target": "میں پہلی بار یہاں آیا ہوں۔",
+   "topic": "travel",
+   "roman": "maiñ pahlī bār yahāñ āyā hūñ.",
+   "audio": "audio/hindi-urdu/t-106.mp3",
+   "promptAudio": "audio/hindi-urdu/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "What should I see here?",
+   "target": "یہاں کیا دیکھنا چاہیے؟",
+   "topic": "travel",
+   "roman": "yahāñ kyā dekhnā chāhiye?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-107.mp3",
+   "promptAudio": "audio/hindi-urdu/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Have you ever been to America?",
+   "target": "کیا آپ کبھی امریکہ گئے ہیں؟",
+   "topic": "travel",
+   "roman": "kyā āp kabhī amrīkā gaye haiñ?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-108.mp3",
+   "promptAudio": "audio/hindi-urdu/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Which city do you like best?",
+   "target": "آپ کو کون سا شہر سب سے اچھا لگتا ہے؟",
+   "topic": "travel",
+   "roman": "āp ko kaun sā shahr sab se achchhā lagtā hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-109.mp3",
+   "promptAudio": "audio/hindi-urdu/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "I need a taxi.",
+   "target": "مجھے ٹیکسی چاہیے۔",
+   "topic": "travel",
+   "roman": "mujhe ṭaiksī chāhiye.",
+   "audio": "audio/hindi-urdu/t-110.mp3",
+   "promptAudio": "audio/hindi-urdu/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "So, what's going on with you?",
+   "target": "اور سناؤ، کیا چل رہا ہے؟",
+   "topic": "small-talk",
+   "roman": "aur sunāo, kyā chal rahā hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-111.mp3",
+   "promptAudio": "audio/hindi-urdu/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "The weather is really nice today.",
+   "target": "آج موسم بہت اچھا ہے۔",
+   "topic": "small-talk",
+   "roman": "āj mausam bahut achchhā hai.",
+   "audio": "audio/hindi-urdu/t-112.mp3",
+   "promptAudio": "audio/hindi-urdu/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "It's really hot today.",
+   "target": "آج بہت گرمی ہے۔",
+   "topic": "small-talk",
+   "roman": "āj bahut garmī hai.",
+   "audio": "audio/hindi-urdu/t-113.mp3",
+   "promptAudio": "audio/hindi-urdu/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Did you watch the match?",
+   "target": "تم نے میچ دیکھا؟",
+   "topic": "small-talk",
+   "roman": "tum ne maich dekhā?",
+   "audio": "audio/hindi-urdu/t-114.mp3",
+   "promptAudio": "audio/hindi-urdu/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "What are you watching these days?",
+   "target": "تم آج کل کیا دیکھ رہے ہو؟",
+   "topic": "small-talk",
+   "roman": "tum āj kal kyā dekh rahe ho?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-115.mp3",
+   "promptAudio": "audio/hindi-urdu/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Have you seen this movie?",
+   "target": "تم نے یہ فلم دیکھی ہے؟",
+   "topic": "small-talk",
+   "roman": "tum ne ye film dekhī hai?",
+   "audio": "audio/hindi-urdu/t-116.mp3",
+   "promptAudio": "audio/hindi-urdu/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "Seriously?",
+   "target": "سچ میں؟",
+   "topic": "small-talk",
+   "roman": "sach meñ?",
+   "audio": "audio/hindi-urdu/t-117.mp3",
+   "promptAudio": "audio/hindi-urdu/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "That's so funny!",
+   "target": "یہ تو بہت مزے کی بات ہے!",
+   "topic": "small-talk",
+   "roman": "ye to bahut maze kī bāt hai!",
+   "audio": "audio/hindi-urdu/t-118.mp3",
+   "promptAudio": "audio/hindi-urdu/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "What do you think?",
+   "target": "تمہارا کیا خیال ہے؟",
+   "topic": "small-talk",
+   "roman": "tumhārā kyā xayāl hai?",
+   "ask": true,
+   "audio": "audio/hindi-urdu/t-119.mp3",
+   "promptAudio": "audio/hindi-urdu/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Okay, I have to go now.",
+   "target": "اچھا، اب مجھے جانا ہے۔",
+   "topic": "small-talk",
+   "roman": "achchhā, ab mujhe jānā hai.",
+   "audio": "audio/hindi-urdu/t-120.mp3",
+   "promptAudio": "audio/hindi-urdu/e-120.mp3"
+  }
+ ]
+}

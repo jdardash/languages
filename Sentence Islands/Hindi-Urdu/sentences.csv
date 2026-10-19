@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hello.,السلام علیکم۔,assalāmu alaikum.,0,,0,SEED
+2,greetings,How are you?,آپ کیسے ہیں؟,āp kaise haiñ?,0,,0,SEED
+3,greetings,"I'm fine, thanks. And you?",میں ٹھیک ہوں، شکریہ۔ آپ سنائیں؟,"maiñ ṭhīk hūñ, shukriyā. āp sunāeñ?",0,,0,SEED
+4,greetings,Nice to meet you.,آپ سے مل کر خوشی ہوئی۔,āp se mil kar xushī huī.,0,,0,SEED
+5,greetings,What's your name?,آپ کا نام کیا ہے؟,āp kā nām kyā hai?,0,,0,SEED
+6,greetings,How's it going?,کیا حال ہے؟,kyā hāl hai?,0,,0,SEED
+7,greetings,Sorry I'm late.,معاف کیجیے، دیر ہو گئی۔,"māf kījiye, der ho gaī.",0,,0,SEED
+8,greetings,Long time no see!,بہت دنوں بعد ملے!,bahut dinoñ bād mile!,0,,0,SEED
+9,greetings,How is everyone at home?,گھر میں سب کیسے ہیں؟,ghar meñ sab kaise haiñ?,0,,0,ASK
+10,greetings,"Bye, see you again.",خدا حافظ، پھر ملیں گے۔,"xudā hāfiz, phir mileñ ge.",0,,0,SEED
+11,learning,Please speak a little slower.,ذرا آہستہ بولیے۔,zarā āhistā boliye.,0,,0,SEED
+12,learning,Could you say that again?,ایک بار پھر کہیے؟,ek bār phir kahiye?,0,,0,SEED
+13,learning,What does this mean?,اس کا کیا مطلب ہے؟,is kā kyā matlab hai?,0,,0,SEED
+14,learning,What do you call this in Urdu?,اسے اردو میں کیا کہتے ہیں؟,ise urdū meñ kyā kahte haiñ?,0,,0,SEED
+15,learning,I'm learning Urdu.,میں اردو سیکھ رہا ہوں۔,maiñ urdū sīkh rahā hūñ.,0,,0,SEED
+16,learning,I'm learning so I can talk with you.,میں آپ سے بات کرنے کے لیے سیکھ رہا ہوں۔,maiñ āp se bāt karne ke liye sīkh rahā hūñ.,0,,0,SEED
+17,learning,"If I say something wrong, please tell me.",اگر میں غلط بولوں تو بتائیے گا۔,agar maiñ ġalat bolūñ to batāiye gā.,0,,0,SEED
+18,learning,I didn't understand.,میری سمجھ میں نہیں آیا۔,merī samajh meñ nahīñ āyā.,0,,0,SEED
+19,learning,Do you speak English?,کیا آپ انگریزی بولتے ہیں؟,kyā āp angrezī bolte haiñ?,0,,0,SEED
+20,learning,Which languages do you speak?,آپ کو کون کون سی زبانیں آتی ہیں؟,āp ko kaun kaun sī zabāneñ ātī haiñ?,0,,0,ASK
+21,about-me,My name is Josh.,میرا نام جوش ہے۔,merā nām josh hai.,0,,0,SEED
+22,about-me,I'm from California.,میں کیلیفورنیا سے ہوں۔,maiñ kailīforniyā se hūñ.,0,,0,SEED
+23,about-me,I study computer science.,میں کمپیوٹر سائنس پڑھتا ہوں۔,maiñ kampyūṭar sāins paṛhtā hūñ.,0,,0,SEED
+24,about-me,I speak a little Farsi.,میں تھوڑی سی فارسی بولتا ہوں۔,maiñ thoṛī sī fārsī boltā hūñ.,0,,0,SEED
+25,about-me,I like reading books.,مجھے کتابیں پڑھنا پسند ہے۔,mujhe kitābeñ paṛhnā pasand hai.,0,,0,SEED
+26,about-me,On my day off I go for a walk.,میں چھٹی کے دن سیر کو جاتا ہوں۔,maiñ chhuṭṭī ke din sair ko jātā hūñ.,0,,0,SEED
+27,about-me,Where are you from?,آپ کہاں سے ہیں؟,āp kahāñ se haiñ?,0,,0,ASK
+28,about-me,Where do you live?,آپ کہاں رہتے ہیں؟,āp kahāñ rahte haiñ?,0,,0,ASK
+29,about-me,What do you like to do?,آپ کو کیا کرنا پسند ہے؟,āp ko kyā karnā pasand hai?,0,,0,ASK
+30,about-me,I really like listening to songs.,مجھے گانے سننا بہت پسند ہے۔,mujhe gāne sunnā bahut pasand hai.,0,,0,SEED
+31,food,I'm hungry.,مجھے بھوک لگی ہے۔,mujhe bhūk lagī hai.,0,,0,SEED
+32,food,This is really tasty.,یہ بہت مزیدار ہے۔,ye bahut mazedār hai.,0,,0,SEED
+33,food,Could I have some water?,تھوڑا پانی مل سکتا ہے؟,thoṛā pānī mil saktā hai?,0,,0,SEED
+34,food,"Not too spicy, please.",زیادہ مرچ نہیں، پلیز۔,"zyādā mirch nahīñ, plīz.",0,,0,SEED
+35,food,What's your favorite food?,آپ کا پسندیدہ کھانا کیا ہے؟,āp kā pasandīdā khānā kyā hai?,0,,0,ASK
+36,food,How do you make this?,یہ کیسے بناتے ہیں؟,ye kaise banāte haiñ?,0,,0,ASK
+37,food,I'd like a cup of tea.,مجھے ایک کپ چائے چاہیے۔,mujhe ek kap chāy chāhiye.,0,,0,SEED
+38,food,"I'm full, thank you.",بس، میرا پیٹ بھر گیا، شکریہ۔,"bas, merā peṭ bhar gayā, shukriyā.",0,,0,SEED
+39,food,Where's a good place to eat around here?,یہاں کھانے کی اچھی جگہ کہاں ہے؟,yahāñ khāne kī achchhī jagah kahāñ hai?,0,,0,ASK
+40,food,"Could you bring the bill, please?",بل لے آئیے، پلیز۔,"bil le āiye, plīz.",0,,0,SEED
+41,directions,"Excuse me, where is the restroom?",معاف کیجیے، واش روم کہاں ہے؟,"māf kījiye, vāsh rūm kahāñ hai?",0,,0,SEED
+42,directions,How do I get to the station?,اسٹیشن کیسے جاؤں؟,isṭeshan kaise jāūñ?,0,,0,SEED
+43,directions,Is it far from here?,کیا یہ یہاں سے دور ہے؟,kyā ye yahāñ se dūr hai?,0,,0,SEED
+44,directions,Go straight.,سیدھے جائیں۔,sīdhe jāeñ.,0,,0,SEED
+45,directions,Turn left at the next corner.,اگلے موڑ سے بائیں مڑیں۔,agle moṛ se bāeñ muṛeñ.,0,,0,SEED
+46,directions,It's near the market.,یہ بازار کے پاس ہے۔,ye bāzār ke pās hai.,0,,0,SEED
+47,directions,I'm lost.,میں راستہ بھول گیا ہوں۔,maiñ rāstā bhūl gayā hūñ.,0,,0,SEED
+48,directions,Can you show me on the map?,مجھے نقشے پر دکھا سکتے ہیں؟,mujhe naqshe par dikhā sakte haiñ?,0,,0,SEED
+49,directions,How long does it take on foot?,پیدل کتنی دیر لگتی ہے؟,paidal kitnī der lagtī hai?,0,,0,ASK
+50,directions,What's the best way to get there?,وہاں جانے کا سب سے اچھا راستہ کون سا ہے؟,vahāñ jāne kā sab se achchhā rāstā kaun sā hai?,0,,0,ASK
+51,shopping,How much is this?,یہ کتنے کا ہے؟,ye kitne kā hai?,0,,0,SEED
+52,shopping,That's too expensive.,یہ بہت مہنگا ہے۔,ye bahut mahañgā hai.,0,,0,SEED
+53,shopping,Could you lower the price a bit?,تھوڑا کم کر دیں؟,thoṛā kam kar deñ?,0,,0,SEED
+54,shopping,I'm just looking.,بس دیکھ رہا ہوں۔,bas dekh rahā hūñ.,0,,0,SEED
+55,shopping,Do you have a smaller size?,کیا اس سے چھوٹا سائز ہے؟,kyā is se chhoṭā sāiz hai?,0,,0,SEED
+56,shopping,I'll take this one.,میں یہ والا لوں گا۔,maiñ ye vālā lūñ gā.,0,,0,SEED
+57,shopping,Can I pay by card?,کیا میں کارڈ سے پیسے دے سکتا ہوں؟,kyā maiñ kārḍ se paise de saktā hūñ?,0,,0,SEED
+58,shopping,Which one do you think is good?,آپ کے خیال میں کون سا اچھا ہے؟,āp ke xayāl meñ kaun sā achchhā hai?,0,,0,ASK
+59,shopping,Where do you usually do your shopping?,آپ عام طور پر سامان کہاں سے لیتے ہیں؟,āp ām taur par sāmān kahāñ se lete haiñ?,0,,0,ASK
+60,shopping,Could I get a bag?,ایک تھیلا مل سکتا ہے؟,ek thailā mil saktā hai?,0,,0,SEED
+61,time,What time is it?,کتنے بجے ہیں؟,kitne baje haiñ?,0,,0,SEED
+62,time,It's three o'clock.,تین بجے ہیں۔,tīn baje haiñ.,0,,0,SEED
+63,time,I'm free tomorrow.,میں کل فارغ ہوں۔,maiñ kal fāriġ hūñ.,0,,0,SEED
+64,time,What day is it today?,آج کیا دن ہے؟,āj kyā din hai?,0,,0,SEED
+65,time,Let's meet at seven in the evening.,شام سات بجے ملتے ہیں۔,shām sāt baje milte haiñ.,0,,0,SEED
+66,time,I'll be a little late.,مجھے تھوڑی دیر ہو جائے گی۔,mujhe thoṛī der ho jāe gī.,0,,0,SEED
+67,time,When does it open?,یہ کب کھلتا ہے؟,ye kab khultā hai?,0,,0,SEED
+68,time,I get up early every day.,میں روز جلدی اٹھتا ہوں۔,maiñ roz jaldī uṭhtā hūñ.,0,,0,SEED
+69,time,What time do you usually have dinner?,آپ رات کا کھانا کتنے بجے کھاتے ہیں؟,āp rāt kā khānā kitne baje khāte haiñ?,0,,0,ASK
+70,time,What do you do in the mornings?,آپ صبح کیا کرتے ہیں؟,āp subah kyā karte haiñ?,0,,0,ASK
+71,plans,What are you doing this weekend?,اس ویک اینڈ پر کیا کر رہے ہیں؟,is vīk enḍ par kyā kar rahe haiñ?,0,,0,ASK
+72,plans,Shall we go for tea?,چائے پینے چلیں؟,chāy pīne chaleñ?,0,,0,SEED
+73,plans,Let's go tomorrow.,کل چلتے ہیں۔,kal chalte haiñ.,0,,0,SEED
+74,plans,I'm busy today.,میں آج مصروف ہوں۔,maiñ āj masrūf hūñ.,0,,0,SEED
+75,plans,What time should we meet?,کتنے بجے ملیں؟,kitne baje mileñ?,0,,0,SEED
+76,plans,I'll call you later.,میں آپ کو بعد میں فون کروں گا۔,maiñ āp ko bād meñ fon karūñ gā.,0,,0,SEED
+77,plans,Maybe next week.,شاید اگلے ہفتے۔,shāyad agle hafte.,0,,0,SEED
+78,plans,That's a great idea!,یہ تو بہت اچھا خیال ہے!,ye to bahut achchhā xayāl hai!,0,,0,SEED
+79,plans,What would you like to do?,آپ کیا کرنا چاہیں گے؟,āp kyā karnā chāheñ ge?,0,,0,ASK
+80,plans,Any plans for the holidays?,چھٹیوں میں کیا ارادہ ہے؟,chhuṭṭiyoñ meñ kyā irādā hai?,0,,0,ASK
+81,feelings,I'm tired.,میں تھکا ہوا ہوں۔,maiñ thakā huā hūñ.,0,,0,SEED
+82,feelings,I'm very happy today.,میں آج بہت خوش ہوں۔,maiñ āj bahut xush hūñ.,0,,0,SEED
+83,feelings,I'm a little nervous.,مجھے تھوڑی گھبراہٹ ہو رہی ہے۔,mujhe thoṛī ghabrāhaṭ ho rahī hai.,0,,0,SEED
+84,feelings,Don't worry.,فکر نہ کریں۔,fikr na kareñ.,0,,0,SEED
+85,feelings,I'm feeling better now.,اب میری طبیعت بہتر ہے۔,ab merī tabīyat behtar hai.,0,,0,SEED
+86,feelings,I'm bored.,میں بور ہو رہا ہوں۔,maiñ bor ho rahā hūñ.,0,,0,SEED
+87,feelings,I miss home.,مجھے گھر کی یاد آ رہی ہے۔,mujhe ghar kī yād ā rahī hai.,0,,0,SEED
+88,feelings,Are you okay?,آپ ٹھیک ہیں؟,āp ṭhīk haiñ?,0,,0,SEED
+89,feelings,What makes you happy?,آپ کو کس چیز سے خوشی ملتی ہے؟,āp ko kis chīz se xushī miltī hai?,0,,0,ASK
+90,feelings,How was your day?,آپ کا دن کیسا گزرا؟,āp kā din kaisā guzrā?,0,,0,ASK
+91,work,What do you do for work?,آپ کیا کام کرتے ہیں؟,āp kyā kām karte haiñ?,0,,0,ASK
+92,work,I work with computers.,میں کمپیوٹر پر کام کرتا ہوں۔,maiñ kampyūṭar par kām kartā hūñ.,0,,0,SEED
+93,work,I'm working on a new project.,میں ایک نئے پروجیکٹ پر کام کر رہا ہوں۔,maiñ ek naye projekṭ par kām kar rahā hūñ.,0,,0,SEED
+94,work,My code isn't working again.,میرا کوڈ پھر سے نہیں چل رہا۔,merā koḍ phir se nahīñ chal rahā.,0,,0,SEED
+95,work,I have a meeting today.,آج میری میٹنگ ہے۔,āj merī mīṭing hai.,0,,0,SEED
+96,work,I have a lot of work today.,آج بہت کام ہے۔,āj bahut kām hai.,0,,0,SEED
+97,work,Do you like your job?,کیا آپ کو اپنا کام پسند ہے؟,kyā āp ko apnā kām pasand hai?,0,,0,ASK
+98,work,How long have you been working there?,آپ وہاں کب سے کام کر رہے ہیں؟,āp vahāñ kab se kām kar rahe haiñ?,0,,0,ASK
+99,work,I'm looking for a job.,میں نوکری ڈھونڈ رہا ہوں۔,maiñ naukrī ḍhūñḍ rahā hūñ.,0,,0,SEED
+100,work,I'll finish it tomorrow.,میں اسے کل ختم کر دوں گا۔,maiñ ise kal xatm kar dūñ gā.,0,,0,SEED
+101,travel,Someday I want to go to Pakistan and India.,میں کسی دن پاکستان اور ہندوستان جانا چاہتا ہوں۔,maiñ kisī din pākistān aur hindustān jānā chāhtā hūñ.,0,,0,SEED
+102,travel,When does the train leave?,ٹرین کب چلے گی؟,ṭren kab chale gī?,0,,0,SEED
+103,travel,"One ticket to Lahore, please.",لاہور کا ایک ٹکٹ دیجیے۔,lāhaur kā ek ṭikaṭ dījiye.,0,,0,SEED
+104,travel,I have a booking in my name.,میرے نام پر بکنگ ہے۔,mere nām par buking hai.,0,,0,SEED
+105,travel,How far is the hotel?,ہوٹل کتنی دور ہے؟,hoṭal kitnī dūr hai?,0,,0,SEED
+106,travel,This is my first time here.,میں پہلی بار یہاں آیا ہوں۔,maiñ pahlī bār yahāñ āyā hūñ.,0,,0,SEED
+107,travel,What should I see here?,یہاں کیا دیکھنا چاہیے؟,yahāñ kyā dekhnā chāhiye?,0,,0,ASK
+108,travel,Have you ever been to America?,کیا آپ کبھی امریکہ گئے ہیں؟,kyā āp kabhī amrīkā gaye haiñ?,0,,0,ASK
+109,travel,Which city do you like best?,آپ کو کون سا شہر سب سے اچھا لگتا ہے؟,āp ko kaun sā shahr sab se achchhā lagtā hai?,0,,0,ASK
+110,travel,I need a taxi.,مجھے ٹیکسی چاہیے۔,mujhe ṭaiksī chāhiye.,0,,0,SEED
+111,small-talk,"So, what's going on with you?",اور سناؤ، کیا چل رہا ہے؟,"aur sunāo, kyā chal rahā hai?",0,,0,ASK
+112,small-talk,The weather is really nice today.,آج موسم بہت اچھا ہے۔,āj mausam bahut achchhā hai.,0,,0,SEED
+113,small-talk,It's really hot today.,آج بہت گرمی ہے۔,āj bahut garmī hai.,0,,0,SEED
+114,small-talk,Did you watch the match?,تم نے میچ دیکھا؟,tum ne maich dekhā?,0,,0,SEED
+115,small-talk,What are you watching these days?,تم آج کل کیا دیکھ رہے ہو؟,tum āj kal kyā dekh rahe ho?,0,,0,ASK
+116,small-talk,Have you seen this movie?,تم نے یہ فلم دیکھی ہے؟,tum ne ye film dekhī hai?,0,,0,SEED
+117,small-talk,Seriously?,سچ میں؟,sach meñ?,0,,0,SEED
+118,small-talk,That's so funny!,یہ تو بہت مزے کی بات ہے!,ye to bahut maze kī bāt hai!,0,,0,SEED
+119,small-talk,What do you think?,تمہارا کیا خیال ہے؟,tumhārā kyā xayāl hai?,0,,0,ASK
+120,small-talk,"Okay, I have to go now.",اچھا، اب مجھے جانا ہے۔,"achchhā, ab mujhe jānā hai.",0,,0,SEED

@@ -1,0 +1,3870 @@
+{
+ "language": "hindi-urdu",
+ "bcp47": "ur-PK",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "میرے دوست ____ گھر چلیں؟",
+   "answer": "کے",
+   "en": "Shall we go to my friend's house?",
+   "gloss": "of, 's (kā, kī, ke agree with the noun)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "یہ بہت اچھا ____۔",
+   "answer": "ہے",
+   "en": "This is very good.",
+   "gloss": "is (honā, to be)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ گھر میں ہوں۔",
+   "answer": "میں",
+   "en": "I'm at home.",
+   "gloss": "I; also meñ, in (same spelling)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "آپ کیا ____ رہے ہیں؟",
+   "answer": "کر",
+   "en": "What are you doing?",
+   "gloss": "do (karnā; karo, kareñ, kartā, karne)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "مجھے ____ پتہ۔",
+   "answer": "نہیں",
+   "en": "I don't know.",
+   "gloss": "no, not"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "____ کہاں جا رہے ہیں؟",
+   "answer": "آپ",
+   "en": "Where are you going?",
+   "gloss": "you (polite)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "____ چائے، پلیز۔",
+   "answer": "ایک",
+   "en": "One tea, please.",
+   "gloss": "one, a"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "یہ مجھ ____ بڑا ہے۔",
+   "answer": "سے",
+   "en": "He's older than me.",
+   "gloss": "from, with, than, since"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "آپ کہاں ____؟",
+   "answer": "ہیں",
+   "en": "Where are you?",
+   "gloss": "are (honā); also polite \"is\" with āp"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "ماں ____ فون کرو۔",
+   "answer": "کو",
+   "en": "Call Mom.",
+   "gloss": "to, for; marks a definite object"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "____ گھر میں کون رہتا ہے؟",
+   "answer": "اس",
+   "en": "Who lives in this house?",
+   "gloss": "this; us, that (before a postposition)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "وہ گھر چلا ____۔",
+   "answer": "گیا",
+   "en": "He went home.",
+   "gloss": "went, gone (jānā, to go; jā, jāo, jāe)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "میں ____ آپ کو فون کیا تھا۔",
+   "answer": "نے",
+   "en": "I called you.",
+   "gloss": "marks the doer in the past tense"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "____ میری کتاب ہے۔",
+   "answer": "یہ",
+   "en": "This is my book.",
+   "gloss": "this, these; he, she (written yah)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "آپ نے ____ کہا؟",
+   "answer": "کیا",
+   "en": "What did you say?",
+   "gloss": "what; starts a yes-no question; also kiyā, did"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "____ کب آؤ گے؟",
+   "answer": "تم",
+   "en": "When will you come?",
+   "gloss": "you (familiar, for friends)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "ہم کھانا کھا ____ ہیں۔",
+   "answer": "رہے",
+   "en": "We're eating.",
+   "gloss": "-ing helper; stay, live (rahnā; rahā, rahī)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "چائے ____ بسکٹ لیں گے؟",
+   "answer": "اور",
+   "en": "Will you have tea and biscuits?",
+   "gloss": "and; more"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "کل موسم اچھا ____۔",
+   "answer": "تھا",
+   "en": "The weather was nice yesterday.",
+   "gloss": "was (thī, the, thīñ)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "یہ آپ کے ____ ہے۔",
+   "answer": "لیے",
+   "en": "This is for you.",
+   "gloss": "for (ke liye); also written لئے"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "____ میرا بھائی ہے۔",
+   "answer": "وہ",
+   "en": "He's my brother.",
+   "gloss": "he, she, that, they (written voh)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "تم کیسے ____؟",
+   "answer": "ہو",
+   "en": "How are you? (to a friend)",
+   "gloss": "are (with tum); be (honā)"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "____ کل ملیں گے۔",
+   "answer": "ہم",
+   "en": "We'll meet tomorrow.",
+   "gloss": "we"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "مجھے لگتا ہے ____ وہ ٹھیک ہے۔",
+   "answer": "کہ",
+   "en": "I think he's fine.",
+   "gloss": "that (joins a clause)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "میں کل آؤں ____۔",
+   "answer": "گا",
+   "en": "I'll come tomorrow.",
+   "gloss": "will (future ending; ge, gī)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "کتاب میز ____ ہے۔",
+   "answer": "پر",
+   "en": "The book is on the table.",
+   "gloss": "on, at"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "میں تیار ____۔",
+   "answer": "ہوں",
+   "en": "I'm ready.",
+   "gloss": "am (honā, to be)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "____ چائے پسند ہے۔",
+   "answer": "مجھے",
+   "en": "I like tea.",
+   "gloss": "me, to me"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "کیا آپ میری مدد کر ____ ہیں؟",
+   "answer": "سکتے",
+   "en": "Can you help me?",
+   "gloss": "can, be able (saknā; saktā, saktī)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "____ دوست آ رہے ہیں۔",
+   "answer": "میرے",
+   "en": "My friends are coming.",
+   "gloss": "my (merā, merī, mere)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "اس نے مجھے تحفہ ____۔",
+   "answer": "دیا",
+   "en": "She gave me a present.",
+   "gloss": "gave (denā, to give; do, de, deñ)"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "مجھے ____ چاہیے۔",
+   "answer": "بھی",
+   "en": "I want one too.",
+   "gloss": "also, too, even"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "____ چلو، چلتے ہیں۔",
+   "answer": "تو",
+   "en": "So come on, let's go.",
+   "gloss": "so, then; as for (also tū, you, very informal)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "وہ ابھی ____ رہا ہے۔",
+   "answer": "آ",
+   "en": "He's coming now.",
+   "gloss": "come (ānā; āyā, āo, āiye, āte)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "سب ____ ہے؟",
+   "answer": "ٹھیک",
+   "en": "Is everything okay?",
+   "gloss": "okay, fine, right"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "____ کھائیں گے؟",
+   "answer": "کچھ",
+   "en": "Will you eat something?",
+   "gloss": "some, something"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "____ بات نہیں۔",
+   "answer": "کوئی",
+   "en": "No problem.",
+   "gloss": "someone, any"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "____ گھر والوں کو سلام کہیے۔",
+   "answer": "اپنے",
+   "en": "Say hello to your family.",
+   "gloss": "one's own (apnā, apnī)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____ لوگ آ گئے۔",
+   "answer": "سب",
+   "en": "Everyone has arrived.",
+   "gloss": "all, everyone"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "یہ ____ لو۔",
+   "answer": "لے",
+   "en": "Take this.",
+   "gloss": "take (lenā; liyā, lo, leñ)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "آپ ____ بیٹھیے۔",
+   "answer": "یہاں",
+   "en": "Please sit here.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "آپ کیا ____ ہیں؟",
+   "answer": "چاہتے",
+   "en": "What do you want?",
+   "gloss": "want (chāhnā; chāhtā, chāhtī)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "ہم ____ کھانا کھائیں گے۔",
+   "answer": "ساتھ",
+   "en": "We'll eat together.",
+   "gloss": "with, together (ke sāth)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "تمہیں کیا ____؟",
+   "answer": "ہوا",
+   "en": "What happened to you?",
+   "gloss": "happened, became (honā); also havā, air"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "____، ٹھیک ہے۔",
+   "answer": "ہاں",
+   "en": "Yes, okay.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "____ کا گھر بہت بڑا ہے۔",
+   "answer": "ان",
+   "en": "Their house is very big.",
+   "gloss": "these; un, those, them (before a postposition)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____ فون کرو۔",
+   "answer": "اسے",
+   "en": "Call him.",
+   "gloss": "him, her, it (also ise, this one)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "میں نے ____ تھا نا!",
+   "answer": "کہا",
+   "en": "I told you so!",
+   "gloss": "said (kahnā, to say; kaho, kahte)"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "____ کیا کریں؟",
+   "answer": "اب",
+   "en": "What do we do now?",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "اس ____ کیجیے۔",
+   "answer": "طرح",
+   "en": "Do it like this.",
+   "gloss": "way, manner (kī tarah, like)"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "اچھا ہے، ____ مہنگا ہے۔",
+   "answer": "لیکن",
+   "en": "It's good, but expensive.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "____ پانچ منٹ۔",
+   "answer": "صرف",
+   "en": "Just five minutes.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "کیا آپ اسے ____ ہیں؟",
+   "answer": "جانتے",
+   "en": "Do you know him?",
+   "gloss": "know (jānnā; jāntā, jāntī)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "آپ کا ____ شکریہ۔",
+   "answer": "بہت",
+   "en": "Thank you very much.",
+   "gloss": "very, a lot"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "میری ____ سنو۔",
+   "answer": "بات",
+   "en": "Listen to me.",
+   "gloss": "thing said, matter, talk (plural bāteñ)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "آج ____ گرمی ہے۔",
+   "answer": "زیادہ",
+   "en": "It's hotter today.",
+   "gloss": "more, too much"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "مجھے چابی نہیں ____ رہی۔",
+   "answer": "مل",
+   "en": "I can't find the key.",
+   "gloss": "meet, get, be found (milnā)"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ ہاں، بالکل ٹھیک ہے۔",
+   "answer": "جی",
+   "en": "Yes, that's absolutely fine.",
+   "gloss": "yes (polite); respectful after names"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____، پھر ملتے ہیں۔",
+   "answer": "اچھا",
+   "en": "Okay, see you later.",
+   "gloss": "good; okay, I see (achchhī, achchhe)"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ کو بتانا نہیں۔",
+   "answer": "کسی",
+   "en": "Don't tell anyone.",
+   "gloss": "some, any (form of koī)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "یہاں بہت ____ ہیں۔",
+   "answer": "لوگ",
+   "en": "There are a lot of people here.",
+   "gloss": "people (logoñ before a postposition)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "اس کے ____ میں بتائیے۔",
+   "answer": "بارے",
+   "en": "Tell me about it.",
+   "gloss": "about (ke bāre meñ)"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____ چائے، پلیز۔",
+   "answer": "دو",
+   "en": "Two teas, please.",
+   "gloss": "two; also \"give!\" (denā)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____، کھانا کھاتے ہیں۔",
+   "answer": "چلو",
+   "en": "Come on, let's eat.",
+   "gloss": "let's go, come on, okay then"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "یہ اچھا ____ ہے۔",
+   "answer": "لگتا",
+   "en": "This looks good.",
+   "gloss": "seems, feels (lagnā; lagā, lagī)"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "____ کیا چاہیے؟",
+   "answer": "تمہیں",
+   "en": "What do you need?",
+   "gloss": "you, to you (familiar)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "____ بارش ہو رہی ہے۔",
+   "answer": "باہر",
+   "en": "It's raining outside.",
+   "gloss": "outside, out"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "مجھے آپ کی مدد کی ____ ہے۔",
+   "answer": "ضرورت",
+   "en": "I need your help.",
+   "gloss": "need"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "آج ____ کر دو۔",
+   "answer": "ہی",
+   "en": "Do it today, not later.",
+   "gloss": "only, just, right (stresses the word before)"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "اس نے اچھے نمبر ____ کیے۔",
+   "answer": "حاصل",
+   "en": "She got good marks.",
+   "gloss": "obtained (hāsil karnā, to get)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____ چاہو، لے لو۔",
+   "answer": "جو",
+   "en": "Take whatever you want.",
+   "gloss": "who, which, what (relative)"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "میں عام ____ پر چائے پیتا ہوں۔",
+   "answer": "طور",
+   "en": "I usually drink tea.",
+   "gloss": "manner (taur par, as; -ly)"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "____ کون ہے؟",
+   "answer": "وہاں",
+   "en": "Who's there?",
+   "gloss": "there"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "میرے پاس ____ نہیں ہے۔",
+   "answer": "وقت",
+   "en": "I don't have time.",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "____ ملیں گے۔",
+   "answer": "پھر",
+   "en": "See you again.",
+   "gloss": "then, again"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "وہ ابھی ابھی ____ گیا۔",
+   "answer": "چلا",
+   "en": "He just left.",
+   "gloss": "went, moved (chalnā, to go, walk, run)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "یہ فون ____ نہیں کر رہا۔",
+   "answer": "کام",
+   "en": "This phone isn't working.",
+   "gloss": "work, job, task"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "نیلا ____ دکھائیے۔",
+   "answer": "والا",
+   "en": "Show me the blue one.",
+   "gloss": "the one; -er (vālī, vāle)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "____ وقت ملا تو آؤں گا۔",
+   "answer": "اگر",
+   "en": "If I get time, I'll come.",
+   "gloss": "if"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "آپ ____ ہنس رہے ہیں؟",
+   "answer": "کیوں",
+   "en": "Why are you laughing?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "چائے ____ کافی؟",
+   "answer": "یا",
+   "en": "Tea or coffee?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "کل ____ انتظار کریں۔",
+   "answer": "تک",
+   "en": "Wait until tomorrow.",
+   "gloss": "until, up to, as far as"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "یہ ____ کا ہے؟",
+   "answer": "کس",
+   "en": "Whose is this?",
+   "gloss": "which, who, what (before a postposition)"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "وہ ____ دیر نہیں کرتی۔",
+   "answer": "کبھی",
+   "en": "She's never late.",
+   "gloss": "ever, sometimes; kabhī nahīñ, never"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____ نے کیا کہا؟",
+   "answer": "انہوں",
+   "en": "What did they say?",
+   "gloss": "they, he, she (polite), only before ne"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "____ کھانا کھا لو۔",
+   "answer": "پہلے",
+   "en": "Eat first.",
+   "gloss": "before, first, earlier"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "____ مت کرو۔",
+   "answer": "ایسا",
+   "en": "Don't do that.",
+   "gloss": "like this, such (aisī, aise)"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "____ تم آؤ، فون کرنا۔",
+   "answer": "جب",
+   "en": "Call me when you come.",
+   "gloss": "when (not a question)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "کیا آپ کو ____ ہے؟",
+   "answer": "پتہ",
+   "en": "Do you know?",
+   "gloss": "knowing; address (also written پتا)"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "مجھے تھوڑا آرام ____۔",
+   "answer": "چاہیے",
+   "en": "I need a little rest.",
+   "gloss": "should, is needed (also written چاہئے)"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "آپ کا ہوٹل ____ ہے؟",
+   "answer": "کہاں",
+   "en": "Where's your hotel?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "مجھے سچ ____ دو۔",
+   "answer": "بتا",
+   "en": "Tell me the truth.",
+   "gloss": "tell (batānā; batāo, batāiye)"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "میں جلدی ____ آؤں گا۔",
+   "answer": "واپس",
+   "en": "I'll be back soon.",
+   "gloss": "back (returning)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "____ دیر ہو گئی۔",
+   "answer": "ہمیں",
+   "en": "We're late.",
+   "gloss": "us, to us"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "دیر ____ کرنا۔",
+   "answer": "نہ",
+   "en": "Don't be late.",
+   "gloss": "not (in requests); na ... na, neither ... nor"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "____ روز بارش ہوتی ہے۔",
+   "answer": "ہر",
+   "en": "It rains every day.",
+   "gloss": "every, each"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "____ سے بات کرو۔",
+   "answer": "مجھ",
+   "en": "Talk to me.",
+   "gloss": "me (before se, par, meñ)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "وہ ____ کون ہے؟",
+   "answer": "آدمی",
+   "en": "Who is that man?",
+   "gloss": "man, person"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "میرے ____ گاڑی نہیں ہے۔",
+   "answer": "پاس",
+   "en": "I don't have a car.",
+   "gloss": "near; ke pās, have (with you)"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "دائیں ____ دیکھیے۔",
+   "answer": "طرف",
+   "en": "Look to the right.",
+   "gloss": "side, direction (kī taraf, toward)"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "____ لوگ خوش تھے۔",
+   "answer": "تمام",
+   "en": "Everyone was happy.",
+   "gloss": "all, whole"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "یہ ____ ہے؟",
+   "answer": "کون",
+   "en": "Who is this?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "یہ کیا ____ ہے؟",
+   "answer": "چیز",
+   "en": "What is this thing?",
+   "gloss": "thing (plural chīzeñ)"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "میں نے ____ تم نہیں آؤ گے۔",
+   "answer": "سوچا",
+   "en": "I thought you weren't coming.",
+   "gloss": "thought (sochnā, to think; soch, socho)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "کھانے کے ____ چلیں گے۔",
+   "answer": "بعد",
+   "en": "We'll go after the meal.",
+   "gloss": "after, later (ke bād)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "میرا ____ بھائی ڈاکٹر ہے۔",
+   "answer": "بڑا",
+   "en": "My older brother is a doctor.",
+   "gloss": "big, older, great (baṛī, baṛe)"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "کیا میں آپ کی ____ کروں؟",
+   "answer": "مدد",
+   "en": "Can I help you?",
+   "gloss": "help"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "وہ ____ شہر میں رہتا ہے۔",
+   "answer": "دوسرے",
+   "en": "He lives in another city.",
+   "gloss": "other, second (dūsrā, dūsrī)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "مدد کے لیے ____۔",
+   "answer": "شکریہ",
+   "en": "Thanks for the help.",
+   "gloss": "thank you"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "وہ ڈاکٹر ____ گیا۔",
+   "answer": "بن",
+   "en": "He became a doctor.",
+   "gloss": "become, be made (bannā; banā)"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "میں ____ جا رہا ہوں۔",
+   "answer": "گھر",
+   "en": "I'm going home.",
+   "gloss": "home, house"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "وہ گھر پر ____۔",
+   "answer": "ہوگا",
+   "en": "He must be at home.",
+   "gloss": "will be; must be (hogī)"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "میں ____ گیا۔",
+   "answer": "سمجھ",
+   "en": "I get it.",
+   "gloss": "understand (samajhnā); also noun, understanding"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "دروازہ ____ کر دو۔",
+   "answer": "بند",
+   "en": "Close the door.",
+   "gloss": "closed, shut, off"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "____، تم یہاں؟",
+   "answer": "ارے",
+   "en": "Hey, you're here?",
+   "gloss": "hey, oh (surprise)"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "مجھے ____ نہیں آتا۔",
+   "answer": "یقین",
+   "en": "I can't believe it.",
+   "gloss": "belief, certainty (yaqīn karnā, to believe)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "آپ کے بیٹے کا ____ کیا ہے؟",
+   "answer": "نام",
+   "en": "What's your son's name?",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "مجھے اسٹیشن پر ____ دیں۔",
+   "answer": "چھوڑ",
+   "en": "Drop me at the station.",
+   "gloss": "leave, let go, drop off (chhoṛnā)"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "ایک چھوٹی ____ بات ہے۔",
+   "answer": "سی",
+   "en": "It's a small thing.",
+   "gloss": "-ish, a bit (sā, sī, se)"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "____، مجھے پتہ نہیں تھا۔",
+   "answer": "اوہ",
+   "en": "Oh, I didn't know.",
+   "gloss": "oh"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "آج کا ____ اچھا تھا۔",
+   "answer": "دن",
+   "en": "Today was a good day.",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "میں ____ کروں گا۔",
+   "answer": "کوشش",
+   "en": "I'll try.",
+   "gloss": "try, effort (koshish karnā, to try)"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "میری ____ بہت اچھا کھانا بناتی ہیں۔",
+   "answer": "ماں",
+   "en": "My mother cooks really well.",
+   "gloss": "mother"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "میں نوکری کی ____ میں ہوں۔",
+   "answer": "تلاش",
+   "en": "I'm looking for a job.",
+   "gloss": "search (talāsh karnā, to look for)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "اپنا ____ رکھنا۔",
+   "answer": "خیال",
+   "en": "Take care of yourself.",
+   "gloss": "thought, idea; care"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "کل ____ بہت ٹھنڈ تھی۔",
+   "answer": "رات",
+   "en": "It was very cold last night.",
+   "gloss": "night"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "____ باہر کھیل رہے ہیں۔",
+   "answer": "بچے",
+   "en": "The kids are playing outside.",
+   "gloss": "children; child (bachchā)"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "اس کی کیا ____ ہے؟",
+   "answer": "وجہ",
+   "en": "What's the reason for that?",
+   "gloss": "reason (is vajah se, because of this)"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "____، بہت ہو گیا۔",
+   "answer": "بس",
+   "en": "Enough, that's too much.",
+   "gloss": "enough, just; also bus"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "ایک ____ اور بتائیے۔",
+   "answer": "بار",
+   "en": "Tell me one more time.",
+   "gloss": "time, occurrence (ek bār, once)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "چابی ____ گر گئی۔",
+   "answer": "نیچے",
+   "en": "The key fell down.",
+   "gloss": "down, below, downstairs"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "____ کا شکر ہے۔",
+   "answer": "خدا",
+   "en": "Thank God.",
+   "gloss": "God (xudā hāfiz, goodbye)"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "میرا گھر یہاں سے ____ ہے۔",
+   "answer": "دور",
+   "en": "My house is far from here.",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "یہاں بیٹھنے کی ____ ہے؟",
+   "answer": "جگہ",
+   "en": "Is there room to sit here?",
+   "gloss": "place, room, space"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "اگلے ____ ہم پاکستان جائیں گے۔",
+   "answer": "سال",
+   "en": "Next year we'll go to Pakistan.",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "میرا ____ کرو۔",
+   "answer": "انتظار",
+   "en": "Wait for me.",
+   "gloss": "wait (intizār karnā, to wait)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "کیا آپ مجھے ____ سکتے ہیں؟",
+   "answer": "سن",
+   "en": "Can you hear me?",
+   "gloss": "hear, listen (sunnā; suno, sunā)"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "یہ ____ ہوا؟",
+   "answer": "کیسے",
+   "en": "How did this happen?",
+   "gloss": "how; kaisā, kaisī, what kind of"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "میرا ____ ہے، کل چلیں؟",
+   "answer": "مطلب",
+   "en": "I mean, shall we go tomorrow?",
+   "gloss": "meaning; merā matlab, I mean"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ بہت چھوٹی ہے۔",
+   "answer": "دنیا",
+   "en": "It's a small world.",
+   "gloss": "world"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "کھانا ____ ہے۔",
+   "answer": "تیار",
+   "en": "The food is ready.",
+   "gloss": "ready"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "خان ____ گھر پر ہیں؟",
+   "answer": "صاحب",
+   "en": "Is Mr. Khan at home?",
+   "gloss": "sir, Mr. (after a name)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "____ نہیں، بعد میں۔",
+   "answer": "ابھی",
+   "en": "Not now, later.",
+   "gloss": "right now, just now, still"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "یہ کیسے ____ کرتے ہیں؟",
+   "answer": "استعمال",
+   "en": "How do you use this?",
+   "gloss": "use (istemāl karnā, to use)"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "وہ ____ دیر سے آتا ہے۔",
+   "answer": "ہمیشہ",
+   "en": "He's always late.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "آپ ____ ٹھیک کہتے ہیں۔",
+   "answer": "بالکل",
+   "en": "You're absolutely right.",
+   "gloss": "absolutely, exactly; at all"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "تم ____ ہو کیا؟",
+   "answer": "پاگل",
+   "en": "Are you crazy?",
+   "gloss": "crazy, silly"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "میرے ____ ریٹائر ہو گئے ہیں۔",
+   "answer": "والد",
+   "en": "My father has retired.",
+   "gloss": "father (formal; at home abbū)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "مجھے جانا ____ گا۔",
+   "answer": "پڑے",
+   "en": "I'll have to go.",
+   "gloss": "have to (paṛnā; paṛā, paṛtā)"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "مجھے ____ نہیں۔",
+   "answer": "معلوم",
+   "en": "I don't know.",
+   "gloss": "known (mālūm hai, I know)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "____ بہت ٹھنڈ ہے۔",
+   "answer": "آج",
+   "en": "It's very cold today.",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "یہ ____ بہت اچھا ہے۔",
+   "answer": "واقعی",
+   "en": "This is really good.",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "____ بہت مزیدار تھا۔",
+   "answer": "کھانا",
+   "en": "The food was delicious.",
+   "gloss": "food, meal; to eat (khāo, khāte)"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "____ مہنگا کیوں ہے؟",
+   "answer": "اتنا",
+   "en": "Why is it so expensive?",
+   "gloss": "so much, this much (itnī, itne)"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "میرا پودا ____ گیا۔",
+   "answer": "مر",
+   "en": "My plant died.",
+   "gloss": "die (marnā)"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "یہ ____ کہاں جاتا ہے؟",
+   "answer": "راستہ",
+   "en": "Where does this road go?",
+   "gloss": "way, road, path"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "چینی کے ____ چائے، پلیز۔",
+   "answer": "بغیر",
+   "en": "Tea without sugar, please.",
+   "gloss": "without (ke baġair)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ کل بارش ہو۔",
+   "answer": "شاید",
+   "en": "Maybe it'll rain tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "____ بہت مصروف ہے۔",
+   "answer": "زندگی",
+   "en": "Life is very busy.",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "مجھے ____ نہیں۔",
+   "answer": "یاد",
+   "en": "I don't remember.",
+   "gloss": "memory (yād hai, remember; yād ānā, miss)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "ایک منٹ ____۔",
+   "answer": "رکو",
+   "en": "Wait a minute.",
+   "gloss": "wait! stop! (ruknā, to stop, stay)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "آج نہیں، ____ بارش ہے۔",
+   "answer": "کیونکہ",
+   "en": "Not today, because it's raining.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "____ آپ کی مرضی۔",
+   "answer": "جیسے",
+   "en": "As you wish.",
+   "gloss": "like, as (jaisā, jaisī)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "چینی ____ ڈالیں۔",
+   "answer": "کم",
+   "en": "Put in less sugar.",
+   "gloss": "less, little, low"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "میرے ____ میں درد ہے۔",
+   "answer": "سر",
+   "en": "I have a headache.",
+   "gloss": "head; also sir (English)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "یہ بہت ____ ہے۔",
+   "answer": "ضروری",
+   "en": "This is very important.",
+   "gloss": "necessary, important"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "دکان مسجد کے ____ ہے۔",
+   "answer": "پیچھے",
+   "en": "The shop is behind the mosque.",
+   "gloss": "behind, back (ke pīchhe)"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "آپ کو کیا ____ ہے؟",
+   "answer": "پسند",
+   "en": "What do you like?",
+   "gloss": "liked (pasand hai, to like)"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "____ میرا سلام کہیے۔",
+   "answer": "انہیں",
+   "en": "Give them my regards.",
+   "gloss": "them; him, her (polite)"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "یہ میرا ____ ہے۔",
+   "answer": "دوست",
+   "en": "This is my friend.",
+   "gloss": "friend"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "میں کھانا کھا ____ ہوں۔",
+   "answer": "چکا",
+   "en": "I've already eaten.",
+   "gloss": "already (after a verb stem; chuke, chukī)"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "____ پر بات کریں گے۔",
+   "answer": "فون",
+   "en": "We'll talk on the phone.",
+   "gloss": "phone"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "کام ____ ہو گیا۔",
+   "answer": "ختم",
+   "en": "The work is done.",
+   "gloss": "finished, over"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "میں نے ____ بنایا۔",
+   "answer": "خود",
+   "en": "I made it myself.",
+   "gloss": "oneself, myself, yourself"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "فلم ____ ہو گئی۔",
+   "answer": "شروع",
+   "en": "The movie has started.",
+   "gloss": "start (shurū karnā, to begin)"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "پانچ ____ میں آتا ہوں۔",
+   "answer": "منٹ",
+   "en": "I'll be there in five minutes.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "____ آ جائیے۔",
+   "answer": "اندر",
+   "en": "Please come in.",
+   "gloss": "inside, in"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "آپ کا ____ کیا ہے؟",
+   "answer": "نمبر",
+   "en": "What's your number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "____ سے، میں نے نہیں کیا۔",
+   "answer": "قسم",
+   "en": "I swear, I didn't do it.",
+   "gloss": "oath, I swear; also qism, kind"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "پریشان ____ ہو۔",
+   "answer": "مت",
+   "en": "Don't worry.",
+   "gloss": "don't (with commands)"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "مجھے ____ کر دو۔",
+   "answer": "معاف",
+   "en": "Forgive me.",
+   "gloss": "forgiven (māf kījiye, excuse me, sorry)"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "____ تو میں کہہ رہا تھا!",
+   "answer": "یہی",
+   "en": "That's just what I was saying!",
+   "gloss": "this very one, exactly this"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "یہ کھانا کس نے ____؟",
+   "answer": "بنایا",
+   "en": "Who made this food?",
+   "gloss": "made (banānā, to make, cook)"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "وہ آج بہت ____ ہے۔",
+   "answer": "خوش",
+   "en": "She's very happy today.",
+   "gloss": "happy"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "____ کو چاہیے، لے لے۔",
+   "answer": "جس",
+   "en": "Whoever needs it can take it.",
+   "gloss": "which, whom (relative, before a postposition)"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "اب طبیعت ____ ہے؟",
+   "answer": "بہتر",
+   "en": "Are you feeling better now?",
+   "gloss": "better"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "مجھے کچھ ____ نہیں آ رہا۔",
+   "answer": "نظر",
+   "en": "I can't see anything.",
+   "gloss": "sight, glance (nazar ānā, to be seen)"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "____ دھو لو۔",
+   "answer": "ہاتھ",
+   "en": "Wash your hands.",
+   "gloss": "hand"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "اس نے آپ کا ____۔",
+   "answer": "پوچھا",
+   "en": "He asked about you.",
+   "gloss": "asked (pūchhnā, to ask; pūchho)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "____، کیا حال ہے؟",
+   "answer": "بھائی",
+   "en": "Hey bro, how's it going?",
+   "gloss": "brother; also friendly \"bro\""
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "وہ ____ بہت اچھا گاتی ہے۔",
+   "answer": "لڑکی",
+   "en": "That girl sings really well.",
+   "gloss": "girl"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "میرے ____ بھائی ہیں۔",
+   "answer": "تین",
+   "en": "I have three brothers.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "کیا یہ ____ ہے؟",
+   "answer": "صحیح",
+   "en": "Is this right?",
+   "gloss": "right, correct"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "یہ ____ بہت خوبصورت ہے۔",
+   "answer": "شہر",
+   "en": "This city is very beautiful.",
+   "gloss": "city"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "میری چابی ____ نہیں مل رہی۔",
+   "answer": "کہیں",
+   "en": "I can't find my key anywhere.",
+   "gloss": "somewhere, anywhere"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "کوئی ____ نہیں۔",
+   "answer": "مسئلہ",
+   "en": "No problem.",
+   "gloss": "problem, issue"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "____ کار ہم پہنچ گئے۔",
+   "answer": "آخر",
+   "en": "We finally made it.",
+   "gloss": "end; finally, after all"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "آپ کی بہت ____۔",
+   "answer": "مہربانی",
+   "en": "That's very kind of you.",
+   "gloss": "kindness; (barāh-e) mehrbānī, please"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "کیا ڈاکٹر صاحب ____ ہیں؟",
+   "answer": "موجود",
+   "en": "Is the doctor in?",
+   "gloss": "present, available"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "____، آپ کہاں سے ہیں؟",
+   "answer": "ویسے",
+   "en": "By the way, where are you from?",
+   "gloss": "by the way; like that"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "یہ کرنے کا صحیح ____ کیا ہے؟",
+   "answer": "طریقہ",
+   "en": "What's the right way to do this?",
+   "gloss": "way, method"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "میں نے ____ فلم دیکھی۔",
+   "answer": "پوری",
+   "en": "I watched the whole movie.",
+   "gloss": "whole, full (pūrā, pūre)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "میں نے آپ کو میسج ____ ہے۔",
+   "answer": "بھیجا",
+   "en": "I've sent you a message.",
+   "gloss": "sent (bhejnā, to send; bhej)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "ہم نئے گھر میں ____ ہو گئے۔",
+   "answer": "منتقل",
+   "en": "We moved to a new house.",
+   "gloss": "moved, transferred (muntaqil honā, to move)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "ماں کی ____ سب سے بڑی ہے۔",
+   "answer": "محبت",
+   "en": "A mother's love is the greatest.",
+   "gloss": "love"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "کیا میں ایک ____ پوچھوں؟",
+   "answer": "سوال",
+   "en": "Can I ask a question?",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "____ انتظار کریں۔",
+   "answer": "تھوڑا",
+   "en": "Please wait a little.",
+   "gloss": "a little, a bit (thoṛī)"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "یہ ____ ہے، شکریہ۔",
+   "answer": "کافی",
+   "en": "That's enough, thanks.",
+   "gloss": "quite, enough; also coffee"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "وہ بہت ____ ڈاکٹر ہے۔",
+   "answer": "قابل",
+   "en": "She's a very capable doctor.",
+   "gloss": "able, capable; worth (ke qābil)"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "یہاں سب ____ ہیں۔",
+   "answer": "محفوظ",
+   "en": "Everyone is safe here.",
+   "gloss": "safe"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "____ آپ کہیں، وہاں ملیں گے۔",
+   "answer": "جہاں",
+   "en": "We'll meet wherever you say.",
+   "gloss": "where (not a question)"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "چائے میں دودھ ____ دو۔",
+   "answer": "ڈال",
+   "en": "Put milk in the tea.",
+   "gloss": "put in, pour (ḍālnā)"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "کیا یہ ____ ہے؟",
+   "answer": "سچ",
+   "en": "Is that true?",
+   "gloss": "truth; true"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "آئیے، ____ جائیے۔",
+   "answer": "بیٹھ",
+   "en": "Come, have a seat.",
+   "gloss": "sit (baiṭhnā; baiṭho, baiṭhiye)"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "میں ____ کرتا ہوں۔",
+   "answer": "وعدہ",
+   "en": "I promise.",
+   "gloss": "promise"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "میری ____، کیسی ہو؟",
+   "answer": "جان",
+   "en": "My dear, how are you?",
+   "gloss": "life; dear (affectionate)"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "____، ادھر آؤ۔",
+   "answer": "بیٹا",
+   "en": "Come here, dear.",
+   "gloss": "son; also \"dear\" to a child"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "مجھے ____ کے پاس جانا ہے۔",
+   "answer": "ڈاکٹر",
+   "en": "I need to see a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "میں ____ میں رہتا ہوں۔",
+   "answer": "امریکہ",
+   "en": "I live in America.",
+   "gloss": "America, the US"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "یہاں بس کا ____ اچھا ہے۔",
+   "answer": "نظام",
+   "en": "The bus system here is good.",
+   "gloss": "system"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "وہ بہت اچھا ____ ہے۔",
+   "answer": "شخص",
+   "en": "He's a very good person.",
+   "gloss": "person (formal)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "آج رات کا کیا ____ ہے؟",
+   "answer": "پروگرام",
+   "en": "What's the plan for tonight?",
+   "gloss": "program, show; plan"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "اچھا ہے ____؟",
+   "answer": "نا",
+   "en": "It's nice, isn't it?",
+   "gloss": "right? isn't it? (tag); softens a request"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "یہ بہت ____ بات ہے۔",
+   "answer": "اہم",
+   "en": "This is a very important point.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "ہم صبح جلدی ____ جائیں گے۔",
+   "answer": "نکل",
+   "en": "We'll set off early in the morning.",
+   "gloss": "come out, set off (nikalnā)"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "میں نے اپنا نمبر ____ کر لیا۔",
+   "answer": "تبدیل",
+   "en": "I changed my number.",
+   "gloss": "changed (tabdīl karnā, to change)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "ای میل کے ____ بھیج دیں۔",
+   "answer": "ذریعے",
+   "en": "Send it by email.",
+   "gloss": "by means of, through (ke zarīe)"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "آپ کس ____ سے ہیں؟",
+   "answer": "ملک",
+   "en": "Which country are you from?",
+   "gloss": "country"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "____ گیلی ہے۔",
+   "answer": "زمین",
+   "en": "The ground is wet.",
+   "gloss": "ground, land, earth"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "مجھے ایک ____ سنائیں۔",
+   "answer": "کہانی",
+   "en": "Tell me a story.",
+   "gloss": "story"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "____ کوشش کریں۔",
+   "answer": "دوبارہ",
+   "en": "Try again.",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "____ ملتے ہیں۔",
+   "answer": "کل",
+   "en": "See you tomorrow.",
+   "gloss": "yesterday; tomorrow"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____ کرو، دیر ہو رہی ہے۔",
+   "answer": "جلدی",
+   "en": "Hurry up, it's getting late.",
+   "gloss": "quickly, early; hurry"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "____ بجے ملیں گے۔",
+   "answer": "پانچ",
+   "en": "We'll meet at five.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "ہر ____ غلطی کرتا ہے۔",
+   "answer": "انسان",
+   "en": "Everyone makes mistakes.",
+   "gloss": "human being, person"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "آپ کے ____ بچے ہیں؟",
+   "answer": "کتنے",
+   "en": "How many children do you have?",
+   "gloss": "how many, how much (kitnā, kitnī)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "میں آج بہتر ____ کر رہا ہوں۔",
+   "answer": "محسوس",
+   "en": "I'm feeling better today.",
+   "gloss": "felt (mahsūs karnā, to feel)"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "دکان دو گھروں کے ____ ہے۔",
+   "answer": "درمیان",
+   "en": "The shop is between two houses.",
+   "gloss": "between, among (ke darmiyān)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____ میں بہت جانور ہیں۔",
+   "answer": "جنگل",
+   "en": "There are lots of animals in the forest.",
+   "gloss": "forest, jungle"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "بہت شکریہ، ____۔",
+   "answer": "جناب",
+   "en": "Thank you very much, sir.",
+   "gloss": "sir (polite address)"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "____، کون بول رہا ہے؟",
+   "answer": "ہیلو",
+   "en": "Hello, who's speaking?",
+   "gloss": "hello (also on the phone)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "میرے پاس ____ نہیں ہیں۔",
+   "answer": "پیسے",
+   "en": "I don't have any money.",
+   "gloss": "money (paisā, a coin)"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "مجھے آپ پر ____ ہے۔",
+   "answer": "اعتماد",
+   "en": "I trust you.",
+   "gloss": "trust, confidence"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "کتنا ____ دن ہے!",
+   "answer": "خوبصورت",
+   "en": "What a beautiful day!",
+   "gloss": "beautiful"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "فون میز ____ ہے۔",
+   "answer": "پہ",
+   "en": "The phone's on the table.",
+   "gloss": "on, at (spoken form of par)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "راستے سے ____۔",
+   "answer": "ہٹو",
+   "en": "Get out of the way.",
+   "gloss": "move! out of the way (haṭnā; haṭā)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____، صبح ہو گئی۔",
+   "answer": "اٹھو",
+   "en": "Get up, it's morning.",
+   "gloss": "get up! (uṭhnā; uṭhā, lift)"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "یہ دونوں ____ ہیں۔",
+   "answer": "مختلف",
+   "en": "These two are different.",
+   "gloss": "different, various"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "تھوڑا ____ چلیں۔",
+   "answer": "آگے",
+   "en": "Go a little further.",
+   "gloss": "ahead, forward, further on"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "____ گلی میں دائیں مڑیں۔",
+   "answer": "پہلی",
+   "en": "Turn right at the first street.",
+   "gloss": "first (pahlā, pahle)"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "____ ہفتے ملتے ہیں۔",
+   "answer": "اگلے",
+   "en": "See you next week.",
+   "gloss": "next (aglā, aglī)"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "یہ ____ بس ہے۔",
+   "answer": "آخری",
+   "en": "This is the last bus.",
+   "gloss": "last, final"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "میری دادی ابھی ____ ہیں۔",
+   "answer": "زندہ",
+   "en": "My grandmother is still alive.",
+   "gloss": "alive"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "کس نے گلاس ____ دیا؟",
+   "answer": "توڑ",
+   "en": "Who broke the glass?",
+   "gloss": "break (toṛnā)"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "____ کہاں کھڑی کریں؟",
+   "answer": "گاڑی",
+   "en": "Where should we park the car?",
+   "gloss": "car, vehicle; train"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "____ مت مانو۔",
+   "answer": "برا",
+   "en": "Don't take it the wrong way.",
+   "gloss": "bad (burī, bure)"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "مجھے پیسے ____ ہیں۔",
+   "answer": "بچانے",
+   "en": "I need to save money.",
+   "gloss": "save, rescue (bachānā; bachā)"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "____ کو فون کریں۔",
+   "answer": "پولیس",
+   "en": "Call the police.",
+   "gloss": "police"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "وہ ____ ملکی ہے۔",
+   "answer": "غیر",
+   "en": "He's a foreigner.",
+   "gloss": "other, foreign; non-, un-"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "معاف کیجیے، میری ____ ہے۔",
+   "answer": "غلطی",
+   "en": "Sorry, my mistake.",
+   "gloss": "mistake"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "یہ نمبر ____ ہے۔",
+   "answer": "غلط",
+   "en": "This number is wrong.",
+   "gloss": "wrong"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "یہ کام ____ ہے۔",
+   "answer": "آسان",
+   "en": "This job is easy.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "میرا کورس ____ ہو گیا۔",
+   "answer": "مکمل",
+   "en": "My course is finished.",
+   "gloss": "complete"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "میری ____ تھک گئی ہیں۔",
+   "answer": "آنکھیں",
+   "en": "My eyes are tired.",
+   "gloss": "eyes (āñkh, eye)"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "میرا ____ بڑا ہے۔",
+   "answer": "خاندان",
+   "en": "I have a big family.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "بات بالکل ____ ہے۔",
+   "answer": "واضح",
+   "en": "It's perfectly clear.",
+   "gloss": "clear"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "وہ ____ فکر ہے۔",
+   "answer": "بے",
+   "en": "He's carefree.",
+   "gloss": "without, un- (prefix)"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "آپ کا ____ کیا ہے؟",
+   "answer": "مقصد",
+   "en": "What's your goal?",
+   "gloss": "aim, purpose"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "____ ہے آپ ٹھیک ہیں۔",
+   "answer": "امید",
+   "en": "I hope you're well.",
+   "gloss": "hope"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "کیا آپ کو ____ چاہیے؟",
+   "answer": "مزید",
+   "en": "Would you like more?",
+   "gloss": "more, further"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "اس نے ____ نہیں دیا۔",
+   "answer": "جواب",
+   "en": "He didn't reply.",
+   "gloss": "answer, reply"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "یہ ____ کہانی ہے۔",
+   "answer": "حقیقی",
+   "en": "This is a true story.",
+   "gloss": "real, actual"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "میرا کمرہ ____ ہے۔",
+   "answer": "اوپر",
+   "en": "My room is upstairs.",
+   "gloss": "up, above, upstairs"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "وہ ____ میری خالہ ہیں۔",
+   "answer": "عورت",
+   "en": "That woman is my aunt.",
+   "gloss": "woman"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "میں کیلیفورنیا میں ____ ہوا۔",
+   "answer": "پیدا",
+   "en": "I was born in California.",
+   "gloss": "born, produced (paidā honā, to be born)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "آپ ____ کیجیے۔",
+   "answer": "آرام",
+   "en": "You get some rest.",
+   "gloss": "rest, comfort"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "یہ آپ کا ____ ہے۔",
+   "answer": "حق",
+   "en": "That's your right.",
+   "gloss": "right, claim; truth"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "یہاں ____ کہاں ملتی ہیں؟",
+   "answer": "معلومات",
+   "en": "Where can I get information here?",
+   "gloss": "information"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "ہم ____ جائیں گے۔",
+   "answer": "دونوں",
+   "en": "We'll both go.",
+   "gloss": "both"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "مجھے ____ ہو گئی۔",
+   "answer": "دیر",
+   "en": "I'm late.",
+   "gloss": "delay, a while (der honā, to be late)"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "یہ سن کر بہت ____ ہوا۔",
+   "answer": "افسوس",
+   "en": "I'm very sorry to hear that.",
+   "gloss": "regret, sorrow (afsos hai, I'm sorry)"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "کیا یہاں ____ کوئی ہوٹل ہے؟",
+   "answer": "قریب",
+   "en": "Is there a hotel nearby?",
+   "gloss": "near, close (ke qarīb)"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "____ مت بولو۔",
+   "answer": "جھوٹ",
+   "en": "Don't lie.",
+   "gloss": "lie"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "جوتے ____ ضروری ہے؟",
+   "answer": "اتارنا",
+   "en": "Do I need to take off my shoes?",
+   "gloss": "take off, take down (utār)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "میں اس کے ____ نہیں ہوں۔",
+   "answer": "خلاف",
+   "en": "I'm not against it.",
+   "gloss": "against (ke xilāf)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "ہم ____ لوگ ہیں۔",
+   "answer": "چار",
+   "en": "There are four of us.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "گہری ____ لیں۔",
+   "answer": "سانس",
+   "en": "Take a deep breath.",
+   "gloss": "breath"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "____ جان، آپ کیسی ہیں؟",
+   "answer": "دادی",
+   "en": "Grandma, how are you?",
+   "gloss": "grandmother (father's mother)"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "____، مجھے دیر ہو گئی۔",
+   "answer": "معذرت",
+   "en": "Sorry, I'm late.",
+   "gloss": "apology; sorry (polite)"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "____، بہت مزہ آیا!",
+   "answer": "یار",
+   "en": "Man, that was so much fun!",
+   "gloss": "buddy, man (among friends)"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "____ گھر پر ہیں۔",
+   "answer": "ابو",
+   "en": "Dad is at home.",
+   "gloss": "dad"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "میرا بٹوا ____ گیا۔",
+   "answer": "کھو",
+   "en": "I lost my wallet.",
+   "gloss": "lose, get lost (khonā)"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "ہوٹل اسٹیشن کے ____ ہے۔",
+   "answer": "سامنے",
+   "en": "The hotel is opposite the station.",
+   "gloss": "in front, opposite (ke sāmne)"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "آپ کی ____ بہت اچھی ہے۔",
+   "answer": "کار",
+   "en": "Your car is really nice.",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "____ میں بات یہ ہے۔",
+   "answer": "اصل",
+   "en": "Actually, here's the thing.",
+   "gloss": "real, original (asl meñ, actually)"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "یہ ____ ہو گیا۔",
+   "answer": "ثابت",
+   "en": "That's been proven.",
+   "gloss": "proven (sābit karnā, to prove)"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "اس کی ناک سے ____ نکل رہا ہے۔",
+   "answer": "خون",
+   "en": "His nose is bleeding.",
+   "gloss": "blood"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "کل میرا ____ ہے۔",
+   "answer": "امتحان",
+   "en": "I have an exam tomorrow.",
+   "gloss": "exam, test"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "مجھے ____ نہیں۔",
+   "answer": "پرواہ",
+   "en": "I don't care.",
+   "gloss": "care, concern (parvāh nahīñ, don't care)"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "میں ____ ہوں۔",
+   "answer": "امریکی",
+   "en": "I'm American.",
+   "gloss": "American"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "اب ____ دیجیے۔",
+   "answer": "اجازت",
+   "en": "I'll take my leave now.",
+   "gloss": "permission; leave to go"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "مجھے تمہاری ____ ہے۔",
+   "answer": "فکر",
+   "en": "I'm worried about you.",
+   "gloss": "worry, concern"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "وہ سیڑھیوں سے ____ گیا۔",
+   "answer": "گر",
+   "en": "He fell down the stairs.",
+   "gloss": "fall (girnā)"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "آپ کی ____ آئی تھی۔",
+   "answer": "کال",
+   "en": "You had a call.",
+   "gloss": "call (on the phone)"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "اچھا ہے ____ چھوٹا ہے۔",
+   "answer": "مگر",
+   "en": "It's nice but small.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "میں ____ گلی میں رہتا ہوں۔",
+   "answer": "اسی",
+   "en": "I live on this very street.",
+   "gloss": "this very, the same (is + hī)"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "یہ ____ بہت مصروف تھا۔",
+   "answer": "ہفتہ",
+   "en": "This week was very busy.",
+   "gloss": "week; Saturday (hafte, weeks)"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "بارش نے سب ____ کر دیا۔",
+   "answer": "تباہ",
+   "en": "The rain ruined everything.",
+   "gloss": "ruined, destroyed"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "وہ ایک ____ شاعر تھے۔",
+   "answer": "عظیم",
+   "en": "He was a great poet.",
+   "gloss": "great, grand"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "بارش ہے، ____ ہم گھر پر ہیں۔",
+   "answer": "لہذا",
+   "en": "It's raining, so we're at home.",
+   "gloss": "therefore, so (formal)"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "آج کوئی ____ بات ہے؟",
+   "answer": "خاص",
+   "en": "Is something special happening today?",
+   "gloss": "special, particular"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "____ ہفتے بہت بارش ہوئی۔",
+   "answer": "گزشتہ",
+   "en": "It rained a lot last week.",
+   "gloss": "last, past (formal)"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "____ سب کو آتی ہے۔",
+   "answer": "موت",
+   "en": "Death comes to everyone.",
+   "gloss": "death"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "ہمارا ____ کیا ہے؟",
+   "answer": "منصوبہ",
+   "en": "What's our plan?",
+   "gloss": "plan, project"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "میں ____ چاہتا ہوں۔",
+   "answer": "معافی",
+   "en": "I apologize.",
+   "gloss": "forgiveness, apology"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "میں بل ____ کروں گا۔",
+   "answer": "ادا",
+   "en": "I'll pay the bill.",
+   "gloss": "payment; grace (adā karnā, to pay)"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "آپ کیوں ____ ہیں؟ بیٹھیے۔",
+   "answer": "کھڑے",
+   "en": "Why are you standing? Please sit.",
+   "gloss": "standing (khaṛā, khaṛī)"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "کمرہ ____ ہے۔",
+   "answer": "صاف",
+   "en": "The room is clean.",
+   "gloss": "clean, clear"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "____ بہت لمبی ہے۔",
+   "answer": "لائن",
+   "en": "The line is very long.",
+   "gloss": "line, queue"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "____ اڈہ کتنی دور ہے؟",
+   "answer": "ہوائی",
+   "en": "How far is the airport?",
+   "gloss": "air, by air (havāī jahāz, airplane)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "آپ ____ کہہ رہے ہیں۔",
+   "answer": "درست",
+   "en": "You're right.",
+   "gloss": "correct, right"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "ذرا ____ دیجیے۔",
+   "answer": "توجہ",
+   "en": "Please pay attention.",
+   "gloss": "attention"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "____ نے نیا قانون بنایا۔",
+   "answer": "حکومت",
+   "en": "The government made a new law.",
+   "gloss": "government"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "میرا ____ نہیں چاہ رہا۔",
+   "answer": "دل",
+   "en": "I don't feel like it.",
+   "gloss": "heart"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "____ کل کریں گے۔",
+   "answer": "باقی",
+   "en": "We'll do the rest tomorrow.",
+   "gloss": "remaining, the rest"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "ایک ____، پلیز۔",
+   "answer": "لمحہ",
+   "en": "One moment, please.",
+   "gloss": "moment (lamhe, moments)"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "میرا ____ خراب ہے۔",
+   "answer": "کمپیوٹر",
+   "en": "My computer is broken.",
+   "gloss": "computer"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "میرا ____ کیلیفورنیا سے ہے۔",
+   "answer": "تعلق",
+   "en": "I'm from California.",
+   "gloss": "connection, relation (se taalluq, to be from)"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "اردو ایک خوبصورت ____ ہے۔",
+   "answer": "زبان",
+   "en": "Urdu is a beautiful language.",
+   "gloss": "language; tongue"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "مجھے ____ مدد چاہیے۔",
+   "answer": "فوری",
+   "en": "I need help right away.",
+   "gloss": "immediate, urgent"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "میرا فون ____ ہو گیا۔",
+   "answer": "چوری",
+   "en": "My phone was stolen.",
+   "gloss": "theft (chorī honā, to be stolen)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "میں ____ کر رہا ہوں۔",
+   "answer": "مذاق",
+   "en": "I'm joking.",
+   "gloss": "joke, fun"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "ان کی ____ اگلے مہینے ہے۔",
+   "answer": "شادی",
+   "en": "Their wedding is next month.",
+   "gloss": "wedding, marriage"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "سڑک پر ____ رہنا۔",
+   "answer": "ہوشیار",
+   "en": "Be careful on the road.",
+   "gloss": "clever; careful"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "____ ملیں گے۔",
+   "answer": "جلد",
+   "en": "See you soon.",
+   "gloss": "soon"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "اس کا کوئی ____ ہے؟",
+   "answer": "حل",
+   "en": "Is there a solution to this?",
+   "gloss": "solution"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "یہ ____ ہے۔",
+   "answer": "ناممکن",
+   "en": "That's impossible.",
+   "gloss": "impossible"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "____ کتنے بجے کھلتا ہے؟",
+   "answer": "بینک",
+   "en": "What time does the bank open?",
+   "gloss": "bank"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "یہ ____ روپے کا ہے۔",
+   "answer": "سو",
+   "en": "It's a hundred rupees.",
+   "gloss": "hundred; also so, sleep (sonā)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "آپ کا ____ تیار ہے۔",
+   "answer": "کمرہ",
+   "en": "Your room is ready.",
+   "gloss": "room (kamre, rooms or before a postposition)"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "بڑی ____ کی بات ہے!",
+   "answer": "خوشی",
+   "en": "That's great news!",
+   "gloss": "happiness, joy"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "یہاں کوئی ____ نہیں۔",
+   "answer": "خطرہ",
+   "en": "There's no danger here.",
+   "gloss": "danger, risk"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "جلدی چلو ____ ٹرین نہ چھوٹے۔",
+   "answer": "تاکہ",
+   "en": "Hurry so we don't miss the train.",
+   "gloss": "so that"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "اس نے مجھے ____ دیا۔",
+   "answer": "دھوکہ",
+   "en": "He cheated me.",
+   "gloss": "trick, deceit (dhokā denā, to cheat)"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "یہ شہر کا ____ ہوٹل ہے۔",
+   "answer": "بہترین",
+   "en": "This is the best hotel in town.",
+   "gloss": "best, excellent"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "میرے ____ کیلیفورنیا میں رہتے ہیں۔",
+   "answer": "والدین",
+   "en": "My parents live in California.",
+   "gloss": "parents"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "اس ____ کا مطلب کیا ہے؟",
+   "answer": "لفظ",
+   "en": "What does this word mean?",
+   "gloss": "word (plural alfāz)"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "یہ ____ بات ہے۔",
+   "answer": "معمولی",
+   "en": "It's no big deal.",
+   "gloss": "minor, ordinary"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "آج کیا ____ ہے؟",
+   "answer": "تاریخ",
+   "en": "What's the date today?",
+   "gloss": "date; history"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "آپ کو کون سا ____ پسند ہے؟",
+   "answer": "کھیل",
+   "en": "Which sport do you like?",
+   "gloss": "game, sport; play (khelnā)"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "کیا میں یہ ____ کر لوں؟",
+   "answer": "ریکارڈ",
+   "en": "May I record this?",
+   "gloss": "record (rikārḍ karnā, to record)"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "میں ____ انتظار کروں گا۔",
+   "answer": "یہیں",
+   "en": "I'll wait right here.",
+   "gloss": "right here"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "____ دس منٹ لگیں گے۔",
+   "answer": "تقریباً",
+   "en": "It'll take about ten minutes.",
+   "gloss": "about, almost"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "ہماری ٹیم ____ گئی!",
+   "answer": "جیت",
+   "en": "Our team won!",
+   "gloss": "win (jītnā); also noun, victory"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "یہ ____ کتنے کا ہے؟",
+   "answer": "جوتا",
+   "en": "How much is this shoe?",
+   "gloss": "shoe (jūte, shoes)"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "____ وقت پر ہے۔",
+   "answer": "جہاز",
+   "en": "The plane is on time.",
+   "gloss": "ship; plane (havāī jahāz)"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "ان کے لیے کوئی ____ ہے؟",
+   "answer": "پیغام",
+   "en": "Is there a message for him?",
+   "gloss": "message"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "اردو ____ نہیں ہے۔",
+   "answer": "مشکل",
+   "en": "Urdu isn't hard.",
+   "gloss": "difficult; also noun, difficulty"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "ہمارا ____ بڑا ہے۔",
+   "answer": "گروپ",
+   "en": "Our group is big.",
+   "gloss": "group"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "____، بہت درد ہے۔",
+   "answer": "آہ",
+   "en": "Ow, it really hurts.",
+   "gloss": "ah, ow (pain or relief)"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "میں ____ گیا۔",
+   "answer": "بھول",
+   "en": "I forgot.",
+   "gloss": "forget (bhūlnā); also noun, slip"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "اگلے ____ ملاقات ہوگی۔",
+   "answer": "ماہ",
+   "en": "We'll meet next month.",
+   "gloss": "month (formal; mahīnā in speech)"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "یہ ____ آدمی ہے۔",
+   "answer": "وہی",
+   "en": "That's the same man.",
+   "gloss": "that very one, the same"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "____ سات بجے ملیں گے۔",
+   "answer": "صبح",
+   "en": "We'll meet at seven in the morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "ایک ____ رکیں۔",
+   "answer": "سیکنڈ",
+   "en": "Wait a second.",
+   "gloss": "second"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "کھانے کے ____ فون نہیں۔",
+   "answer": "دوران",
+   "en": "No phones during the meal.",
+   "gloss": "during (ke daurān)"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "یہ بہت ____ ہے۔",
+   "answer": "عجیب",
+   "en": "This is really weird.",
+   "gloss": "strange, weird"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "یہ آپ کا ____ ہے۔",
+   "answer": "حصہ",
+   "en": "This is your share.",
+   "gloss": "part, share"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "____ ہے، میں آؤں گا۔",
+   "answer": "ظاہر",
+   "en": "Obviously I'll come.",
+   "gloss": "evident (zāhir hai, obviously)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "ان کی ____ ڈاکٹر ہیں۔",
+   "answer": "بیوی",
+   "en": "His wife is a doctor.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "____ کتنے بجے ہے؟",
+   "answer": "پرواز",
+   "en": "What time is the flight?",
+   "gloss": "flight"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "____، پھر ملیں گے۔",
+   "answer": "الوداع",
+   "en": "Goodbye, see you again.",
+   "gloss": "farewell, goodbye"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "اندر ____ ہونا منع ہے۔",
+   "answer": "داخل",
+   "en": "No entry.",
+   "gloss": "entered (dāxil honā, to enter)"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "یہ ____ بات ہے۔",
+   "answer": "عام",
+   "en": "That's normal.",
+   "gloss": "common, ordinary (ām taur par, usually)"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "آپ کا کیا ____ ہے؟",
+   "answer": "فیصلہ",
+   "en": "What's your decision?",
+   "gloss": "decision"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "مہمانوں کو چائے ____ کریں۔",
+   "answer": "پیش",
+   "en": "Offer the guests tea.",
+   "gloss": "presented (pesh karnā, to offer)"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "____ نمک دینا۔",
+   "answer": "ذرا",
+   "en": "Pass the salt, please.",
+   "gloss": "a little; just (softens a request)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "باتیں کم، ____ زیادہ۔",
+   "answer": "عمل",
+   "en": "Less talk, more action.",
+   "gloss": "action, practice"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "جوتوں پر ____ لگی ہے۔",
+   "answer": "مٹی",
+   "en": "There's mud on the shoes.",
+   "gloss": "soil, dust, mud"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "____ منٹ انتظار کریں۔",
+   "answer": "چند",
+   "en": "Wait a few minutes.",
+   "gloss": "a few"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "وہ ____ سفر کر رہی ہے۔",
+   "answer": "اکیلے",
+   "en": "She's traveling alone.",
+   "gloss": "alone (akelā, akelī)"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "ہماری ____ آج کھیل رہی ہے۔",
+   "answer": "ٹیم",
+   "en": "Our team is playing today.",
+   "gloss": "team"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "میں ایک چھوٹی ____ میں کام کرتا ہوں۔",
+   "answer": "کمپنی",
+   "en": "I work at a small company.",
+   "gloss": "company"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "میں ____ گیا ہوں۔",
+   "answer": "پہنچ",
+   "en": "I've arrived.",
+   "gloss": "arrive, reach (pahuñchnā)"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "جیسا ____، ویسا بیٹا۔",
+   "answer": "باپ",
+   "en": "Like father, like son.",
+   "gloss": "father"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "مجھ میں ____ نہیں ہے۔",
+   "answer": "طاقت",
+   "en": "I have no strength left.",
+   "gloss": "strength, power"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "شہر میں دو ____ لوگ رہتے ہیں۔",
+   "answer": "ملین",
+   "en": "Two million people live in the city.",
+   "gloss": "million"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "یہاں نیا پل ____ ہو رہا ہے۔",
+   "answer": "تعمیر",
+   "en": "A new bridge is being built here.",
+   "gloss": "construction (tāmīr karnā, to build)"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "آج کی تازہ ____ کیا ہے؟",
+   "answer": "خبر",
+   "en": "What's the latest news today?",
+   "gloss": "news"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "جو ____، جناب۔",
+   "answer": "حکم",
+   "en": "As you say, sir.",
+   "gloss": "order, command"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "____ کی کیا ضرورت ہے؟",
+   "answer": "لڑنے",
+   "en": "What's the point of fighting?",
+   "gloss": "fight, argue (laṛnā; laṛ)"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "____ رات بارش ہوئی۔",
+   "answer": "ساری",
+   "en": "It rained all night.",
+   "gloss": "all, whole (sārā, sāre)"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "یہ ____ دیکھو۔",
+   "answer": "ویڈیو",
+   "en": "Watch this video.",
+   "gloss": "video"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "یہ اچھا ____ ہے۔",
+   "answer": "سودا",
+   "en": "It's a good deal.",
+   "gloss": "deal; groceries, shopping"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "آپ کا ____ کیسا رہا؟",
+   "answer": "سفر",
+   "en": "How was your trip?",
+   "gloss": "journey, trip, travel"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "مجھ سے ____ کریں۔",
+   "answer": "رابطہ",
+   "en": "Get in touch with me.",
+   "gloss": "contact (rābitā karnā, to get in touch)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "یہ پودا ____ لگتا ہے۔",
+   "answer": "مردہ",
+   "en": "This plant looks dead.",
+   "gloss": "dead"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "یہ کس کی ____ داری ہے؟",
+   "answer": "ذمہ",
+   "en": "Whose responsibility is this?",
+   "gloss": "charge, responsibility (zimmedār, responsible)"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "کیا ناشتہ ____ ہے؟",
+   "answer": "شامل",
+   "en": "Is breakfast included?",
+   "gloss": "included (shāmil honā, to join)"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "میری معافی ____ کریں۔",
+   "answer": "قبول",
+   "en": "Please accept my apology.",
+   "gloss": "accepted (qabūl karnā, to accept)"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "____ بازار کہاں ہے؟",
+   "answer": "مرکزی",
+   "en": "Where's the main market?",
+   "gloss": "central, main"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "____ لگ گئی!",
+   "answer": "آگ",
+   "en": "There's a fire!",
+   "gloss": "fire"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "تصویر ____ پر لگا دو۔",
+   "answer": "دیوار",
+   "en": "Hang the picture on the wall.",
+   "gloss": "wall"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "یہ اچھا ____ ہے۔",
+   "answer": "موقع",
+   "en": "This is a good chance.",
+   "gloss": "chance, opportunity"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "جیب سے فون ____ لو۔",
+   "answer": "نکال",
+   "en": "Take the phone out of your pocket.",
+   "gloss": "take out, remove (nikālnā)"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "____، ایک منٹ رکیں۔",
+   "answer": "پلیز",
+   "en": "Please wait a minute.",
+   "gloss": "please"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "کل گانے کا ____ ہے۔",
+   "answer": "مقابلہ",
+   "en": "There's a singing contest tomorrow.",
+   "gloss": "contest (ke muqāble meñ, compared to)"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "مجھے ____ ہے۔",
+   "answer": "احساس",
+   "en": "I realize that.",
+   "gloss": "feeling, realization"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "بات ____ رکھیں۔",
+   "answer": "جاری",
+   "en": "Please go on.",
+   "gloss": "ongoing (jārī rakhnā, to continue)"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "مجھے کتوں سے ____ لگتا ہے۔",
+   "answer": "ڈر",
+   "en": "I'm scared of dogs.",
+   "gloss": "fear (ḍar lagnā, to be scared)"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "آپ ____ آئیں گے؟",
+   "answer": "کب",
+   "en": "When will you come?",
+   "gloss": "when (question)"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "یہاں ____ ہے؟",
+   "answer": "انٹرنیٹ",
+   "en": "Is there internet here?",
+   "gloss": "internet"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "____ دیر ہو گئی، ہم پہنچ گئے۔",
+   "answer": "اگرچہ",
+   "en": "Although it got late, we made it.",
+   "gloss": "although"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "کیا آپ ____ لیتے ہیں؟",
+   "answer": "کارڈ",
+   "en": "Do you take cards?",
+   "gloss": "card"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "یہاں کی ____ بہت اچھی ہے۔",
+   "answer": "سروس",
+   "en": "The service here is very good.",
+   "gloss": "service"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "یہ جگہ بہت ____ ہے۔",
+   "answer": "پرسکون",
+   "en": "This place is very peaceful.",
+   "gloss": "calm, peaceful"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "____ یہ ہے کہ میں بھول گیا۔",
+   "answer": "حقیقت",
+   "en": "The truth is, I forgot.",
+   "gloss": "reality, truth (haqīqat meñ, in fact)"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "آپ کے ____ بہت اچھے ہیں۔",
+   "answer": "بال",
+   "en": "Your hair looks great.",
+   "gloss": "hair"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "____ غور سے پڑھیں۔",
+   "answer": "ہدایات",
+   "en": "Read the instructions carefully.",
+   "gloss": "instructions (singular hidāyat)"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "ان کی ____ میں ٹیم جیتی۔",
+   "answer": "قیادت",
+   "en": "The team won under her leadership.",
+   "gloss": "leadership"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "وہ ایک ____ ڈاکٹر ہے۔",
+   "answer": "نوجوان",
+   "en": "He's a young doctor.",
+   "gloss": "young person; young"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "یہ گھر ____ کے لیے ہے۔",
+   "answer": "فروخت",
+   "en": "This house is for sale.",
+   "gloss": "sale (faroxt karnā, to sell)"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "آپ کا کیا ____ ہے؟",
+   "answer": "حال",
+   "en": "How are you doing?",
+   "gloss": "condition, state (kyā hāl hai, how are you)"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "آپ سے ____ اچھی رہی۔",
+   "answer": "ملاقات",
+   "en": "It was good meeting you.",
+   "gloss": "meeting, visit"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "یہاں ____ کریں۔",
+   "answer": "دستخط",
+   "en": "Sign here.",
+   "gloss": "signature"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "یہ میز بہت ____ ہے۔",
+   "answer": "مضبوط",
+   "en": "This table is very sturdy.",
+   "gloss": "strong, sturdy"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "کوئی ____ نہیں ہوا۔",
+   "answer": "نقصان",
+   "en": "No harm done.",
+   "gloss": "loss, harm, damage"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "کیا میں ____ لے سکتا ہوں؟",
+   "answer": "تصویر",
+   "en": "May I take a picture?",
+   "gloss": "picture, photo"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "میرا ____ کہاں ہے؟",
+   "answer": "بیگ",
+   "en": "Where's my bag?",
+   "gloss": "bag"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "ہمیں اس کا ____ کرنا ہوگا۔",
+   "answer": "سامنا",
+   "en": "We'll have to face it.",
+   "gloss": "facing (sāmnā karnā, to face)"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "یہاں سے دو ____ دور ہے۔",
+   "answer": "میل",
+   "en": "It's two miles from here.",
+   "gloss": "mile; also mail (ī mel)"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "____ روپے کم کر دیں۔",
+   "answer": "دس",
+   "en": "Take ten rupees off.",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "میں دن ____ مصروف تھا۔",
+   "answer": "بھر",
+   "en": "I was busy all day.",
+   "gloss": "full, all through (din bhar, all day)"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "کیا یہ ____ ہے؟",
+   "answer": "ممکن",
+   "en": "Is that possible?",
+   "gloss": "possible"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "ٹھنڈا ____ ہے؟",
+   "answer": "پانی",
+   "en": "Is there cold water?",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "مجھے ____ والی قمیض چاہیے۔",
+   "answer": "سفید",
+   "en": "I'd like the white shirt.",
+   "gloss": "white"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "____ مہمانوں کا شکریہ۔",
+   "answer": "محترم",
+   "en": "Thanks to our respected guests.",
+   "gloss": "respected, dear (formal)"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "____ اچھی تھی۔",
+   "answer": "قسمت",
+   "en": "We got lucky.",
+   "gloss": "luck, fate"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "کپڑے دھونے کی ____ خراب ہے۔",
+   "answer": "مشین",
+   "en": "The washing machine is broken.",
+   "gloss": "machine"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "گاؤں میں ہماری ایک ____ ہے۔",
+   "answer": "بکری",
+   "en": "We have a goat in the village.",
+   "gloss": "goat (female)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "سب لوگ یہاں ____ ہوں۔",
+   "answer": "جمع",
+   "en": "Everyone gather here.",
+   "gloss": "gathered (jama karnā, to collect)"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "ذرا ____ کر لیں۔",
+   "answer": "چیک",
+   "en": "Please check it.",
+   "gloss": "check (chek karnā, to check)"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "ہم سب ____ چاہتے ہیں۔",
+   "answer": "امن",
+   "en": "We all want peace.",
+   "gloss": "peace"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "____ آئیے گا۔",
+   "answer": "ضرور",
+   "en": "Please do come.",
+   "gloss": "of course, definitely"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "ہم ____ بجے نکلیں گے۔",
+   "answer": "چھ",
+   "en": "We'll leave at six.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "آپ کے ____ کیا بہتر ہے؟",
+   "answer": "مطابق",
+   "en": "In your view, what's better?",
+   "gloss": "according to (ke mutābiq)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "اب میں ____ ہوں۔",
+   "answer": "آزاد",
+   "en": "I'm free now.",
+   "gloss": "free, independent"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "مجھے تم سے ____ ہے۔",
+   "answer": "پیار",
+   "en": "I love you.",
+   "gloss": "love"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "یہ ایک ____ سفر تھا۔",
+   "answer": "طویل",
+   "en": "It was a long journey.",
+   "gloss": "long (formal)"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "ایک ____ اور کوشش کریں۔",
+   "answer": "دفعہ",
+   "en": "Try one more time.",
+   "gloss": "time, occurrence (ek dafā, once)"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "جوتوں میں ____ بھر گئی۔",
+   "answer": "ریت",
+   "en": "The shoes are full of sand.",
+   "gloss": "sand"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "ہم نے درخت کے نیچے ____ لی۔",
+   "answer": "پناہ",
+   "en": "We took shelter under a tree.",
+   "gloss": "shelter, refuge"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "اس نے ہمیں کھانے پر ____۔",
+   "answer": "بلایا",
+   "en": "She invited us to dinner.",
+   "gloss": "called, invited (bulānā)"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "آپ کا پسندیدہ ____ کیا ہے؟",
+   "answer": "رنگ",
+   "en": "What's your favorite color?",
+   "gloss": "color"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "ہم نے بہت ____ اٹھایا۔",
+   "answer": "لطف",
+   "en": "We really enjoyed it.",
+   "gloss": "pleasure, enjoyment"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "میں آپ کی کیا ____ کروں؟",
+   "answer": "خدمت",
+   "en": "How may I help you?",
+   "gloss": "service (kyā xidmat karūñ, how can I help)"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "یہ دکان اپنی چائے کے لیے ____ ہے۔",
+   "answer": "مشہور",
+   "en": "This shop is famous for its tea.",
+   "gloss": "famous"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "اس ____ میں ہم نہیں جائیں گے۔",
+   "answer": "صورت",
+   "en": "In that case we won't go.",
+   "gloss": "face, look; situation"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "ایک ____ آگے آئیے۔",
+   "answer": "قدم",
+   "en": "Take a step forward.",
+   "gloss": "step, footstep"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "گاڑی ____ میں مزہ آتا ہے۔",
+   "answer": "چلانے",
+   "en": "Driving is fun.",
+   "gloss": "drive, run, operate (chalānā)"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "یہ ____ سوال ہے۔",
+   "answer": "ذاتی",
+   "en": "That's a personal question.",
+   "gloss": "personal, private"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "آپ کے پاس کیا ____ ہے؟",
+   "answer": "ثبوت",
+   "en": "What proof do you have?",
+   "gloss": "proof, evidence"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "کیلیفورنیا ایک بڑی ____ ہے۔",
+   "answer": "ریاست",
+   "en": "California is a big state.",
+   "gloss": "state"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "پہلی کوشش ____ رہی۔",
+   "answer": "ناکام",
+   "en": "The first try didn't work.",
+   "gloss": "unsuccessful, failed"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "یہ دس ____ کا ہے۔",
+   "answer": "ڈالر",
+   "en": "It's ten dollars.",
+   "gloss": "dollar"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "ہوٹل ناشتہ ____ کرتا ہے۔",
+   "answer": "فراہم",
+   "en": "The hotel provides breakfast.",
+   "gloss": "provided (farāham karnā, to provide)"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "ان دونوں میں کیا ____ ہے؟",
+   "answer": "فرق",
+   "en": "What's the difference between these two?",
+   "gloss": "difference"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "____ گھنٹہ لگے گا۔",
+   "answer": "نصف",
+   "en": "It'll take half an hour.",
+   "gloss": "half (formal; ādhā in speech)"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "کتنی ____ چاہیے؟",
+   "answer": "رقم",
+   "en": "How much money do you need?",
+   "gloss": "amount, sum of money"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "____ کے لیے پاسپورٹ دکھائیں۔",
+   "answer": "شناخت",
+   "en": "Show your passport for ID.",
+   "gloss": "identity, identification"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "ہم نے اسے گھر پر ____۔",
+   "answer": "پایا",
+   "en": "We found him at home.",
+   "gloss": "found, got (pānā, to find, obtain)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "____ کو کیا کر رہے ہو؟",
+   "answer": "شام",
+   "en": "What are you doing this evening?",
+   "gloss": "evening"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "یہ ایک اچھا ____ ہے۔",
+   "answer": "اقدام",
+   "en": "That's a good step.",
+   "gloss": "step, measure (formal)"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "وہ ____ سے بھاگا۔",
+   "answer": "تیزی",
+   "en": "He ran fast.",
+   "gloss": "speed (tezī se, quickly)"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "____ ہاتھ پر دکان ہے۔",
+   "answer": "بائیں",
+   "en": "The shop is on the left.",
+   "gloss": "left (bāyāñ)"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "پورے ____ میں درد ہے۔",
+   "answer": "جسم",
+   "en": "My whole body aches.",
+   "gloss": "body"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "یہ دکان سو سال سے ____ ہے۔",
+   "answer": "قائم",
+   "en": "This shop has been here a hundred years.",
+   "gloss": "established, standing"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "____ نہ ہارو۔",
+   "answer": "ہمت",
+   "en": "Don't lose heart.",
+   "gloss": "courage"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "یہاں کے ____ سخت ہیں۔",
+   "answer": "قوانین",
+   "en": "The rules here are strict.",
+   "gloss": "laws, rules (singular qānūn)"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "موسم ____ رہا ہے۔",
+   "answer": "بدل",
+   "en": "The weather is changing.",
+   "gloss": "change (badalnā)"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "____ سال ہو گئے۔",
+   "answer": "کئی",
+   "en": "It's been several years.",
+   "gloss": "several, many"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "کیا آپ کو ____ لگی؟",
+   "answer": "چوٹ",
+   "en": "Did you get hurt?",
+   "gloss": "injury, hurt (choṭ lagnā, to get hurt)"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "میری ایک ____ ہے۔",
+   "answer": "درخواست",
+   "en": "I have a request.",
+   "gloss": "request, application"
+  }
+ ]
+}
