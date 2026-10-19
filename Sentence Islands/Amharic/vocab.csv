@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,ነው,näw,verb,"is (näñ I am, näh you are)",ይሄ የእኔ ቤት ነው።,yəhe yäəne bet näw.,This is my house.
+2,ይላል,yəlal,verb,"says (malät, to say)",ይሄ ምልክት ምን ይላል?,yəhe mələkt mən yəlal?,What does this sign say?
+3,እና,əna,conj,and (also -na on a word),ቡና እና ዳቦ እፈልጋለሁ።,bunna əna dabbo əfälləgallähu.,I want coffee and bread.
+4,አለ,allä,verb,there is; is (somewhere); alläñ I have,እዚህ ውሃ አለ?,əzzih wəha allä?,Is there water here?
+5,ላይ,lay,prep,"on, at (after the noun)",መጽሐፉ ጠረጴዛው ላይ ነው።,mäs'əhafu t'äräp'ezaw lay näw.,The book is on the table.
+6,አንድ,and,num,one; a,አንድ ቡና እባክዎ።,and bunna əbakwo.,"One coffee, please."
+7,ይሆናል,yəhonal,verb,"it will be; that works (mähon, to become)",ነገ ጠዋት ይሆናል?,nägä t'äwat yəhonal?,Would tomorrow morning work?
+8,ሰው,säw,noun,person (säwoch people),እዚህ ብዙ ሰው አለ።,əzzih bəzu säw allä.,There are a lot of people here.
+9,ይሄ,yəhe,pron,this (written ይህ yəh),ይሄ ምንድን ነው?,yəhe məndən näw?,What is this?
+10,አገኘሁ,agäññähu,verb,"I found, I got (magñät)",በመጨረሻ ቁልፌን አገኘሁ።,bämäch'ärräsha k'ulfen agäññähu.,I finally found my key.
+11,ነበር,näbbär,verb,was (past of näw),ትናንት ቤት ነበርኩ።,tənant bet näbbärku.,I was at home yesterday.
+12,ይገባኛል,yəgäbbañal,verb,I understand (lit. it enters me; mägbat),አሁን በደንብ ይገባኛል።,ahun bädänb yəgäbbañal.,Now I understand well.
+13,ሁለት,hulätt,num,two,ሁለት ሻይ እባክዎ።,hulätt shay əbakwo.,"Two teas, please."
+14,እችላለሁ,əchəlallähu,verb,"I can (mächal, to be able)",ትንሽ አማርኛ መናገር እችላለሁ።,tənnəsh amarəñña männagär əchəlallähu.,I can speak a little Amharic.
+15,ይስጡኝ,yəst'uñ,verb,"give me (polite; mäst'ät, to give)",ሁለት ዳቦ ይስጡኝ።,hulätt dabbo yəst'uñ.,"Two loaves of bread, please."
+16,እናገራለሁ,ənnagärallähu,verb,I speak (männagär),እንግሊዝኛ እና ትንሽ አማርኛ እናገራለሁ።,ənglizəñña əna tənnəsh amarəñña ənnagärallähu.,I speak English and a little Amharic.
+17,ልጅ,ləj,noun,"child, kid; son (ləjoch children)",አንድ ልጅ አለኝ።,and ləj alläñ.,I have one child.
+18,አላውቅም,alawk'əm,verb,"I don't know (mawäk', to know)",ይቅርታ፣ እኔ አላውቅም።,"yək'ərta, əne alawk'əm.","Sorry, I don't know."
+19,ቤት,bet,noun,"house, home",ዛሬ ቤት እቆያለሁ።,zare bet ək'oyyallähu.,I'm staying home today.
+20,አገር,agär,noun,"country, homeland (also ሀገር)",ከየትኛው አገር ነዎት?,käyätəññaw agär näwot?,Which country are you from? (polite)
+21,ስራ,səra,noun,"work, job",ዛሬ ብዙ ስራ አለኝ።,zare bəzu səra alläñ.,I have a lot of work today.
+22,አሁን,ahun,adv,now,አሁን ስራ ላይ ነኝ።,ahun səra lay näñ.,I'm at work now.
+23,ቀን,k'än,noun,day; daytime,በቀን ሁለት ጊዜ ቡና እጠጣለሁ።,bäk'än hulätt gize bunna ət'ät'allähu.,I drink coffee twice a day.
+24,እፈልጋለሁ,əfälləgallähu,verb,I want; I'm looking for (mäfälläg),ቡና መጠጣት እፈልጋለሁ።,bunna mät'ät'at əfälləgallähu.,I want to drink coffee.
+25,ይርዱኝ,yərduñ,verb,"help me (polite; märdat, to help)",እባክዎ ይርዱኝ፣ ጠፋሁ።,"əbakwo yərduñ, t'äffahu.","Please help me, I'm lost."
+26,እሄዳለሁ,əhedallähu,verb,"I go, I'm going (mähed)",አሁን ወደ ቤት እሄዳለሁ።,ahun wädä bet əhedallähu.,I'm going home now.
+27,ወደ,wädä,prep,"to, toward",ወደ ገበያ እሄዳለሁ።,wädä gäbäya əhedallähu.,I'm going to the market.
+28,ሰላም,sälam,interj,hello; peace,ሰላም፣ እንዴት ነዎት?,"sälam, əndet näwot?","Hello, how are you? (polite)"
+29,እኖራለሁ,ənorallähu,verb,I live (mänor),አሜሪካ ውስጥ እኖራለሁ።,amerika wəst' ənorallähu.,I live in America.
+30,እኔ,əne,pron,"I, me",እኔ ከአሜሪካ ነኝ።,əne käamerika näñ.,I'm from America.
+31,ውስጥ,wəst',prep,"in, inside",ቤት ውስጥ ነኝ።,bet wəst' näñ.,I'm in the house.
+32,ማድረግ,madräg,verb,"to do, make (adärrägä, did)",ምን ማድረግ እችላለሁ?,mən madräg əchəlallähu?,What can I do?
+33,ምግብ,məgəb,noun,"food, meal",የኢትዮጵያ ምግብ እወዳለሁ።,yäityop'ya məgəb əwäddallähu.,I love Ethiopian food.
+34,በጣም,bät'am,adv,"very, a lot",ለሁሉም ነገር በጣም አመሰግናለሁ።,lähulum nägär bät'am amäsäggənallähu.,Thank you very much for everything.
+35,ግን,gən,conj,but,ቆንጆ ነው ግን ውድ ነው።,k'onjo näw gən wədd näw.,It's nice but expensive.
+36,እመጣለሁ,əmät'allähu,verb,"I come, I'll come (mämt'at)",በአምስት ደቂቃ ውስጥ እመጣለሁ።,bäamməst däk'ik'a wəst' əmät'allähu.,I'll be there in five minutes.
+37,ጋር,gar,prep,with (kä- X gar),ከጓደኛዬ ጋር ነኝ።,kägwadäññaye gar näñ.,I'm with my friend.
+38,ሶስት,sost,num,three,ሶስት ቀን እቆያለሁ።,sost k'än ək'oyyallähu.,I'll stay three days.
+39,እሱ,əssu,pron,"he, him (written also እርሱ)",እሱ ጓደኛዬ ነው።,əssu gwadäññaye näw.,He is my friend.
+40,የለም,yälläm,verb,there isn't; no (negative of allä),ዛሬ መብራት የለም።,zare mäbrat yälläm.,There's no power today.
+41,ይባላል,yəbbalal,verb,"is called, is said (from malät)",ይሄ በአማርኛ ውሃ ይባላል።,yəhe bäamarəñña wəha yəbbalal.,This is called 'wuha' in Amharic.
+42,አመት,amät,noun,year (also written ዓመት),አንድ አመት እዚህ ነበርኩ።,and amät əzzih näbbärku.,I was here for a year.
+43,አይደለም,aydälläm,verb,is not; no (negative of näw),ይሄ የእኔ አይደለም።,yəhe yäəne aydälläm.,This isn't mine.
+44,ምን,mən,pron,what,ምን መጠጣት ትፈልጋለህ?,mən mät'ät'at təfälləgalläh?,What would you like to drink? (to a man)
+45,ሰአት,säat,noun,hour; o'clock; watch (also ሰዓት),አንድ ሰአት ጠበቅሁ።,and säat t'äbbäk'hu.,I waited an hour.
+46,አምስት,amməst,num,five,አምስት ደቂቃ ይጠብቁ።,amməst däk'ik'a yət'äbbək'u.,Wait five minutes. (polite)
+47,አራት,arat,num,four,አራት ሰዎች ነን።,arat säwoch nän.,We are four people.
+48,እዚህ,əzzih,adv,here,እዚህ ጥሩ ቡና አለ።,əzzih t'əru bunna allä.,There's good coffee here.
+49,ደግሞ,dägmo,adv,"also, too; again",እኔ ደግሞ ሻይ እፈልጋለሁ።,əne dägmo shay əfälləgallähu.,And I'd like tea.
+50,በኋላ,bähwala,adv,"after, later",ከምሳ በኋላ እንገናኝ።,käməsa bähwala ənnəgänañ.,Let's meet after lunch.
+51,እንዴት,əndet,adv,how,እንዴት ነህ? ደህና ነህ?,əndet näh? dähna näh?,How are you? All good? (to a man)
+52,ያወጣል,yawät'al,verb,it costs (lit. takes out; mawt'at),ይሄ ስንት ያወጣል?,yəhe sənt yawät'al?,How much does this cost?
+53,ውሃ,wəha,noun,water (also ውሀ),የታሸገ ውሃ አለ?,yätashägä wəha allä?,Is there bottled water?
+54,ዛሬ,zare,adv,today,ዛሬ ምን እናድርግ?,zare mən ənadrəg?,What shall we do today?
+55,ናቸው,nachäw,verb,they are; he or she is (polite),ልጆቹ ቤት ናቸው።,ləjochu bet nachäw.,The kids are at home.
+56,ስድስት,sədəst,num,six,ስድስት ሰአት ላይ እንገናኝ።,sədəst säat lay ənnəgänañ.,"Let's meet at six (noon, Ethiopian time)."
+57,አንተ,antä,pron,you (to a man),አንተስ ምን ትጠጣለህ?,antäs mən tət'ät'alläh?,And what will you drink? (to a man)
+58,ስም,səm,noun,name,እዚህ ስምዎን ይጻፉ።,əzzih səmwon yəs'afu.,Write your name here. (polite)
+59,እሷ,əsswa,pron,"she, her (written also እርሷ)",እሷ እህቴ ናት።,əsswa əhəte nat.,She is my sister.
+60,ለምን,lämən,adv,why,ዛሬ ለምን ዘገየህ?,zare lämən zägäyyäh?,Why are you late? (to a man)
+61,ጥሩ,t'əru,adj,"good, fine",ጥሩ ሀሳብ ነው።,t'əru hasab näw.,That's a good idea.
+62,ያስፈልገኛል,yasfälləgäññal,verb,I need (masfälläg),አሁን ታክሲ ያስፈልገኛል።,ahun taksi yasfälləgäññal.,I need a taxi now.
+63,ማን,man,pron,who,ያ ሰው ማን ነው?,ya säw man näw?,Who is that person?
+64,አስር,assər,num,ten,አስር ደቂቃ ይጠብቁኝ።,assər däk'ik'a yət'äbbək'uñ.,Wait ten minutes for me. (polite)
+65,እኛ,əñña,pron,"we, us",እኛ ከአሜሪካ ነን።,əñña käamerika nän.,We are from America.
+66,ሰባት,säbatt,num,seven,ሰባት ቀን እዚህ እቆያለሁ።,säbatt k'än əzzih ək'oyyallähu.,I'll stay here seven days.
+67,ስምንት,səmmənt,num,eight,ዋጋው ስምንት መቶ ብር ነው።,wagaw səmmənt mäto bərr näw.,The price is eight hundred birr.
+68,ጊዜ,gize,noun,"time, occasion",ዛሬ ጊዜ የለኝም።,zare gize yälläñəm.,I don't have time today.
+69,የት,yät,adv,where,ሆቴሉ የት ነው?,hotelu yät näw?,Where is the hotel?
+70,አዎ,awo,interj,yes,አዎ፣ አሁን ገብቶኛል።,"awo, ahun gäbbətoñal.","Yes, I understand."
+71,እባክዎ,əbakwo,interj,please (polite; əbakəh to a man),እባክዎ ትንሽ ይጠብቁ።,əbakwo tənnəsh yət'äbbək'u.,Please wait a moment. (polite)
+72,አመሰግናለሁ,amäsäggənallähu,interj,"thank you (amäsäggänä, to thank)",ስለ እርዳታዎ በጣም አመሰግናለሁ።,səlä ərdatawo bät'am amäsäggənallähu.,Thank you so much for your help. (polite)
+73,ገበያ,gäbäya,noun,market,ገበያ መሄድ እፈልጋለሁ።,gäbäya mähed əfälləgallähu.,I want to go to the market.
+74,ዘጠኝ,zät'äñ,num,nine,ልጄ ዘጠኝ አመቱ ነው።,ləje zät'äñ amätu näw.,My child is nine years old.
+75,መቼ,mäche,adv,when,መቼ ነው የሚመጡት?,mäche näw yämmimät'ut?,When are you coming? (polite)
+76,ትንሽ,tənnəsh,adj,a little; small,ትንሽ ውሃ ይስጡኝ።,tənnəsh wəha yəst'uñ.,Give me a little water. (polite)
+77,እሰራለሁ,əsärallähu,verb,I work; I make (mäsrat),እኔ ቅዳሜም እሰራለሁ።,əne k'ədamem əsärallähu.,I work on Saturdays too.
+78,ይቅርታ,yək'ərta,interj,sorry; excuse me,ይቅርታ፣ ባንክ የት ነው?,"yək'ərta, bank yät näw?","Excuse me, where is the bank?"
+79,እወጣለሁ,əwät'allähu,verb,"I go out, I leave (mäwt'at)",ማታ ከጓደኞቼ ጋር እወጣለሁ።,mata kägwadäññoche gar əwät'allähu.,In the evening I go out with friends.
+80,ቡና,bunna,noun,coffee,አንድ ስኒ ቡና ይጠጣሉ?,and səni bunna yət'ät'allu?,Will you have a cup of coffee? (polite)
+81,ግራ,gəra,noun,"left (side); gəra gäbba, confused",ትንሽ ግራ ገባኝ።,tənnəsh gəra gäbbañ.,I'm a bit confused.
+82,እንደምን,əndämən,adv,how (in greetings),እንደምን አደርክ፣ ጓደኛዬ?,"əndämən addärk, gwadäññaye?","Good morning, my friend. (to a man)"
+83,እመለሳለሁ,əmmälläsallähu,verb,"I come back, I return (mämmäläs)",በአስር ደቂቃ ውስጥ እመለሳለሁ።,bäassər däk'ik'a wəst' əmmälläsallähu.,I'll be back in ten minutes.
+84,ዋጋ,waga,noun,price,ዋጋው ስንት ነው?,wagaw sənt näw?,What's the price?
+85,ደቂቃ,däk'ik'a,noun,minute,ሁለት ደቂቃ ብቻ።,hulätt däk'ik'a bəcha.,Just two minutes.
+86,አንቺ,anchi,pron,you (to a woman),አንቺስ እንዴት ነሽ?,anchis əndet näsh?,And how are you? (to a woman)
+87,የትኛው,yätəññaw,pron,which (one),የትኛው ታክሲ ወደ ፒያሳ ይሄዳል?,yätəññaw taksi wädä piyassa yəhedal?,Which minibus goes to Piassa?
+88,አይ,ay,interj,no (softer: አይ፣ አመሰግናለሁ),አይ፣ አመሰግናለሁ፣ በቂ ነው።,"ay, amäsäggənallähu, bäk'i näw.","No, thanks, that's enough."
+89,እሺ,əshi,interj,"okay, all right",እሺ፣ ነገ እንገናኝ።,"əshi, nägä ənnəgänañ.","Okay, see you tomorrow."
+90,ልጠይቅ,lət'äyyək',verb,let me ask; may I ask (mät'äyyäk'),እስኪ ዋጋውን ልጠይቅ።,əski wagawən lət'äyyək'.,Let me ask the price.
+91,ነገ,nägä,adv,tomorrow,ነገ ምን ታደርጋለህ?,nägä mən tadärgalläh?,What are you doing tomorrow? (to a man)
+92,እርስዎ,ərswo,pron,"you (polite, to elders and strangers)",እርስዎ ከየት ነዎት?,ərswo käyät näwot?,Where are you from? (polite)
+93,ሂሳብ,hisab,noun,"bill, check; math",ሂሳብ ስንት ነው?,hisab sənt näw?,How much is the bill?
+94,አማርኛ,amarəñña,noun,Amharic (language),አማርኛ ከባድ ነው ግን ቆንጆ ነው።,amarəñña käbbad näw gən k'onjo näw.,Amharic is hard but beautiful.
+95,ደህና,dähna,adj,"well, fine, safe",ደህና ነኝ፣ አመሰግናለሁ።,"dähna näñ, amäsäggənallähu.","I'm fine, thank you."
+96,እንጀራ,ənjära,noun,injera (teff flatbread),እንጀራ ከጤፍ ይሰራል።,ənjära kät'ef yəssärral.,Injera is made from teff.
+97,ታክሲ,taksi,noun,minibus taxi; taxi,ታክሲ ማቆሚያ የት ነው?,taksi mak'omiya yät näw?,Where is the taxi stop?
+98,ቀኝ,k'äñ,noun,right (side),ባንኩ በቀኝ በኩል ነው።,banku bäk'äñ bäkkul näw.,The bank is on the right.
+99,ቀጥታ,k'ät'ta,adv,straight; directly,ቀጥታ ወደ ሆቴሉ ይሂዱ።,k'ät'ta wädä hotelu yəhidu.,Go straight to the hotel. (polite)
+100,ስንት,sənt,adv,"how many, how much",ስንት ልጆች አሉዎት?,sənt ləjoch alluwot?,How many children do you have? (polite)
+101,እዚያ,əzziya,adv,there (spoken also እዛ əzza),እዚያ ጋ ታክሲ አለ።,əzziya ga taksi allä.,There's a minibus over there.
+102,ቻው,chaw,interj,bye (casual),ቻው፣ ነገ እንገናኝ።,"chaw, nägä ənnəgänañ.","Bye, see you tomorrow."
+103,ሻይ,shay,noun,tea,ሻይ በስኳር እባክዎ።,shay bäsəkkwar əbakwo.,"Tea with sugar, please."
+104,ብር,bərr,noun,birr (money); silver,አምስት መቶ ብር አለኝ።,amməst mäto bərr alläñ.,I have five hundred birr.
+105,ሆቴል,hotel,noun,hotel; small restaurant,ሆቴል ውስጥ ምግብ ቤት አለ?,hotel wəst' məgəb bet allä?,Is there a restaurant in the hotel?
+106,መጸዳጃ,mäs'ädaja,noun,"toilet (mäs'ädaja bet, restroom)",መጸዳጃ ቤት የት ነው?,mäs'ädaja bet yät näw?,Where is the restroom?
+107,እወስዳለሁ,əwäsdallähu,verb,I take (mäwsäd),ወደ ሆቴሉ ታክሲ እወስዳለሁ።,wädä hotelu taksi əwäsdallähu.,I'll take a taxi to the hotel.
+108,ይጠብቁ,yət'äbbək'u,verb,wait (polite; mät'äbbäk'),እባክዎ እዚህ ይጠብቁኝ።,əbakwo əzzih yət'äbbək'uñ.,Please wait for me here.
+109,ራስ,ras,noun,"head; self (ras mətat, headache)",ራስ ምታት አለኝ።,ras mətat alläñ.,I have a headache.
+110,እሰማለሁ,əsämallähu,verb,"I hear, I listen (mäsmat)",ሬዲዮ በየቀኑ እሰማለሁ።,rediyo bäyyäk'änu əsämallähu.,I listen to the radio every day.
+111,ሁሉ,hulu,pron,"all, every (hulum everyone)",ሁሉም ነገር ደህና ነው።,hulum nägär dähna näw.,Everything is fine.
+112,ይንገሩኝ,yəngäruñ,verb,"tell me (polite; mänägär, to tell)",እባክዎ መንገዱን ይንገሩኝ።,əbakwo mängädun yəngäruñ.,Please tell me the way.
+113,ቆይ,k'oy,verb,"wait! (to a man; mäk'oyät, to stay)",ቆይ፣ አንድ ደቂቃ።,"k'oy, and däk'ik'a.","Wait, one minute. (to a man)"
+114,ደረስኩ,däräsku,verb,"I arrived (mädräs, to arrive)",አሁን ሆቴል ደረስኩ።,ahun hotel däräsku.,I just got to the hotel.
+115,ብቻ,bəcha,adv,"only, alone",ውሃ ብቻ እፈልጋለሁ።,wəha bəcha əfälləgallähu.,I only want water.
+116,ሌላ,lela,adj,"other, another, else",ሌላ ቡና እባክዎ።,lela bunna əbakwo.,"Another coffee, please."
+117,ይመስለኛል,yəmäsläññal,verb,"I think, it seems to me (mämsäl)",ዝናብ የሚዘንብ ይመስለኛል።,zənab yämmizänəb yəmäsläññal.,I think it's going to rain.
+118,ተጨማሪ,täch'ämari,adj,"more, extra, additional (mäch'ämmär, to add)",ተጨማሪ እንጀራ ይፈልጋሉ?,täch'ämari ənjära yəfälləgallu?,Would you like more injera? (polite)
+119,ቤተሰብ,betäsäb,noun,family,ቤተሰብዎ ደህና ነው?,betäsäbwo dähna näw?,Is your family well? (polite)
+120,ነገር,nägär,noun,"thing, matter",አንድ ነገር ልጠይቅ?,and nägär lət'äyyək'?,Can I ask something?
+121,እበላለሁ,əbälallähu,verb,I eat (mäblat),እንጀራ በእጄ እበላለሁ።,ənjära bäəje əbälallähu.,I eat injera with my hand.
+122,ያሳዩኝ,yasayuñ,verb,show me (polite; masayät),እባክዎ ሌላ ያሳዩኝ።,əbakwo lela yasayuñ.,Please show me another one.
+123,ብዙ,bəzu,adj,"many, much, a lot",ብዙ ጊዜ የለኝም።,bəzu gize yälläñəm.,I don't have much time.
+124,መንገድ,mängäd,noun,"road, street, way",ይሄ መንገድ ወደ ገበያ ይሄዳል?,yəhe mängäd wädä gäbäya yəhedal?,Does this road go to the market?
+125,ከተማ,kätäma,noun,"city, town",ከተማው በጣም ትልቅ ነው።,kätämaw bät'am təllək' näw.,The city is very big.
+126,ችግር,chəgər,noun,"problem, trouble",ምንም ችግር የለም።,mənəm chəgər yälläm.,No problem at all.
+127,ያምጡልኝ,yamt'ulləñ,verb,bring me (polite; mamt'at),እባክዎ ሌላ ብርጭቆ ያምጡልኝ።,əbakwo lela bərch'ək'o yamt'ulləñ.,Please bring me another glass.
+128,ጀመረ,jämmärä,verb,"started, began (mäjämmär)",ፊልሙ መቼ ጀመረ?,filmu mäche jämmärä?,When did the film start?
+129,አባት,abbat,noun,father,አባትዎ ደህና ናቸው?,abbatwo dähna nachäw?,Is your father well? (polite)
+130,መቶ,mäto,num,hundred,መቶ ብር ነው።,mäto bərr näw.,It's a hundred birr.
+131,ስጋ,səga,noun,meat,ዛሬ ስጋ አልበላም።,zare səga albälam.,I'm not eating meat today.
+132,ፊት,fit,noun,"face; front (fit läfit, opposite)",ከባንኩ ፊት ለፊት ነው።,käbanku fit läfit näw.,It's opposite the bank.
+133,እንደ,əndä,prep,"like, as",እዚህ እንደ ቤት ነው።,əzzih əndä bet näw.,It's like home here.
+134,ምክንያቱም,məknəyatum,conj,"because (məknəyat, reason)",አልመጣም፣ ምክንያቱም ታምሜያለሁ።,"almät'am, məknəyatum tamməmeyallähu.","I'm not coming, because I'm sick."
+135,ማለት,malät,verb,to say; to mean (X malät näw),ይሄ ምን ማለት ነው?,yəhe mən malät näw?,What does this mean?
+136,የመጨረሻ,yämäch'ärräsha,adj,"last, final",ይሄ የመጨረሻ ዋጋ ነው።,yəhe yämäch'ärräsha waga näw.,This is the final price.
+137,ወር,wär,noun,month,በሚቀጥለው ወር ወደ አገሬ እመለሳለሁ።,bämmik'ät'əläw wär wädä agäre əmmälläsallähu.,Next month I'm going back home.
+138,ሃያ,haya,num,twenty (also ሀያ),ሃያ ብር ብቻ ነው።,haya bərr bəcha näw.,It's only twenty birr.
+139,እነዚህ,ənnäzzih,pron,these,እነዚህ ስንት ናቸው?,ənnäzzih sənt nachäw?,How much are these?
+140,በፊት,bäfit,adv,before; ago,ከሁለት ቀን በፊት መጣሁ።,kähulätt k'än bäfit mätt'ahu.,I arrived two days ago.
+141,በላይ,bälay,prep,"above, more than",ከአንድ ሰአት በላይ ጠበቅሁ።,käand säat bälay t'äbbäk'hu.,I waited more than an hour.
+142,ሴት,set,noun,woman (setoch women),ያቺ ሴት ማን ናት?,yachi set man nat?,Who is that woman?
+143,ገንዘብ,gänzäb,noun,money,ዛሬ ገንዘብ አልያዝኩም።,zare gänzäb alyazkum.,I have no money on me today.
+144,በአል,bäal,noun,"holiday, feast (also በዓል)",መልካም በአል ይሁንልዎ።,mälkam bäal yəhunəllwo.,Happy holidays. (polite)
+145,ከዚያ,käzziya,adv,"then, after that; from there",ከዚያ ወደ ቀኝ ይታጠፉ።,käzziya wädä k'äñ yəttat'äfu.,Then turn right. (polite)
+146,መንግስት,mängəst,noun,government,መንግስት አዲስ መንገድ ሰራ።,mängəst addis mängäd särra.,The government built a new road.
+147,ምንም,mənəm,pron,nothing; any (with a negative),ምንም አይደለም፣ ችግር የለም።,"mənəm aydälläm, chəgər yälläm.","It's nothing, no problem."
+148,ወንድ,wänd,noun,"man, male",ወንድ ልጅ ነው።,wänd ləj näw.,It's a boy.
+149,ሺ,shi,num,thousand (also ሺህ),አንድ ሺ ብር ነው።,and shi bərr näw.,It's one thousand birr.
+150,አብረን,abrän,adv,together (we); abro together,አብረን ምሳ እንብላ።,abrän məsa ənbla.,Let's have lunch together.
+151,በኩል,bäkkul,prep,"side, way; via",በዚህ በኩል ይምጡ።,bäzzih bäkkul yəmt'u.,Come this way. (polite)
+152,እናት,ənnat,noun,mother,እናትዎ እንዴት ናቸው?,ənnatwo əndet nachäw?,How is your mother? (polite)
+153,ቦታ,bota,noun,"place, spot; seat",ይሄ ቦታ በጣም ቆንጆ ነው።,yəhe bota bät'am k'onjo näw.,This place is very beautiful.
+154,ትምህርት,təmhərt,noun,"education, lesson (təmhərt bet school)",ትምህርት ቤት የት ነው?,təmhərt bet yät näw?,Where is the school?
+155,ጤና,t'ena,noun,"health (t'ena yəst'əlləñ, hello)",ጤና ይስጥልኝ፣ እንደምን ነዎት?,"t'ena yəst'əlləñ, əndämən näwot?","Hello, how are you? (polite)"
+156,ልሞክር,ləmokkər,verb,let me try (mämokkär),እስኪ በአማርኛ ልሞክር።,əski bäamarəñña ləmokkər.,Let me try in Amharic.
+157,እግር,əgər,noun,"foot, leg (bäəgər, on foot)",በእግር መሄድ እወዳለሁ።,bäəgər mähed əwäddallähu.,I like walking.
+158,ወይም,wäyəm,conj,or (in statements),ነገ ወይም ከነገ ወዲያ እመጣለሁ።,nägä wäyəm känägä wädiya əmät'allähu.,I'll come tomorrow or the day after.
+159,ሳምንት,samənt,noun,week,በሚቀጥለው ሳምንት እመለሳለሁ።,bämmik'ät'əläw samənt əmmälläsallähu.,I'll come back next week.
+160,ይቀመጡ,yək'ämmät'u,verb,sit down (polite; mäk'ämmät'),እባክዎ እዚህ ይቀመጡ።,əbakwo əzzih yək'ämmät'u.,Please sit here. (polite)
+161,አዲስ,addis,adj,new,ይሄ አዲስ ስልክ ነው።,yəhe addis səlk näw.,This is a new phone.
+162,አስባለሁ,asballähu,verb,I think (about); I plan (masäb),ስለ ቤተሰቤ ብዙ አስባለሁ።,səlä betäsäbe bəzu asballähu.,I think about my family a lot.
+163,ያለ,yalä,prep,"without (also: that has, that is)",ያለ ስኳር ቡና እባክዎ።,yalä səkkwar bunna əbakwo.,"Coffee without sugar, please."
+164,ናት,nat,verb,she is (also ነች näch),እህቴ አስተማሪ ናት።,əhəte astämari nat.,My sister is a teacher.
+165,እንገናኝ,ənnəgänañ,verb,let's meet (mägänaññät),ነገ ቡና ቤት እንገናኝ።,nägä bunna bet ənnəgänañ.,Let's meet at the cafe tomorrow.
+166,እነሱ,ənnässu,pron,"they, them (written also እነርሱ)",እነሱ ዛሬ አይመጡም።,ənnässu zare aymät'um.,They aren't coming today.
+167,የመጀመሪያ,yämäjämmäriya,adj,first,ይሄ የመጀመሪያ ጉዞዬ ነው።,yəhe yämäjämmäriya guzoye näw.,This is my first trip.
+168,ጠፋ,t'äffa,verb,got lost; went out (power) (mät'fat),ትናንት ማታ መብራት ጠፋ።,tənant mata mäbrat t'äffa.,The power went out last night.
+169,ማረፍ,maräf,verb,to rest; to stay (at a hotel) (arräfä),ዛሬ ቤት ውስጥ ማረፍ እፈልጋለሁ።,zare bet wəst' maräf əfälləgallähu.,Today I want to rest at home.
+170,ሚስት,mist,noun,wife,ሚስትህ እንዴት ናት?,mistəh əndet nat?,How is your wife? (to a man)
+171,አካባቢ,akababi,noun,"area, surroundings",በዚህ አካባቢ ባንክ አለ?,bäzzih akababi bank allä?,Is there a bank in this area?
+172,ወቅት,wäk'ət,noun,"season, time, period",አሁን የዝናብ ወቅት ነው።,ahun yäzənab wäk'ət näw.,It's the rainy season now.
+173,እንጂ,ənji,conj,"but rather (X ənji = X, not)",ሻይ ነው እንጂ ቡና አይደለም።,shay näw ənji bunna aydälläm.,"It's tea, not coffee."
+174,ስለዚህ,səläzzih,conj,"so, therefore",ደክሞኛል፣ ስለዚህ ቤት እቆያለሁ።,"däkkəmoñal, səläzzih bet ək'oyyallähu.","I'm tired, so I'll stay home."
+175,አለብኝ,alläbbəñ,verb,"I must, I have to",ነገ ቀደም ብዬ መነሳት አለብኝ።,nägä k'ädäm bəye männäsat alläbbəñ.,I have to get up early tomorrow.
+176,ባለፈው,baläffäw,adj,"last, previous",ባለፈው ሳምንት መጣሁ።,baläffäw samənt mätt'ahu.,I came last week.
+177,ህይወት,həywät,noun,life,ህይወት እንዴት ነው?,həywät əndet näw?,How's life?
+178,አለም,aläm,noun,world (also written ዓለም),አለም ትንሽ ናት።,aläm tənnəsh nat.,It's a small world.
+179,ድረስ,dəräs,prep,"until, up to, as far as",እስከ ነገ ድረስ እዚህ ነኝ።,əskä nägä dəräs əzzih näñ.,I'm here until tomorrow.
+180,አስራ,asra,num,"ten- (in 11 to 19: asra and, 11)",አስራ አምስት ብር ነው።,asra amməst bərr näw.,It's fifteen birr.
+181,ዶክተር,doktär,noun,doctor,ዶክተር ማየት እፈልጋለሁ።,doktär mayät əfälləgallähu.,I need to see a doctor.
+182,ፖሊስ,polis,noun,police,ፖሊስ ጣቢያ የት ነው?,polis t'abiya yät näw?,Where is the police station?
+183,ቋንቋ,k'wank'wa,noun,language,ስንት ቋንቋ ይናገራሉ?,sənt k'wank'wa yənnagärallu?,How many languages do you speak? (polite)
+184,ጉዳይ,guday,noun,"matter, issue, errand",አንድ ጉዳይ አለኝ።,and guday alläñ.,I have an errand to do.
+185,እስከ,əskä,prep,"until, up to",እስከ ስንት ሰአት ክፍት ነው?,əskä sənt säat kəft näw?,Until what time is it open?
+186,ክፍል,kəfl,noun,room; class; part,ለዛሬ ማታ ክፍል አለዎት?,läzare mata kəfl alläwot?,Do you have a room for tonight? (polite)
+187,በር,bärr,noun,door; gate,በር ላይ እጠብቅዎታለሁ።,bärr lay ət'äbbək'wotallähu.,I'll wait for you at the gate. (polite)
+188,ቁጥር,k'ut'ər,noun,number,የክፍሉ ቁጥር ስንት ነው?,yäkəflu k'ut'ər sənt näw?,What's the room number?
+189,መልካም,mälkam,adj,"good, nice (in wishes)",መልካም ጉዞ ይሁንልዎ።,mälkam guzo yəhunəllwo.,Have a good trip. (polite)
+190,ቃል,k'al,noun,word; promise,ይሄን ቃል አላውቀውም።,yəhen k'al alawk'äwəm.,I don't know this word.
+191,እንኳን,ənkwan,adv,even; (in) welcome,እንኳን ደህና መጡ!,ənkwan dähna mätt'u!,Welcome! (polite)
+192,እከፍላለሁ,əkäflallähu,verb,I pay (mäkfäl),ዛሬ እኔ እከፍላለሁ።,zare əne əkäflallähu.,I'll pay today.
+193,አዝናለሁ,azzənallähu,verb,"I'm sorry, I'm sad (mazzän)",ስለሆነው ነገር አዝናለሁ።,səlähonäw nägär azzənallähu.,I'm sorry about what happened.
+194,ወንድም,wändəm,noun,brother,ስንት ወንድም አለህ?,sənt wändəm alläh?,How many brothers do you have? (to a man)
+195,ህጻን,həs'an,noun,"baby, small child",በጣም ቆንጆ ህጻን ነው።,bät'am k'onjo həs'an näw.,What a lovely baby.
+196,ኳስ,kwas,noun,ball; football,እግር ኳስ መጫወት እወዳለሁ።,əgər kwas mäch'awät əwäddallähu.,I like playing football.
+197,ጀምሮ,jämməro,prep,"since, starting from",ከጠዋት ጀምሮ እዚህ ነኝ።,kät'äwat jämməro əzzih näñ.,I've been here since morning.
+198,ያ,ya,pron,that (yachi for a woman),ያ ቤት የማን ነው?,ya bet yäman näw?,Whose house is that?
+199,ስለ,səlä,prep,about; because of,ስለ ኢትዮጵያ ንገረኝ።,səlä ityop'ya nəgäräñ.,Tell me about Ethiopia. (to a man)
+200,እደውላለሁ,ədäwlallähu,verb,"I'll call, I phone (mädäwäl)",ነገ ጠዋት እደውላለሁ።,nägä t'äwat ədäwlallähu.,I'll call tomorrow morning.
+201,መጠን,mät'än,noun,"size, amount",ምን መጠን ይፈልጋሉ?,mən mät'än yəfälləgallu?,What size do you want? (polite)
+202,ባል,bal,noun,husband,ባልሽ የት ነው የሚሰራው?,balsh yät näw yämmisäraw?,Where does your husband work? (to a woman)
+203,ጥያቄ,t'əyyak'e,noun,question,አንድ ጥያቄ አለኝ።,and t'əyyak'e alläñ.,I have a question.
+204,ወጥ,wät',noun,stew (wat),ወጥ በእንጀራ እንበላለን።,wät' bäənjära ənbälallän.,We eat stew with injera.
+205,ጾም,s'om,noun,"fast, fasting (also ፆም)",ዛሬ ጾም ነው?,zare s'om näw?,Is today a fasting day?
+206,ትልቅ,təllək',adj,big; important,ትልቅ ቤት አላቸው።,təllək' bet allachäw.,They have a big house.
+207,አውሮፕላን,awroplan,noun,airplane,የአውሮፕላን ትኬት ውድ ነው።,yäawroplan təket wədd näw.,Plane tickets are expensive.
+208,ጉዞ,guzo,noun,"trip, journey",ጉዞው እንዴት ነበር?,guzow əndet näbbär?,How was the trip?
+209,ልብ,ləbb,noun,heart; attention,ጥሩ ልብ አለው።,t'əru ləbb alläw.,He has a good heart.
+210,ጥቂት,t'ək'it,adj,"few, a little",ጥቂት ቀናት ብቻ እቆያለሁ።,t'ək'it k'änat bəcha ək'oyyallähu.,I'm only staying a few days.
+211,ጥሬ,t'ərre,adj,raw,ጥሬ ስጋ አልበላም።,t'ərre səga albälam.,I don't eat raw meat.
+212,እንደዚህ,əndäzzih,adv,"like this, this way",እንደዚህ ነው የሚባለው?,əndäzzih näw yämmibbaläw?,Is this how you say it?
+213,እገዛለሁ,əgäzallähu,verb,I buy (mägzat),ገበያ ሄጄ ፍራፍሬ እገዛለሁ።,gäbäya heje frafre əgäzallähu.,I'll go to the market and buy fruit.
+214,ጨረስኩ,ch'ärräsku,verb,I finished (mäch'äräs),ዛሬ ስራዬን ጨረስኩ።,zare sərayen ch'ärräsku.,I finished my work today.
+215,መጫወት,mäch'awät,verb,to play; to chat (täch'awwätä),ከልጆቹ ጋር መጫወት እወዳለሁ።,käləjochu gar mäch'awät əwäddallähu.,I like playing with the kids.
+216,ሁኔታ,huneta,noun,"situation, condition",የአየሩ ሁኔታ ጥሩ ነው።,yäayyäru huneta t'əru näw.,The weather is good.
+217,እማራለሁ,əmmarallähu,verb,"I learn, I study (mämmar)",በየቀኑ አማርኛ እማራለሁ።,bäyyäk'änu amarəñña əmmarallähu.,I study Amharic every day.
+218,ቅርብ,k'ərb,adj,"near, close",ቤቴ ከዚህ ቅርብ ነው።,bete käzzih k'ərb näw.,My house is close to here.
+219,እህት,əhət,noun,sister,ሁለት እህት አለኝ።,hulätt əhət alläñ.,I have two sisters.
+220,አቶ,ato,noun,Mr.,አቶ ከበደ እዚህ አሉ?,ato käbbädä əzzih allu?,Is Mr. Kebede here?
+221,ፊልም,film,noun,"film, movie",ማታ ፊልም እንይ።,mata film ənəy.,Let's watch a movie tonight.
+222,ያህል,yahəl,adv,"about, around; as much as",ምን ያህል ይርቃል?,mən yahəl yərk'al?,How far is it?
+223,ታዲያ,tadiya,conj,"so, well then",ታዲያ ምን እናድርግ?,tadiya mən ənadrəg?,So what shall we do?
+224,ይክፈቱ,yəkfätu,verb,open (polite; mäkfät),እባክዎ መስኮቱን ይክፈቱ።,əbakwo mäskotun yəkfätu.,Please open the window.
+225,ሆስፒታል,hospital,noun,hospital,ሆስፒታል የት ነው?,hospital yät näw?,Where is the hospital?
+226,ቤተክርስቲያን,betäkrəstiyan,noun,church (also ቤተ ክርስቲያን),እሁድ ቤተክርስቲያን እሄዳለሁ።,əhud betäkrəstiyan əhedallähu.,On Sunday I go to church.
+227,እውነት,əwnät,noun,truth; really,ይሄ እውነት ነው?,yəhe əwnät näw?,Is this true?
+228,መካከል,mäkakäl,prep,"between, among",ባንኩ በሁለቱ ቤቶች መካከል ነው።,banku bähulättu betoch mäkakäl näw.,The bank is between the two houses.
+229,ሙሉ,mulu,adj,"full, whole (bämulu completely)",ታክሲው ሙሉ ነው።,taksiw mulu näw.,The minibus is full.
+230,ማየት,mayät,verb,"to see, look at (ayyä, saw)",ከተማውን ማየት እፈልጋለሁ።,kätämawən mayät əfälləgallähu.,I want to see the city.
+231,እተኛለሁ,əttäññallähu,verb,"I sleep, I go to bed (mäññat)",ማታ ቀደም ብዬ እተኛለሁ።,mata k'ädäm bəye əttäññallähu.,I go to bed early at night.
+232,አነባለሁ,anäbballähu,verb,I read (manbäb),ጠዋት ጋዜጣ አነባለሁ።,t'äwat gazet'a anäbballähu.,I read the paper in the morning.
+233,ረሳሁ,räsahu,verb,I forgot (märsat),ይቅርታ፣ ስምዎን ረሳሁ።,"yək'ərta, səmwon räsahu.","Sorry, I forgot your name. (polite)"
+234,መቀየር,mäk'äyyär,verb,"to change, exchange (k'äyyärä)",ዶላር መቀየር እፈልጋለሁ።,dollar mäk'äyyär əfälləgallähu.,I want to change dollars.
+235,ያመኛል,yamäññal,verb,it hurts me (mammäm); amoñal I'm unwell,ትንሽ ሆዴን ያመኛል።,tənnəsh hoden yamäññal.,My stomach hurts a little.
+236,ይሻላል,yəshalal,verb,it's better (mäshal),በታክሲ መሄድ ይሻላል።,bätaksi mähed yəshalal.,It's better to go by minibus.
+237,ታች,tach,noun,"bottom, below (bätach, under)",ታች ፎቅ ላይ ነው።,tach fok' lay näw.,It's downstairs.
+238,ገና,gäna,adv,"still, yet; Christmas (Gänna)",ገና ምሳ አልበላሁም።,gäna məsa albälahum.,I haven't had lunch yet.
+239,መጽሐፍ,mäs'haf,noun,book,ጥሩ መጽሐፍ እያነበብኩ ነው።,t'əru mäs'haf əyyanäbbäbku näw.,I'm reading a good book.
+240,ከባድ,käbbad,adj,"hard, difficult; heavy",ይሄ ሻንጣ ከባድ ነው።,yəhe shant'a käbbad näw.,This suitcase is heavy.
+241,ስህተት,səhtät,noun,mistake; wrong,ይቅርታ፣ ስህተት ነው።,"yək'ərta, səhtät näw.","Sorry, that's a mistake."
+242,ነጻ,näs'a,adj,free (time or cost),መግቢያው ነጻ ነው።,mägbiyaw näs'a näw.,Entry is free.
+243,በታች,bätach,prep,"under, below, less than",ከመቶ ብር በታች ነው።,kämäto bərr bätach näw.,It's under a hundred birr.
+244,ሰባ,säba,num,seventy,ሰባ ብር ብቻ ነው።,säba bərr bəcha näw.,It's only seventy birr.
+245,እጠጣለሁ,ət'ät'allähu,verb,I drink (mät'ät'at),ብዙ ውሃ እጠጣለሁ።,bəzu wəha ət'ät'allähu.,I drink a lot of water.
+246,እወዳለሁ,əwäddallähu,verb,"I like, I love (mäwdäd)",ቡና በጣም እወዳለሁ።,bunna bät'am əwäddallähu.,I really like coffee.
+247,እጽፋለሁ,əs'əfallähu,verb,I write (mäs'af),ለቤተሰቤ ኢሜል እጽፋለሁ።,läbetäsäbe imel əs'əfallähu.,I write emails to my family.
+248,ልብስ,ləbs,noun,clothes,አዲስ ልብስ መግዛት እፈልጋለሁ።,addis ləbs mägzat əfälləgallähu.,I want to buy new clothes.
+249,ጥቁር,t'ək'ur,adj,black,ጥቁር ቡና እባክዎ።,t'ək'ur bunna əbakwo.,"Black coffee, please."
+250,ሌሊት,lelit,noun,night (late),ሌሊት ብቻዎን አይሂዱ።,lelit bəchawon ayhidu.,Don't go alone at night. (polite)
+251,አይን,ayn,noun,eye,የአይን ሀኪም እፈልጋለሁ።,yäayn hakim əfälləgallähu.,I need an eye doctor.
+252,መድሃኒት,mädhanit,noun,medicine,ለራስ ምታት መድሃኒት አለ?,läras mətat mädhanit allä?,Is there medicine for a headache?
+253,ልክ,ləkk,adv,"exactly, right; size",ልክ ነህ፣ ጓደኛዬ።,"ləkk näh, gwadäññaye.","You're right, my friend."
+254,ቀስ,k'äss,adv,"slowly (k'äss bəlo, slowly)",ቀስ ብለው ይንዱ።,k'äss bəläw yənəddu.,Drive slowly. (polite)
+255,ይዝጉ,yəzgu,verb,close (polite; mäzgat),እባክዎ በሩን ይዝጉ።,əbakwo bärrun yəzgu.,Please close the door.
+256,ያቃጥላል,yak'at'əlal,verb,it's spicy; it burns (mak'at'äl),ይሄ ምግብ ያቃጥላል?,yəhe məgəb yak'at'əlal?,Is this food spicy?
+257,ጤፍ,t'ef,noun,teff (grain for injera),ጤፍ የኢትዮጵያ እህል ነው።,t'ef yäityop'ya əhəl näw.,Teff is an Ethiopian grain.
+258,ቀለም,k'äläm,noun,color; ink,ሌላ ቀለም አለ?,lela k'äläm allä?,Is there another color?
+259,ሰማያዊ,sämayawi,adj,blue,ሰማያዊ ታክሲ ይያዙ።,sämayawi taksi yəyazu.,Take a blue minibus. (polite)
+260,ስልክ,səlk,noun,phone,የስልክ ቁጥርዎን ይስጡኝ።,yäsəlk k'ut'ərwon yəst'uñ.,Give me your phone number. (polite)
+261,ባንክ,bank,noun,bank,ባንክ ስንት ሰአት ይከፈታል?,bank sənt säat yəkkäffätal?,What time does the bank open?
+262,አደባባይ,addäbabay,noun,"square, roundabout",አደባባይ ላይ ወደ ቀኝ ይታጠፉ።,addäbabay lay wädä k'äñ yəttat'äfu.,"At the roundabout, turn right. (polite)"
+263,ጠዋት,t'äwat,noun,morning,ነገ ጠዋት እንሂድ።,nägä t'äwat ənhid.,Let's go tomorrow morning.
+264,እሁድ,əhud,noun,Sunday,እሁድ ብዙ ሱቆች ይዘጋሉ።,əhud bəzu suk'och yəzzägallu.,Many shops close on Sunday.
+265,ባለቤት,baläbet,noun,spouse; owner,ባለቤትዎ ከየት ናቸው?,baläbetwo käyät nachäw?,Where is your spouse from? (polite)
+266,ተማሪ,tämari,noun,student,እኔ ተማሪ ነኝ።,əne tämari näñ.,I'm a student.
+267,ሆድ,hod,noun,"stomach, belly",የሆድ ህመም አለብኝ።,yähod həmäm alläbbəñ.,I have a stomach ache.
+268,ወንበር,wänbär,noun,chair,ወንበር ይኸውና፣ ይቀመጡ።,"wänbär yəhäwna, yək'ämmät'u.","Here's a chair, have a seat. (polite)"
+269,አየር,ayyär,noun,air; weather,የአዲስ አበባ አየር ጥሩ ነው።,yäaddis abäba ayyär t'əru näw.,Addis has good weather.
+270,ሀሳብ,hasab,noun,"idea, thought; worry",ምን ሀሳብ አለዎት?,mən hasab alläwot?,What do you think? (polite)
+271,ቀላል,k'ällal,adj,easy; light,አማርኛ ቀላል አይደለም።,amarəñña k'ällal aydälläm.,Amharic isn't easy.
+272,ህዝብ,həzb,noun,"people, public",የአዲስ አበባ ህዝብ ደግ ነው።,yäaddis abäba həzb dägg näw.,The people of Addis are kind.
+273,አበባ,abäba,noun,flower,ይሄ በጣም ቆንጆ አበባ ነው።,yəhe bät'am k'onjo abäba näw.,This is a very beautiful flower.
+274,ጨዋታ,ch'äwata,noun,"game; chat, fun",ጨዋታው ስንት ሰአት ነው?,ch'äwataw sənt säat näw?,What time is the game?
+275,እንግዲህ,əngədih,part,"well then, so",እንግዲህ በቃ፣ እንሂድ።,"əngədih bäk'a, ənhid.","Well then, that's it, let's go."
+276,አርባ,arba,num,forty,አርባ ደቂቃ ይወስዳል።,arba däk'ik'a yəwäsdal.,It takes forty minutes.
+277,ዘጠና,zät'äna,num,ninety,ዘጠና ብር አለኝ።,zät'äna bərr alläñ.,I have ninety birr.
+278,ግማሽ,gəmmash,num,half,ግማሽ ኪሎ ሙዝ እባክዎ።,gəmmash kilo muz əbakwo.,"Half a kilo of bananas, please."
+279,እጅ,əjj,noun,"hand, arm",እጅ መታጠቢያ የት ነው?,əjj mätat'äbiya yät näw?,Where can I wash my hands?
+280,ረጅም,räjjəm,adj,long; tall,ረጅም ጉዞ ነበር።,räjjəm guzo näbbär.,It was a long trip.
+281,ይኸው,yəhäw,part,"here it is, here you are",ይኸው ቡናዎ፣ ይጠጡ።,"yəhäw bunnawo, yət'ät'u.","Here's your coffee, enjoy. (polite)"
+282,አይነት,aynät,noun,"kind, type",ምን አይነት ቡና ነው?,mən aynät bunna näw?,What kind of coffee is it?
+283,እናንተ,ənnantä,pron,you (plural),እናንተ የት ናችሁ?,ənnantä yät nachəhu?,Where are you all?
+284,ቶሎ,tolo,adv,"quickly, soon",ቶሎ ይምጡ፣ እባክዎ።,"tolo yəmt'u, əbakwo.",Come quickly. (polite)
+285,እንደገና,əndägäna,adv,again,እባክዎ እንደገና ይሞክሩ።,əbakwo əndägäna yəmokkəru.,Try again. (polite)
+286,ሁልጊዜ,hulgize,adv,always,ሁልጊዜ ጠዋት ቡና እጠጣለሁ።,hulgize t'äwat bunna ət'ät'allähu.,I always drink coffee in the morning.
+287,ሰላሳ,sälasa,num,thirty,ሰላሳ ብር ይበቃል?,sälasa bərr yəbäk'al?,Is thirty birr enough?
+288,ይሸጣሉ,yəshät'allu,verb,they sell (mäshät'),እዚህ ሲም ካርድ ይሸጣሉ?,əzzih sim kard yəshät'allu?,Do they sell SIM cards here?
+289,ጠምቶኛል,t'ämtoñal,verb,I'm thirsty (mät'mat),ጠምቶኛል፣ ውሃ አለ?,"t'ämtoñal, wəha allä?","I'm thirsty, is there water?"
+290,አሳ,assa,noun,fish,ዛሬ አሳ መብላት እፈልጋለሁ።,zare assa mäblat əfälləgallähu.,Today I want to eat fish.
+291,እራት,ərat,noun,dinner (also ራት),ዛሬ ማታ እራት የት እንብላ?,zare mata ərat yät ənbla?,Where shall we eat dinner tonight?
+292,ነጭ,näch',adj,white,ነጭ ጫማ አለ?,näch' ch'amma allä?,Are there white shoes?
+293,መሀል,mähal,noun,"middle, center",መሀል ከተማ መሄድ እፈልጋለሁ።,mähal kätäma mähed əfälləgallähu.,I want to go downtown.
+294,አርብ,arb,noun,Friday,አርብ ከሰአት እመጣለሁ።,arb käsäat əmät'allähu.,I'll come Friday afternoon.
+295,ቁልፍ,k'ulf,noun,key; lock; button,የክፍሉ ቁልፍ የት ነው?,yäkəflu k'ulf yät näw?,Where's the room key?
+296,ውሻ,wəsha,noun,dog,ያ ውሻ ይነክሳል?,ya wəsha yənäkksal?,Does that dog bite?
+297,ተራራ,tärara,noun,mountain,ተራራ መውጣት እወዳለሁ።,tärara mäwt'at əwäddallähu.,I like climbing mountains.
+298,ፈጣን,fät'an,adj,fast,ፈጣን ኢንተርኔት አለ?,fät'an intärnet allä?,Is there fast internet?
+299,ትክክል,təkəkkəl,adj,"correct, right",ይሄ ትክክል ነው?,yəhe təkəkkəl näw?,Is this correct?
+300,ህመም,həmäm,noun,"pain, illness",ትንሽ ህመም ይሰማኛል።,tənnəsh həmäm yəssämmañal.,I feel a little pain.
+301,ውጭ,wəch',adv,outside; abroad,ማታ ውጭ ይበርዳል።,mata wəch' yəbärdal.,It's cold outside at night.
+302,ቡድን,budən,noun,"team, group",የትኛው ቡድን አሸነፈ?,yätəññaw budən ashännäfä?,Which team won?
+303,እኮ,əkko,part,"you know, after all (emphasis)",ዛሬ እሁድ እኮ ነው።,zare əhud əkko näw.,But today is Sunday.
+304,ምናልባት,mənalbat,adv,"maybe, perhaps",ምናልባት ነገ እመጣለሁ።,mənalbat nägä əmät'allähu.,Maybe I'll come tomorrow.
+305,እንደዚያ,əndäzziya,adv,"like that, that way",አይ፣ እንደዚያ አይደለም።,"ay, əndäzziya aydälläm.","No, it's not like that."
+306,ስልሳ,səlsa,num,sixty,አባቴ ስልሳ አመቱ ነው።,abbate səlsa amätu näw.,My father is sixty.
+307,ዘገየሁ,zägäyyähu,verb,"I'm late, I was delayed (zägäyyä)",ይቅርታ፣ ትንሽ ዘገየሁ።,"yək'ərta, tənnəsh zägäyyähu.","Sorry, I'm a bit late."
+308,ወተት,wätät,noun,milk,ቡና በወተት እባክዎ።,bunna bäwätät əbakwo.,"Coffee with milk, please."
+309,ጣፋጭ,t'afach',adj,delicious; sweet,ምግቡ ጣፋጭ ነበር።,məgbu t'afach' näbbär.,The food was delicious.
+310,ቢራ,bira,noun,beer,አንድ ቀዝቃዛ ቢራ እባክዎ።,and k'äzk'azza bira əbakwo.,"One cold beer, please."
+311,ምሳ,məsa,noun,lunch,ዛሬ ምሳ በልተዋል?,zare məsa bältäwal?,Have you had lunch? (polite)
+312,መልስ,mäls,noun,change (money); answer,የመቶ ብር መልስ አለዎት?,yämäto bərr mäls alläwot?,Do you have change for a hundred? (polite)
+313,ቦርሳ,borsa,noun,bag; wallet,ይሄ ቦርሳ የማን ነው?,yəhe borsa yäman näw?,Whose bag is this?
+314,ቀይ,k'äy,adj,red,ቀይ ሸሚዝ እፈልጋለሁ።,k'äy shämiz əfälləgallähu.,I want a red shirt.
+315,ጣቢያ,t'abiya,noun,station,የአውቶቡስ ጣቢያ የት ነው?,yäawtobus t'abiya yät näw?,Where is the bus station?
+316,መኪና,mäkina,noun,car,የራስዎ መኪና አለዎት?,yäraswo mäkina alläwot?,Do you have your own car? (polite)
+317,ፓስፖርት,pasport,noun,passport,እባክዎ ፓስፖርትዎን ያሳዩኝ።,əbakwo pasportwon yasayuñ.,Show me your passport. (polite)
+318,አጠገብ,at'äggäb,prep,"near, next to",ሆቴሉ ባንኩ አጠገብ ነው።,hotelu banku at'äggäb näw.,The hotel is next to the bank.
+319,ጓደኛ,gwadäñña,noun,friend,ይሄ ጓደኛዬ ዳዊት ነው።,yəhe gwadäññaye dawit näw.,This is my friend Dawit.
+320,ዘመድ,zämäd,noun,relative,እዚህ ዘመድ አለህ?,əzzih zämäd alläh?,Do you have relatives here? (to a man)
+321,አልጋ,alga,noun,bed,ሁለት አልጋ ያለው ክፍል አለ?,hulätt alga yaläw kəfl allä?,Is there a room with two beds?
+322,ፎቶ,foto,noun,photo,ፎቶ ማንሳት ይቻላል?,foto mansat yəchalal?,Is it okay to take photos?
+323,ዜና,zena,noun,news,ዛሬ ምን ዜና አለ?,zare mən zena allä?,What's the news today?
+324,ጠንካራ,t'änkara,adj,strong; hard,ቡናው ጠንካራ ነው።,bunnaw t'änkara näw.,The coffee is strong.
+325,መረጃ,märäja,noun,information,ተጨማሪ መረጃ የት አገኛለሁ?,täch'ämari märäja yät agäññallähu?,Where can I get more information?
+326,ምክር,məkər,noun,advice,ጥሩ ምክር ሰጡኝ፣ አመሰግናለሁ።,"t'əru məkər sätt'uñ, amäsäggənallähu.","You gave me good advice, thanks. (polite)"
+327,መሬት,märet,noun,"ground, land, earth",መሬት ላይ ተቀመጥን።,märet lay täk'ämmät'ən.,We sat on the ground.
+328,እሳቸው,əssachäw,pron,"he, she (polite)",እሳቸው አስተማሪዬ ናቸው።,əssachäw astämariye nachäw.,He is my teacher. (polite)
+329,ደስ,däss,adv,"glad, pleasant (däss yəlal, it's nice)",እዚህ መሆን ደስ ይላል።,əzzih mähon däss yəlal.,It's nice to be here.
+330,ጎበዝ,gobäz,adj,"clever, good at; well done!",ጎበዝ ነህ፣ በርታ!,"gobäz näh, bärta!","You're good at this, keep it up! (to a man)"
+331,ሃምሳ,hamsa,num,fifty,ሃምሳ ብር ነው የምከፍለው።,hamsa bərr näw yämməkäfläw.,I'll pay fifty birr.
+332,ሁለተኛ,hulättäñña,adj,second,ቢሮው ሁለተኛ ፎቅ ላይ ነው።,birow hulättäñña fok' lay näw.,The office is on the second floor.
+333,ናፍቆኛል,nafk'oñal,verb,"I miss (him, it; mänafäk')",የእናቴ ምግብ ናፍቆኛል።,yäənnate məgəb nafk'oñal.,I miss my mother's cooking.
+334,ደክሞኛል,däkkəmoñal,verb,"I'm tired (mädkäm, to get tired)",ዛሬ በጣም ደክሞኛል።,zare bät'am däkkəmoñal.,I'm really tired today.
+335,ዶሮ,doro,noun,chicken,ዶሮ ወጥ በጣም እወዳለሁ።,doro wät' bät'am əwäddallähu.,I love doro wat (chicken stew).
+336,አትክልት,atkəlt,noun,vegetables,አትክልት ብቻ እበላለሁ።,atkəlt bəcha əbälallähu.,I only eat vegetables.
+337,ፍራፍሬ,frafre,noun,fruit,ፍራፍሬ የት ይሸጣል?,frafre yät yəsshät'al?,Where is fruit sold?
+338,ትኩስ,təkus,adj,"fresh; hot (food, drink)",ትኩስ ቡና አለ?,təkus bunna allä?,Is there fresh coffee?
+339,ውድ,wədd,adj,expensive; dear,ይሄ ሆቴል ውድ ነው።,yəhe hotel wədd näw.,This hotel is expensive.
+340,ኪሎ,kilo,noun,kilo; kilometer,ሁለት ኪሎ ድንች እፈልጋለሁ።,hulätt kilo dənnəch əfälləgallähu.,I'd like two kilos of potatoes.
+341,ኢንተርኔት,intärnet,noun,internet,እዚህ ኢንተርኔት አለ?,əzzih intärnet allä?,Is there internet here?
+342,ሰፈር,säfär,noun,neighborhood,የእኛ ሰፈር ጸጥ ያለ ነው።,yäəñña säfär s'ät' yalä näw.,Our neighborhood is quiet.
+343,ዩኒቨርስቲ,yunivärsəti,noun,university,ዩኒቨርስቲ ውስጥ አስተማሪ ነው።,yunivärsəti wəst' astämari näw.,He teaches at a university.
+344,ሩቅ,ruk',adj,far,ኤርፖርቱ ሩቅ ነው?,erportu ruk' näw?,Is the airport far?
+345,ቅዳሜ,k'ədame,noun,Saturday,ቅዳሜ ምን እናድርግ?,k'ədame mən ənadrəg?,What shall we do on Saturday?
+346,አያት,ayat,noun,grandparent,አያትዎ ስንት አመታቸው ነው?,ayatwo sənt amätachäw näw?,How old is your grandmother? (polite)
+347,እንግዳ,əngəda,noun,guest; stranger,እዚህ እንግዳ ነኝ።,əzzih əngəda näñ.,I'm a stranger here.
+348,ፈረንጅ,färänj,noun,foreigner (esp. Western),ፈረንጅ ስለሆንኩ ዋጋ ጨመሩ።,färänj səlähonku waga ch'ämmäru.,They raised the price because I'm a foreigner.
+349,መብራት,mäbrat,noun,"electricity, power; light",መብራት መቼ ይመጣል?,mäbrat mäche yəmät'al?,When will the power come back?
+350,ጠረጴዛ,t'äräp'eza,noun,table,ለሁለት ሰው ጠረጴዛ አለ?,lähulätt säw t'äräp'eza allä?,Is there a table for two?
+351,ወረቀት,wäräk'ät,noun,paper,ወረቀት እና እስክሪብቶ አለዎት?,wäräk'ät əna əskribto alläwot?,Do you have paper and a pen? (polite)
+352,ፀሐይ,s'ähay,noun,sun (also ጸሀይ),ዛሬ ፀሐይ በጣም ያቃጥላል።,zare s'ähay bät'am yak'at'əlal.,The sun is very strong today.
+353,አጭር,ach'ər,adj,short,አጭር መንገድ አለ?,ach'ər mängäd allä?,Is there a shortcut?
+354,ንጹህ,nəs'uh,adj,clean,ከተማው ንጹህ ነው።,kätämaw nəs'uh näw.,The city is clean.
+355,ዝግጁ,zəggəju,adj,ready,ምግቡ ዝግጁ ነው።,məgbu zəggəju näw.,The food is ready.
+356,ታሪክ,tarik,noun,history; story,የዚህ ከተማ ታሪክ ረጅም ነው።,yäzzih kätäma tarik räjjəm näw.,This city has a long history.
+357,አደጋ,adäga,noun,"accident, danger",መንገድ ላይ አደጋ ደረሰ።,mängäd lay adäga däräsä.,There was an accident on the road.
+358,እስኪ,əski,part,let me; come on (softens a request),እስኪ ልየው፣ እባክዎ።,"əski ləyäw, əbakwo.","Let me see it, please."
+359,ወይስ,wäyəs,conj,or (in questions),ሻይ ወይስ ቡና?,shay wäyəs bunna?,Tea or coffee?
+360,ተኩል,täkkul,num,and a half (after an hour),ሶስት ሰአት ተኩል ላይ እንገናኝ።,sost säat täkkul lay ənnəgänañ.,Let's meet at half past three.
+361,በርዶኛል,bärdoñal,verb,I'm cold (mäbräd),ዛሬ ትንሽ በርዶኛል።,zare tənnəsh bärdoñal.,I'm a bit cold.
+362,ወራጅ,wärraj,noun,someone getting off (minibus call),ወራጅ አለ፣ እዚህ ጋ!,"wärraj allä, əzzih ga!",Getting off here!
+363,ቅቤ,k'əbe,noun,butter,ያለ ቅቤ ይቻላል?,yalä k'əbe yəchalal?,Is it possible without butter?
+364,ጠጅ,t'äj,noun,tej (honey wine),ጠጅ ቀምሼ አላውቅም።,t'äj k'ämshe alawk'əm.,I've never tasted tej.
+365,ቁርስ,k'urs,noun,breakfast,ቁርስ ስንት ሰአት ነው?,k'urs sənt säat näw?,What time is breakfast?
+366,ማር,mar,noun,honey,ጥሩ ማር የት አገኛለሁ?,t'əru mar yät agäññallähu?,Where can I find good honey?
+367,ይቅመሱ,yək'mäsu,verb,taste (polite; mäk'mäs),እባክዎ ይሄን ይቅመሱ።,əbakwo yəhen yək'mäsu.,Please taste this.
+368,ጉርሻ,gursha,noun,gursha (a bite fed to someone),ና፣ ጉርሻ ልስጥህ።,"na, gursha ləst'əh.","Come, let me feed you a bite. (to a man)"
+369,ሳንቲም,santim,noun,cent; coin,ይቅርታ፣ ሳንቲም የለኝም።,"yək'ərta, santim yälläñəm.","Sorry, I have no coins."
+370,ሸሚዝ,shämiz,noun,shirt,ይሄ ሸሚዝ ያምራል።,yəhe shämiz yamral.,This shirt looks nice.
+371,ሱሪ,suri,noun,"trousers, pants",ይሄ ሱሪ ትንሽ ትልቅ ነው።,yəhe suri tənnəsh təllək' näw.,These trousers are a bit big.
+372,ቀሚስ,k'ämis,noun,dress,ለባለቤቴ ቀሚስ እገዛለሁ።,läbaläbete k'ämis əgäzallähu.,I'm buying a dress for my wife.
+373,አረንጓዴ,arängwade,adj,green,አረንጓዴ ሻይ አለ?,arängwade shay allä?,Is there green tea?
+374,ቢጫ,bich'a,adj,yellow,ቢጫ ቀለም እወዳለሁ።,bich'a k'äläm əwäddallähu.,I like the color yellow.
+375,ቆንጆ,k'onjo,adj,"beautiful, nice",በጣም ቆንጆ ከተማ ናት።,bät'am k'onjo kätäma nat.,It's a very beautiful city.
+376,መጥፎ,mät'fo,adj,bad,መጥፎ ሀሳብ አይደለም።,mät'fo hasab aydälläm.,That's not a bad idea.
+377,ቢሮ,biro,noun,office,ቢሮዬ ቦሌ ነው።,biroye bole näw.,My office is in Bole.
+378,ረዳት,rädat,noun,assistant; minibus conductor,ገንዘቡን ለረዳት ይስጡ።,gänzäbun lärädat yəst'u.,Give the money to the conductor. (polite)
+379,ጥግ,t'əg,noun,corner,ጥግ ላይ አንድ ሱቅ አለ።,t'əg lay and suk' allä.,There's a shop on the corner.
+380,ትናንት,tənant,adv,yesterday,ትናንት ገበያ ሄድኩ።,tənant gäbäya hedku.,Yesterday I went to the market.
+381,ማታ,mata,noun,"evening, night",ዛሬ ማታ ምን ትሰራለህ?,zare mata mən təsäralläh?,What are you doing tonight? (to a man)
+382,ሰኞ,säño,noun,Monday,ሰኞ ስራ እጀምራለሁ።,säño səra əjämmərallähu.,I start work on Monday.
+383,ረቡዕ,räbu,noun,Wednesday,ረቡዕ እና አርብ ጾም ነው።,räbu əna arb s'om näw.,Wednesday and Friday are fasting days.
+384,ቀጠሮ,k'ät'äro,noun,appointment,ከዶክተር ጋር ቀጠሮ አለኝ።,kädoktär gar k'ät'äro alläñ.,I have an appointment with the doctor.
+385,ፋሲካ,fasika,noun,Easter,ፋሲካ ላይ ዶሮ ወጥ እንበላለን።,fasika lay doro wät' ənbälallän.,At Easter we eat doro wat.
+386,መስቀል,mäsk'äl,noun,cross; Meskel (feast of the Cross),መስቀል በመስከረም ይከበራል።,mäsk'äl bämäskäräm yəkkäbbäral.,Meskel is celebrated in September.
+387,ክረምት,krämt,noun,rainy season (June to September),በክረምት ብዙ ዝናብ ይዘንባል።,bäkrämt bəzu zənab yəzänbal.,It rains a lot in the rainy season.
+388,አለቃ,alläk'a,noun,boss,አለቃዬ ዛሬ የለም።,alläk'aye zare yälläm.,My boss isn't in today.
+389,ስብሰባ,səbsäba,noun,meeting,ስብሰባው ስንት ሰአት ነው?,səbsäbaw sənt säat näw?,What time is the meeting?
+390,እረፍት,əräft,noun,"rest, break; vacation (also ዕረፍት)",ነገ እረፍት ነኝ።,nägä əräft näñ.,I'm off tomorrow.
+391,ጆሮ,joro,noun,ear,ትንሽ ጆሮዬን ያመኛል።,tənnəsh joroyen yamäññal.,My ear hurts.
+392,ሙቅ,muk',adj,hot (water),ሙቅ ውሃ አለ?,muk' wəha allä?,Is there hot water?
+393,መስኮት,mäskot,noun,window,መስኮት አጠገብ መቀመጥ እፈልጋለሁ።,mäskot at'äggäb mäk'ämmät' əfälləgallähu.,I'd like to sit by the window.
+394,ድመት,dəmmät,noun,cat,ሁለት ድመት አለኝ።,hulätt dəmmät alläñ.,I have two cats.
+395,ሙዚቃ,muzik'a,noun,music,የኢትዮጵያ ሙዚቃ በጣም እወዳለሁ።,yäityop'ya muzik'a bät'am əwäddallähu.,I really like Ethiopian music.
+396,ተስፋ,täsfa,noun,"hope (täsfa adärrägä, to hope)",እንደገና እንደምንገናኝ ተስፋ አደርጋለሁ።,əndägäna əndämmənnəgänañ täsfa adärgallähu.,I hope we meet again.
+397,በተለይ,bätäläyy,adv,especially,በተለይ እንጀራ እወዳለሁ።,bätäläyy ənjära əwäddallähu.,I especially love injera.
+398,በርታ,bärta,interj,"keep it up, be strong (to a man)",በርታ፣ አንተ ትችላለህ!,"bärta, antä təchəlalläh!","Keep going, you can do it! (to a man)"
+399,እንዴ,ənde,part,really? oh! (surprise),እንዴ፣ ዛሬ ነው እንዴ?,"ənde, zare näw ənde?","Oh, is it today?"
+400,በቃ,bäk'a,interj,enough; that's it; okay,በቃ፣ ይሄ ይበቃኛል።,"bäk'a, yəhe yəbäk'añal.","That's it, this is enough for me."
+401,ሰማንያ,sämanya,num,eighty,አያቴ ሰማንያ አመታቸው ነው።,ayate sämanya amätachäw näw.,My grandmother is eighty. (polite)
+402,ይታጠፉ,yəttat'äfu,verb,turn (polite; mätat'äf),በሁለተኛው መንገድ ወደ ግራ ይታጠፉ።,bähulättäññaw mängäd wädä gəra yəttat'äfu.,Take the second street on the left.
+403,ርቦኛል,rəboñal,verb,I'm hungry (märab),በጣም ርቦኛል፣ እንብላ።,"bät'am rəboñal, ənbla.","I'm very hungry, let's eat."
+404,ዳቦ,dabbo,noun,bread,ጠዋት ዳቦ በማር እበላለሁ።,t'äwat dabbo bämar əbälallähu.,In the morning I eat bread with honey.
+405,ሽሮ,shəro,noun,shiro (chickpea stew),ሽሮ የጾም ምግብ ነው።,shəro yäs'om məgəb näw.,Shiro is a fasting dish.
+406,ማኪያቶ,makiyato,noun,macchiato (coffee with milk),አንድ ማኪያቶ እባክዎ።,and makiyato əbakwo.,"One macchiato, please."
+407,እንቁላል,ənk'ulal,noun,egg,ለቁርስ እንቁላል እፈልጋለሁ።,läk'urs ənk'ulal əfälləgallähu.,I'd like eggs for breakfast.
+408,ሙዝ,muz,noun,banana,አንድ ኪሎ ሙዝ ስንት ነው?,and kilo muz sənt näw?,How much is a kilo of bananas?
+409,ብርቱካን,bərtukan,noun,orange,የብርቱካን ጭማቂ አለ?,yäbərtukan ch'əmmak'i allä?,Is there orange juice?
+410,ጭማቂ,ch'əmmak'i,noun,juice,የማንጎ ጭማቂ እባክዎ።,yämango ch'əmmak'i əbakwo.,"Mango juice, please."
+411,ቲማቲም,timatim,noun,tomato,ቲማቲም እና ሽንኩርት እገዛለሁ።,timatim əna shənkurt əgäzallähu.,I'll buy tomatoes and onions.
+412,ሽንኩርት,shənkurt,noun,onion,ጥሬ ሽንኩርት አልወድም።,t'ərre shənkurt alwäddəm.,I don't like raw onion.
+413,ድንች,dənnəch,noun,potato,ድንች ወጥ ጣፋጭ ነው።,dənnəch wät' t'afach' näw.,Potato stew is tasty.
+414,ሩዝ,ruz,noun,rice,ሩዝ በዶሮ አለ?,ruz bädoro allä?,Is there rice with chicken?
+415,ጨው,ch'äw,noun,salt,ጨው ይስጡኝ፣ እባክዎ።,"ch'äw yəst'uñ, əbakwo.","Pass the salt, please."
+416,ስኳር,səkkwar,noun,sugar,ቡናው ውስጥ ስኳር አልፈልግም።,bunnaw wəst' səkkwar alfälləgəm.,No sugar in my coffee.
+417,በርበሬ,bärbäre,noun,berbere (red chili spice),በርበሬ በጣም ያቃጥላል።,bärbäre bät'am yak'at'əlal.,Berbere is very hot.
+418,ቅመም,k'əmäm,noun,spice,ብዙ ቅመም አልወድም።,bəzu k'əmäm alwäddəm.,I don't like a lot of spice.
+419,ለስላሳ,läslassa,noun,"soft drink, soda",ምን ለስላሳ አለ?,mən läslassa allä?,What soft drinks are there?
+420,ብርጭቆ,bərch'ək'o,noun,glass (for drinking),አንድ ብርጭቆ ውሃ እባክዎ።,and bərch'ək'o wəha əbakwo.,"A glass of water, please."
+421,ሳህን,sahən,noun,plate,ሌላ ሳህን ያምጡልኝ።,lela sahən yamt'ulləñ.,Bring me another plate.
+422,ማንኪያ,mankiya,noun,spoon,ማንኪያ ሊሰጡኝ ይችላሉ?,mankiya lisät'uñ yəchəlallu?,Could you give me a spoon? (polite)
+423,ሹካ,shuka,noun,fork,ሹካ እና ቢላዋ እባክዎ።,shuka əna bilawa əbakwo.,"A fork and knife, please."
+424,ክትፎ,kətfo,noun,kitfo (minced beef),ክትፎ ለብ ለብ እባክዎ።,kətfo läbb läbb əbakwo.,"Kitfo lightly cooked, please."
+425,ጥብስ,t'əbs,noun,tibs (fried meat),የበግ ጥብስ እፈልጋለሁ።,yäbäg t'əbs əfälləgallähu.,I'd like lamb tibs.
+426,ፍርፍር,fərfər,noun,firfir (injera in sauce),ለቁርስ ፍርፍር እንብላ።,läk'urs fərfər ənbla.,Let's have firfir for breakfast.
+427,በያይነቱ,bäyaynätu,noun,beyaynetu (mixed vegetable platter),አንድ በያይነቱ እባክዎ።,and bäyaynätu əbakwo.,"One beyaynetu, please."
+428,ምስር,məsər,noun,lentils,የምስር ወጥ እወዳለሁ።,yäməsər wät' əwäddallähu.,I like lentil stew.
+429,ቀዝቃዛ,k'äzk'azza,adj,cold,ቀዝቃዛ ውሃ አለ?,k'äzk'azza wəha allä?,Is there cold water?
+430,ሞቃት,mok'at,adj,"hot, warm (weather, room)",ዛሬ አየሩ ሞቃት ነው።,zare ayyäru mok'at näw.,It's hot today.
+431,ስኒ,səni,noun,small coffee cup,ሌላ ስኒ ቡና ይጠጡ።,lela səni bunna yət'ät'u.,Have another cup of coffee. (polite)
+432,ርካሽ,rəkash,adj,cheap,ርካሽ ሆቴል የት አለ?,rəkash hotel yät allä?,Where is there a cheap hotel?
+433,ቅናሽ,k'ənash,noun,discount,ትንሽ ቅናሽ ያደርጋሉ?,tənnəsh k'ənash yadärgallu?,Can you give a small discount? (polite)
+434,ሱቅ,suk',noun,"shop, store",እዚህ አጠገብ ሱቅ አለ?,əzzih at'äggäb suk' allä?,Is there a shop near here?
+435,ጫማ,ch'amma,noun,shoes,ይሄ ጫማ ስንት ነው?,yəhe ch'amma sənt näw?,How much are these shoes?
+436,ፌስታል,festal,noun,plastic bag,አንድ ፌስታል ይስጡኝ፣ እባክዎ።,"and festal yəst'uñ, əbakwo.","Could I have a plastic bag, please?"
+437,አሮጌ,aroge,adj,old (things),ይሄ አሮጌ መኪና ነው።,yəhe aroge mäkina näw.,This is an old car.
+438,ካርድ,kard,noun,card,እዚህ ካርድ ይቀበላሉ?,əzzih kard yək'äbbälallu?,Do you accept cards here? (polite)
+439,ደረሰኝ,därräsäñ,noun,receipt,እባክዎ ደረሰኝ ይስጡኝ።,əbakwo därräsäñ yəst'uñ.,"A receipt, please."
+440,ቻርጀር,charjär,noun,charger,የስልክ ቻርጀር አለዎት?,yäsəlk charjär alläwot?,Do you have a phone charger? (polite)
+441,ኤርፖርት,erport,noun,airport,ወደ ኤርፖርት ታክሲ ያስፈልገኛል።,wädä erport taksi yasfälləgäññal.,I need a taxi to the airport.
+442,ፋርማሲ,farmasi,noun,pharmacy,ፋርማሲው ክፍት ነው?,farmasiw kəft näw?,Is the pharmacy open?
+443,ባጃጅ,bajaj,noun,bajaj (three-wheeled taxi),በባጃጅ ብንሄድ ይሻላል።,bäbajaj bənhed yəshalal.,It's better if we go by bajaj.
+444,አውቶቡስ,awtobus,noun,bus,አውቶቡስ በስንት ሰአት ይሄዳል?,awtobus bäsənt säat yəhedal?,What time does the bus leave?
+445,ባቡር,babur,noun,train,ወደ ጅቡቲ ባቡር አለ።,wädä jəbuti babur allä.,There's a train to Djibouti.
+446,ትኬት,təket,noun,ticket,ትኬት የት ይገዛል?,təket yät yəggäzal?,Where do you buy tickets?
+447,ሹፌር,shufer,noun,driver,ለነገ ሹፌር ያስፈልገኛል።,länägä shufer yasfälləgäññal.,I need a driver for tomorrow.
+448,ካርታ,karta,noun,map,የከተማው ካርታ አለዎት?,yäkätämaw karta alläwot?,Do you have a city map? (polite)
+449,አድራሻ,adrasha,noun,address,አድራሻዎን እዚህ ይጻፉልኝ።,adrashawon əzzih yəs'afulləñ.,Write down your address for me. (polite)
+450,ቪዛ,viza,noun,visa,ለኢትዮጵያ ቪዛ ያስፈልገኛል?,läityop'ya viza yasfälləgäññal?,Do I need a visa for Ethiopia?
+451,ሻንጣ,shant'a,noun,"suitcase, luggage",ሻንጣዬ የት ነው?,shant'aye yät näw?,Where is my suitcase?
+452,ቱሪስት,turist,noun,tourist,እኔ ቱሪስት ነኝ።,əne turist näñ.,I'm a tourist.
+453,አቅራቢያ,ak'rabiya,noun,"vicinity (bäak'rabiya, nearby)",በአቅራቢያ ሆቴል አለ?,bäak'rabiya hotel allä?,Is there a hotel nearby?
+454,ፎቅ,fok',noun,"floor, storey",ስንተኛ ፎቅ ነው?,səntäñña fok' näw?,Which floor is it?
+455,ማዶ,mado,noun,"the other side, across",ከመንገዱ ማዶ ነው።,kämängädu mado näw.,It's across the street.
+456,ከሰአት,käsäat,noun,afternoon (käsäat bähwala),ከሰአት በኋላ ነጻ ነኝ።,käsäat bähwala näs'a näñ.,I'm free in the afternoon.
+457,ማክሰኞ,maksäño,noun,Tuesday,ማክሰኞ ነጻ ነዎት?,maksäño näs'a näwot?,Are you free on Tuesday? (polite)
+458,ሐሙስ,hamus,noun,Thursday,ሐሙስ ማታ እንገናኝ።,hamus mata ənnəgänañ.,Let's meet Thursday evening.
+459,ልደት,lədät,noun,birth; birthday (yälədät k'än),ነገ የልደት ቀኔ ነው።,nägä yälədät k'äne näw.,Tomorrow is my birthday.
+460,እንቁጣጣሽ,ənk'ut'at'ash,noun,Ethiopian New Year (September),እንቁጣጣሽ በመስከረም ነው።,ənk'ut'at'ash bämäskäräm näw.,New Year is in September (Meskerem).
+461,ወይዘሮ,wäyzäro,noun,Mrs.,ወይዘሮ አልማዝ ቤት ናቸው?,wäyzäro almaz bet nachäw?,Is Mrs. Almaz at home?
+462,ጋሼ,gashe,noun,"sir (to an older man, friendly)",ጋሼ፣ ይሄ ስንት ነው?,"gashe, yəhe sənt näw?","Sir, how much is this?"
+463,አስተማሪ,astämari,noun,teacher,የአማርኛ አስተማሪ እፈልጋለሁ።,yäamarəñña astämari əfälləgallähu.,I'm looking for an Amharic teacher.
+464,ሀኪም,hakim,noun,"doctor (hakim bet, clinic)",ሀኪም ቤት መሄድ አለብኝ።,hakim bet mähed alläbbəñ.,I need to go to the clinic.
+465,ደንበኛ,dänbäñña,noun,customer; regular,እኔ የዚህ ቤት ደንበኛ ነኝ።,əne yäzzih bet dänbäñña näñ.,I'm a regular here.
+466,ኮምፒዩተር,kompiyutär,noun,computer,ኮምፒዩተር ላይ እሰራለሁ።,kompiyutär lay əsärallähu.,I work on a computer.
+467,ኢሜል,imel,noun,email,ኢሜልዎ ምንድን ነው?,imelwo məndən näw?,What's your email? (polite)
+468,ጥርስ,t'ərs,noun,tooth,የጥርስ ህመም አለብኝ።,yät'ərs həmäm alläbbəñ.,I have a toothache.
+469,ጸጉር,s'ägur,noun,"hair (s'ägur bet, hair salon)",ጸጉር ቤት የት ነው?,s'ägur bet yät näw?,Where is a hair salon?
+470,ትኩሳት,təkusat,noun,fever,ትንሽ ትኩሳት አለብኝ።,tənnəsh təkusat alläbbəñ.,I have a slight fever.
+471,ጉንፋን,gunfan,noun,"cold, flu",ትንሽ ጉንፋን ይዞኛል።,tənnəsh gunfan yəzoñal.,I've caught a bit of a cold.
+472,ሻወር,shawär,noun,shower,ሻወር መውሰድ እፈልጋለሁ።,shawär mäwsäd əfälləgallähu.,I want to take a shower.
+473,ኩሽና,kushəna,noun,kitchen,እናቴ ኩሽና ውስጥ ናት።,ənnate kushəna wəst' nat.,My mother is in the kitchen.
+474,ሳሙና,samuna,noun,soap,ሽንት ቤት ውስጥ ሳሙና የለም።,shənt bet wəst' samuna yälläm.,There's no soap in the toilet.
+475,ፎጣ,fot'a,noun,towel,ንጹህ ፎጣ ያስፈልገኛል።,nəs'uh fot'a yasfälləgäññal.,I need a clean towel.
+476,ዝናብ,zənab,noun,rain,ዛሬ ዝናብ ይዘንባል?,zare zənab yəzänbal?,Will it rain today?
+477,ብርድ,bərd,noun,cold (weather); a cold,ብርድ ልብስ አለ?,bərd ləbs allä?,Is there a blanket?
+478,እንግሊዝኛ,ənglizəñña,noun,English (language),እንግሊዝኛ የሚናገር ሰው አለ?,ənglizəñña yämminnagär säw allä?,Is there someone who speaks English?
+479,ዘፈን,zäfän,noun,song,ይሄ ዘፈን የማን ነው?,yəhe zäfän yäman näw?,Whose song is this?
+480,ቀልድ,k'äld,noun,joke,ቀልድ ነው፣ አይጨነቁ።,"k'äld näw, aych'ännäk'u.","It's a joke, don't worry. (polite)"
+481,ቆሻሻ,k'oshasha,noun,trash; dirty,ቆሻሻ የት ልጣል?,k'oshasha yät lət'al?,Where can I throw away trash?
+482,ደስተኛ,dästäñña,adj,happy,እዚህ በጣም ደስተኛ ነኝ።,əzzih bät'am dästäñña näñ.,I'm very happy here.
+483,ጸጥ,s'ät',adj,"quiet (s'ät' yalä, quiet)",ጸጥ ያለ ክፍል እፈልጋለሁ።,s'ät' yalä kəfl əfälləgallähu.,I'd like a quiet room.
+484,ደግ,dägg,adj,"kind, generous",በጣም ደግ ሰው ነዎት።,bät'am dägg säw näwot.,You're a very kind person. (polite)
+485,ክፍት,kəft,adj,open,ሱቁ ክፍት ነው?,suk'u kəft näw?,Is the shop open?
+486,ዝግ,zəg,adj,closed,ባንኩ ዛሬ ዝግ ነው።,banku zare zəg näw.,The bank is closed today.
+487,እድል,ədəl,noun,"chance, luck (also ዕድል)",ጥሩ እድል ነው።,t'əru ədəl näw.,It's a good opportunity.
+488,ፍቅር,fək'ər,noun,love,ፍቅር ሁሉን ያሸንፋል።,fək'ər hulun yashännəfal.,Love conquers all.
+489,እስማማለሁ,əsmamallähu,verb,I agree (mäsmamat),በዚህ ሀሳብ እስማማለሁ።,bäzzih hasab əsmamallähu.,I agree with this idea.
+490,አስታውሳለሁ,astawsallähu,verb,I remember (mastawäs),ያንን ቀን አስታውሳለሁ።,yanən k'än astawsallähu.,I remember that day.
+491,በቂ,bäk'i,adj,enough,ይሄ በቂ ነው፣ አመሰግናለሁ።,"yəhe bäk'i näw, amäsäggənallähu.","This is enough, thanks."
+492,ባህል,bahəl,noun,"culture, tradition",የኢትዮጵያ ባህል በጣም ይገርመኛል።,yäityop'ya bahəl bät'am yəgärmäññal.,Ethiopian culture really amazes me.
+493,እግዚአብሔር,əgziabəher,noun,"God (əgziabəher yəmmäsgän, thank God)",ደህና ነኝ፣ እግዚአብሔር ይመስገን።,"dähna näñ, əgziabəher yəmmäsgän.","I'm fine, thank God."
+494,አንዳንድ,andand,adj,"some (andand gize, sometimes)",አንዳንድ ጊዜ እንጀራ እበላለሁ።,andand gize ənjära əbälallähu.,Sometimes I eat injera.
+495,ቀደም,k'ädäm,adv,"earlier (k'ädäm bəlo, early)",ዛሬ ቀደም ብዬ መጣሁ።,zare k'ädäm bəye mätt'ahu.,I came early today.
+496,ዜሮ,zero,num,zero,ቁጥሩ በዜሮ ይጀምራል።,k'ut'ru bäzero yəjämməral.,The number starts with zero.
+497,መጎብኘት,mägobəññät,verb,to visit (a place) (gobäññä),ላሊበላን መጎብኘት እፈልጋለሁ።,lalibälan mägobəññät əfälləgallähu.,I want to visit Lalibela.
+498,አስፈላጊ,asfällagi,adj,"necessary, important",ፓስፖርት አስፈላጊ ነው።,pasport asfällagi näw.,A passport is necessary.
+499,ማብሰል,mabsäl,verb,to cook (abässälä),ቤት ውስጥ ማብሰል እወዳለሁ።,bet wəst' mabsäl əwäddallähu.,I like cooking at home.
+500,ሩብ,rub,num,quarter,ሩብ ሰአት ብቻ ቀረው።,rub säat bəcha k'äräw.,Only a quarter of an hour is left.

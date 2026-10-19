@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Hello, how are you? (polite)",ሰላም፣ እንደምን ነዎት?,"sälam, əndämən näwot?",0,,0,SEED
+2,greetings,"Fine, thank God. And you?",ደህና ነኝ፣ እግዚአብሔር ይመስገን። እርስዎስ?,"dähna näñ, əgziabəher yəmmäsgän. ərswos?",0,,0,SEED
+3,greetings,Good morning. (polite),እንደምን አደሩ?,əndämən addäru?,0,,0,SEED
+4,greetings,How was your day? (polite),እንዴት ዋሉ?,əndet walu?,0,,0,ASK
+5,greetings,How is the family?,ቤተሰብ እንዴት ነው?,betäsäb əndet näw?,0,,0,ASK
+6,greetings,What is your name? (polite),ስምዎ ማን ነው?,səmwo man näw?,0,,0,SEED
+7,greetings,My name is Josh.,ስሜ ጆሽ ነው።,səme josh näw.,0,,0,SEED
+8,greetings,Nice to meet you.,በመተዋወቃችን ደስ ብሎኛል።,bämättäwawäk'achən däss bəloñal.,0,,0,SEED
+9,greetings,Long time no see! (polite),ጠፉ እኮ!,t'äffu əkko!,0,,0,SEED
+10,greetings,"Goodbye, take care. (polite)",ደህና ይሁኑ።,dähna yəhunu.,0,,0,SEED
+11,learning,Please speak slowly. (polite),እባክዎ ቀስ ብለው ይናገሩ።,əbakwo k'äss bəläw yənnagäru.,0,,0,SEED
+12,learning,"Could you say that again, please?",እባክዎ ይድገሙልኝ።,əbakwo yədgämulləñ.,0,,0,SEED
+13,learning,What does this word mean?,ይህ ቃል ምን ማለት ነው?,yəh k'al mən malät näw?,0,,0,ASK
+14,learning,What is this called in Amharic?,ይሄ በአማርኛ ምን ይባላል?,yəhe bäamarəñña mən yəbbalal?,0,,0,ASK
+15,learning,I'm learning Amharic so I can talk with you. (polite),ከእርስዎ ጋር ለመነጋገር አማርኛ እየተማርኩ ነው።,käərswo gar lämännägagär amarəñña əyyätämarku näw.,0,,0,SEED
+16,learning,I speak a little Amharic.,ትንሽ አማርኛ እናገራለሁ።,tənnəsh amarəñña ənnagärallähu.,0,,0,SEED
+17,learning,"Sorry, I don't understand.",ይቅርታ፣ አልገባኝም።,"yək'ərta, algäbbañəm.",0,,0,SEED
+18,learning,"If I make a mistake, please correct me.",ከተሳሳትኩ፣ እባክዎ ያርሙኝ።,"kätäsasatku, əbakwo yarmuñ.",0,,0,SEED
+19,learning,Do you speak English? (polite),እንግሊዝኛ ይችላሉ?,ənglizəñña yəchəlallu?,0,,0,SEED
+20,learning,Please write it down for me.,እባክዎ ይጻፉልኝ።,əbakwo yəs'afulləñ.,0,,0,SEED
+21,about-me,I'm from America.,ከአሜሪካ ነኝ።,käamerika näñ.,0,,0,SEED
+22,about-me,Where are you from? (polite),ከየት ነዎት?,käyät näwot?,0,,0,ASK
+23,about-me,I came here on vacation.,ለእረፍት ነው የመጣሁት።,läəräft näw yämätt'ahut.,0,,0,SEED
+24,about-me,This is my first time in Ethiopia.,ኢትዮጵያ ስመጣ የመጀመሪያዬ ነው።,ityop'ya səmät'a yämäjämmäriyaye näw.,0,,0,SEED
+25,about-me,I'm thirty-five years old.,ሰላሳ አምስት አመቴ ነው።,sälasa amməst amäte näw.,0,,0,SEED
+26,about-me,I have a younger brother.,ታናሽ ወንድም አለኝ።,tanash wändəm alläñ.,0,,0,SEED
+27,about-me,I'm married and have two children.,ባለትዳር ነኝ፣ ሁለት ልጆች አሉኝ።,"balätədar näñ, hulätt ləjoch alluñ.",0,,0,SEED
+28,about-me,Do you have children? (polite),ልጆች አሉዎት?,ləjoch alluwot?,0,,0,ASK
+29,about-me,I live in a small town.,የምኖረው ትንሽ ከተማ ውስጥ ነው።,yämmənoräw tənnəsh kätäma wəst' näw.,0,,0,SEED
+30,about-me,And where do you live? (polite),እርስዎስ የት ነው የሚኖሩት?,ərswos yät näw yämminorut?,0,,0,ASK
+31,food,I'm hungry.,ርቦኛል።,rəboñal.,0,,0,SEED
+32,food,What food is good here?,እዚህ ምን ጥሩ ምግብ አለ?,əzzih mən t'əru məgəb allä?,0,,0,ASK
+33,food,"Shiro with injera, please.",እባክዎ ሽሮ በእንጀራ ይስጡኝ።,əbakwo shəro bäənjära yəst'uñ.,0,,0,SEED
+34,food,I can't eat very spicy food.,በጣም የሚያቃጥል ምግብ አልችልም።,bät'am yämmiyak'at'əl məgəb alchələm.,0,,0,SEED
+35,food,This food is delicious!,ይሄ ምግብ በጣም ጣፋጭ ነው!,yəhe məgəb bät'am t'afach' näw!,0,,0,SEED
+36,food,"Some water, please.",እባክዎ ውሃ ይስጡኝ።,əbakwo wəha yəst'uñ.,0,,0,SEED
+37,food,What is this dish called?,ይሄ ምግብ ምን ይባላል?,yəhe məgəb mən yəbbalal?,0,,0,ASK
+38,food,What is your favorite food? (polite),በጣም የሚወዱት ምግብ ምንድን ነው?,bät'am yämmiwäddut məgəb məndən näw?,0,,0,ASK
+39,food,"I'm full, thank you.",ጠግቤያለሁ፣ አመሰግናለሁ።,"t'ägbeyallähu, amäsäggənallähu.",0,,0,SEED
+40,food,"The bill, please.",እባክዎ ሂሳብ ያምጡልኝ።,əbakwo hisab yamt'ulləñ.,0,,0,SEED
+41,directions,"Excuse me, where is the toilet?",ይቅርታ፣ ሽንት ቤት የት ነው?,"yək'ərta, shənt bet yät näw?",0,,0,SEED
+42,directions,How do I get to the hotel?,ወደ ሆቴሉ እንዴት መሄድ እችላለሁ?,wädä hotelu əndet mähed əchəlallähu?,0,,0,ASK
+43,directions,Is it far from here?,ከዚህ ሩቅ ነው?,käzzih ruk' näw?,0,,0,SEED
+44,directions,"It's close, about ten minutes on foot.",ቅርብ ነው፣ በእግር አስር ደቂቃ ያህል።,"k'ərb näw, bäəgər assər däk'ik'a yahəl.",0,,0,SEED
+45,directions,Go straight ahead. (polite),ቀጥ ብለው ይሂዱ።,k'ät' bəläw yəhidu.,0,,0,SEED
+46,directions,Turn right at the corner. (polite),ጥጉ ላይ ወደ ቀኝ ይታጠፉ።,t'əgu lay wädä k'äñ yəttat'äfu.,0,,0,SEED
+47,directions,It's on the left side.,በግራ በኩል ነው።,bägra bäkkul näw.,0,,0,SEED
+48,directions,Is there a bank nearby?,በአቅራቢያ ባንክ አለ?,bäak'rabiya bank allä?,0,,0,SEED
+49,directions,Could you show me on the map? (polite),ካርታው ላይ ቢያሳዩኝ?,kartaw lay biyasayuñ?,0,,0,SEED
+50,directions,"Stop here, please. (to a driver)",እባክዎ እዚህ ያቁሙልኝ።,əbakwo əzzih yak'umulləñ.,0,,0,SEED
+51,shopping,How much is this?,ይሄ ስንት ነው?,yəhe sənt näw?,0,,0,SEED
+52,shopping,That's too expensive.,በጣም ውድ ነው።,bät'am wədd näw.,0,,0,SEED
+53,shopping,Could you lower it a little? (polite),ትንሽ ይቀንሱልኝ።,tənnəsh yək'änsulləñ.,0,,0,SEED
+54,shopping,What's your last price?,የመጨረሻው ዋጋ ስንት ነው?,yämäch'ärräshaw waga sənt näw?,0,,0,SEED
+55,shopping,I'm just looking.,ዝም ብዬ እያየሁ ነው።,zəmm bəye əyyayyähu näw.,0,,0,SEED
+56,shopping,Is there a bigger one?,ከዚህ ትልቅ አለ?,käzzih təllək' allä?,0,,0,SEED
+57,shopping,I'll take this one.,ይሄንን እወስዳለሁ።,yəhenən əwäsdallähu.,0,,0,SEED
+58,shopping,Can I pay by card?,በካርድ መክፈል እችላለሁ?,bäkard mäkfäl əchəlallähu?,0,,0,SEED
+59,shopping,Where can I buy a SIM card?,ሲም ካርድ የት መግዛት እችላለሁ?,sim kard yät mägzat əchəlallähu?,0,,0,ASK
+60,shopping,Which one is better? (polite),የትኛው ይሻላል?,yätəññaw yəshalal?,0,,0,ASK
+61,time,What time is it?,ስንት ሰአት ነው?,sənt säat näw?,0,,0,SEED
+62,time,"It's three o'clock, Ethiopian time (9 a.m.).",ሶስት ሰአት ነው።,sost säat näw.,0,,0,SEED
+63,time,Is that Ethiopian time or Western time?,የኢትዮጵያ ሰአት ነው ወይስ የፈረንጅ?,yäityop'ya säat näw wäyəs yäfäränj?,0,,0,SEED
+64,time,I'll come tomorrow morning.,ነገ ጠዋት እመጣለሁ።,nägä t'äwat əmät'allähu.,0,,0,SEED
+65,time,See you on Saturday.,ቅዳሜ እንገናኝ።,k'ədame ənnəgänañ.,0,,0,SEED
+66,time,Sorry I'm late.,ስለዘገየሁ ይቅርታ።,səläzägäyyähu yək'ərta.,0,,0,SEED
+67,time,What day is it today?,ዛሬ ምን ቀን ነው?,zare mən k'än näw?,0,,0,SEED
+68,time,What time does it open?,ስንት ሰአት ይከፈታል?,sənt säat yəkkäffätal?,0,,0,SEED
+69,time,I have an appointment at four.,አራት ሰአት ላይ ቀጠሮ አለኝ።,arat säat lay k'ät'äro alläñ.,0,,0,SEED
+70,time,When is a good time for you? (polite),መቼ ይመችዎታል?,mäche yəmmächwotal?,0,,0,ASK
+71,plans,What are your plans for tomorrow? (polite),ነገ ምን ፕሮግራም አለዎት?,nägä mən program alläwot?,0,,0,ASK
+72,plans,Let's go together.,አብረን እንሂድ።,abrän ənhid.,0,,0,SEED
+73,plans,This weekend I want to rest.,በዚህ ሳምንት መጨረሻ ማረፍ እፈልጋለሁ።,bäzzih samənt mäch'ärräsha maräf əfälləgallähu.,0,,0,SEED
+74,plans,Are you free on Sunday? (polite),እሁድ ነጻ ነዎት?,əhud näs'a näwot?,0,,0,SEED
+75,plans,Shall we have coffee tomorrow?,ነገ ቡና እንጠጣ?,nägä bunna ənt'ät'a?,0,,0,SEED
+76,plans,I'll call you. (polite),እደውልልዎታለሁ።,ədäwləllwotallähu.,0,,0,SEED
+77,plans,What time shall we meet?,ስንት ሰአት እንገናኝ?,sənt säat ənnəgänañ?,0,,0,SEED
+78,plans,Next week I'm traveling up north.,በሚቀጥለው ሳምንት ወደ ሰሜን እጓዛለሁ።,bämmik'ät'əläw samənt wädä sämen əggwazallähu.,0,,0,SEED
+79,plans,"Maybe, I'm not sure yet.",ምናልባት፣ ገና እርግጠኛ አይደለሁም።,"mənalbat, gäna ərgət'äñña aydällähum.",0,,0,SEED
+80,plans,What would you like to do? (polite),ምን ማድረግ ይፈልጋሉ?,mən madräg yəfälləgallu?,0,,0,ASK
+81,feelings,I'm very happy today.,ዛሬ በጣም ደስ ብሎኛል።,zare bät'am däss bəloñal.,0,,0,SEED
+82,feelings,I'm tired.,ደክሞኛል።,däkkəmoñal.,0,,0,SEED
+83,feelings,I'm a bit unwell.,ትንሽ አሞኛል።,tənnəsh amoñal.,0,,0,SEED
+84,feelings,I have a headache.,ራሴን ያመኛል።,rasen yamäññal.,0,,0,SEED
+85,feelings,I miss my family.,ቤተሰቤ ናፍቆኛል።,betäsäbe nafk'oñal.,0,,0,SEED
+86,feelings,How are you feeling? (polite),እንዴት ይሰማዎታል?,əndet yəssämmawotal?,0,,0,ASK
+87,feelings,Don't worry. (polite),አይጨነቁ።,aych'ännäk'u.,0,,0,SEED
+88,feelings,I really like this city.,ይህን ከተማ በጣም ወድጄዋለሁ።,yəhən kätäma bät'am wädjewallähu.,0,,0,SEED
+89,feelings,That's great news!,በጣም ጥሩ ዜና ነው!,bät'am t'əru zena näw!,0,,0,SEED
+90,feelings,I'm so sorry to hear that.,በጣም አዝናለሁ።,bät'am azzənallähu.,0,,0,SEED
+91,work,What do you do for work? (polite),ስራዎ ምንድን ነው?,sərawo məndən näw?,0,,0,ASK
+92,work,I work in an office.,ቢሮ ውስጥ እሰራለሁ።,biro wəst' əsärallähu.,0,,0,SEED
+93,work,How long have you worked here? (polite),እዚህ ምን ያህል ጊዜ ሰርተዋል?,əzzih mən yahəl gize särtäwal?,0,,0,ASK
+94,work,I have a meeting today.,ዛሬ ስብሰባ አለኝ።,zare səbsäba alläñ.,0,,0,SEED
+95,work,I'm very busy this week.,በዚህ ሳምንት ስራ በዝቶብኛል።,bäzzih samənt səra bäztobəññal.,0,,0,SEED
+96,work,Do you like your job? (polite),ስራዎን ይወዱታል?,sərawon yəwäddutal?,0,,0,ASK
+97,work,I work from home.,የምሰራው ከቤት ነው።,yämməsäraw käbet näw.,0,,0,SEED
+98,work,Let's take a short break.,ትንሽ እረፍት እናድርግ።,tənnəsh əräft ənadrəg.,0,,0,SEED
+99,work,My boss is very kind.,አለቃዬ በጣም ደግ ነው።,alläk'aye bät'am dägg näw.,0,,0,SEED
+100,work,I'm looking for a job.,ስራ እየፈለግኩ ነው።,səra əyyäfällägku näw.,0,,0,SEED
+101,travel,I'm going to the airport.,ወደ ኤርፖርት እየሄድኩ ነው።,wädä erport əyyähedku näw.,0,,0,SEED
+102,travel,How much is it to the airport?,ኤርፖርት ድረስ ስንት ነው?,erport dəräs sənt näw?,0,,0,SEED
+103,travel,Here is my passport.,ፓስፖርቴ ይኸውና።,pasporte yəhäwna.,0,,0,SEED
+104,travel,I booked a room.,ክፍል አስይዣለሁ።,kəfl asyəzhallähu.,0,,0,SEED
+105,travel,Does the price include breakfast?,ዋጋው ቁርስን ይጨምራል?,wagaw k'ursən yəch'ämral?,0,,0,SEED
+106,travel,Where does this minibus go?,ይሄ ታክሲ ወዴት ነው የሚሄደው?,yəhe taksi wädet näw yämmihedäw?,0,,0,SEED
+107,travel,Is this seat taken?,ይሄ ቦታ ሰው አለው?,yəhe bota säw alläw?,0,,0,SEED
+108,travel,What should I see in Addis? (polite),አዲስ አበባ ውስጥ ምን ማየት አለብኝ?,addis abäba wəst' mən mayät alläbbəñ?,0,,0,ASK
+109,travel,I've lost my bag.,ቦርሳዬ ጠፋብኝ።,borsaye t'äffabbəñ.,0,,0,SEED
+110,travel,Have you ever been to America? (polite),አሜሪካ ሄደው ያውቃሉ?,amerika hedäw yawk'allu?,0,,0,ASK
+111,small-talk,What's new?,ምን አዲስ ነገር አለ?,mən addis nägär allä?,0,,0,ASK
+112,small-talk,"Hey, how are you? (to a male friend)",ሰላም ነህ?,sälam näh?,0,,0,SEED
+113,small-talk,The weather is nice today.,ዛሬ አየሩ ጥሩ ነው።,zare ayyäru t'əru näw.,0,,0,SEED
+114,small-talk,Do you like football? (to a male friend),እግር ኳስ ትወዳለህ?,əgər kwas təwäddalläh?,0,,0,SEED
+115,small-talk,Which team do you support? (to a male friend),የትኛውን ቡድን ትደግፋለህ?,yätəññawən budən tədägfalläh?,0,,0,ASK
+116,small-talk,What kind of music do you listen to? (to a male friend),ምን አይነት ሙዚቃ ትሰማለህ?,mən aynät muzik'a təsämalläh?,0,,0,ASK
+117,small-talk,Are you serious? (to a male friend),እውነትህን ነው?,əwnätəhən näw?,0,,0,SEED
+118,small-talk,I agree.,እስማማለሁ።,əsmamallähu.,0,,0,SEED
+119,small-talk,What did you do on the weekend? (to a male friend),ቅዳሜና እሁድ ምን አደረግህ?,k'ədamena əhud mən adärrägh?,0,,0,ASK
+120,small-talk,Say hi to your family for me. (to a male friend),ለቤተሰብህ ሰላም በልልኝ።,läbetäsäbəh sälam bäləlləñ.,0,,0,SEED

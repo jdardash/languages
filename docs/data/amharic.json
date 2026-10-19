@@ -1,0 +1,1226 @@
+{
+ "language": "amharic",
+ "label": "Amharic",
+ "bcp47": "am-ET",
+ "resources": [
+  {
+   "label": "Peace Corps Amharic Language Training Manual - public domain, script from unit 1",
+   "url": "https://www.livelingua.com/course/peace-corps/amharic-peace-corps-language-manual",
+   "kind": "reading"
+  },
+  {
+   "label": "FSI Amharic Basic Course, Volume 1 - public domain, with audio",
+   "url": "https://www.livelingua.com/course/fsi/amharic-basic-course---volume-1",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Colloquial Amharic - Appleyard (Routledge)",
+  "free": "Peace Corps Ethiopia Amharic manual"
+ },
+ "fsiHours": 1760,
+ "target": "A2",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello, how are you? (polite)",
+   "target": "ሰላም፣ እንደምን ነዎት?",
+   "topic": "greetings",
+   "roman": "sälam, əndämən näwot?",
+   "audio": "audio/amharic/t-1.mp3",
+   "promptAudio": "audio/amharic/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Fine, thank God. And you?",
+   "target": "ደህና ነኝ፣ እግዚአብሔር ይመስገን። እርስዎስ?",
+   "topic": "greetings",
+   "roman": "dähna näñ, əgziabəher yəmmäsgän. ərswos?",
+   "audio": "audio/amharic/t-2.mp3",
+   "promptAudio": "audio/amharic/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "Good morning. (polite)",
+   "target": "እንደምን አደሩ?",
+   "topic": "greetings",
+   "roman": "əndämən addäru?",
+   "audio": "audio/amharic/t-3.mp3",
+   "promptAudio": "audio/amharic/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "How was your day? (polite)",
+   "target": "እንዴት ዋሉ?",
+   "topic": "greetings",
+   "roman": "əndet walu?",
+   "ask": true,
+   "audio": "audio/amharic/t-4.mp3",
+   "promptAudio": "audio/amharic/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "How is the family?",
+   "target": "ቤተሰብ እንዴት ነው?",
+   "topic": "greetings",
+   "roman": "betäsäb əndet näw?",
+   "ask": true,
+   "audio": "audio/amharic/t-5.mp3",
+   "promptAudio": "audio/amharic/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "What is your name? (polite)",
+   "target": "ስምዎ ማን ነው?",
+   "topic": "greetings",
+   "roman": "səmwo man näw?",
+   "audio": "audio/amharic/t-6.mp3",
+   "promptAudio": "audio/amharic/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "My name is Josh.",
+   "target": "ስሜ ጆሽ ነው።",
+   "topic": "greetings",
+   "roman": "səme josh näw.",
+   "audio": "audio/amharic/t-7.mp3",
+   "promptAudio": "audio/amharic/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Nice to meet you.",
+   "target": "በመተዋወቃችን ደስ ብሎኛል።",
+   "topic": "greetings",
+   "roman": "bämättäwawäk'achən däss bəloñal.",
+   "audio": "audio/amharic/t-8.mp3",
+   "promptAudio": "audio/amharic/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Long time no see! (polite)",
+   "target": "ጠፉ እኮ!",
+   "topic": "greetings",
+   "roman": "t'äffu əkko!",
+   "audio": "audio/amharic/t-9.mp3",
+   "promptAudio": "audio/amharic/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Goodbye, take care. (polite)",
+   "target": "ደህና ይሁኑ።",
+   "topic": "greetings",
+   "roman": "dähna yəhunu.",
+   "audio": "audio/amharic/t-10.mp3",
+   "promptAudio": "audio/amharic/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak slowly. (polite)",
+   "target": "እባክዎ ቀስ ብለው ይናገሩ።",
+   "topic": "learning",
+   "roman": "əbakwo k'äss bəläw yənnagäru.",
+   "audio": "audio/amharic/t-11.mp3",
+   "promptAudio": "audio/amharic/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that again, please?",
+   "target": "እባክዎ ይድገሙልኝ።",
+   "topic": "learning",
+   "roman": "əbakwo yədgämulləñ.",
+   "audio": "audio/amharic/t-12.mp3",
+   "promptAudio": "audio/amharic/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this word mean?",
+   "target": "ይህ ቃል ምን ማለት ነው?",
+   "topic": "learning",
+   "roman": "yəh k'al mən malät näw?",
+   "ask": true,
+   "audio": "audio/amharic/t-13.mp3",
+   "promptAudio": "audio/amharic/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "What is this called in Amharic?",
+   "target": "ይሄ በአማርኛ ምን ይባላል?",
+   "topic": "learning",
+   "roman": "yəhe bäamarəñña mən yəbbalal?",
+   "ask": true,
+   "audio": "audio/amharic/t-14.mp3",
+   "promptAudio": "audio/amharic/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Amharic so I can talk with you. (polite)",
+   "target": "ከእርስዎ ጋር ለመነጋገር አማርኛ እየተማርኩ ነው።",
+   "topic": "learning",
+   "roman": "käərswo gar lämännägagär amarəñña əyyätämarku näw.",
+   "audio": "audio/amharic/t-15.mp3",
+   "promptAudio": "audio/amharic/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I speak a little Amharic.",
+   "target": "ትንሽ አማርኛ እናገራለሁ።",
+   "topic": "learning",
+   "roman": "tənnəsh amarəñña ənnagärallähu.",
+   "audio": "audio/amharic/t-16.mp3",
+   "promptAudio": "audio/amharic/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "Sorry, I don't understand.",
+   "target": "ይቅርታ፣ አልገባኝም።",
+   "topic": "learning",
+   "roman": "yək'ərta, algäbbañəm.",
+   "audio": "audio/amharic/t-17.mp3",
+   "promptAudio": "audio/amharic/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "If I make a mistake, please correct me.",
+   "target": "ከተሳሳትኩ፣ እባክዎ ያርሙኝ።",
+   "topic": "learning",
+   "roman": "kätäsasatku, əbakwo yarmuñ.",
+   "audio": "audio/amharic/t-18.mp3",
+   "promptAudio": "audio/amharic/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Do you speak English? (polite)",
+   "target": "እንግሊዝኛ ይችላሉ?",
+   "topic": "learning",
+   "roman": "ənglizəñña yəchəlallu?",
+   "audio": "audio/amharic/t-19.mp3",
+   "promptAudio": "audio/amharic/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "Please write it down for me.",
+   "target": "እባክዎ ይጻፉልኝ።",
+   "topic": "learning",
+   "roman": "əbakwo yəs'afulləñ.",
+   "audio": "audio/amharic/t-20.mp3",
+   "promptAudio": "audio/amharic/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from America.",
+   "target": "ከአሜሪካ ነኝ።",
+   "topic": "about-me",
+   "roman": "käamerika näñ.",
+   "audio": "audio/amharic/t-21.mp3",
+   "promptAudio": "audio/amharic/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "Where are you from? (polite)",
+   "target": "ከየት ነዎት?",
+   "topic": "about-me",
+   "roman": "käyät näwot?",
+   "ask": true,
+   "audio": "audio/amharic/t-22.mp3",
+   "promptAudio": "audio/amharic/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I came here on vacation.",
+   "target": "ለእረፍት ነው የመጣሁት።",
+   "topic": "about-me",
+   "roman": "läəräft näw yämätt'ahut.",
+   "audio": "audio/amharic/t-23.mp3",
+   "promptAudio": "audio/amharic/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "This is my first time in Ethiopia.",
+   "target": "ኢትዮጵያ ስመጣ የመጀመሪያዬ ነው።",
+   "topic": "about-me",
+   "roman": "ityop'ya səmät'a yämäjämmäriyaye näw.",
+   "audio": "audio/amharic/t-24.mp3",
+   "promptAudio": "audio/amharic/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I'm thirty-five years old.",
+   "target": "ሰላሳ አምስት አመቴ ነው።",
+   "topic": "about-me",
+   "roman": "sälasa amməst amäte näw.",
+   "audio": "audio/amharic/t-25.mp3",
+   "promptAudio": "audio/amharic/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I have a younger brother.",
+   "target": "ታናሽ ወንድም አለኝ።",
+   "topic": "about-me",
+   "roman": "tanash wändəm alläñ.",
+   "audio": "audio/amharic/t-26.mp3",
+   "promptAudio": "audio/amharic/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I'm married and have two children.",
+   "target": "ባለትዳር ነኝ፣ ሁለት ልጆች አሉኝ።",
+   "topic": "about-me",
+   "roman": "balätədar näñ, hulätt ləjoch alluñ.",
+   "audio": "audio/amharic/t-27.mp3",
+   "promptAudio": "audio/amharic/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Do you have children? (polite)",
+   "target": "ልጆች አሉዎት?",
+   "topic": "about-me",
+   "roman": "ləjoch alluwot?",
+   "ask": true,
+   "audio": "audio/amharic/t-28.mp3",
+   "promptAudio": "audio/amharic/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "I live in a small town.",
+   "target": "የምኖረው ትንሽ ከተማ ውስጥ ነው።",
+   "topic": "about-me",
+   "roman": "yämmənoräw tənnəsh kätäma wəst' näw.",
+   "audio": "audio/amharic/t-29.mp3",
+   "promptAudio": "audio/amharic/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "And where do you live? (polite)",
+   "target": "እርስዎስ የት ነው የሚኖሩት?",
+   "topic": "about-me",
+   "roman": "ərswos yät näw yämminorut?",
+   "ask": true,
+   "audio": "audio/amharic/t-30.mp3",
+   "promptAudio": "audio/amharic/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm hungry.",
+   "target": "ርቦኛል።",
+   "topic": "food",
+   "roman": "rəboñal.",
+   "audio": "audio/amharic/t-31.mp3",
+   "promptAudio": "audio/amharic/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "What food is good here?",
+   "target": "እዚህ ምን ጥሩ ምግብ አለ?",
+   "topic": "food",
+   "roman": "əzzih mən t'əru məgəb allä?",
+   "ask": true,
+   "audio": "audio/amharic/t-32.mp3",
+   "promptAudio": "audio/amharic/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "Shiro with injera, please.",
+   "target": "እባክዎ ሽሮ በእንጀራ ይስጡኝ።",
+   "topic": "food",
+   "roman": "əbakwo shəro bäənjära yəst'uñ.",
+   "audio": "audio/amharic/t-33.mp3",
+   "promptAudio": "audio/amharic/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "I can't eat very spicy food.",
+   "target": "በጣም የሚያቃጥል ምግብ አልችልም።",
+   "topic": "food",
+   "roman": "bät'am yämmiyak'at'əl məgəb alchələm.",
+   "audio": "audio/amharic/t-34.mp3",
+   "promptAudio": "audio/amharic/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "This food is delicious!",
+   "target": "ይሄ ምግብ በጣም ጣፋጭ ነው!",
+   "topic": "food",
+   "roman": "yəhe məgəb bät'am t'afach' näw!",
+   "audio": "audio/amharic/t-35.mp3",
+   "promptAudio": "audio/amharic/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "Some water, please.",
+   "target": "እባክዎ ውሃ ይስጡኝ።",
+   "topic": "food",
+   "roman": "əbakwo wəha yəst'uñ.",
+   "audio": "audio/amharic/t-36.mp3",
+   "promptAudio": "audio/amharic/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "What is this dish called?",
+   "target": "ይሄ ምግብ ምን ይባላል?",
+   "topic": "food",
+   "roman": "yəhe məgəb mən yəbbalal?",
+   "ask": true,
+   "audio": "audio/amharic/t-37.mp3",
+   "promptAudio": "audio/amharic/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "What is your favorite food? (polite)",
+   "target": "በጣም የሚወዱት ምግብ ምንድን ነው?",
+   "topic": "food",
+   "roman": "bät'am yämmiwäddut məgəb məndən näw?",
+   "ask": true,
+   "audio": "audio/amharic/t-38.mp3",
+   "promptAudio": "audio/amharic/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "I'm full, thank you.",
+   "target": "ጠግቤያለሁ፣ አመሰግናለሁ።",
+   "topic": "food",
+   "roman": "t'ägbeyallähu, amäsäggənallähu.",
+   "audio": "audio/amharic/t-39.mp3",
+   "promptAudio": "audio/amharic/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "The bill, please.",
+   "target": "እባክዎ ሂሳብ ያምጡልኝ።",
+   "topic": "food",
+   "roman": "əbakwo hisab yamt'ulləñ.",
+   "audio": "audio/amharic/t-40.mp3",
+   "promptAudio": "audio/amharic/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where is the toilet?",
+   "target": "ይቅርታ፣ ሽንት ቤት የት ነው?",
+   "topic": "directions",
+   "roman": "yək'ərta, shənt bet yät näw?",
+   "audio": "audio/amharic/t-41.mp3",
+   "promptAudio": "audio/amharic/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How do I get to the hotel?",
+   "target": "ወደ ሆቴሉ እንዴት መሄድ እችላለሁ?",
+   "topic": "directions",
+   "roman": "wädä hotelu əndet mähed əchəlallähu?",
+   "ask": true,
+   "audio": "audio/amharic/t-42.mp3",
+   "promptAudio": "audio/amharic/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "ከዚህ ሩቅ ነው?",
+   "topic": "directions",
+   "roman": "käzzih ruk' näw?",
+   "audio": "audio/amharic/t-43.mp3",
+   "promptAudio": "audio/amharic/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "It's close, about ten minutes on foot.",
+   "target": "ቅርብ ነው፣ በእግር አስር ደቂቃ ያህል።",
+   "topic": "directions",
+   "roman": "k'ərb näw, bäəgər assər däk'ik'a yahəl.",
+   "audio": "audio/amharic/t-44.mp3",
+   "promptAudio": "audio/amharic/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Go straight ahead. (polite)",
+   "target": "ቀጥ ብለው ይሂዱ።",
+   "topic": "directions",
+   "roman": "k'ät' bəläw yəhidu.",
+   "audio": "audio/amharic/t-45.mp3",
+   "promptAudio": "audio/amharic/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Turn right at the corner. (polite)",
+   "target": "ጥጉ ላይ ወደ ቀኝ ይታጠፉ።",
+   "topic": "directions",
+   "roman": "t'əgu lay wädä k'äñ yəttat'äfu.",
+   "audio": "audio/amharic/t-46.mp3",
+   "promptAudio": "audio/amharic/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "It's on the left side.",
+   "target": "በግራ በኩል ነው።",
+   "topic": "directions",
+   "roman": "bägra bäkkul näw.",
+   "audio": "audio/amharic/t-47.mp3",
+   "promptAudio": "audio/amharic/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Is there a bank nearby?",
+   "target": "በአቅራቢያ ባንክ አለ?",
+   "topic": "directions",
+   "roman": "bäak'rabiya bank allä?",
+   "audio": "audio/amharic/t-48.mp3",
+   "promptAudio": "audio/amharic/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Could you show me on the map? (polite)",
+   "target": "ካርታው ላይ ቢያሳዩኝ?",
+   "topic": "directions",
+   "roman": "kartaw lay biyasayuñ?",
+   "audio": "audio/amharic/t-49.mp3",
+   "promptAudio": "audio/amharic/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Stop here, please. (to a driver)",
+   "target": "እባክዎ እዚህ ያቁሙልኝ።",
+   "topic": "directions",
+   "roman": "əbakwo əzzih yak'umulləñ.",
+   "audio": "audio/amharic/t-50.mp3",
+   "promptAudio": "audio/amharic/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "ይሄ ስንት ነው?",
+   "topic": "shopping",
+   "roman": "yəhe sənt näw?",
+   "audio": "audio/amharic/t-51.mp3",
+   "promptAudio": "audio/amharic/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive.",
+   "target": "በጣም ውድ ነው።",
+   "topic": "shopping",
+   "roman": "bät'am wədd näw.",
+   "audio": "audio/amharic/t-52.mp3",
+   "promptAudio": "audio/amharic/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Could you lower it a little? (polite)",
+   "target": "ትንሽ ይቀንሱልኝ።",
+   "topic": "shopping",
+   "roman": "tənnəsh yək'änsulləñ.",
+   "audio": "audio/amharic/t-53.mp3",
+   "promptAudio": "audio/amharic/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "What's your last price?",
+   "target": "የመጨረሻው ዋጋ ስንት ነው?",
+   "topic": "shopping",
+   "roman": "yämäch'ärräshaw waga sənt näw?",
+   "audio": "audio/amharic/t-54.mp3",
+   "promptAudio": "audio/amharic/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "I'm just looking.",
+   "target": "ዝም ብዬ እያየሁ ነው።",
+   "topic": "shopping",
+   "roman": "zəmm bəye əyyayyähu näw.",
+   "audio": "audio/amharic/t-55.mp3",
+   "promptAudio": "audio/amharic/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Is there a bigger one?",
+   "target": "ከዚህ ትልቅ አለ?",
+   "topic": "shopping",
+   "roman": "käzzih təllək' allä?",
+   "audio": "audio/amharic/t-56.mp3",
+   "promptAudio": "audio/amharic/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "I'll take this one.",
+   "target": "ይሄንን እወስዳለሁ።",
+   "topic": "shopping",
+   "roman": "yəhenən əwäsdallähu.",
+   "audio": "audio/amharic/t-57.mp3",
+   "promptAudio": "audio/amharic/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Can I pay by card?",
+   "target": "በካርድ መክፈል እችላለሁ?",
+   "topic": "shopping",
+   "roman": "bäkard mäkfäl əchəlallähu?",
+   "audio": "audio/amharic/t-58.mp3",
+   "promptAudio": "audio/amharic/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where can I buy a SIM card?",
+   "target": "ሲም ካርድ የት መግዛት እችላለሁ?",
+   "topic": "shopping",
+   "roman": "sim kard yät mägzat əchəlallähu?",
+   "ask": true,
+   "audio": "audio/amharic/t-59.mp3",
+   "promptAudio": "audio/amharic/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Which one is better? (polite)",
+   "target": "የትኛው ይሻላል?",
+   "topic": "shopping",
+   "roman": "yätəññaw yəshalal?",
+   "ask": true,
+   "audio": "audio/amharic/t-60.mp3",
+   "promptAudio": "audio/amharic/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "ስንት ሰአት ነው?",
+   "topic": "time",
+   "roman": "sənt säat näw?",
+   "audio": "audio/amharic/t-61.mp3",
+   "promptAudio": "audio/amharic/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three o'clock, Ethiopian time (9 a.m.).",
+   "target": "ሶስት ሰአት ነው።",
+   "topic": "time",
+   "roman": "sost säat näw.",
+   "audio": "audio/amharic/t-62.mp3",
+   "promptAudio": "audio/amharic/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "Is that Ethiopian time or Western time?",
+   "target": "የኢትዮጵያ ሰአት ነው ወይስ የፈረንጅ?",
+   "topic": "time",
+   "roman": "yäityop'ya säat näw wäyəs yäfäränj?",
+   "audio": "audio/amharic/t-63.mp3",
+   "promptAudio": "audio/amharic/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "I'll come tomorrow morning.",
+   "target": "ነገ ጠዋት እመጣለሁ።",
+   "topic": "time",
+   "roman": "nägä t'äwat əmät'allähu.",
+   "audio": "audio/amharic/t-64.mp3",
+   "promptAudio": "audio/amharic/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "See you on Saturday.",
+   "target": "ቅዳሜ እንገናኝ።",
+   "topic": "time",
+   "roman": "k'ədame ənnəgänañ.",
+   "audio": "audio/amharic/t-65.mp3",
+   "promptAudio": "audio/amharic/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Sorry I'm late.",
+   "target": "ስለዘገየሁ ይቅርታ።",
+   "topic": "time",
+   "roman": "səläzägäyyähu yək'ərta.",
+   "audio": "audio/amharic/t-66.mp3",
+   "promptAudio": "audio/amharic/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "What day is it today?",
+   "target": "ዛሬ ምን ቀን ነው?",
+   "topic": "time",
+   "roman": "zare mən k'än näw?",
+   "audio": "audio/amharic/t-67.mp3",
+   "promptAudio": "audio/amharic/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "What time does it open?",
+   "target": "ስንት ሰአት ይከፈታል?",
+   "topic": "time",
+   "roman": "sənt säat yəkkäffätal?",
+   "audio": "audio/amharic/t-68.mp3",
+   "promptAudio": "audio/amharic/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "I have an appointment at four.",
+   "target": "አራት ሰአት ላይ ቀጠሮ አለኝ።",
+   "topic": "time",
+   "roman": "arat säat lay k'ät'äro alläñ.",
+   "audio": "audio/amharic/t-69.mp3",
+   "promptAudio": "audio/amharic/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "When is a good time for you? (polite)",
+   "target": "መቼ ይመችዎታል?",
+   "topic": "time",
+   "roman": "mäche yəmmächwotal?",
+   "ask": true,
+   "audio": "audio/amharic/t-70.mp3",
+   "promptAudio": "audio/amharic/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are your plans for tomorrow? (polite)",
+   "target": "ነገ ምን ፕሮግራም አለዎት?",
+   "topic": "plans",
+   "roman": "nägä mən program alläwot?",
+   "ask": true,
+   "audio": "audio/amharic/t-71.mp3",
+   "promptAudio": "audio/amharic/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Let's go together.",
+   "target": "አብረን እንሂድ።",
+   "topic": "plans",
+   "roman": "abrän ənhid.",
+   "audio": "audio/amharic/t-72.mp3",
+   "promptAudio": "audio/amharic/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "This weekend I want to rest.",
+   "target": "በዚህ ሳምንት መጨረሻ ማረፍ እፈልጋለሁ።",
+   "topic": "plans",
+   "roman": "bäzzih samənt mäch'ärräsha maräf əfälləgallähu.",
+   "audio": "audio/amharic/t-73.mp3",
+   "promptAudio": "audio/amharic/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Are you free on Sunday? (polite)",
+   "target": "እሁድ ነጻ ነዎት?",
+   "topic": "plans",
+   "roman": "əhud näs'a näwot?",
+   "audio": "audio/amharic/t-74.mp3",
+   "promptAudio": "audio/amharic/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Shall we have coffee tomorrow?",
+   "target": "ነገ ቡና እንጠጣ?",
+   "topic": "plans",
+   "roman": "nägä bunna ənt'ät'a?",
+   "audio": "audio/amharic/t-75.mp3",
+   "promptAudio": "audio/amharic/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I'll call you. (polite)",
+   "target": "እደውልልዎታለሁ።",
+   "topic": "plans",
+   "roman": "ədäwləllwotallähu.",
+   "audio": "audio/amharic/t-76.mp3",
+   "promptAudio": "audio/amharic/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "What time shall we meet?",
+   "target": "ስንት ሰአት እንገናኝ?",
+   "topic": "plans",
+   "roman": "sənt säat ənnəgänañ?",
+   "audio": "audio/amharic/t-77.mp3",
+   "promptAudio": "audio/amharic/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Next week I'm traveling up north.",
+   "target": "በሚቀጥለው ሳምንት ወደ ሰሜን እጓዛለሁ።",
+   "topic": "plans",
+   "roman": "bämmik'ät'əläw samənt wädä sämen əggwazallähu.",
+   "audio": "audio/amharic/t-78.mp3",
+   "promptAudio": "audio/amharic/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Maybe, I'm not sure yet.",
+   "target": "ምናልባት፣ ገና እርግጠኛ አይደለሁም።",
+   "topic": "plans",
+   "roman": "mənalbat, gäna ərgət'äñña aydällähum.",
+   "audio": "audio/amharic/t-79.mp3",
+   "promptAudio": "audio/amharic/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "What would you like to do? (polite)",
+   "target": "ምን ማድረግ ይፈልጋሉ?",
+   "topic": "plans",
+   "roman": "mən madräg yəfälləgallu?",
+   "ask": true,
+   "audio": "audio/amharic/t-80.mp3",
+   "promptAudio": "audio/amharic/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm very happy today.",
+   "target": "ዛሬ በጣም ደስ ብሎኛል።",
+   "topic": "feelings",
+   "roman": "zare bät'am däss bəloñal.",
+   "audio": "audio/amharic/t-81.mp3",
+   "promptAudio": "audio/amharic/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm tired.",
+   "target": "ደክሞኛል።",
+   "topic": "feelings",
+   "roman": "däkkəmoñal.",
+   "audio": "audio/amharic/t-82.mp3",
+   "promptAudio": "audio/amharic/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a bit unwell.",
+   "target": "ትንሽ አሞኛል።",
+   "topic": "feelings",
+   "roman": "tənnəsh amoñal.",
+   "audio": "audio/amharic/t-83.mp3",
+   "promptAudio": "audio/amharic/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I have a headache.",
+   "target": "ራሴን ያመኛል።",
+   "topic": "feelings",
+   "roman": "rasen yamäññal.",
+   "audio": "audio/amharic/t-84.mp3",
+   "promptAudio": "audio/amharic/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I miss my family.",
+   "target": "ቤተሰቤ ናፍቆኛል።",
+   "topic": "feelings",
+   "roman": "betäsäbe nafk'oñal.",
+   "audio": "audio/amharic/t-85.mp3",
+   "promptAudio": "audio/amharic/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "How are you feeling? (polite)",
+   "target": "እንዴት ይሰማዎታል?",
+   "topic": "feelings",
+   "roman": "əndet yəssämmawotal?",
+   "ask": true,
+   "audio": "audio/amharic/t-86.mp3",
+   "promptAudio": "audio/amharic/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "Don't worry. (polite)",
+   "target": "አይጨነቁ።",
+   "topic": "feelings",
+   "roman": "aych'ännäk'u.",
+   "audio": "audio/amharic/t-87.mp3",
+   "promptAudio": "audio/amharic/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "I really like this city.",
+   "target": "ይህን ከተማ በጣም ወድጄዋለሁ።",
+   "topic": "feelings",
+   "roman": "yəhən kätäma bät'am wädjewallähu.",
+   "audio": "audio/amharic/t-88.mp3",
+   "promptAudio": "audio/amharic/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "That's great news!",
+   "target": "በጣም ጥሩ ዜና ነው!",
+   "topic": "feelings",
+   "roman": "bät'am t'əru zena näw!",
+   "audio": "audio/amharic/t-89.mp3",
+   "promptAudio": "audio/amharic/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "I'm so sorry to hear that.",
+   "target": "በጣም አዝናለሁ።",
+   "topic": "feelings",
+   "roman": "bät'am azzənallähu.",
+   "audio": "audio/amharic/t-90.mp3",
+   "promptAudio": "audio/amharic/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work? (polite)",
+   "target": "ስራዎ ምንድን ነው?",
+   "topic": "work",
+   "roman": "sərawo məndən näw?",
+   "ask": true,
+   "audio": "audio/amharic/t-91.mp3",
+   "promptAudio": "audio/amharic/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work in an office.",
+   "target": "ቢሮ ውስጥ እሰራለሁ።",
+   "topic": "work",
+   "roman": "biro wəst' əsärallähu.",
+   "audio": "audio/amharic/t-92.mp3",
+   "promptAudio": "audio/amharic/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "How long have you worked here? (polite)",
+   "target": "እዚህ ምን ያህል ጊዜ ሰርተዋል?",
+   "topic": "work",
+   "roman": "əzzih mən yahəl gize särtäwal?",
+   "ask": true,
+   "audio": "audio/amharic/t-93.mp3",
+   "promptAudio": "audio/amharic/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I have a meeting today.",
+   "target": "ዛሬ ስብሰባ አለኝ።",
+   "topic": "work",
+   "roman": "zare səbsäba alläñ.",
+   "audio": "audio/amharic/t-94.mp3",
+   "promptAudio": "audio/amharic/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I'm very busy this week.",
+   "target": "በዚህ ሳምንት ስራ በዝቶብኛል።",
+   "topic": "work",
+   "roman": "bäzzih samənt səra bäztobəññal.",
+   "audio": "audio/amharic/t-95.mp3",
+   "promptAudio": "audio/amharic/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "Do you like your job? (polite)",
+   "target": "ስራዎን ይወዱታል?",
+   "topic": "work",
+   "roman": "sərawon yəwäddutal?",
+   "ask": true,
+   "audio": "audio/amharic/t-96.mp3",
+   "promptAudio": "audio/amharic/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "I work from home.",
+   "target": "የምሰራው ከቤት ነው።",
+   "topic": "work",
+   "roman": "yämməsäraw käbet näw.",
+   "audio": "audio/amharic/t-97.mp3",
+   "promptAudio": "audio/amharic/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "Let's take a short break.",
+   "target": "ትንሽ እረፍት እናድርግ።",
+   "topic": "work",
+   "roman": "tənnəsh əräft ənadrəg.",
+   "audio": "audio/amharic/t-98.mp3",
+   "promptAudio": "audio/amharic/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "My boss is very kind.",
+   "target": "አለቃዬ በጣም ደግ ነው።",
+   "topic": "work",
+   "roman": "alläk'aye bät'am dägg näw.",
+   "audio": "audio/amharic/t-99.mp3",
+   "promptAudio": "audio/amharic/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I'm looking for a job.",
+   "target": "ስራ እየፈለግኩ ነው።",
+   "topic": "work",
+   "roman": "səra əyyäfällägku näw.",
+   "audio": "audio/amharic/t-100.mp3",
+   "promptAudio": "audio/amharic/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'm going to the airport.",
+   "target": "ወደ ኤርፖርት እየሄድኩ ነው።",
+   "topic": "travel",
+   "roman": "wädä erport əyyähedku näw.",
+   "audio": "audio/amharic/t-101.mp3",
+   "promptAudio": "audio/amharic/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "How much is it to the airport?",
+   "target": "ኤርፖርት ድረስ ስንት ነው?",
+   "topic": "travel",
+   "roman": "erport dəräs sənt näw?",
+   "audio": "audio/amharic/t-102.mp3",
+   "promptAudio": "audio/amharic/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Here is my passport.",
+   "target": "ፓስፖርቴ ይኸውና።",
+   "topic": "travel",
+   "roman": "pasporte yəhäwna.",
+   "audio": "audio/amharic/t-103.mp3",
+   "promptAudio": "audio/amharic/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "I booked a room.",
+   "target": "ክፍል አስይዣለሁ።",
+   "topic": "travel",
+   "roman": "kəfl asyəzhallähu.",
+   "audio": "audio/amharic/t-104.mp3",
+   "promptAudio": "audio/amharic/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Does the price include breakfast?",
+   "target": "ዋጋው ቁርስን ይጨምራል?",
+   "topic": "travel",
+   "roman": "wagaw k'ursən yəch'ämral?",
+   "audio": "audio/amharic/t-105.mp3",
+   "promptAudio": "audio/amharic/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Where does this minibus go?",
+   "target": "ይሄ ታክሲ ወዴት ነው የሚሄደው?",
+   "topic": "travel",
+   "roman": "yəhe taksi wädet näw yämmihedäw?",
+   "audio": "audio/amharic/t-106.mp3",
+   "promptAudio": "audio/amharic/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "Is this seat taken?",
+   "target": "ይሄ ቦታ ሰው አለው?",
+   "topic": "travel",
+   "roman": "yəhe bota säw alläw?",
+   "audio": "audio/amharic/t-107.mp3",
+   "promptAudio": "audio/amharic/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "What should I see in Addis? (polite)",
+   "target": "አዲስ አበባ ውስጥ ምን ማየት አለብኝ?",
+   "topic": "travel",
+   "roman": "addis abäba wəst' mən mayät alläbbəñ?",
+   "ask": true,
+   "audio": "audio/amharic/t-108.mp3",
+   "promptAudio": "audio/amharic/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "I've lost my bag.",
+   "target": "ቦርሳዬ ጠፋብኝ።",
+   "topic": "travel",
+   "roman": "borsaye t'äffabbəñ.",
+   "audio": "audio/amharic/t-109.mp3",
+   "promptAudio": "audio/amharic/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Have you ever been to America? (polite)",
+   "target": "አሜሪካ ሄደው ያውቃሉ?",
+   "topic": "travel",
+   "roman": "amerika hedäw yawk'allu?",
+   "ask": true,
+   "audio": "audio/amharic/t-110.mp3",
+   "promptAudio": "audio/amharic/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "What's new?",
+   "target": "ምን አዲስ ነገር አለ?",
+   "topic": "small-talk",
+   "roman": "mən addis nägär allä?",
+   "ask": true,
+   "audio": "audio/amharic/t-111.mp3",
+   "promptAudio": "audio/amharic/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "Hey, how are you? (to a male friend)",
+   "target": "ሰላም ነህ?",
+   "topic": "small-talk",
+   "roman": "sälam näh?",
+   "audio": "audio/amharic/t-112.mp3",
+   "promptAudio": "audio/amharic/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "The weather is nice today.",
+   "target": "ዛሬ አየሩ ጥሩ ነው።",
+   "topic": "small-talk",
+   "roman": "zare ayyäru t'əru näw.",
+   "audio": "audio/amharic/t-113.mp3",
+   "promptAudio": "audio/amharic/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Do you like football? (to a male friend)",
+   "target": "እግር ኳስ ትወዳለህ?",
+   "topic": "small-talk",
+   "roman": "əgər kwas təwäddalläh?",
+   "audio": "audio/amharic/t-114.mp3",
+   "promptAudio": "audio/amharic/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Which team do you support? (to a male friend)",
+   "target": "የትኛውን ቡድን ትደግፋለህ?",
+   "topic": "small-talk",
+   "roman": "yätəññawən budən tədägfalläh?",
+   "ask": true,
+   "audio": "audio/amharic/t-115.mp3",
+   "promptAudio": "audio/amharic/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "What kind of music do you listen to? (to a male friend)",
+   "target": "ምን አይነት ሙዚቃ ትሰማለህ?",
+   "topic": "small-talk",
+   "roman": "mən aynät muzik'a təsämalläh?",
+   "ask": true,
+   "audio": "audio/amharic/t-116.mp3",
+   "promptAudio": "audio/amharic/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "Are you serious? (to a male friend)",
+   "target": "እውነትህን ነው?",
+   "topic": "small-talk",
+   "roman": "əwnätəhən näw?",
+   "audio": "audio/amharic/t-117.mp3",
+   "promptAudio": "audio/amharic/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "I agree.",
+   "target": "እስማማለሁ።",
+   "topic": "small-talk",
+   "roman": "əsmamallähu.",
+   "audio": "audio/amharic/t-118.mp3",
+   "promptAudio": "audio/amharic/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "What did you do on the weekend? (to a male friend)",
+   "target": "ቅዳሜና እሁድ ምን አደረግህ?",
+   "topic": "small-talk",
+   "roman": "k'ədamena əhud mən adärrägh?",
+   "ask": true,
+   "audio": "audio/amharic/t-119.mp3",
+   "promptAudio": "audio/amharic/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Say hi to your family for me. (to a male friend)",
+   "target": "ለቤተሰብህ ሰላም በልልኝ።",
+   "topic": "small-talk",
+   "roman": "läbetäsäbəh sälam bäləlləñ.",
+   "audio": "audio/amharic/t-120.mp3",
+   "promptAudio": "audio/amharic/e-120.mp3"
+  }
+ ]
+}

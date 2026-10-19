@@ -9,28 +9,133 @@
    "id": "french",
    "label": "French",
    "data": "data/french.json"
+  },
+  {
+   "id": "farsi",
+   "label": "Farsi",
+   "data": "data/farsi.json"
+  },
+  {
+   "id": "tagalog",
+   "label": "Tagalog",
+   "data": "data/tagalog.json"
+  },
+  {
+   "id": "portuguese",
+   "label": "Portuguese",
+   "data": "data/portuguese.json"
+  },
+  {
+   "id": "hindi-urdu",
+   "label": "Hindi-Urdu",
+   "data": "data/hindi-urdu.json"
+  },
+  {
+   "id": "arabic",
+   "label": "Arabic",
+   "data": "data/arabic.json"
+  },
+  {
+   "id": "russian",
+   "label": "Russian",
+   "data": "data/russian.json"
+  },
+  {
+   "id": "hebrew",
+   "label": "Hebrew",
+   "data": "data/hebrew.json"
+  },
+  {
+   "id": "chinese",
+   "label": "Mandarin",
+   "data": "data/chinese.json"
+  },
+  {
+   "id": "japanese",
+   "label": "Japanese",
+   "data": "data/japanese.json"
+  },
+  {
+   "id": "bengali",
+   "label": "Bengali",
+   "data": "data/bengali.json"
+  },
+  {
+   "id": "swahili",
+   "label": "Swahili",
+   "data": "data/swahili.json"
+  },
+  {
+   "id": "turkish",
+   "label": "Turkish",
+   "data": "data/turkish.json"
+  },
+  {
+   "id": "vietnamese",
+   "label": "Vietnamese",
+   "data": "data/vietnamese.json"
+  },
+  {
+   "id": "amharic",
+   "label": "Amharic",
+   "data": "data/amharic.json"
+  },
+  {
+   "id": "thai",
+   "label": "Thai",
+   "data": "data/thai.json"
+  },
+  {
+   "id": "tamil",
+   "label": "Tamil",
+   "data": "data/tamil.json"
+  },
+  {
+   "id": "indonesian",
+   "label": "Indonesian",
+   "data": "data/indonesian.json"
   }
  ],
  "methodDocs": [
   {
+   "title": "Start Here",
+   "file": "method/start-here.md",
+   "src": "START-HERE.md"
+  },
+  {
+   "title": "Grandparents, Routine and the Lifetime Plan",
+   "file": "method/heritage-plan.md",
+   "src": "heritage-and-lifetime-plan.md"
+  },
+  {
+   "title": "What Top Learners Do, and What to Take",
+   "file": "method/top-learners.md",
+   "src": "what-top-learners-do.md"
+  },
+  {
    "title": "Overview",
-   "file": "method/overview.md"
+   "file": "method/overview.md",
+   "src": "README.md"
   },
   {
    "title": "The Method (Sentence Islands)",
-   "file": "method/method.md"
+   "file": "method/method.md",
+   "src": "METHOD.md"
   },
   {
    "title": "How To Learn Languages (Evidence)",
-   "file": "method/how-to-learn-languages.md"
+   "file": "method/how-to-learn-languages.md",
+   "src": "how-to-learn-languages.md"
   },
   {
    "title": "What Top Learners Actually Do",
-   "file": "method/polyglot-practices.md"
+   "file": "method/polyglot-practices.md",
+   "src": "polyglot-practices-research.md"
   },
   {
    "title": "Sentence Islands Pipeline",
-   "file": "method/sentence-islands.md"
+   "file": "method/sentence-islands.md",
+   "src": "README.md"
   }
  ]
 }

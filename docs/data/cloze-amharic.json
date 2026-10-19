@@ -1,0 +1,3654 @@
+{
+ "language": "amharic",
+ "bcp47": "am-ET",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "ይሄ የእኔ ቤት ____።",
+   "answer": "ነው",
+   "en": "This is my house.",
+   "gloss": "is (näñ I am, näh you are)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "ይሄ ምልክት ምን ____?",
+   "answer": "ይላል",
+   "en": "What does this sign say?",
+   "gloss": "says (malät, to say)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "ቡና ____ ዳቦ እፈልጋለሁ።",
+   "answer": "እና",
+   "en": "I want coffee and bread.",
+   "gloss": "and (also -na on a word)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "እዚህ ውሃ ____?",
+   "answer": "አለ",
+   "en": "Is there water here?",
+   "gloss": "there is; is (somewhere); alläñ I have"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "መጽሐፉ ጠረጴዛው ____ ነው።",
+   "answer": "ላይ",
+   "en": "The book is on the table.",
+   "gloss": "on, at (after the noun)"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "____ ቡና እባክዎ።",
+   "answer": "አንድ",
+   "en": "One coffee, please.",
+   "gloss": "one; a"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "ነገ ጠዋት ____?",
+   "answer": "ይሆናል",
+   "en": "Would tomorrow morning work?",
+   "gloss": "it will be; that works (mähon, to become)"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "እዚህ ብዙ ____ አለ።",
+   "answer": "ሰው",
+   "en": "There are a lot of people here.",
+   "gloss": "person (säwoch people)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "____ ምንድን ነው?",
+   "answer": "ይሄ",
+   "en": "What is this?",
+   "gloss": "this (written ይህ yəh)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "በመጨረሻ ቁልፌን ____።",
+   "answer": "አገኘሁ",
+   "en": "I finally found my key.",
+   "gloss": "I found, I got (magñät)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "አሁን በደንብ ____።",
+   "answer": "ይገባኛል",
+   "en": "Now I understand well.",
+   "gloss": "I understand (lit. it enters me; mägbat)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "____ ሻይ እባክዎ።",
+   "answer": "ሁለት",
+   "en": "Two teas, please.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "ትንሽ አማርኛ መናገር ____።",
+   "answer": "እችላለሁ",
+   "en": "I can speak a little Amharic.",
+   "gloss": "I can (mächal, to be able)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "ሁለት ዳቦ ____።",
+   "answer": "ይስጡኝ",
+   "en": "Two loaves of bread, please.",
+   "gloss": "give me (polite; mäst'ät, to give)"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "እንግሊዝኛ እና ትንሽ አማርኛ ____።",
+   "answer": "እናገራለሁ",
+   "en": "I speak English and a little Amharic.",
+   "gloss": "I speak (männagär)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "አንድ ____ አለኝ።",
+   "answer": "ልጅ",
+   "en": "I have one child.",
+   "gloss": "child, kid; son (ləjoch children)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "ይቅርታ፣ እኔ ____።",
+   "answer": "አላውቅም",
+   "en": "Sorry, I don't know.",
+   "gloss": "I don't know (mawäk', to know)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "ዛሬ ____ እቆያለሁ።",
+   "answer": "ቤት",
+   "en": "I'm staying home today.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "ከየትኛው ____ ነዎት?",
+   "answer": "አገር",
+   "en": "Which country are you from? (polite)",
+   "gloss": "country, homeland (also ሀገር)"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "ዛሬ ብዙ ____ አለኝ።",
+   "answer": "ስራ",
+   "en": "I have a lot of work today.",
+   "gloss": "work, job"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "____ ስራ ላይ ነኝ።",
+   "answer": "አሁን",
+   "en": "I'm at work now.",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "ቡና መጠጣት ____።",
+   "answer": "እፈልጋለሁ",
+   "en": "I want to drink coffee.",
+   "gloss": "I want; I'm looking for (mäfälläg)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "እባክዎ ____፣ ጠፋሁ።",
+   "answer": "ይርዱኝ",
+   "en": "Please help me, I'm lost.",
+   "gloss": "help me (polite; märdat, to help)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "አሁን ወደ ቤት ____።",
+   "answer": "እሄዳለሁ",
+   "en": "I'm going home now.",
+   "gloss": "I go, I'm going (mähed)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____ ገበያ እሄዳለሁ።",
+   "answer": "ወደ",
+   "en": "I'm going to the market.",
+   "gloss": "to, toward"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "____፣ እንዴት ነዎት?",
+   "answer": "ሰላም",
+   "en": "Hello, how are you? (polite)",
+   "gloss": "hello; peace"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "አሜሪካ ውስጥ ____።",
+   "answer": "እኖራለሁ",
+   "en": "I live in America.",
+   "gloss": "I live (mänor)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "____ ከአሜሪካ ነኝ።",
+   "answer": "እኔ",
+   "en": "I'm from America.",
+   "gloss": "I, me"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "ቤት ____ ነኝ።",
+   "answer": "ውስጥ",
+   "en": "I'm in the house.",
+   "gloss": "in, inside"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "ምን ____ እችላለሁ?",
+   "answer": "ማድረግ",
+   "en": "What can I do?",
+   "gloss": "to do, make (adärrägä, did)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "የኢትዮጵያ ____ እወዳለሁ።",
+   "answer": "ምግብ",
+   "en": "I love Ethiopian food.",
+   "gloss": "food, meal"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "ለሁሉም ነገር ____ አመሰግናለሁ።",
+   "answer": "በጣም",
+   "en": "Thank you very much for everything.",
+   "gloss": "very, a lot"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "ቆንጆ ነው ____ ውድ ነው።",
+   "answer": "ግን",
+   "en": "It's nice but expensive.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "በአምስት ደቂቃ ውስጥ ____።",
+   "answer": "እመጣለሁ",
+   "en": "I'll be there in five minutes.",
+   "gloss": "I come, I'll come (mämt'at)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "ከጓደኛዬ ____ ነኝ።",
+   "answer": "ጋር",
+   "en": "I'm with my friend.",
+   "gloss": "with (kä- X gar)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "____ ቀን እቆያለሁ።",
+   "answer": "ሶስት",
+   "en": "I'll stay three days.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____ ጓደኛዬ ነው።",
+   "answer": "እሱ",
+   "en": "He is my friend.",
+   "gloss": "he, him (written also እርሱ)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "ዛሬ መብራት ____።",
+   "answer": "የለም",
+   "en": "There's no power today.",
+   "gloss": "there isn't; no (negative of allä)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "ይሄ በአማርኛ ውሃ ____።",
+   "answer": "ይባላል",
+   "en": "This is called 'wuha' in Amharic.",
+   "gloss": "is called, is said (from malät)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "አንድ ____ እዚህ ነበርኩ።",
+   "answer": "አመት",
+   "en": "I was here for a year.",
+   "gloss": "year (also written ዓመት)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "ይሄ የእኔ ____።",
+   "answer": "አይደለም",
+   "en": "This isn't mine.",
+   "gloss": "is not; no (negative of näw)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "____ መጠጣት ትፈልጋለህ?",
+   "answer": "ምን",
+   "en": "What would you like to drink? (to a man)",
+   "gloss": "what"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "አንድ ____ ጠበቅሁ።",
+   "answer": "ሰአት",
+   "en": "I waited an hour.",
+   "gloss": "hour; o'clock; watch (also ሰዓት)"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "____ ደቂቃ ይጠብቁ።",
+   "answer": "አምስት",
+   "en": "Wait five minutes. (polite)",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____ ሰዎች ነን።",
+   "answer": "አራት",
+   "en": "We are four people.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "____ ጥሩ ቡና አለ።",
+   "answer": "እዚህ",
+   "en": "There's good coffee here.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "እኔ ____ ሻይ እፈልጋለሁ።",
+   "answer": "ደግሞ",
+   "en": "And I'd like tea.",
+   "gloss": "also, too; again"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "ከምሳ ____ እንገናኝ።",
+   "answer": "በኋላ",
+   "en": "Let's meet after lunch.",
+   "gloss": "after, later"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____ ነህ? ደህና ነህ?",
+   "answer": "እንዴት",
+   "en": "How are you? All good? (to a man)",
+   "gloss": "how"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "ይሄ ስንት ____?",
+   "answer": "ያወጣል",
+   "en": "How much does this cost?",
+   "gloss": "it costs (lit. takes out; mawt'at)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "የታሸገ ____ አለ?",
+   "answer": "ውሃ",
+   "en": "Is there bottled water?",
+   "gloss": "water (also ውሀ)"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "____ ምን እናድርግ?",
+   "answer": "ዛሬ",
+   "en": "What shall we do today?",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "ልጆቹ ቤት ____።",
+   "answer": "ናቸው",
+   "en": "The kids are at home.",
+   "gloss": "they are; he or she is (polite)"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "____ ሰአት ላይ እንገናኝ።",
+   "answer": "ስድስት",
+   "en": "Let's meet at six (noon, Ethiopian time).",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ እህቴ ናት።",
+   "answer": "እሷ",
+   "en": "She is my sister.",
+   "gloss": "she, her (written also እርሷ)"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "ዛሬ ____ ዘገየህ?",
+   "answer": "ለምን",
+   "en": "Why are you late? (to a man)",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ ሀሳብ ነው።",
+   "answer": "ጥሩ",
+   "en": "That's a good idea.",
+   "gloss": "good, fine"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "አሁን ታክሲ ____።",
+   "answer": "ያስፈልገኛል",
+   "en": "I need a taxi now.",
+   "gloss": "I need (masfälläg)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "ያ ሰው ____ ነው?",
+   "answer": "ማን",
+   "en": "Who is that person?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "____ ደቂቃ ይጠብቁኝ።",
+   "answer": "አስር",
+   "en": "Wait ten minutes for me. (polite)",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____ ከአሜሪካ ነን።",
+   "answer": "እኛ",
+   "en": "We are from America.",
+   "gloss": "we, us"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____ ቀን እዚህ እቆያለሁ።",
+   "answer": "ሰባት",
+   "en": "I'll stay here seven days.",
+   "gloss": "seven"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "ዋጋው ____ መቶ ብር ነው።",
+   "answer": "ስምንት",
+   "en": "The price is eight hundred birr.",
+   "gloss": "eight"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "ዛሬ ____ የለኝም።",
+   "answer": "ጊዜ",
+   "en": "I don't have time today.",
+   "gloss": "time, occasion"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "ሆቴሉ ____ ነው?",
+   "answer": "የት",
+   "en": "Where is the hotel?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "____፣ አሁን ገብቶኛል።",
+   "answer": "አዎ",
+   "en": "Yes, I understand.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "____ ትንሽ ይጠብቁ።",
+   "answer": "እባክዎ",
+   "en": "Please wait a moment. (polite)",
+   "gloss": "please (polite; əbakəh to a man)"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "ስለ እርዳታዎ በጣም ____።",
+   "answer": "አመሰግናለሁ",
+   "en": "Thank you so much for your help. (polite)",
+   "gloss": "thank you (amäsäggänä, to thank)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____ መሄድ እፈልጋለሁ።",
+   "answer": "ገበያ",
+   "en": "I want to go to the market.",
+   "gloss": "market"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "ልጄ ____ አመቱ ነው።",
+   "answer": "ዘጠኝ",
+   "en": "My child is nine years old.",
+   "gloss": "nine"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "____ ነው የሚመጡት?",
+   "answer": "መቼ",
+   "en": "When are you coming? (polite)",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "____ ውሃ ይስጡኝ።",
+   "answer": "ትንሽ",
+   "en": "Give me a little water. (polite)",
+   "gloss": "a little; small"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "እኔ ቅዳሜም ____።",
+   "answer": "እሰራለሁ",
+   "en": "I work on Saturdays too.",
+   "gloss": "I work; I make (mäsrat)"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "____፣ ባንክ የት ነው?",
+   "answer": "ይቅርታ",
+   "en": "Excuse me, where is the bank?",
+   "gloss": "sorry; excuse me"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "ማታ ከጓደኞቼ ጋር ____።",
+   "answer": "እወጣለሁ",
+   "en": "In the evening I go out with friends.",
+   "gloss": "I go out, I leave (mäwt'at)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "አንድ ስኒ ____ ይጠጣሉ?",
+   "answer": "ቡና",
+   "en": "Will you have a cup of coffee? (polite)",
+   "gloss": "coffee"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "ትንሽ ____ ገባኝ።",
+   "answer": "ግራ",
+   "en": "I'm a bit confused.",
+   "gloss": "left (side); gəra gäbba, confused"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "____ አደርክ፣ ጓደኛዬ?",
+   "answer": "እንደምን",
+   "en": "Good morning, my friend. (to a man)",
+   "gloss": "how (in greetings)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "በአስር ደቂቃ ውስጥ ____።",
+   "answer": "እመለሳለሁ",
+   "en": "I'll be back in ten minutes.",
+   "gloss": "I come back, I return (mämmäläs)"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "ሁለት ____ ብቻ።",
+   "answer": "ደቂቃ",
+   "en": "Just two minutes.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "____ ታክሲ ወደ ፒያሳ ይሄዳል?",
+   "answer": "የትኛው",
+   "en": "Which minibus goes to Piassa?",
+   "gloss": "which (one)"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "____፣ አመሰግናለሁ፣ በቂ ነው።",
+   "answer": "አይ",
+   "en": "No, thanks, that's enough.",
+   "gloss": "no (softer: አይ፣ አመሰግናለሁ)"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____፣ ነገ እንገናኝ።",
+   "answer": "እሺ",
+   "en": "Okay, see you tomorrow.",
+   "gloss": "okay, all right"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "እስኪ ዋጋውን ____።",
+   "answer": "ልጠይቅ",
+   "en": "Let me ask the price.",
+   "gloss": "let me ask; may I ask (mät'äyyäk')"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "____ ምን ታደርጋለህ?",
+   "answer": "ነገ",
+   "en": "What are you doing tomorrow? (to a man)",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "____ ከየት ነዎት?",
+   "answer": "እርስዎ",
+   "en": "Where are you from? (polite)",
+   "gloss": "you (polite, to elders and strangers)"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "____ ስንት ነው?",
+   "answer": "ሂሳብ",
+   "en": "How much is the bill?",
+   "gloss": "bill, check; math"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "____ ከባድ ነው ግን ቆንጆ ነው።",
+   "answer": "አማርኛ",
+   "en": "Amharic is hard but beautiful.",
+   "gloss": "Amharic (language)"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "____ ነኝ፣ አመሰግናለሁ።",
+   "answer": "ደህና",
+   "en": "I'm fine, thank you.",
+   "gloss": "well, fine, safe"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "____ ከጤፍ ይሰራል።",
+   "answer": "እንጀራ",
+   "en": "Injera is made from teff.",
+   "gloss": "injera (teff flatbread)"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "____ ማቆሚያ የት ነው?",
+   "answer": "ታክሲ",
+   "en": "Where is the taxi stop?",
+   "gloss": "minibus taxi; taxi"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "____ ወደ ሆቴሉ ይሂዱ።",
+   "answer": "ቀጥታ",
+   "en": "Go straight to the hotel. (polite)",
+   "gloss": "straight; directly"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "____ ልጆች አሉዎት?",
+   "answer": "ስንት",
+   "en": "How many children do you have? (polite)",
+   "gloss": "how many, how much"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "____ ጋ ታክሲ አለ።",
+   "answer": "እዚያ",
+   "en": "There's a minibus over there.",
+   "gloss": "there (spoken also እዛ əzza)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____፣ ነገ እንገናኝ።",
+   "answer": "ቻው",
+   "en": "Bye, see you tomorrow.",
+   "gloss": "bye (casual)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "____ በስኳር እባክዎ።",
+   "answer": "ሻይ",
+   "en": "Tea with sugar, please.",
+   "gloss": "tea"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "አምስት መቶ ____ አለኝ።",
+   "answer": "ብር",
+   "en": "I have five hundred birr.",
+   "gloss": "birr (money); silver"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "____ ውስጥ ምግብ ቤት አለ?",
+   "answer": "ሆቴል",
+   "en": "Is there a restaurant in the hotel?",
+   "gloss": "hotel; small restaurant"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "____ ቤት የት ነው?",
+   "answer": "መጸዳጃ",
+   "en": "Where is the restroom?",
+   "gloss": "toilet (mäs'ädaja bet, restroom)"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "ወደ ሆቴሉ ታክሲ ____።",
+   "answer": "እወስዳለሁ",
+   "en": "I'll take a taxi to the hotel.",
+   "gloss": "I take (mäwsäd)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "____ ምታት አለኝ።",
+   "answer": "ራስ",
+   "en": "I have a headache.",
+   "gloss": "head; self (ras mətat, headache)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "ሬዲዮ በየቀኑ ____።",
+   "answer": "እሰማለሁ",
+   "en": "I listen to the radio every day.",
+   "gloss": "I hear, I listen (mäsmat)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "እባክዎ መንገዱን ____።",
+   "answer": "ይንገሩኝ",
+   "en": "Please tell me the way.",
+   "gloss": "tell me (polite; mänägär, to tell)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "____፣ አንድ ደቂቃ።",
+   "answer": "ቆይ",
+   "en": "Wait, one minute. (to a man)",
+   "gloss": "wait! (to a man; mäk'oyät, to stay)"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "አሁን ሆቴል ____።",
+   "answer": "ደረስኩ",
+   "en": "I just got to the hotel.",
+   "gloss": "I arrived (mädräs, to arrive)"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "ውሃ ____ እፈልጋለሁ።",
+   "answer": "ብቻ",
+   "en": "I only want water.",
+   "gloss": "only, alone"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "____ ቡና እባክዎ።",
+   "answer": "ሌላ",
+   "en": "Another coffee, please.",
+   "gloss": "other, another, else"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "ዝናብ የሚዘንብ ____።",
+   "answer": "ይመስለኛል",
+   "en": "I think it's going to rain.",
+   "gloss": "I think, it seems to me (mämsäl)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "____ እንጀራ ይፈልጋሉ?",
+   "answer": "ተጨማሪ",
+   "en": "Would you like more injera? (polite)",
+   "gloss": "more, extra, additional (mäch'ämmär, to add)"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "አንድ ____ ልጠይቅ?",
+   "answer": "ነገር",
+   "en": "Can I ask something?",
+   "gloss": "thing, matter"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "እንጀራ በእጄ ____።",
+   "answer": "እበላለሁ",
+   "en": "I eat injera with my hand.",
+   "gloss": "I eat (mäblat)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "እባክዎ ሌላ ____።",
+   "answer": "ያሳዩኝ",
+   "en": "Please show me another one.",
+   "gloss": "show me (polite; masayät)"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "____ ጊዜ የለኝም።",
+   "answer": "ብዙ",
+   "en": "I don't have much time.",
+   "gloss": "many, much, a lot"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "ይሄ ____ ወደ ገበያ ይሄዳል?",
+   "answer": "መንገድ",
+   "en": "Does this road go to the market?",
+   "gloss": "road, street, way"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "ምንም ____ የለም።",
+   "answer": "ችግር",
+   "en": "No problem at all.",
+   "gloss": "problem, trouble"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "እባክዎ ሌላ ብርጭቆ ____።",
+   "answer": "ያምጡልኝ",
+   "en": "Please bring me another glass.",
+   "gloss": "bring me (polite; mamt'at)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "ፊልሙ መቼ ____?",
+   "answer": "ጀመረ",
+   "en": "When did the film start?",
+   "gloss": "started, began (mäjämmär)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "____ ብር ነው።",
+   "answer": "መቶ",
+   "en": "It's a hundred birr.",
+   "gloss": "hundred"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "ዛሬ ____ አልበላም።",
+   "answer": "ስጋ",
+   "en": "I'm not eating meat today.",
+   "gloss": "meat"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "ከባንኩ ____ ለፊት ነው።",
+   "answer": "ፊት",
+   "en": "It's opposite the bank.",
+   "gloss": "face; front (fit läfit, opposite)"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "እዚህ ____ ቤት ነው።",
+   "answer": "እንደ",
+   "en": "It's like home here.",
+   "gloss": "like, as"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "አልመጣም፣ ____ ታምሜያለሁ።",
+   "answer": "ምክንያቱም",
+   "en": "I'm not coming, because I'm sick.",
+   "gloss": "because (məknəyat, reason)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "ይሄ ምን ____ ነው?",
+   "answer": "ማለት",
+   "en": "What does this mean?",
+   "gloss": "to say; to mean (X malät näw)"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "ይሄ ____ ዋጋ ነው።",
+   "answer": "የመጨረሻ",
+   "en": "This is the final price.",
+   "gloss": "last, final"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "በሚቀጥለው ____ ወደ አገሬ እመለሳለሁ።",
+   "answer": "ወር",
+   "en": "Next month I'm going back home.",
+   "gloss": "month"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "____ ብር ብቻ ነው።",
+   "answer": "ሃያ",
+   "en": "It's only twenty birr.",
+   "gloss": "twenty (also ሀያ)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "____ ስንት ናቸው?",
+   "answer": "እነዚህ",
+   "en": "How much are these?",
+   "gloss": "these"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "ከሁለት ቀን ____ መጣሁ።",
+   "answer": "በፊት",
+   "en": "I arrived two days ago.",
+   "gloss": "before; ago"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "ከአንድ ሰአት ____ ጠበቅሁ።",
+   "answer": "በላይ",
+   "en": "I waited more than an hour.",
+   "gloss": "above, more than"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "ያቺ ____ ማን ናት?",
+   "answer": "ሴት",
+   "en": "Who is that woman?",
+   "gloss": "woman (setoch women)"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "ዛሬ ____ አልያዝኩም።",
+   "answer": "ገንዘብ",
+   "en": "I have no money on me today.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "መልካም ____ ይሁንልዎ።",
+   "answer": "በአል",
+   "en": "Happy holidays. (polite)",
+   "gloss": "holiday, feast (also በዓል)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ ወደ ቀኝ ይታጠፉ።",
+   "answer": "ከዚያ",
+   "en": "Then turn right. (polite)",
+   "gloss": "then, after that; from there"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "____ አዲስ መንገድ ሰራ።",
+   "answer": "መንግስት",
+   "en": "The government built a new road.",
+   "gloss": "government"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "____ አይደለም፣ ችግር የለም።",
+   "answer": "ምንም",
+   "en": "It's nothing, no problem.",
+   "gloss": "nothing; any (with a negative)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "____ ልጅ ነው።",
+   "answer": "ወንድ",
+   "en": "It's a boy.",
+   "gloss": "man, male"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "አንድ ____ ብር ነው።",
+   "answer": "ሺ",
+   "en": "It's one thousand birr.",
+   "gloss": "thousand (also ሺህ)"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ ምሳ እንብላ።",
+   "answer": "አብረን",
+   "en": "Let's have lunch together.",
+   "gloss": "together (we); abro together"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "በዚህ ____ ይምጡ።",
+   "answer": "በኩል",
+   "en": "Come this way. (polite)",
+   "gloss": "side, way; via"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "ይሄ ____ በጣም ቆንጆ ነው።",
+   "answer": "ቦታ",
+   "en": "This place is very beautiful.",
+   "gloss": "place, spot; seat"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "____ ቤት የት ነው?",
+   "answer": "ትምህርት",
+   "en": "Where is the school?",
+   "gloss": "education, lesson (təmhərt bet school)"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "____ ይስጥልኝ፣ እንደምን ነዎት?",
+   "answer": "ጤና",
+   "en": "Hello, how are you? (polite)",
+   "gloss": "health (t'ena yəst'əlləñ, hello)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "እስኪ በአማርኛ ____።",
+   "answer": "ልሞክር",
+   "en": "Let me try in Amharic.",
+   "gloss": "let me try (mämokkär)"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "ነገ ____ ከነገ ወዲያ እመጣለሁ።",
+   "answer": "ወይም",
+   "en": "I'll come tomorrow or the day after.",
+   "gloss": "or (in statements)"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "በሚቀጥለው ____ እመለሳለሁ።",
+   "answer": "ሳምንት",
+   "en": "I'll come back next week.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "እባክዎ እዚህ ____።",
+   "answer": "ይቀመጡ",
+   "en": "Please sit here. (polite)",
+   "gloss": "sit down (polite; mäk'ämmät')"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "ይሄ ____ ስልክ ነው።",
+   "answer": "አዲስ",
+   "en": "This is a new phone.",
+   "gloss": "new"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "ስለ ቤተሰቤ ብዙ ____።",
+   "answer": "አስባለሁ",
+   "en": "I think about my family a lot.",
+   "gloss": "I think (about); I plan (masäb)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "____ ስኳር ቡና እባክዎ።",
+   "answer": "ያለ",
+   "en": "Coffee without sugar, please.",
+   "gloss": "without (also: that has, that is)"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "እህቴ አስተማሪ ____።",
+   "answer": "ናት",
+   "en": "My sister is a teacher.",
+   "gloss": "she is (also ነች näch)"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "ነገ ቡና ቤት ____።",
+   "answer": "እንገናኝ",
+   "en": "Let's meet at the cafe tomorrow.",
+   "gloss": "let's meet (mägänaññät)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "____ ዛሬ አይመጡም።",
+   "answer": "እነሱ",
+   "en": "They aren't coming today.",
+   "gloss": "they, them (written also እነርሱ)"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "ይሄ ____ ጉዞዬ ነው።",
+   "answer": "የመጀመሪያ",
+   "en": "This is my first trip.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "ትናንት ማታ መብራት ____።",
+   "answer": "ጠፋ",
+   "en": "The power went out last night.",
+   "gloss": "got lost; went out (power) (mät'fat)"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "ዛሬ ቤት ውስጥ ____ እፈልጋለሁ።",
+   "answer": "ማረፍ",
+   "en": "Today I want to rest at home.",
+   "gloss": "to rest; to stay (at a hotel) (arräfä)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "በዚህ ____ ባንክ አለ?",
+   "answer": "አካባቢ",
+   "en": "Is there a bank in this area?",
+   "gloss": "area, surroundings"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "አሁን የዝናብ ____ ነው።",
+   "answer": "ወቅት",
+   "en": "It's the rainy season now.",
+   "gloss": "season, time, period"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "ሻይ ነው ____ ቡና አይደለም።",
+   "answer": "እንጂ",
+   "en": "It's tea, not coffee.",
+   "gloss": "but rather (X ənji = X, not)"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "ደክሞኛል፣ ____ ቤት እቆያለሁ።",
+   "answer": "ስለዚህ",
+   "en": "I'm tired, so I'll stay home.",
+   "gloss": "so, therefore"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "ነገ ቀደም ብዬ መነሳት ____።",
+   "answer": "አለብኝ",
+   "en": "I have to get up early tomorrow.",
+   "gloss": "I must, I have to"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "____ ሳምንት መጣሁ።",
+   "answer": "ባለፈው",
+   "en": "I came last week.",
+   "gloss": "last, previous"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "____ እንዴት ነው?",
+   "answer": "ህይወት",
+   "en": "How's life?",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "____ ትንሽ ናት።",
+   "answer": "አለም",
+   "en": "It's a small world.",
+   "gloss": "world (also written ዓለም)"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "እስከ ነገ ____ እዚህ ነኝ።",
+   "answer": "ድረስ",
+   "en": "I'm here until tomorrow.",
+   "gloss": "until, up to, as far as"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "____ አምስት ብር ነው።",
+   "answer": "አስራ",
+   "en": "It's fifteen birr.",
+   "gloss": "ten- (in 11 to 19: asra and, 11)"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "____ ማየት እፈልጋለሁ።",
+   "answer": "ዶክተር",
+   "en": "I need to see a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "____ ጣቢያ የት ነው?",
+   "answer": "ፖሊስ",
+   "en": "Where is the police station?",
+   "gloss": "police"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "ስንት ____ ይናገራሉ?",
+   "answer": "ቋንቋ",
+   "en": "How many languages do you speak? (polite)",
+   "gloss": "language"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "አንድ ____ አለኝ።",
+   "answer": "ጉዳይ",
+   "en": "I have an errand to do.",
+   "gloss": "matter, issue, errand"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "____ ስንት ሰአት ክፍት ነው?",
+   "answer": "እስከ",
+   "en": "Until what time is it open?",
+   "gloss": "until, up to"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "ለዛሬ ማታ ____ አለዎት?",
+   "answer": "ክፍል",
+   "en": "Do you have a room for tonight? (polite)",
+   "gloss": "room; class; part"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "____ ላይ እጠብቅዎታለሁ።",
+   "answer": "በር",
+   "en": "I'll wait for you at the gate. (polite)",
+   "gloss": "door; gate"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "የክፍሉ ____ ስንት ነው?",
+   "answer": "ቁጥር",
+   "en": "What's the room number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "____ ጉዞ ይሁንልዎ።",
+   "answer": "መልካም",
+   "en": "Have a good trip. (polite)",
+   "gloss": "good, nice (in wishes)"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "ይሄን ____ አላውቀውም።",
+   "answer": "ቃል",
+   "en": "I don't know this word.",
+   "gloss": "word; promise"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "____ ደህና መጡ!",
+   "answer": "እንኳን",
+   "en": "Welcome! (polite)",
+   "gloss": "even; (in) welcome"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "ዛሬ እኔ ____።",
+   "answer": "እከፍላለሁ",
+   "en": "I'll pay today.",
+   "gloss": "I pay (mäkfäl)"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "ስለሆነው ነገር ____።",
+   "answer": "አዝናለሁ",
+   "en": "I'm sorry about what happened.",
+   "gloss": "I'm sorry, I'm sad (mazzän)"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "ስንት ____ አለህ?",
+   "answer": "ወንድም",
+   "en": "How many brothers do you have? (to a man)",
+   "gloss": "brother"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "በጣም ቆንጆ ____ ነው።",
+   "answer": "ህጻን",
+   "en": "What a lovely baby.",
+   "gloss": "baby, small child"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "እግር ____ መጫወት እወዳለሁ።",
+   "answer": "ኳስ",
+   "en": "I like playing football.",
+   "gloss": "ball; football"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "ከጠዋት ____ እዚህ ነኝ።",
+   "answer": "ጀምሮ",
+   "en": "I've been here since morning.",
+   "gloss": "since, starting from"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "____ ቤት የማን ነው?",
+   "answer": "ያ",
+   "en": "Whose house is that?",
+   "gloss": "that (yachi for a woman)"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "____ ኢትዮጵያ ንገረኝ።",
+   "answer": "ስለ",
+   "en": "Tell me about Ethiopia. (to a man)",
+   "gloss": "about; because of"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "ነገ ጠዋት ____።",
+   "answer": "እደውላለሁ",
+   "en": "I'll call tomorrow morning.",
+   "gloss": "I'll call, I phone (mädäwäl)"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "ምን ____ ይፈልጋሉ?",
+   "answer": "መጠን",
+   "en": "What size do you want? (polite)",
+   "gloss": "size, amount"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "አንድ ____ አለኝ።",
+   "answer": "ጥያቄ",
+   "en": "I have a question.",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "____ በእንጀራ እንበላለን።",
+   "answer": "ወጥ",
+   "en": "We eat stew with injera.",
+   "gloss": "stew (wat)"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "ዛሬ ____ ነው?",
+   "answer": "ጾም",
+   "en": "Is today a fasting day?",
+   "gloss": "fast, fasting (also ፆም)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "____ ቤት አላቸው።",
+   "answer": "ትልቅ",
+   "en": "They have a big house.",
+   "gloss": "big; important"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "ጥሩ ____ አለው።",
+   "answer": "ልብ",
+   "en": "He has a good heart.",
+   "gloss": "heart; attention"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "____ ቀናት ብቻ እቆያለሁ።",
+   "answer": "ጥቂት",
+   "en": "I'm only staying a few days.",
+   "gloss": "few, a little"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "____ ስጋ አልበላም።",
+   "answer": "ጥሬ",
+   "en": "I don't eat raw meat.",
+   "gloss": "raw"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "____ ነው የሚባለው?",
+   "answer": "እንደዚህ",
+   "en": "Is this how you say it?",
+   "gloss": "like this, this way"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "ገበያ ሄጄ ፍራፍሬ ____።",
+   "answer": "እገዛለሁ",
+   "en": "I'll go to the market and buy fruit.",
+   "gloss": "I buy (mägzat)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "ዛሬ ስራዬን ____።",
+   "answer": "ጨረስኩ",
+   "en": "I finished my work today.",
+   "gloss": "I finished (mäch'äräs)"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "ከልጆቹ ጋር ____ እወዳለሁ።",
+   "answer": "መጫወት",
+   "en": "I like playing with the kids.",
+   "gloss": "to play; to chat (täch'awwätä)"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "የአየሩ ____ ጥሩ ነው።",
+   "answer": "ሁኔታ",
+   "en": "The weather is good.",
+   "gloss": "situation, condition"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "በየቀኑ አማርኛ ____።",
+   "answer": "እማራለሁ",
+   "en": "I study Amharic every day.",
+   "gloss": "I learn, I study (mämmar)"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "ቤቴ ከዚህ ____ ነው።",
+   "answer": "ቅርብ",
+   "en": "My house is close to here.",
+   "gloss": "near, close"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "ሁለት ____ አለኝ።",
+   "answer": "እህት",
+   "en": "I have two sisters.",
+   "gloss": "sister"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "____ ከበደ እዚህ አሉ?",
+   "answer": "አቶ",
+   "en": "Is Mr. Kebede here?",
+   "gloss": "Mr."
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "ማታ ____ እንይ።",
+   "answer": "ፊልም",
+   "en": "Let's watch a movie tonight.",
+   "gloss": "film, movie"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "ምን ____ ይርቃል?",
+   "answer": "ያህል",
+   "en": "How far is it?",
+   "gloss": "about, around; as much as"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "____ ምን እናድርግ?",
+   "answer": "ታዲያ",
+   "en": "So what shall we do?",
+   "gloss": "so, well then"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "እባክዎ መስኮቱን ____።",
+   "answer": "ይክፈቱ",
+   "en": "Please open the window.",
+   "gloss": "open (polite; mäkfät)"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "____ የት ነው?",
+   "answer": "ሆስፒታል",
+   "en": "Where is the hospital?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "እሁድ ____ እሄዳለሁ።",
+   "answer": "ቤተክርስቲያን",
+   "en": "On Sunday I go to church.",
+   "gloss": "church (also ቤተ ክርስቲያን)"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "ይሄ ____ ነው?",
+   "answer": "እውነት",
+   "en": "Is this true?",
+   "gloss": "truth; really"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "ባንኩ በሁለቱ ቤቶች ____ ነው።",
+   "answer": "መካከል",
+   "en": "The bank is between the two houses.",
+   "gloss": "between, among"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "ታክሲው ____ ነው።",
+   "answer": "ሙሉ",
+   "en": "The minibus is full.",
+   "gloss": "full, whole (bämulu completely)"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "ከተማውን ____ እፈልጋለሁ።",
+   "answer": "ማየት",
+   "en": "I want to see the city.",
+   "gloss": "to see, look at (ayyä, saw)"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "ማታ ቀደም ብዬ ____።",
+   "answer": "እተኛለሁ",
+   "en": "I go to bed early at night.",
+   "gloss": "I sleep, I go to bed (mäññat)"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "ጠዋት ጋዜጣ ____።",
+   "answer": "አነባለሁ",
+   "en": "I read the paper in the morning.",
+   "gloss": "I read (manbäb)"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "ይቅርታ፣ ስምዎን ____።",
+   "answer": "ረሳሁ",
+   "en": "Sorry, I forgot your name. (polite)",
+   "gloss": "I forgot (märsat)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "ዶላር ____ እፈልጋለሁ።",
+   "answer": "መቀየር",
+   "en": "I want to change dollars.",
+   "gloss": "to change, exchange (k'äyyärä)"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "ትንሽ ሆዴን ____።",
+   "answer": "ያመኛል",
+   "en": "My stomach hurts a little.",
+   "gloss": "it hurts me (mammäm); amoñal I'm unwell"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "በታክሲ መሄድ ____።",
+   "answer": "ይሻላል",
+   "en": "It's better to go by minibus.",
+   "gloss": "it's better (mäshal)"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "____ ፎቅ ላይ ነው።",
+   "answer": "ታች",
+   "en": "It's downstairs.",
+   "gloss": "bottom, below (bätach, under)"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "____ ምሳ አልበላሁም።",
+   "answer": "ገና",
+   "en": "I haven't had lunch yet.",
+   "gloss": "still, yet; Christmas (Gänna)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "ጥሩ ____ እያነበብኩ ነው።",
+   "answer": "መጽሐፍ",
+   "en": "I'm reading a good book.",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "ይሄ ሻንጣ ____ ነው።",
+   "answer": "ከባድ",
+   "en": "This suitcase is heavy.",
+   "gloss": "hard, difficult; heavy"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "ይቅርታ፣ ____ ነው።",
+   "answer": "ስህተት",
+   "en": "Sorry, that's a mistake.",
+   "gloss": "mistake; wrong"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "መግቢያው ____ ነው።",
+   "answer": "ነጻ",
+   "en": "Entry is free.",
+   "gloss": "free (time or cost)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "ከመቶ ብር ____ ነው።",
+   "answer": "በታች",
+   "en": "It's under a hundred birr.",
+   "gloss": "under, below, less than"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "____ ብር ብቻ ነው።",
+   "answer": "ሰባ",
+   "en": "It's only seventy birr.",
+   "gloss": "seventy"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "ብዙ ውሃ ____።",
+   "answer": "እጠጣለሁ",
+   "en": "I drink a lot of water.",
+   "gloss": "I drink (mät'ät'at)"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "ቡና በጣም ____።",
+   "answer": "እወዳለሁ",
+   "en": "I really like coffee.",
+   "gloss": "I like, I love (mäwdäd)"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "ለቤተሰቤ ኢሜል ____።",
+   "answer": "እጽፋለሁ",
+   "en": "I write emails to my family.",
+   "gloss": "I write (mäs'af)"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "አዲስ ____ መግዛት እፈልጋለሁ።",
+   "answer": "ልብስ",
+   "en": "I want to buy new clothes.",
+   "gloss": "clothes"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "____ ቡና እባክዎ።",
+   "answer": "ጥቁር",
+   "en": "Black coffee, please.",
+   "gloss": "black"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "____ ብቻዎን አይሂዱ።",
+   "answer": "ሌሊት",
+   "en": "Don't go alone at night. (polite)",
+   "gloss": "night (late)"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "ለራስ ምታት ____ አለ?",
+   "answer": "መድሃኒት",
+   "en": "Is there medicine for a headache?",
+   "gloss": "medicine"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "____ ነህ፣ ጓደኛዬ።",
+   "answer": "ልክ",
+   "en": "You're right, my friend.",
+   "gloss": "exactly, right; size"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "____ ብለው ይንዱ።",
+   "answer": "ቀስ",
+   "en": "Drive slowly. (polite)",
+   "gloss": "slowly (k'äss bəlo, slowly)"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "እባክዎ በሩን ____።",
+   "answer": "ይዝጉ",
+   "en": "Please close the door.",
+   "gloss": "close (polite; mäzgat)"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "ይሄ ምግብ ____?",
+   "answer": "ያቃጥላል",
+   "en": "Is this food spicy?",
+   "gloss": "it's spicy; it burns (mak'at'äl)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "____ የኢትዮጵያ እህል ነው።",
+   "answer": "ጤፍ",
+   "en": "Teff is an Ethiopian grain.",
+   "gloss": "teff (grain for injera)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "ሌላ ____ አለ?",
+   "answer": "ቀለም",
+   "en": "Is there another color?",
+   "gloss": "color; ink"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____ ታክሲ ይያዙ።",
+   "answer": "ሰማያዊ",
+   "en": "Take a blue minibus. (polite)",
+   "gloss": "blue"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "____ ስንት ሰአት ይከፈታል?",
+   "answer": "ባንክ",
+   "en": "What time does the bank open?",
+   "gloss": "bank"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "____ ላይ ወደ ቀኝ ይታጠፉ።",
+   "answer": "አደባባይ",
+   "en": "At the roundabout, turn right. (polite)",
+   "gloss": "square, roundabout"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "ነገ ____ እንሂድ።",
+   "answer": "ጠዋት",
+   "en": "Let's go tomorrow morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "____ ብዙ ሱቆች ይዘጋሉ።",
+   "answer": "እሁድ",
+   "en": "Many shops close on Sunday.",
+   "gloss": "Sunday"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "እኔ ____ ነኝ።",
+   "answer": "ተማሪ",
+   "en": "I'm a student.",
+   "gloss": "student"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "____ ይኸውና፣ ይቀመጡ።",
+   "answer": "ወንበር",
+   "en": "Here's a chair, have a seat. (polite)",
+   "gloss": "chair"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "የአዲስ አበባ ____ ጥሩ ነው።",
+   "answer": "አየር",
+   "en": "Addis has good weather.",
+   "gloss": "air; weather"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "ምን ____ አለዎት?",
+   "answer": "ሀሳብ",
+   "en": "What do you think? (polite)",
+   "gloss": "idea, thought; worry"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "አማርኛ ____ አይደለም።",
+   "answer": "ቀላል",
+   "en": "Amharic isn't easy.",
+   "gloss": "easy; light"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "የአዲስ አበባ ____ ደግ ነው።",
+   "answer": "ህዝብ",
+   "en": "The people of Addis are kind.",
+   "gloss": "people, public"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "ይሄ በጣም ቆንጆ ____ ነው።",
+   "answer": "አበባ",
+   "en": "This is a very beautiful flower.",
+   "gloss": "flower"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "____ በቃ፣ እንሂድ።",
+   "answer": "እንግዲህ",
+   "en": "Well then, that's it, let's go.",
+   "gloss": "well then, so"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "____ ደቂቃ ይወስዳል።",
+   "answer": "አርባ",
+   "en": "It takes forty minutes.",
+   "gloss": "forty"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "____ ብር አለኝ።",
+   "answer": "ዘጠና",
+   "en": "I have ninety birr.",
+   "gloss": "ninety"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "____ ኪሎ ሙዝ እባክዎ።",
+   "answer": "ግማሽ",
+   "en": "Half a kilo of bananas, please.",
+   "gloss": "half"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "____ መታጠቢያ የት ነው?",
+   "answer": "እጅ",
+   "en": "Where can I wash my hands?",
+   "gloss": "hand, arm"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "____ ጉዞ ነበር።",
+   "answer": "ረጅም",
+   "en": "It was a long trip.",
+   "gloss": "long; tall"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "____ ቡናዎ፣ ይጠጡ።",
+   "answer": "ይኸው",
+   "en": "Here's your coffee, enjoy. (polite)",
+   "gloss": "here it is, here you are"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "ምን ____ ቡና ነው?",
+   "answer": "አይነት",
+   "en": "What kind of coffee is it?",
+   "gloss": "kind, type"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "____ የት ናችሁ?",
+   "answer": "እናንተ",
+   "en": "Where are you all?",
+   "gloss": "you (plural)"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "____ ይምጡ፣ እባክዎ።",
+   "answer": "ቶሎ",
+   "en": "Come quickly. (polite)",
+   "gloss": "quickly, soon"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "እባክዎ ____ ይሞክሩ።",
+   "answer": "እንደገና",
+   "en": "Try again. (polite)",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "____ ጠዋት ቡና እጠጣለሁ።",
+   "answer": "ሁልጊዜ",
+   "en": "I always drink coffee in the morning.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "____ ብር ይበቃል?",
+   "answer": "ሰላሳ",
+   "en": "Is thirty birr enough?",
+   "gloss": "thirty"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "እዚህ ሲም ካርድ ____?",
+   "answer": "ይሸጣሉ",
+   "en": "Do they sell SIM cards here?",
+   "gloss": "they sell (mäshät')"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "____፣ ውሃ አለ?",
+   "answer": "ጠምቶኛል",
+   "en": "I'm thirsty, is there water?",
+   "gloss": "I'm thirsty (mät'mat)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "ዛሬ ____ መብላት እፈልጋለሁ።",
+   "answer": "አሳ",
+   "en": "Today I want to eat fish.",
+   "gloss": "fish"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "ዛሬ ማታ ____ የት እንብላ?",
+   "answer": "እራት",
+   "en": "Where shall we eat dinner tonight?",
+   "gloss": "dinner (also ራት)"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "____ ጫማ አለ?",
+   "answer": "ነጭ",
+   "en": "Are there white shoes?",
+   "gloss": "white"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "____ ከተማ መሄድ እፈልጋለሁ።",
+   "answer": "መሀል",
+   "en": "I want to go downtown.",
+   "gloss": "middle, center"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "____ ከሰአት እመጣለሁ።",
+   "answer": "አርብ",
+   "en": "I'll come Friday afternoon.",
+   "gloss": "Friday"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "የክፍሉ ____ የት ነው?",
+   "answer": "ቁልፍ",
+   "en": "Where's the room key?",
+   "gloss": "key; lock; button"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "ያ ____ ይነክሳል?",
+   "answer": "ውሻ",
+   "en": "Does that dog bite?",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "____ መውጣት እወዳለሁ።",
+   "answer": "ተራራ",
+   "en": "I like climbing mountains.",
+   "gloss": "mountain"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "____ ኢንተርኔት አለ?",
+   "answer": "ፈጣን",
+   "en": "Is there fast internet?",
+   "gloss": "fast"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "ይሄ ____ ነው?",
+   "answer": "ትክክል",
+   "en": "Is this correct?",
+   "gloss": "correct, right"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "ትንሽ ____ ይሰማኛል።",
+   "answer": "ህመም",
+   "en": "I feel a little pain.",
+   "gloss": "pain, illness"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "ማታ ____ ይበርዳል።",
+   "answer": "ውጭ",
+   "en": "It's cold outside at night.",
+   "gloss": "outside; abroad"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "የትኛው ____ አሸነፈ?",
+   "answer": "ቡድን",
+   "en": "Which team won?",
+   "gloss": "team, group"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "ዛሬ እሁድ ____ ነው።",
+   "answer": "እኮ",
+   "en": "But today is Sunday.",
+   "gloss": "you know, after all (emphasis)"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "____ ነገ እመጣለሁ።",
+   "answer": "ምናልባት",
+   "en": "Maybe I'll come tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "አይ፣ ____ አይደለም።",
+   "answer": "እንደዚያ",
+   "en": "No, it's not like that.",
+   "gloss": "like that, that way"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "አባቴ ____ አመቱ ነው።",
+   "answer": "ስልሳ",
+   "en": "My father is sixty.",
+   "gloss": "sixty"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "ይቅርታ፣ ትንሽ ____።",
+   "answer": "ዘገየሁ",
+   "en": "Sorry, I'm a bit late.",
+   "gloss": "I'm late, I was delayed (zägäyyä)"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "ምግቡ ____ ነበር።",
+   "answer": "ጣፋጭ",
+   "en": "The food was delicious.",
+   "gloss": "delicious; sweet"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "አንድ ቀዝቃዛ ____ እባክዎ።",
+   "answer": "ቢራ",
+   "en": "One cold beer, please.",
+   "gloss": "beer"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "ዛሬ ____ በልተዋል?",
+   "answer": "ምሳ",
+   "en": "Have you had lunch? (polite)",
+   "gloss": "lunch"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "የመቶ ብር ____ አለዎት?",
+   "answer": "መልስ",
+   "en": "Do you have change for a hundred? (polite)",
+   "gloss": "change (money); answer"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "ይሄ ____ የማን ነው?",
+   "answer": "ቦርሳ",
+   "en": "Whose bag is this?",
+   "gloss": "bag; wallet"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "____ ሸሚዝ እፈልጋለሁ።",
+   "answer": "ቀይ",
+   "en": "I want a red shirt.",
+   "gloss": "red"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "የአውቶቡስ ____ የት ነው?",
+   "answer": "ጣቢያ",
+   "en": "Where is the bus station?",
+   "gloss": "station"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "የራስዎ ____ አለዎት?",
+   "answer": "መኪና",
+   "en": "Do you have your own car? (polite)",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "ሆቴሉ ባንኩ ____ ነው።",
+   "answer": "አጠገብ",
+   "en": "The hotel is next to the bank.",
+   "gloss": "near, next to"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "እዚህ ____ አለህ?",
+   "answer": "ዘመድ",
+   "en": "Do you have relatives here? (to a man)",
+   "gloss": "relative"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "ሁለት ____ ያለው ክፍል አለ?",
+   "answer": "አልጋ",
+   "en": "Is there a room with two beds?",
+   "gloss": "bed"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "____ ማንሳት ይቻላል?",
+   "answer": "ፎቶ",
+   "en": "Is it okay to take photos?",
+   "gloss": "photo"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "ዛሬ ምን ____ አለ?",
+   "answer": "ዜና",
+   "en": "What's the news today?",
+   "gloss": "news"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "ቡናው ____ ነው።",
+   "answer": "ጠንካራ",
+   "en": "The coffee is strong.",
+   "gloss": "strong; hard"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "ተጨማሪ ____ የት አገኛለሁ?",
+   "answer": "መረጃ",
+   "en": "Where can I get more information?",
+   "gloss": "information"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "ጥሩ ____ ሰጡኝ፣ አመሰግናለሁ።",
+   "answer": "ምክር",
+   "en": "You gave me good advice, thanks. (polite)",
+   "gloss": "advice"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "____ ላይ ተቀመጥን።",
+   "answer": "መሬት",
+   "en": "We sat on the ground.",
+   "gloss": "ground, land, earth"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "____ አስተማሪዬ ናቸው።",
+   "answer": "እሳቸው",
+   "en": "He is my teacher. (polite)",
+   "gloss": "he, she (polite)"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "እዚህ መሆን ____ ይላል።",
+   "answer": "ደስ",
+   "en": "It's nice to be here.",
+   "gloss": "glad, pleasant (däss yəlal, it's nice)"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "____ ነህ፣ በርታ!",
+   "answer": "ጎበዝ",
+   "en": "You're good at this, keep it up! (to a man)",
+   "gloss": "clever, good at; well done!"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "____ ብር ነው የምከፍለው።",
+   "answer": "ሃምሳ",
+   "en": "I'll pay fifty birr.",
+   "gloss": "fifty"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "ቢሮው ____ ፎቅ ላይ ነው።",
+   "answer": "ሁለተኛ",
+   "en": "The office is on the second floor.",
+   "gloss": "second"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "የእናቴ ምግብ ____።",
+   "answer": "ናፍቆኛል",
+   "en": "I miss my mother's cooking.",
+   "gloss": "I miss (him, it; mänafäk')"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "ዛሬ በጣም ____።",
+   "answer": "ደክሞኛል",
+   "en": "I'm really tired today.",
+   "gloss": "I'm tired (mädkäm, to get tired)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "____ ወጥ በጣም እወዳለሁ።",
+   "answer": "ዶሮ",
+   "en": "I love doro wat (chicken stew).",
+   "gloss": "chicken"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "____ ብቻ እበላለሁ።",
+   "answer": "አትክልት",
+   "en": "I only eat vegetables.",
+   "gloss": "vegetables"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "____ የት ይሸጣል?",
+   "answer": "ፍራፍሬ",
+   "en": "Where is fruit sold?",
+   "gloss": "fruit"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "____ ቡና አለ?",
+   "answer": "ትኩስ",
+   "en": "Is there fresh coffee?",
+   "gloss": "fresh; hot (food, drink)"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "ይሄ ሆቴል ____ ነው።",
+   "answer": "ውድ",
+   "en": "This hotel is expensive.",
+   "gloss": "expensive; dear"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "ሁለት ____ ድንች እፈልጋለሁ።",
+   "answer": "ኪሎ",
+   "en": "I'd like two kilos of potatoes.",
+   "gloss": "kilo; kilometer"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "እዚህ ____ አለ?",
+   "answer": "ኢንተርኔት",
+   "en": "Is there internet here?",
+   "gloss": "internet"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "የእኛ ____ ጸጥ ያለ ነው።",
+   "answer": "ሰፈር",
+   "en": "Our neighborhood is quiet.",
+   "gloss": "neighborhood"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "____ ውስጥ አስተማሪ ነው።",
+   "answer": "ዩኒቨርስቲ",
+   "en": "He teaches at a university.",
+   "gloss": "university"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "ኤርፖርቱ ____ ነው?",
+   "answer": "ሩቅ",
+   "en": "Is the airport far?",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "____ ምን እናድርግ?",
+   "answer": "ቅዳሜ",
+   "en": "What shall we do on Saturday?",
+   "gloss": "Saturday"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "እዚህ ____ ነኝ።",
+   "answer": "እንግዳ",
+   "en": "I'm a stranger here.",
+   "gloss": "guest; stranger"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "____ ስለሆንኩ ዋጋ ጨመሩ።",
+   "answer": "ፈረንጅ",
+   "en": "They raised the price because I'm a foreigner.",
+   "gloss": "foreigner (esp. Western)"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "____ መቼ ይመጣል?",
+   "answer": "መብራት",
+   "en": "When will the power come back?",
+   "gloss": "electricity, power; light"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "ለሁለት ሰው ____ አለ?",
+   "answer": "ጠረጴዛ",
+   "en": "Is there a table for two?",
+   "gloss": "table"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____ እና እስክሪብቶ አለዎት?",
+   "answer": "ወረቀት",
+   "en": "Do you have paper and a pen? (polite)",
+   "gloss": "paper"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "ዛሬ ____ በጣም ያቃጥላል።",
+   "answer": "ፀሐይ",
+   "en": "The sun is very strong today.",
+   "gloss": "sun (also ጸሀይ)"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "____ መንገድ አለ?",
+   "answer": "አጭር",
+   "en": "Is there a shortcut?",
+   "gloss": "short"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "ከተማው ____ ነው።",
+   "answer": "ንጹህ",
+   "en": "The city is clean.",
+   "gloss": "clean"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "ምግቡ ____ ነው።",
+   "answer": "ዝግጁ",
+   "en": "The food is ready.",
+   "gloss": "ready"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "የዚህ ከተማ ____ ረጅም ነው።",
+   "answer": "ታሪክ",
+   "en": "This city has a long history.",
+   "gloss": "history; story"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "መንገድ ላይ ____ ደረሰ።",
+   "answer": "አደጋ",
+   "en": "There was an accident on the road.",
+   "gloss": "accident, danger"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "____ ልየው፣ እባክዎ።",
+   "answer": "እስኪ",
+   "en": "Let me see it, please.",
+   "gloss": "let me; come on (softens a request)"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "ሻይ ____ ቡና?",
+   "answer": "ወይስ",
+   "en": "Tea or coffee?",
+   "gloss": "or (in questions)"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "ሶስት ሰአት ____ ላይ እንገናኝ።",
+   "answer": "ተኩል",
+   "en": "Let's meet at half past three.",
+   "gloss": "and a half (after an hour)"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "ዛሬ ትንሽ ____።",
+   "answer": "በርዶኛል",
+   "en": "I'm a bit cold.",
+   "gloss": "I'm cold (mäbräd)"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "____ አለ፣ እዚህ ጋ!",
+   "answer": "ወራጅ",
+   "en": "Getting off here!",
+   "gloss": "someone getting off (minibus call)"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "ያለ ____ ይቻላል?",
+   "answer": "ቅቤ",
+   "en": "Is it possible without butter?",
+   "gloss": "butter"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "____ ቀምሼ አላውቅም።",
+   "answer": "ጠጅ",
+   "en": "I've never tasted tej.",
+   "gloss": "tej (honey wine)"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "____ ስንት ሰአት ነው?",
+   "answer": "ቁርስ",
+   "en": "What time is breakfast?",
+   "gloss": "breakfast"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "ጥሩ ____ የት አገኛለሁ?",
+   "answer": "ማር",
+   "en": "Where can I find good honey?",
+   "gloss": "honey"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "እባክዎ ይሄን ____።",
+   "answer": "ይቅመሱ",
+   "en": "Please taste this.",
+   "gloss": "taste (polite; mäk'mäs)"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "ና፣ ____ ልስጥህ።",
+   "answer": "ጉርሻ",
+   "en": "Come, let me feed you a bite. (to a man)",
+   "gloss": "gursha (a bite fed to someone)"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "ይቅርታ፣ ____ የለኝም።",
+   "answer": "ሳንቲም",
+   "en": "Sorry, I have no coins.",
+   "gloss": "cent; coin"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "ይሄ ____ ያምራል።",
+   "answer": "ሸሚዝ",
+   "en": "This shirt looks nice.",
+   "gloss": "shirt"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "ይሄ ____ ትንሽ ትልቅ ነው።",
+   "answer": "ሱሪ",
+   "en": "These trousers are a bit big.",
+   "gloss": "trousers, pants"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "ለባለቤቴ ____ እገዛለሁ።",
+   "answer": "ቀሚስ",
+   "en": "I'm buying a dress for my wife.",
+   "gloss": "dress"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "____ ሻይ አለ?",
+   "answer": "አረንጓዴ",
+   "en": "Is there green tea?",
+   "gloss": "green"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "____ ቀለም እወዳለሁ።",
+   "answer": "ቢጫ",
+   "en": "I like the color yellow.",
+   "gloss": "yellow"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "በጣም ____ ከተማ ናት።",
+   "answer": "ቆንጆ",
+   "en": "It's a very beautiful city.",
+   "gloss": "beautiful, nice"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "____ ሀሳብ አይደለም።",
+   "answer": "መጥፎ",
+   "en": "That's not a bad idea.",
+   "gloss": "bad"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "____ ላይ አንድ ሱቅ አለ።",
+   "answer": "ጥግ",
+   "en": "There's a shop on the corner.",
+   "gloss": "corner"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "____ ገበያ ሄድኩ።",
+   "answer": "ትናንት",
+   "en": "Yesterday I went to the market.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "ዛሬ ____ ምን ትሰራለህ?",
+   "answer": "ማታ",
+   "en": "What are you doing tonight? (to a man)",
+   "gloss": "evening, night"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "____ ስራ እጀምራለሁ።",
+   "answer": "ሰኞ",
+   "en": "I start work on Monday.",
+   "gloss": "Monday"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "____ እና አርብ ጾም ነው።",
+   "answer": "ረቡዕ",
+   "en": "Wednesday and Friday are fasting days.",
+   "gloss": "Wednesday"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "ከዶክተር ጋር ____ አለኝ።",
+   "answer": "ቀጠሮ",
+   "en": "I have an appointment with the doctor.",
+   "gloss": "appointment"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "____ ላይ ዶሮ ወጥ እንበላለን።",
+   "answer": "ፋሲካ",
+   "en": "At Easter we eat doro wat.",
+   "gloss": "Easter"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "____ በመስከረም ይከበራል።",
+   "answer": "መስቀል",
+   "en": "Meskel is celebrated in September.",
+   "gloss": "cross; Meskel (feast of the Cross)"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "ነገ ____ ነኝ።",
+   "answer": "እረፍት",
+   "en": "I'm off tomorrow.",
+   "gloss": "rest, break; vacation (also ዕረፍት)"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "____ ውሃ አለ?",
+   "answer": "ሙቅ",
+   "en": "Is there hot water?",
+   "gloss": "hot (water)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "____ አጠገብ መቀመጥ እፈልጋለሁ።",
+   "answer": "መስኮት",
+   "en": "I'd like to sit by the window.",
+   "gloss": "window"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "ሁለት ____ አለኝ።",
+   "answer": "ድመት",
+   "en": "I have two cats.",
+   "gloss": "cat"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "የኢትዮጵያ ____ በጣም እወዳለሁ።",
+   "answer": "ሙዚቃ",
+   "en": "I really like Ethiopian music.",
+   "gloss": "music"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "እንደገና እንደምንገናኝ ____ አደርጋለሁ።",
+   "answer": "ተስፋ",
+   "en": "I hope we meet again.",
+   "gloss": "hope (täsfa adärrägä, to hope)"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "____ እንጀራ እወዳለሁ።",
+   "answer": "በተለይ",
+   "en": "I especially love injera.",
+   "gloss": "especially"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "____፣ አንተ ትችላለህ!",
+   "answer": "በርታ",
+   "en": "Keep going, you can do it! (to a man)",
+   "gloss": "keep it up, be strong (to a man)"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "____፣ ዛሬ ነው እንዴ?",
+   "answer": "እንዴ",
+   "en": "Oh, is it today?",
+   "gloss": "really? oh! (surprise)"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "____፣ ይሄ ይበቃኛል።",
+   "answer": "በቃ",
+   "en": "That's it, this is enough for me.",
+   "gloss": "enough; that's it; okay"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "አያቴ ____ አመታቸው ነው።",
+   "answer": "ሰማንያ",
+   "en": "My grandmother is eighty. (polite)",
+   "gloss": "eighty"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "በሁለተኛው መንገድ ወደ ግራ ____።",
+   "answer": "ይታጠፉ",
+   "en": "Take the second street on the left.",
+   "gloss": "turn (polite; mätat'äf)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "በጣም ____፣ እንብላ።",
+   "answer": "ርቦኛል",
+   "en": "I'm very hungry, let's eat.",
+   "gloss": "I'm hungry (märab)"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "ጠዋት ____ በማር እበላለሁ።",
+   "answer": "ዳቦ",
+   "en": "In the morning I eat bread with honey.",
+   "gloss": "bread"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "____ የጾም ምግብ ነው።",
+   "answer": "ሽሮ",
+   "en": "Shiro is a fasting dish.",
+   "gloss": "shiro (chickpea stew)"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "አንድ ____ እባክዎ።",
+   "answer": "ማኪያቶ",
+   "en": "One macchiato, please.",
+   "gloss": "macchiato (coffee with milk)"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "ለቁርስ ____ እፈልጋለሁ።",
+   "answer": "እንቁላል",
+   "en": "I'd like eggs for breakfast.",
+   "gloss": "egg"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "አንድ ኪሎ ____ ስንት ነው?",
+   "answer": "ሙዝ",
+   "en": "How much is a kilo of bananas?",
+   "gloss": "banana"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "የማንጎ ____ እባክዎ።",
+   "answer": "ጭማቂ",
+   "en": "Mango juice, please.",
+   "gloss": "juice"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "____ እና ሽንኩርት እገዛለሁ።",
+   "answer": "ቲማቲም",
+   "en": "I'll buy tomatoes and onions.",
+   "gloss": "tomato"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "ጥሬ ____ አልወድም።",
+   "answer": "ሽንኩርት",
+   "en": "I don't like raw onion.",
+   "gloss": "onion"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "____ ወጥ ጣፋጭ ነው።",
+   "answer": "ድንች",
+   "en": "Potato stew is tasty.",
+   "gloss": "potato"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "____ በዶሮ አለ?",
+   "answer": "ሩዝ",
+   "en": "Is there rice with chicken?",
+   "gloss": "rice"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "____ ይስጡኝ፣ እባክዎ።",
+   "answer": "ጨው",
+   "en": "Pass the salt, please.",
+   "gloss": "salt"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "ቡናው ውስጥ ____ አልፈልግም።",
+   "answer": "ስኳር",
+   "en": "No sugar in my coffee.",
+   "gloss": "sugar"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "____ በጣም ያቃጥላል።",
+   "answer": "በርበሬ",
+   "en": "Berbere is very hot.",
+   "gloss": "berbere (red chili spice)"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "ብዙ ____ አልወድም።",
+   "answer": "ቅመም",
+   "en": "I don't like a lot of spice.",
+   "gloss": "spice"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "ምን ____ አለ?",
+   "answer": "ለስላሳ",
+   "en": "What soft drinks are there?",
+   "gloss": "soft drink, soda"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "አንድ ____ ውሃ እባክዎ።",
+   "answer": "ብርጭቆ",
+   "en": "A glass of water, please.",
+   "gloss": "glass (for drinking)"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "ሌላ ____ ያምጡልኝ።",
+   "answer": "ሳህን",
+   "en": "Bring me another plate.",
+   "gloss": "plate"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "____ ሊሰጡኝ ይችላሉ?",
+   "answer": "ማንኪያ",
+   "en": "Could you give me a spoon? (polite)",
+   "gloss": "spoon"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "____ እና ቢላዋ እባክዎ።",
+   "answer": "ሹካ",
+   "en": "A fork and knife, please.",
+   "gloss": "fork"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "____ ለብ ለብ እባክዎ።",
+   "answer": "ክትፎ",
+   "en": "Kitfo lightly cooked, please.",
+   "gloss": "kitfo (minced beef)"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "የበግ ____ እፈልጋለሁ።",
+   "answer": "ጥብስ",
+   "en": "I'd like lamb tibs.",
+   "gloss": "tibs (fried meat)"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "ለቁርስ ____ እንብላ።",
+   "answer": "ፍርፍር",
+   "en": "Let's have firfir for breakfast.",
+   "gloss": "firfir (injera in sauce)"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "አንድ ____ እባክዎ።",
+   "answer": "በያይነቱ",
+   "en": "One beyaynetu, please.",
+   "gloss": "beyaynetu (mixed vegetable platter)"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "____ ውሃ አለ?",
+   "answer": "ቀዝቃዛ",
+   "en": "Is there cold water?",
+   "gloss": "cold"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "ዛሬ አየሩ ____ ነው።",
+   "answer": "ሞቃት",
+   "en": "It's hot today.",
+   "gloss": "hot, warm (weather, room)"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "ሌላ ____ ቡና ይጠጡ።",
+   "answer": "ስኒ",
+   "en": "Have another cup of coffee. (polite)",
+   "gloss": "small coffee cup"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "____ ሆቴል የት አለ?",
+   "answer": "ርካሽ",
+   "en": "Where is there a cheap hotel?",
+   "gloss": "cheap"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "ትንሽ ____ ያደርጋሉ?",
+   "answer": "ቅናሽ",
+   "en": "Can you give a small discount? (polite)",
+   "gloss": "discount"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "እዚህ አጠገብ ____ አለ?",
+   "answer": "ሱቅ",
+   "en": "Is there a shop near here?",
+   "gloss": "shop, store"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "ይሄ ____ ስንት ነው?",
+   "answer": "ጫማ",
+   "en": "How much are these shoes?",
+   "gloss": "shoes"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "አንድ ____ ይስጡኝ፣ እባክዎ።",
+   "answer": "ፌስታል",
+   "en": "Could I have a plastic bag, please?",
+   "gloss": "plastic bag"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "ይሄ ____ መኪና ነው።",
+   "answer": "አሮጌ",
+   "en": "This is an old car.",
+   "gloss": "old (things)"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "እዚህ ____ ይቀበላሉ?",
+   "answer": "ካርድ",
+   "en": "Do you accept cards here? (polite)",
+   "gloss": "card"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "እባክዎ ____ ይስጡኝ።",
+   "answer": "ደረሰኝ",
+   "en": "A receipt, please.",
+   "gloss": "receipt"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "የስልክ ____ አለዎት?",
+   "answer": "ቻርጀር",
+   "en": "Do you have a phone charger? (polite)",
+   "gloss": "charger"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "ወደ ____ ታክሲ ያስፈልገኛል።",
+   "answer": "ኤርፖርት",
+   "en": "I need a taxi to the airport.",
+   "gloss": "airport"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "____ በስንት ሰአት ይሄዳል?",
+   "answer": "አውቶቡስ",
+   "en": "What time does the bus leave?",
+   "gloss": "bus"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "ወደ ጅቡቲ ____ አለ።",
+   "answer": "ባቡር",
+   "en": "There's a train to Djibouti.",
+   "gloss": "train"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "____ የት ይገዛል?",
+   "answer": "ትኬት",
+   "en": "Where do you buy tickets?",
+   "gloss": "ticket"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "ለነገ ____ ያስፈልገኛል።",
+   "answer": "ሹፌር",
+   "en": "I need a driver for tomorrow.",
+   "gloss": "driver"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "የከተማው ____ አለዎት?",
+   "answer": "ካርታ",
+   "en": "Do you have a city map? (polite)",
+   "gloss": "map"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "ለኢትዮጵያ ____ ያስፈልገኛል?",
+   "answer": "ቪዛ",
+   "en": "Do I need a visa for Ethiopia?",
+   "gloss": "visa"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "እኔ ____ ነኝ።",
+   "answer": "ቱሪስት",
+   "en": "I'm a tourist.",
+   "gloss": "tourist"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "ስንተኛ ____ ነው?",
+   "answer": "ፎቅ",
+   "en": "Which floor is it?",
+   "gloss": "floor, storey"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "ከመንገዱ ____ ነው።",
+   "answer": "ማዶ",
+   "en": "It's across the street.",
+   "gloss": "the other side, across"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "____ በኋላ ነጻ ነኝ።",
+   "answer": "ከሰአት",
+   "en": "I'm free in the afternoon.",
+   "gloss": "afternoon (käsäat bähwala)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "____ ነጻ ነዎት?",
+   "answer": "ማክሰኞ",
+   "en": "Are you free on Tuesday? (polite)",
+   "gloss": "Tuesday"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "____ ማታ እንገናኝ።",
+   "answer": "ሐሙስ",
+   "en": "Let's meet Thursday evening.",
+   "gloss": "Thursday"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "____ በመስከረም ነው።",
+   "answer": "እንቁጣጣሽ",
+   "en": "New Year is in September (Meskerem).",
+   "gloss": "Ethiopian New Year (September)"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "____ አልማዝ ቤት ናቸው?",
+   "answer": "ወይዘሮ",
+   "en": "Is Mrs. Almaz at home?",
+   "gloss": "Mrs."
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "____፣ ይሄ ስንት ነው?",
+   "answer": "ጋሼ",
+   "en": "Sir, how much is this?",
+   "gloss": "sir (to an older man, friendly)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "የአማርኛ ____ እፈልጋለሁ።",
+   "answer": "አስተማሪ",
+   "en": "I'm looking for an Amharic teacher.",
+   "gloss": "teacher"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "____ ቤት መሄድ አለብኝ።",
+   "answer": "ሀኪም",
+   "en": "I need to go to the clinic.",
+   "gloss": "doctor (hakim bet, clinic)"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "እኔ የዚህ ቤት ____ ነኝ።",
+   "answer": "ደንበኛ",
+   "en": "I'm a regular here.",
+   "gloss": "customer; regular"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "____ ላይ እሰራለሁ።",
+   "answer": "ኮምፒዩተር",
+   "en": "I work on a computer.",
+   "gloss": "computer"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "____ ቤት የት ነው?",
+   "answer": "ጸጉር",
+   "en": "Where is a hair salon?",
+   "gloss": "hair (s'ägur bet, hair salon)"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "ትንሽ ____ አለብኝ።",
+   "answer": "ትኩሳት",
+   "en": "I have a slight fever.",
+   "gloss": "fever"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "ትንሽ ____ ይዞኛል።",
+   "answer": "ጉንፋን",
+   "en": "I've caught a bit of a cold.",
+   "gloss": "cold, flu"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "____ መውሰድ እፈልጋለሁ።",
+   "answer": "ሻወር",
+   "en": "I want to take a shower.",
+   "gloss": "shower"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "እናቴ ____ ውስጥ ናት።",
+   "answer": "ኩሽና",
+   "en": "My mother is in the kitchen.",
+   "gloss": "kitchen"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "ሽንት ቤት ውስጥ ____ የለም።",
+   "answer": "ሳሙና",
+   "en": "There's no soap in the toilet.",
+   "gloss": "soap"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "ንጹህ ____ ያስፈልገኛል።",
+   "answer": "ፎጣ",
+   "en": "I need a clean towel.",
+   "gloss": "towel"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "ዛሬ ____ ይዘንባል?",
+   "answer": "ዝናብ",
+   "en": "Will it rain today?",
+   "gloss": "rain"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "____ ልብስ አለ?",
+   "answer": "ብርድ",
+   "en": "Is there a blanket?",
+   "gloss": "cold (weather); a cold"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "____ የሚናገር ሰው አለ?",
+   "answer": "እንግሊዝኛ",
+   "en": "Is there someone who speaks English?",
+   "gloss": "English (language)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "ይሄ ____ የማን ነው?",
+   "answer": "ዘፈን",
+   "en": "Whose song is this?",
+   "gloss": "song"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "____ ነው፣ አይጨነቁ።",
+   "answer": "ቀልድ",
+   "en": "It's a joke, don't worry. (polite)",
+   "gloss": "joke"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "____ የት ልጣል?",
+   "answer": "ቆሻሻ",
+   "en": "Where can I throw away trash?",
+   "gloss": "trash; dirty"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "እዚህ በጣም ____ ነኝ።",
+   "answer": "ደስተኛ",
+   "en": "I'm very happy here.",
+   "gloss": "happy"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "____ ያለ ክፍል እፈልጋለሁ።",
+   "answer": "ጸጥ",
+   "en": "I'd like a quiet room.",
+   "gloss": "quiet (s'ät' yalä, quiet)"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "በጣም ____ ሰው ነዎት።",
+   "answer": "ደግ",
+   "en": "You're a very kind person. (polite)",
+   "gloss": "kind, generous"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "ሱቁ ____ ነው?",
+   "answer": "ክፍት",
+   "en": "Is the shop open?",
+   "gloss": "open"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "ባንኩ ዛሬ ____ ነው።",
+   "answer": "ዝግ",
+   "en": "The bank is closed today.",
+   "gloss": "closed"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "ጥሩ ____ ነው።",
+   "answer": "እድል",
+   "en": "It's a good opportunity.",
+   "gloss": "chance, luck (also ዕድል)"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "____ ሁሉን ያሸንፋል።",
+   "answer": "ፍቅር",
+   "en": "Love conquers all.",
+   "gloss": "love"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "በዚህ ሀሳብ ____።",
+   "answer": "እስማማለሁ",
+   "en": "I agree with this idea.",
+   "gloss": "I agree (mäsmamat)"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "ያንን ቀን ____።",
+   "answer": "አስታውሳለሁ",
+   "en": "I remember that day.",
+   "gloss": "I remember (mastawäs)"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "ይሄ ____ ነው፣ አመሰግናለሁ።",
+   "answer": "በቂ",
+   "en": "This is enough, thanks.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "የኢትዮጵያ ____ በጣም ይገርመኛል።",
+   "answer": "ባህል",
+   "en": "Ethiopian culture really amazes me.",
+   "gloss": "culture, tradition"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "ደህና ነኝ፣ ____ ይመስገን።",
+   "answer": "እግዚአብሔር",
+   "en": "I'm fine, thank God.",
+   "gloss": "God (əgziabəher yəmmäsgän, thank God)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "____ ጊዜ እንጀራ እበላለሁ።",
+   "answer": "አንዳንድ",
+   "en": "Sometimes I eat injera.",
+   "gloss": "some (andand gize, sometimes)"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "ዛሬ ____ ብዬ መጣሁ።",
+   "answer": "ቀደም",
+   "en": "I came early today.",
+   "gloss": "earlier (k'ädäm bəlo, early)"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "ላሊበላን ____ እፈልጋለሁ።",
+   "answer": "መጎብኘት",
+   "en": "I want to visit Lalibela.",
+   "gloss": "to visit (a place) (gobäññä)"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "ፓስፖርት ____ ነው።",
+   "answer": "አስፈላጊ",
+   "en": "A passport is necessary.",
+   "gloss": "necessary, important"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "ቤት ውስጥ ____ እወዳለሁ።",
+   "answer": "ማብሰል",
+   "en": "I like cooking at home.",
+   "gloss": "to cook (abässälä)"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "____ ሰአት ብቻ ቀረው።",
+   "answer": "ሩብ",
+   "en": "Only a quarter of an hour is left.",
+   "gloss": "quarter"
+  }
+ ]
+}
