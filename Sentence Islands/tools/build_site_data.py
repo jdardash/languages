@@ -201,17 +201,27 @@ LANGS.update({
     # reached by any language above (notes/heritage-and-lifetime-plan.md).
     "Amharic": course_lang(
         "amharic", "Amharic", "am-ET", "am-ET-MekdesNeural,am-ET-AmehaNeural", "am", 1760,
-        ("Colloquial Amharic (Routledge)", "FSI Amharic Basic Course"),
-        [("FSI Amharic courses - public domain, with audio", LIVELINGUA, "listening")]),
+        ("Colloquial Amharic - Appleyard (Routledge)", "Peace Corps Ethiopia Amharic manual"),
+        [("Peace Corps Amharic Language Training Manual - public domain, script from unit 1",
+          LIVELINGUA + "/course/peace-corps/amharic-peace-corps-language-manual", "reading"),
+         ("FSI Amharic Basic Course, Volume 1 - public domain, with audio",
+          LIVELINGUA + "/course/fsi/amharic-basic-course---volume-1", "listening")]),
     "Thai": course_lang(
         "thai", "Thai", "th-TH", "th-TH-PremwadeeNeural,th-TH-NiwatNeural", "th", 1760,
-        ("Complete Thai (Teach Yourself)", "FSI Thai Basic Course"),
-        [("FSI Thai courses - public domain, with audio", LIVELINGUA, "listening")]),
+        ("Complete Thai - Smyth (Teach Yourself)", "FSI Thai Basic Course"),
+        [("FSI Thai Basic Course, Volume 1 - public domain, Bangkok Thai, with audio",
+          LIVELINGUA + "/course/fsi/thai---basic-course-(volume-1)", "listening"),
+         ("Peace Corps Thai language lessons - public domain, 13 audio tracks",
+          LIVELINGUA + "/course/peace-corps/thai-language-lessons", "listening")]),
     # Spoken (colloquial) Tamil, which differs a lot from the written standard.
     "Tamil": course_lang(
         "tamil", "Tamil", "ta-IN", "ta-IN-PallaviNeural,ta-IN-ValluvarNeural", "ta", 1760,
-        ("Colloquial Tamil (Routledge)", "Spoken Tamil courses (free)"),
-        [("FSI and Peace Corps courses - public domain, with audio", LIVELINGUA, "listening")]),
+        ("Colloquial Tamil - Annamalai and Asher (Routledge)", "Tamil Language in Context (UPenn, free)"),
+        [("Tamil Language in Context - film-clip dialogues in spoken and written Tamil",
+          "http://learn.tamilnlp.com", "video"),
+         ("Open University Beginners' Tamil taster - about 4 hours, Creative Commons",
+          "https://www.open.edu/openlearn/languages/beginners-tamil-taster-course/content-section-overview",
+          "listening")]),
     "Indonesian": course_lang(
         "indonesian", "Indonesian", "id-ID", "id-ID-GadisNeural,id-ID-ArdiNeural", "id", 1440,
         ("Complete Indonesian - Byrnes and Nyimas", "DLI Indonesian Basic Course"),
