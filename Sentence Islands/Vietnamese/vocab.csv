@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,tôi,,pron,"I, me (polite, neutral)",Bạn tôi là người Hà Nội.,,My friend is from Hanoi.
+2,không,,adv,"no, not; ends yes/no questions",Anh có khỏe không?,,Are you well?
+3,là,,verb,to be (joins two nouns),Đây là bạn tôi.,,This is my friend.
+4,có,,verb,have; there is; yes (in answers),Ở đây có wifi không?,,Is there wifi here?
+5,anh,,pron,older brother; you (older or same-age man),Cảm ơn anh nhiều.,,Thanks a lot (to a man).
+6,của,,prep,"of, belonging to",Cái này là của tôi.,,This one is mine.
+7,đi,,verb,go; also softens a suggestion,Mình đi ăn đi.,,Let's go eat.
+8,đã,,adv,already (marks the past),Tôi đã ăn sáng rồi.,,I've already had breakfast.
+9,đó,,pron,"that, there",Quán đó ngon lắm.,,That place is really good.
+10,sẽ,,adv,will (future),Mai tôi sẽ gọi lại.,,I'll call back tomorrow.
+11,gì,,pron,what; anything,Anh muốn ăn gì?,,What do you want to eat?
+12,một,,num,"one; a, an",Cho tôi một cốc cà phê.,,"A coffee, please."
+13,được,,verb,"can, may; okay; get",Tôi ngồi đây được không?,,Can I sit here?
+14,và,,conj,and,Tôi thích phở và bún chả.,,I like pho and bun cha.
+15,cô,,pron,aunt; you (woman your parents' age); Miss,"Chào cô, cô khỏe không ạ?",,"Hello, how are you? (to an older woman)"
+16,làm,,verb,"do, make; work",Anh làm gì ở đây?,,What are you doing here?
+17,phải,,verb,"must, have to; right (side)",Tôi phải về sớm.,,I have to go home early.
+18,ta,,pron,"we (including you); I (proud, in films)",Bây giờ ta làm gì?,,What do we do now?
+19,rồi,,adv,already; then; done,Tôi hiểu rồi.,,Got it.
+20,người,,noun,"person, people",Quán này đông người quá.,,This place is so crowded.
+21,này,,pron,this (after a noun),Món này tên là gì?,,What's this dish called?
+22,cho,,verb,give; for; let,Anh cho tôi mượn bút nhé.,,Can I borrow your pen?
+23,em,,pron,"younger sibling; you, I (with someone younger)",Cảm ơn em nhé.,,Thanks (to someone younger).
+24,đây,,pron,here; this (pointing),Anh ngồi đây nhé.,,Have a seat here.
+25,con,,noun,child; classifier for animals,Nhà tôi có một con mèo.,,We have a cat at home.
+26,sao,,adv,"why, how; star","Không sao đâu, đừng lo.",,"It's fine, don't worry."
+27,biết,,verb,know,Tôi không biết nói thế nào.,,I don't know how to say it.
+28,nói,,verb,"say, speak, talk",Anh nói tiếng Anh được không?,,Can you speak English?
+29,nó,,pron,"it; he, she (casual)",Tôi thích nó lắm.,,I really like it.
+30,ông,,pron,grandfather; you (elderly man); he,Cháu hỏi ông một chút được không ạ?,,"May I ask you something, sir?"
+31,ở,,prep,"at, in; live, stay",Anh sống ở đâu?,,Where do you live?
+32,với,,prep,with; and,Anh đi với ai?,,Who are you going with?
+33,cậu,,pron,you (between friends); mother's younger brother,Hôm nay cậu rảnh không?,,Are you free today?
+34,thế,,adv,"so, like that (north; south vậy)",Anh sao thế?,,What's wrong?
+35,lại,,adv,again; back; come over,Mai tôi lại đến.,,I'll come again tomorrow.
+36,vậy,,adv,"so, like that (more southern)",Nếu vậy thì tốt quá.,,"If so, that's great."
+37,ra,,verb,go out; out,Tôi ra ngoài một chút.,,I'm stepping out for a bit.
+38,có thể,,verb,"can, be able to; maybe",Anh có thể nói chậm hơn không?,,Could you speak more slowly?
+39,để,,conj,"so that, in order to; let; put",Tôi học để nói chuyện với bạn.,,I study so I can talk with you.
+40,nào,,pron,which; any,Anh ở khách sạn nào?,,Which hotel are you staying at?
+41,chúng ta,,pron,"we, us (including you)",Bây giờ chúng ta đi đâu?,,Where do we go now?
+42,ấy,,pron,that (just mentioned); anh ấy = he,Cô ấy là bạn tôi.,,She's my friend.
+43,cái,,noun,thing; classifier for objects,Cho tôi cái này.,,I'll have this one.
+44,đang,,adv,be doing (-ing),Anh đang làm gì đấy?,,What are you up to?
+45,muốn,,verb,want,Tôi muốn đi Hội An.,,I want to go to Hoi An.
+46,mà,,conj,"but, yet; that, which",Món này ngon mà rẻ.,,This dish is tasty and cheap.
+47,trong,,prep,"in, inside",Điện thoại ở trong túi.,,The phone is in the bag.
+48,như,,prep,"like, as",Anh làm như thế này nhé.,,Do it like this.
+49,nhưng,,conj,but,"Tôi muốn đi, nhưng tôi bận.",,"I want to go, but I'm busy."
+50,những,,part,"plural marker (these, those)",Tôi thích những quán nhỏ.,,I like small places.
+51,đến,,verb,"come, arrive; to",Mấy giờ xe đến?,,What time does the bus come?
+52,khi,,conj,when,Tôi sẽ gọi khi tôi đến.,,I'll call when I arrive.
+53,đâu,,pron,where; (not) at all,Nhà vệ sinh ở đâu?,,Where's the restroom?
+54,chúng tôi,,pron,"we, us (not including you)",Anh chụp ảnh cho chúng tôi nhé.,,Could you take a photo of us?
+55,chỉ,,adv,"only; point, show",Tôi chỉ nói được một chút.,,I can only speak a little.
+56,cả,,adv,"all, whole; even",Tôi ở đây cả tuần.,,I'm here the whole week.
+57,về,,verb,"go home, return; about",Mấy giờ anh về?,,What time are you going home?
+58,thì,,part,then; as for (marks the topic),Nếu mưa thì mình ở nhà.,,"If it rains, we'll stay home."
+59,họ,,pron,"they, them; family name",Tôi không quen họ.,,I don't know them.
+60,thấy,,verb,"see; feel, find",Tôi thấy hơi lạnh.,,I feel a bit cold.
+61,còn,,adv,still; remain; and what about,Quán còn mở không?,,Is the place still open?
+62,thôi,,part,"just, only; stop; that's all",Tôi uống nước thôi.,,Just water for me.
+63,cũng,,adv,"also, too",Tôi cũng thích cà phê.,,I like coffee too.
+64,vào,,verb,"enter, go in; into",Mời anh vào.,,Please come in.
+65,các,,part,plural marker (all the),Chào các bạn!,,"Hi, everyone!"
+66,bị,,verb,suffer; marks bad things that happen,Tôi bị cảm.,,I have a cold.
+67,nghĩ,,verb,think,Tôi nghĩ là được.,,I think it's fine.
+68,đấy,,part,there; that; adds emphasis (north),Anh đang ở đâu đấy?,,Where are you right now?
+69,thật,,adj,"real, true; really",Anh nói thật à?,,Are you serious?
+70,ai,,pron,who; anyone,Người kia là ai?,,Who is that person?
+71,hắn,,pron,"he, that guy (cold or hostile)",Tôi không tin hắn.,,I don't trust him.
+72,nếu,,conj,if,Gọi tôi nếu cần nhé.,,Call me if you need anything.
+73,mình,,pron,"I, we (friendly); oneself",Tối nay mình rảnh.,,I'm free tonight.
+74,nữa,,adv,more; again; else,Anh muốn ăn gì nữa không?,,Anything else to eat?
+75,rất,,adv,very,Món này rất ngon.,,This dish is very good.
+76,vì,,conj,because,Tôi đến muộn vì tắc đường.,,I'm late because of traffic.
+77,chuyện,,noun,"story, matter, what's going on",Có chuyện gì vậy?,,What's going on?
+78,cần,,verb,need,Anh có cần giúp không?,,Do you need help?
+79,giờ,,noun,"hour, o'clock; now (short for bây giờ)",Bây giờ là mấy giờ?,,What time is it now?
+80,chứ,,part,of course; surely (in questions),"Được chứ, anh cứ ngồi.",,"Sure, go ahead and sit."
+81,à,,part,oh? (checks or shows surprise),Anh là người Hà Nội à?,,"Oh, you're from Hanoi?"
+82,điều,,noun,"thing (abstract), point",Đó là điều quan trọng nhất.,,That's the most important thing.
+83,tới,,verb,"come, arrive; next",Tuần tới tôi đi Huế.,,Next week I'm going to Hue.
+84,thứ,,noun,thing; -th; day of the week,Anh rảnh vào thứ bảy không?,,Are you free on Saturday?
+85,nhà,,noun,"house, home",Tôi về nhà đây.,,I'm heading home.
+86,xin,,verb,ask for; please (polite opener),Cho tôi xin một cốc nước.,,Could I have a glass of water?
+87,chưa,,adv,not yet; (ends a question) yet?,Anh đến chưa?,,Are you here yet?
+88,đúng,,adj,"correct, right; exactly",Anh nói đúng.,,You're right.
+89,từ,,prep,from; word,Tôi đến từ Mỹ.,,I'm from the US.
+90,lên,,verb,"go up, get on",Mời anh lên xe.,,Please get in.
+91,mẹ,,noun,mother,Đây là mẹ tôi.,,This is my mother.
+92,nghe,,verb,"hear, listen",Anh nghe tôi nói không?,,Can you hear me?
+93,bạn,,noun,friend; you (to a peer),Rất vui được gặp bạn.,,Nice to meet you.
+94,hơn,,adv,"more, -er (than)",Cái này rẻ hơn.,,This one is cheaper.
+95,tớ,,pron,"I (to a close friend, north)",Đợi tớ với!,,Wait for me!
+96,mày,,pron,"you (rude, or between close friends)","Ê, mày đi đâu đấy?",,"Hey, where are you off to?"
+97,chết,,verb,die; (as a cry) oh no,Tôi đói chết mất.,,I'm starving.
+98,nên,,verb,"should; so, therefore",Anh nên mang áo mưa.,,You should bring a raincoat.
+99,đừng,,adv,don't,Anh đừng nói với ai nhé.,,"Don't tell anyone, okay?"
+100,tìm,,verb,"look for, find",Tôi đang tìm khách sạn.,,I'm looking for a hotel.
+101,tốt,,adj,good,Anh ấy là người tốt.,,He's a good person.
+102,hãy,,adv,do (polite command); let's,Anh hãy gọi cho tôi.,,Please call me.
+103,tin,,verb,"believe, trust; news",Tôi không tin được.,,I can't believe it.
+104,quá,,adv,"too, so (very)",Anh nói nhanh quá.,,You're speaking too fast.
+105,nhiều,,adj,"many, much, a lot",Ở đây nhiều xe máy quá.,,There are so many motorbikes here.
+106,trước,,prep,before; in front of,Tôi đợi anh ở trước khách sạn.,,I'll wait for you in front of the hotel.
+107,bà,,pron,grandmother; you (elderly woman); Mrs,Cái này bà bán bao nhiêu ạ?,,"How much is this, ma'am?"
+108,ý,,noun,"idea, meaning, intention",Tôi không hiểu ý anh.,,I don't get what you mean.
+109,nhất,,adv,"most, -est; first",Món nào ngon nhất?,,Which dish is the best?
+110,hay,,conj,"or (in questions); interesting, good",Anh uống trà hay cà phê?,,Tea or coffee?
+111,bố,,noun,father (north; south ba),Đây là bố tôi.,,This is my dad.
+112,tao,,pron,"I (rude, or between close friends)",Để tao trả.,,Let me pay.
+113,trên,,prep,"on, above",Chìa khóa ở trên bàn.,,The key is on the table.
+114,tên,,noun,name,Anh tên là gì?,,What's your name?
+115,cảm ơn,,interj,thank you (also cám ơn),"Vâng, cảm ơn chị.",,"Yes, thank you (to a woman)."
+116,việc,,noun,"work, job; matter",Hôm nay tôi nhiều việc quá.,,I have so much work today.
+117,ngày,,noun,day,Tôi ở đây năm ngày.,,I'm here for five days.
+118,xin lỗi,,interj,sorry; excuse me,"Tôi xin lỗi, tôi quên mất.",,"I'm sorry, I forgot."
+119,khác,,adj,"other, different",Tôi muốn đổi cái khác.,,I'd like to swap it for another one.
+120,cháu,,pron,"grandchild, niece, nephew; I (to elders)","Bác ơi, cháu hỏi chút ạ.",,"Excuse me, may I ask something? (to an elder)"
+121,sau,,prep,after; behind; next,Hẹn gặp lại sau nhé.,,See you later.
+122,chắc,,adv,"surely, probably",Mai chắc trời mưa.,,It'll probably rain tomorrow.
+123,xem,,verb,"watch, see, look",Cho tôi xem cái áo này.,,Let me see this shirt.
+124,theo,,verb,follow; according to,Anh đi theo tôi.,,Follow me.
+125,gặp,,verb,"meet, see",Rất vui được gặp chị.,,Nice to meet you (to a woman).
+126,cứ,,adv,just go ahead; keep on,Anh cứ ngồi đi.,,"Go ahead, sit down."
+127,vẫn,,adv,still,Tôi vẫn chưa hiểu.,,I still don't understand.
+128,cùng,,adv,together; same,Mình đi cùng nhé?,,Shall we go together?
+129,thích,,verb,like,Tôi thích ăn cay.,,I like spicy food.
+130,cách,,noun,"way, method; away from",Ga cách đây bao xa?,,How far is the station from here?
+131,yêu,,verb,love,Anh yêu em.,,I love you (man to woman).
+132,nhìn,,verb,look at,"Anh nhìn kìa, đẹp quá!",,"Look, it's beautiful!"
+133,bọn,,noun,"group, bunch (bọn mình = we)",Tối nay bọn mình đi ăn nhé.,,Let's go eat tonight.
+134,qua,,verb,"cross, pass; via; over",Đi qua cầu rồi rẽ trái.,,"Cross the bridge, then turn left."
+135,sống,,verb,live,Tôi sống ở California.,,I live in California.
+136,ngay,,adv,right away; right (there),Tôi đến ngay.,,I'm coming right away.
+137,lúc,,noun,"moment, time; at (a time)",Anh gọi lúc tôi đang ngủ.,,You called while I was asleep.
+138,mới,,adj,new; just (recently),Tôi mới đến hôm qua.,,I just arrived yesterday.
+139,chào,,interj,"hello, goodbye; greet",Anh ấy chào tôi bằng tiếng Việt.,,He greeted me in Vietnamese.
+140,lắm,,adv,"very, a lot (after the word)",Phở ở đây ngon lắm.,,The pho here is really good.
+141,đưa,,verb,"give, hand; take (someone)",Anh đưa tôi ra sân bay nhé.,,"Take me to the airport, please."
+142,gọi,,verb,call; order (food),Để tôi gọi taxi.,,Let me call a taxi.
+143,hết,,verb,"finish, run out; all","Xin lỗi, hết phòng rồi.",,"Sorry, no rooms left."
+144,bảo,,verb,"tell (someone to), say",Mẹ bảo tôi về sớm.,,My mom told me to come home early.
+145,rằng,,conj,"that (after say, think)",Tôi nghĩ rằng anh đúng.,,I think you're right.
+146,hai,,num,two,Cho tôi hai bát phở.,,"Two bowls of pho, please."
+147,giúp,,verb,help,Anh giúp tôi được không?,,Can you help me?
+148,hiểu,,verb,understand,Anh hiểu ý tôi không?,,Do you get what I mean?
+149,lấy,,verb,"take, get",Anh lấy giúp tôi cốc nước.,,Could you get me a glass of water?
+150,ăn,,verb,eat,Tối nay mình ăn gì?,,What are we eating tonight?
+151,tất cả,,pron,"all, everything",Tôi lấy tất cả.,,I'll take all of them.
+152,lần,,noun,time (occurrence),Tôi gọi anh ba lần rồi.,,I've called you three times.
+153,tay,,noun,"hand, arm",Anh rửa tay đi.,,Go wash your hands.
+154,bỏ,,verb,"leave, drop, quit; put in",Tôi bỏ thuốc lá rồi.,,I quit smoking.
+155,thế nào,,pron,how; what (something) is like,Anh thấy Hà Nội thế nào?,,What do you think of Hanoi?
+156,mất,,verb,lose; take (time); pass away,Tôi mất ví rồi.,,I've lost my wallet.
+157,hả,,part,huh? (casual question),Anh đi luôn hả?,,You're leaving already?
+158,năm,,noun,year; five,Tôi học được hai năm rồi.,,I've been learning for two years.
+159,đầu,,noun,"head; start, beginning",Tôi hơi đau đầu.,,I have a slight headache.
+160,nhận,,verb,"receive, accept",Anh có nhận thẻ không?,,Do you take cards?
+161,xe,,noun,"vehicle (car, bike, bus)",Tôi đi xe máy.,,I ride a motorbike.
+162,cha,,noun,"father (formal, or southern)",Ông ấy là cha của Lan.,,He's Lan's father.
+163,khỏi,,prep,"out of, away from; get over (illness)",Tôi khỏi ốm rồi.,,I've recovered from being sick.
+164,định,,verb,"intend, plan to",Anh định ở bao lâu?,,How long do you plan to stay?
+165,thực sự,,adv,"really, truly (also thật sự)",Tôi thực sự thích Hà Nội.,,I really like Hanoi.
+166,tiền,,noun,money,Tôi không mang tiền mặt.,,I didn't bring cash.
+167,nhé,,part,"okay? (friendly, softens)",Mai gặp nhé!,,See you tomorrow!
+168,bé,,adj,"small (north); baby, little one",Cái áo này bé quá.,,This shirt is too small.
+169,đường,,noun,"road, street, way; sugar",Anh biết đường không?,,Do you know the way?
+170,mặt,,noun,"face; side, surface",Tôi nhớ mặt nhưng quên tên.,,I remember the face but forgot the name.
+171,do,,conj,"because of, due to; by",Chuyến bay bị hủy do bão.,,The flight was canceled because of the storm.
+172,mọi người,,pron,"everyone, everybody",Chào mọi người!,,"Hi, everyone!"
+173,mấy,,pron,how many (small number); a few,Phòng anh ở tầng mấy?,,What floor is your room on?
+174,vâng,,interj,"yes (polite, north; south dạ)","Dạ vâng, tôi hiểu rồi.",,"Yes, I understand."
+175,luôn,,adv,always; right away; too,Tôi luôn dậy sớm.,,I always get up early.
+176,lời,,noun,"words, what someone says; lyrics",Tôi không nhớ lời bài hát.,,I don't remember the lyrics.
+177,chị,,pron,older sister; you (woman a bit older),"Xin lỗi chị, ga ở đâu ạ?",,"Excuse me, where's the station?"
+178,xuống,,verb,"go down, get off",Tôi xuống ở đây.,,I'll get off here.
+179,nhau,,pron,each other,Hai người biết nhau à?,,You two know each other?
+180,đồ,,noun,"stuff, things; clothes",Tôi quên đồ trên xe.,,I left something in the car.
+181,số,,noun,number,Anh ở phòng số mấy?,,What's your room number?
+182,ngoài,,prep,outside; besides,Mình ngồi ngoài nhé.,,Let's sit outside.
+183,nơi,,noun,place,Đây là nơi tôi thích nhất.,,This is my favorite place.
+184,bây giờ,,adv,now,Tôi phải đi bây giờ.,,I have to go now.
+185,thưa,,interj,"respectful address (sir, madam)","Vâng, thưa cô.",,"Yes, ma'am."
+186,thành,,verb,become; city (thành phố),Anh ấy thành bác sĩ rồi.,,He became a doctor.
+187,từng,,adv,"once, ever (have done); each",Tôi từng sống ở Nhật một năm.,,I once lived in Japan for a year.
+188,phòng,,noun,room,Tôi muốn đặt một phòng.,,I'd like to book a room.
+189,thằng,,noun,guy (rude word for a male),Anh biết thằng đó không?,,Do you know that guy?
+190,chẳng,,adv,"not (at all), emphatic",Tôi chẳng hiểu gì cả.,,I don't understand a thing.
+191,bằng,,prep,"by, with (means); equal",Tôi đi bằng xe buýt.,,I'm going by bus.
+192,nhớ,,verb,remember; miss,Tôi nhớ nhà quá.,,I really miss home.
+193,chú,,pron,uncle; you (man younger than your parents),Cảm ơn chú ạ.,,Thank you (to a middle-aged man).
+194,chỗ,,noun,"place, spot, seat",Tôi đang tìm chỗ đỗ xe.,,I'm looking for a place to park.
+195,học,,verb,"study, learn",Tôi học mỗi ngày một chút.,,I study a little every day.
+196,nhanh,,adj,"fast, quick",Anh đi nhanh quá.,,You're walking too fast.
+197,quay,,verb,turn; come back; film,Tôi sẽ quay lại sau.,,I'll come back later.
+198,hỏi,,verb,ask,Cho tôi hỏi một chút.,,Can I ask you something?
+199,ổn,,adj,"okay, fine",Mọi thứ ổn chứ?,,Is everything okay?
+200,cứu,,verb,"save, rescue; help!",Làm ơn cứu tôi với!,,"Please, help me!"
+201,ơi,,part,hey (after a name or title: anh ơi),"Chị ơi, cho em một cốc trà đá.",,"Excuse me, an iced tea please."
+202,bên,,noun,side,Nhà vệ sinh ở bên trái.,,The restroom is on the left.
+203,vui,,adj,"happy, fun",Hôm qua vui lắm.,,Yesterday was really fun.
+204,trả,,verb,pay; give back,Tôi trả bằng tiền mặt.,,I'll pay in cash.
+205,đều,,adv,"all, both; evenly",Chúng tôi đều thích phở.,,We all like pho.
+206,nói chuyện,,verb,"talk, chat",Tôi thích nói chuyện với anh.,,I like talking with you.
+207,vài,,adj,"a few, several",Tôi ở đây vài ngày.,,I'm here for a few days.
+208,đánh,,verb,"hit, beat; play (an instrument)",Anh biết đánh đàn không?,,Can you play an instrument?
+209,giống,,adj,"similar, alike, like",Anh trông giống bố quá.,,You look just like your dad.
+210,xảy ra,,verb,happen,Chuyện gì xảy ra vậy?,,What happened?
+211,nước,,noun,water; country,Cho tôi một chai nước.,,"A bottle of water, please."
+212,tối,,noun,"evening, night; dark",Anh có rảnh tối nay không?,,Are you free tonight?
+213,chơi,,verb,"play; go out, hang out",Cuối tuần mình đi chơi nhé.,,Let's go out this weekend.
+214,giữ,,verb,"keep, hold",Anh giữ cái này giúp tôi nhé.,,Could you hold this for me?
+215,câu,,noun,sentence; phrase,Anh đọc lại câu này nhé.,,Please read this sentence again.
+216,kia,,pron,that (over there),Cái kia đẹp hơn.,,That one is nicer.
+217,bắt,,verb,"catch, grab; make (someone do)",Tôi phải bắt xe buýt.,,I have to catch the bus.
+218,vô,,verb,go in (southern for vào),Mời anh vô nhà.,,Please come in.
+219,bao giờ,,pron,when; ever,Anh định bao giờ về nước?,,When are you planning to go home?
+220,làm việc,,verb,work,Anh làm việc ở đâu?,,Where do you work?
+221,tại sao,,adv,why,Tôi không hiểu tại sao.,,I don't understand why.
+222,vừa,,adv,just (now); fit; both...and,Tôi vừa ăn xong.,,I just finished eating.
+223,tiếng,,noun,language; sound; hour (colloquial),Tôi đợi một tiếng rồi.,,I've been waiting an hour.
+224,báo,,noun,"newspaper; report, let know",Tôi đọc báo mỗi sáng.,,I read the news every morning.
+225,chờ,,verb,wait,Tôi chờ anh lâu lắm rồi.,,I've been waiting for you a long time.
+226,đẹp,,adj,"beautiful, nice",Hội An đẹp quá!,,Hoi An is so beautiful!
+227,lo,,verb,worry; take care of,"Đừng lo, tôi ổn.",,"Don't worry, I'm fine."
+228,đáng,,verb,be worth; deserve,Món này đáng tiền.,,This dish is worth the money.
+229,mọi thứ,,pron,everything,Ở đây mọi thứ đều rẻ.,,Everything here is cheap.
+230,đủ,,adj,enough,Thế là đủ rồi.,,That's enough.
+231,lớn,,adj,big; grown-up,Nhà anh lớn quá.,,Your house is so big.
+232,sáng,,noun,morning; bright,Mai tôi đi từ sáng sớm.,,I'm leaving early tomorrow morning.
+233,tại,,prep,"at (formal); because of, the fault of",Tất cả là tại anh.,,It's all your fault.
+234,bác,,pron,"uncle, aunt (older than your parents); you",Cháu mời bác uống trà.,,Please have some tea (to an elder).
+235,ạ,,part,"polite particle (to elders, at the end)",Cháu cảm ơn bà ạ.,,Thank you (to an elderly woman).
+236,vấn đề,,noun,"problem, issue",Không có vấn đề gì.,,No problem at all.
+237,sợ,,verb,"be afraid, fear",Tôi sợ chó.,,I'm afraid of dogs.
+238,lâu,,adj,long (time),Anh đợi lâu chưa?,,Have you been waiting long?
+239,cửa,,noun,door; shop front,Anh đóng cửa giúp tôi.,,Could you shut the door for me?
+240,chính,,adj,"main; exactly, precisely",Đây chính là quán tôi nói.,,This is exactly the place I mentioned.
+241,rõ,,adj,"clear, clearly",Anh nói rõ hơn được không?,,Could you say it more clearly?
+242,cảnh sát,,noun,"police, police officer",Tôi phải gọi cảnh sát.,,I have to call the police.
+243,thương,,verb,"love, care for (warmly); pity",Mẹ thương con lắm.,,Mom loves you so much.
+244,dùng,,verb,"use; have (food, polite)",Anh dùng gì ạ?,,What would you like?
+245,cố,,verb,"try, make an effort",Tôi sẽ cố.,,I'll try.
+246,quan trọng,,adj,important,Cái đó không quan trọng.,,That's not important.
+247,có lẽ,,adv,"perhaps, maybe",Anh ấy có lẽ sẽ đến muộn.,,He might be late.
+248,chạy,,verb,"run; (vehicle) leave, (machine) work",Xe buýt chạy chưa?,,Has the bus left?
+249,đứa,,noun,classifier for children,Anh có mấy đứa con?,,How many kids do you have?
+250,ba,,num,three; dad (south),Cho tôi ba vé.,,"Three tickets, please."
+251,ngủ,,verb,sleep,Tối qua tôi ngủ không ngon.,,I didn't sleep well last night.
+252,một chút,,adv,"a little, a moment",Đợi một chút nhé.,,"Wait a moment, please."
+253,trời,,noun,sky; weather; heavens (oh my),Hôm nay trời đẹp quá.,,The weather is lovely today.
+254,đời,,noun,"life, lifetime",Đó là ngày vui nhất đời tôi.,,That was the happiest day of my life.
+255,thêm,,verb,add; more,Cho tôi thêm đá.,,"More ice, please."
+256,thời gian,,noun,time (amount of time),Tôi không có thời gian.,,I don't have time.
+257,mang,,verb,"carry, bring",Tôi mang quà cho anh.,,I brought you a gift.
+258,nhỏ,,adj,"small, little",Cho tôi cỡ nhỏ.,,"A small size, please."
+259,nghĩa,,noun,meaning,Từ này nghĩa là gì?,,What does this word mean?
+260,dù,,conj,although; even if (also mặc dù),Tôi vẫn đi dù trời mưa.,,I'm still going even though it's raining.
+261,bay,,verb,fly,Mấy giờ anh bay?,,What time is your flight?
+262,trẻ,,adj,young,Bố mẹ tôi vẫn còn trẻ.,,My parents are still young.
+263,gần,,adj,"near, close",Nhà tôi ở gần đây.,,I live near here.
+264,trường,,noun,school,Em học trường nào?,,Which school do you go to?
+265,đêm,,noun,night,Tôi làm việc đến nửa đêm.,,I worked until midnight.
+266,tưởng,,verb,"think (wrongly), assume",Tôi tưởng anh là người Hà Nội.,,I thought you were from Hanoi.
+267,đợi,,verb,wait (north),Anh đợi tôi ở đây nhé.,,"Wait for me here, okay?"
+268,nhỉ,,part,isn't it? right? (north),Hôm nay đẹp trời nhỉ.,,"Nice weather today, isn't it?"
+269,tính,,verb,calculate; plan to; character,Em tính tiền giúp anh nhé.,,Could you bring the check?
+270,đất,,noun,"land, earth, ground",Tôi yêu đất nước này.,,I love this country.
+271,đứng,,verb,stand,Anh đứng đây chờ tôi.,,Stand here and wait for me.
+272,bắt đầu,,verb,"begin, start",Mấy giờ phim bắt đầu?,,What time does the film start?
+273,chiếc,,noun,classifier for vehicles and single items,Tôi mua một chiếc áo mới.,,I bought a new shirt.
+274,ngồi,,verb,sit,Mời anh ngồi.,,Please have a seat.
+275,ừ,,interj,"yeah, okay (casual, to friends or younger)","Tôi rủ, nó ừ luôn.",,"I asked him along, and he said yeah right away."
+276,người ta,,pron,"people, they (in general)",Ở đây người ta ăn sáng sớm.,,People here eat breakfast early.
+277,thế giới,,noun,world,Phở nổi tiếng khắp thế giới.,,Pho is famous all over the world.
+278,trông,,verb,look (appear); look after,Anh trông khỏe lắm.,,You look really well.
+279,kể,,verb,tell (a story),Anh kể tiếp đi.,,"Go on, tell me more."
+280,khó,,adj,"difficult, hard",Tiếng Việt khó quá.,,Vietnamese is so hard.
+281,có vẻ,,verb,"seem, look",Anh có vẻ mệt.,,You seem tired.
+282,ảnh,,noun,"photo; he (southern, for anh ấy)",Anh chụp ảnh giúp tôi được không?,,Could you take a photo for me?
+283,xa,,adj,far,Đi bộ có xa không?,,Is it far to walk?
+284,coi,,verb,"watch, look (south; north xem)",Tối nay coi phim không?,,Watch a movie tonight?
+285,chịu,,verb,"bear, stand; give in","Nóng quá, tôi chịu không nổi.",,"It's so hot, I can't stand it."
+286,tập,,verb,"practise, exercise",Tôi tập thể dục mỗi sáng.,,I work out every morning.
+287,giá,,noun,price,Cái này giá bao nhiêu?,,How much does this cost?
+288,kiểm tra,,verb,"check, test",Anh kiểm tra lại giúp tôi.,,Could you check again for me?
+289,hoặc,,conj,or (in statements),Mình đi thứ bảy hoặc chủ nhật.,,We'll go Saturday or Sunday.
+290,sắp,,adv,"about to, soon",Phim sắp bắt đầu.,,The film is about to start.
+291,mở,,verb,open; turn on,Anh mở cửa sổ giúp tôi.,,Could you open the window?
+292,dừng,,verb,stop,Tàu dừng ở ga này bao lâu?,,How long does the train stop here?
+293,chuyển,,verb,"move, transfer",Tôi chuyển tiền cho anh nhé.,,I'll transfer you the money.
+294,uống,,verb,drink,Anh uống gì?,,What will you have to drink?
+295,xong,,verb,finish; done,Anh làm xong chưa?,,Are you done?
+296,dưới,,prep,"under, below",Tôi đợi anh ở dưới nhà.,,I'll wait for you downstairs.
+297,chọn,,verb,choose,Anh chọn đi.,,You choose.
+298,ít,,adj,"few, little; less",Cho ít đường thôi.,,"Just a little sugar, please."
+299,cao,,adj,"tall, high",Anh cao quá!,,You're so tall!
+300,thử,,verb,try,Anh ăn thử món này đi.,,Try this dish.
+301,kiếm,,verb,look for; earn,Anh ấy kiếm được nhiều tiền.,,He earns a lot of money.
+302,mắt,,noun,eye,Cô ấy có đôi mắt đẹp.,,She has beautiful eyes.
+303,điên,,adj,crazy,Tắc đường làm tôi phát điên.,,Traffic jams drive me crazy.
+304,phần,,noun,"part, portion",Đây là phần của anh.,,This is your share.
+305,gia đình,,noun,family,Anh sống với gia đình à?,,Do you live with your family?
+306,loại,,noun,"kind, type",Anh thích loại nào?,,Which kind do you like?
+307,mạnh,,adj,strong,Cà phê này mạnh quá.,,This coffee is really strong.
+308,thuốc,,noun,medicine; cigarette,Gần đây có hiệu thuốc không?,,Is there a pharmacy nearby?
+309,tuyệt,,adj,"great, excellent",Thế thì tuyệt quá!,,That's great!
+310,bác sĩ,,noun,doctor,Tôi cần gặp bác sĩ.,,I need to see a doctor.
+311,hoàn toàn,,adv,completely,Anh hoàn toàn đúng.,,You're completely right.
+312,dễ,,adj,easy,Món này dễ nấu lắm.,,This dish is easy to make.
+313,trái,,noun,left; fruit (south; north quả),Rẽ trái ở ngã tư.,,Turn left at the intersection.
+314,vợ,,noun,wife,Đây là vợ tôi.,,This is my wife.
+315,phía,,noun,"side, direction",Ga ở phía nào?,,Which way is the station?
+316,công việc,,noun,"work, job",Dạo này công việc thế nào?,,How's work these days?
+317,cuộc sống,,noun,life (daily living),Anh thấy cuộc sống ở đây thế nào?,,How do you find life here?
+318,tệ,,adj,"bad, terrible",Hôm nay không tệ lắm.,,Today wasn't too bad.
+319,quả,,noun,fruit (north); classifier for round things,Tôi muốn mua một quả xoài.,,I'd like to buy a mango.
+320,đau,,adj,"hurt, sore, painful",Tôi bị đau bụng.,,I have a stomachache.
+321,phút,,noun,minute,Năm phút nữa tôi đến.,,I'll be there in five minutes.
+322,sai,,adj,wrong,Tôi nói sai à?,,Did I say it wrong?
+323,mừng,,adj,glad,Tôi mừng cho anh.,,I'm happy for you.
+324,trở lại,,verb,"come back, return",Tôi sẽ trở lại năm sau.,,I'll come back next year.
+325,hôm nay,,noun,today,Thời tiết hôm nay thế nào?,,What's the weather like today?
+326,kỳ,,adj,"strange (kỳ lạ); period, term",Chuyện này kỳ lạ thật.,,This is really strange.
+327,quên,,verb,forget,Tôi quên mất tên anh.,,I forgot your name.
+328,quyết định,,verb,decide; decision,Anh quyết định chưa?,,Have you decided?
+329,hơi,,adv,"a bit, slightly; steam",Hôm nay tôi hơi mệt.,,I'm a bit tired today.
+330,tuần,,noun,week,Tôi ở Hà Nội một tuần.,,I'm in Hanoi for a week.
+331,con gái,,noun,daughter; girl,Đây là con gái tôi.,,This is my daughter.
+332,cảm thấy,,verb,feel,Anh cảm thấy thế nào?,,How do you feel?
+333,chân,,noun,"leg, foot",Tôi đi bộ nhiều nên đau chân.,,"I walked a lot, so my feet hurt."
+334,sẵn sàng,,adj,ready,Anh sẵn sàng chưa?,,Are you ready?
+335,mua,,verb,buy,Tôi muốn mua cái này.,,I want to buy this.
+336,tàu,,noun,train; ship,Tôi thích đi tàu đêm.,,I like taking the night train.
+337,kìa,,part,"look, over there (pointing)",Xe buýt đến kìa!,,There's the bus!
+338,mỗi,,adj,"each, every",Tôi uống cà phê mỗi sáng.,,I drink coffee every morning.
+339,buổi,,noun,session; part of the day,Tôi có hẹn vào buổi chiều.,,I have an appointment in the afternoon.
+340,bài,,noun,"lesson; classifier for songs, articles",Tôi thích bài hát này.,,I like this song.
+341,đặt,,verb,"book, order; put",Tôi đã đặt phòng rồi.,,I've already booked a room.
+342,chắc chắn,,adv,"surely, certain",Anh chắc chắn không?,,Are you sure?
+343,tháng,,noun,month,Tôi đến Việt Nam tháng trước.,,I came to Vietnam last month.
+344,nổi,,verb,manage to (after a verb); float,Tôi ăn không nổi nữa.,,I can't eat any more.
+345,thư,,noun,"letter, mail",Tôi gửi thư cho anh rồi.,,I sent you the letter.
+346,mặc,,verb,wear (clothes),Hôm nay anh mặc đẹp quá.,,You look sharp today.
+347,to,,adj,big; loud,Anh nói to lên được không?,,Could you speak up?
+348,đôi,,noun,pair; couple,Tôi muốn mua một đôi giày.,,I'd like to buy a pair of shoes.
+349,khiến,,verb,"make, cause",Chuyện đó khiến tôi buồn.,,That made me sad.
+350,bởi vì,,conj,because,Tôi ở nhà bởi vì trời mưa.,,I stayed home because it rained.
+351,yên,,adj,"quiet, still",Anh ngồi yên một chút.,,Sit still for a moment.
+352,tuổi,,noun,"age, years old",Anh bao nhiêu tuổi?,,How old are you?
+353,dẫn,,verb,"lead, take (someone)",Anh dẫn tôi đi được không?,,Could you take me there?
+354,cá,,noun,fish,Món cá này ngon quá.,,This fish dish is so good.
+355,làm ơn,,adv,please (asking a favor),Anh làm ơn chỉ đường giúp tôi.,,Could you please show me the way?
+356,đầu tiên,,adj,first,Đây là lần đầu tiên tôi ăn phở.,,This is my first time eating pho.
+357,thay,,verb,replace; instead of,Để tôi đi thay.,,Let me go instead.
+358,đổi,,verb,"change, exchange (money)",Tôi muốn đổi tiền.,,I want to exchange money.
+359,sách,,noun,book,Tôi đang đọc một cuốn sách hay.,,I'm reading a good book.
+360,bàn,,noun,"table, desk",Cho tôi một bàn hai người.,,"A table for two, please."
+361,mau,,adj,quick (mau lên = hurry up),Anh đi mau lên!,,Hurry up!
+362,chó,,noun,dog,Nhà anh có nuôi chó không?,,Do you have a dog?
+363,chúc,,verb,wish,Cháu chúc bác mạnh khỏe.,,I wish you good health (to an elder).
+364,công ty,,noun,company,Tôi làm cho một công ty Mỹ.,,I work for an American company.
+365,tất nhiên,,adv,of course,"Được chứ, tất nhiên rồi.",,"Sure, of course."
+366,tránh,,verb,avoid; get out of the way,Nên tránh giờ cao điểm.,,Better to avoid rush hour.
+367,thắng,,verb,win,Đội nào thắng?,,Which team won?
+368,quan tâm,,verb,"care about, be interested in",Tôi quan tâm đến lịch sử Việt Nam.,,I'm interested in Vietnamese history.
+369,xấu,,adj,bad; ugly,Hôm nay trời xấu.,,The weather is bad today.
+370,bao nhiêu,,pron,"how much, how many",Vé đi Huế bao nhiêu tiền?,,How much is a ticket to Hue?
+371,khu,,noun,"area, zone",Tôi ở khu Phố Cổ.,,I'm staying in the Old Quarter.
+372,áo,,noun,"shirt, top, jacket",Cái áo này bao nhiêu?,,How much is this shirt?
+373,tiếp tục,,verb,"continue, keep going",Anh cứ tiếp tục đi.,,"Go ahead, carry on."
+374,cây,,noun,"tree, plant; classifier for long things",Ngồi dưới gốc cây cho mát.,,Sit under the tree to keep cool.
+375,máy,,noun,machine; phone (casual),Anh gọi vào máy tôi nhé.,,Call my phone.
+376,sếp,,noun,boss,Tôi phải hỏi sếp đã.,,I need to ask my boss first.
+377,điện thoại,,noun,"telephone, phone",Tôi quên điện thoại ở nhà.,,I left my phone at home.
+378,khá,,adv,"fairly, quite",Tiếng Anh của anh khá tốt.,,Your English is quite good.
+379,cổ,,noun,"neck; old, ancient",Tôi bị đau cổ.,,My neck hurts.
+380,thường,,adv,"usually, often",Tôi thường dậy lúc sáu giờ.,,I usually get up at six.
+381,bán,,verb,sell,Ở đây có bán sim không?,,Do you sell SIM cards here?
+382,lý do,,noun,reason,Tôi không biết lý do.,,I don't know the reason.
+383,đoán,,verb,guess,Anh đoán xem!,,Guess!
+384,hợp,,adj,"suit, match (hợp với = go well with)",Cái áo này hợp với anh.,,This shirt suits you.
+385,mời,,verb,"invite; please (have, come in)",Tôi mời anh một cốc bia.,,Let me buy you a beer.
+386,rời,,verb,leave,Mấy giờ tàu rời ga?,,What time does the train leave?
+387,hứa,,verb,promise,Tôi hứa sẽ quay lại.,,I promise I'll come back.
+388,ngon,,adj,"delicious, tasty; (sleep) well",Chúc anh ngủ ngon.,,Sleep well.
+389,đội,,verb,wear (on the head); team,Nhớ đội mũ bảo hiểm nhé.,,Remember to wear your helmet.
+390,sớm,,adj,"early, soon",Mai tôi phải dậy sớm.,,I have to get up early tomorrow.
+391,nằm,,verb,lie (down); be located,Khách sạn nằm ở đâu?,,Where is the hotel?
+392,sự thật,,noun,truth,Đó là sự thật.,,That's the truth.
+393,viết,,verb,write,Tôi viết tiếng Việt chưa tốt.,,My written Vietnamese isn't good yet.
+394,đồng ý,,verb,agree,Tôi đồng ý với anh.,,I agree with you.
+395,tuyệt vời,,adj,"wonderful, amazing",Món này tuyệt vời!,,This dish is amazing!
+396,kế hoạch,,noun,plan,Anh có kế hoạch gì chưa?,,Do you have any plans yet?
+397,hy vọng,,verb,hope (also spelled hi vọng),Tôi hy vọng mai trời đẹp.,,I hope it's nice tomorrow.
+398,khỏe,,adj,"healthy, well, strong",Dạo này anh khỏe không?,,How have you been lately?
+399,giữa,,prep,between; middle,Anh ngồi ở giữa nhé.,,You sit in the middle.
+400,nghỉ,,verb,rest; take time off,Mình nghỉ một chút nhé.,,Let's take a short break.
+401,dậy,,verb,"get up, wake up",Mấy giờ anh dậy?,,What time do you get up?
+402,an toàn,,adj,safe,Đi xe máy có an toàn không?,,Is riding a motorbike safe?
+403,giỏi,,adj,"good at, skilled",Anh nói tiếng Việt giỏi quá!,,Your Vietnamese is so good!
+404,hướng,,noun,direction,Đi hướng này đúng không?,,Is this the right way?
+405,tim,,noun,heart (the organ),Ông ấy bị đau tim.,,He has heart trouble.
+406,cuối cùng,,adj,last; finally,Đây là lần cuối cùng.,,This is the last time.
+407,đọc,,verb,read,Anh đọc giúp tôi cái này.,,Could you read this for me?
+408,phim,,noun,"film, movie",Anh thích xem phim gì?,,What kind of movies do you like?
+409,kiểu,,noun,"style, kind",Tôi thích kiểu này.,,I like this style.
+410,ngày mai,,noun,tomorrow (often just mai),Tôi đi Huế ngày mai.,,I'm going to Hue tomorrow.
+411,cười,,verb,"laugh, smile",Sao anh cười?,,Why are you laughing?
+412,bước,,verb,step,"Cẩn thận, bước chậm thôi.",,"Careful, step slowly."
+413,rượu,,noun,"alcohol, liquor",Tôi không uống rượu.,,I don't drink alcohol.
+414,phụ nữ,,noun,"woman, women",Ở đây phụ nữ cũng đi xe máy.,,Women ride motorbikes here too.
+415,con trai,,noun,son; boy,Anh có con trai không?,,Do you have a son?
+416,lạ,,adj,strange; unfamiliar,Món này lạ quá.,,This dish is so unusual.
+417,đóng,,verb,"close, shut",Bưu điện đóng cửa rồi.,,The post office is closed.
+418,nguy hiểm,,adj,dangerous,Đi đêm có nguy hiểm không?,,Is it dangerous to go out at night?
+419,hoa,,noun,flower,Tôi mua hoa cho mẹ.,,I bought flowers for my mom.
+420,ngốc,,adj,"silly, foolish",Tôi thấy mình ngốc quá.,,I feel so silly.
+421,chính xác,,adj,"exact, accurate; exactly",Anh nói rất chính xác.,,You're exactly right.
+422,càng,,adv,the more (càng... càng),Ăn càng nhiều càng thích.,,"The more I eat, the more I like it."
+423,khách,,noun,"guest, customer",Hôm nay quán đông khách.,,The place is busy today.
+424,kết thúc,,verb,"end, finish",Mấy giờ buổi họp kết thúc?,,What time does the meeting end?
+425,già,,adj,old (of people),Tôi thấy mình già rồi.,,I feel old.
+426,bố mẹ,,noun,parents,Tôi gọi điện cho bố mẹ mỗi tuần.,,I call my parents every week.
+427,đồng,,noun,dong (Vietnamese money); copper,Năm mươi nghìn đồng một bát.,,Fifty thousand dong a bowl.
+428,đặc biệt,,adj,special; especially,Hôm nay có món gì đặc biệt?,,What's special today?
+429,mong,,verb,"hope, look forward to",Tôi mong gặp lại anh.,,I hope to see you again.
+430,gửi,,verb,send,Anh gửi địa chỉ cho tôi nhé.,,Send me the address.
+431,giải thích,,verb,explain,Anh giải thích lại được không?,,Could you explain it again?
+432,bình tĩnh,,adj,calm,Anh bình tĩnh đã.,,Calm down first.
+433,đùa,,verb,"joke, kid",Anh đùa à?,,Are you kidding?
+434,hẹn,,verb,make a date; appointment,Tôi có hẹn lúc ba giờ.,,I have an appointment at three.
+435,chuẩn bị,,verb,"prepare, get ready",Tôi đang chuẩn bị đi.,,I'm getting ready to go.
+436,nhảy,,verb,jump; dance,Anh biết nhảy không?,,Can you dance?
+437,cẩn thận,,adj,careful,Anh đi cẩn thận nhé.,,Take care on the way.
+438,khóa,,noun,lock; course,Anh khóa cửa chưa?,,Did you lock the door?
+439,khoảng,,adv,"about, around",Đi mất khoảng mười phút.,,It takes about ten minutes.
+440,thầy,,noun,teacher (male); master,Tôi học với một thầy ở Hà Nội.,,I study with a teacher in Hanoi.
+441,đầy,,adj,full,Xe buýt đầy người.,,The bus is packed.
+442,món,,noun,dish (of food),Anh gọi món chưa?,,Have you ordered yet?
+443,máy bay,,noun,airplane,Mấy giờ máy bay cất cánh?,,What time does the plane take off?
+444,trả lời,,verb,"answer, reply",Anh ấy chưa trả lời tin nhắn.,,He hasn't replied to the message.
+445,hạnh phúc,,adj,happy; happiness,Chúc hai bạn hạnh phúc.,,Wishing you both happiness.
+446,suốt,,adv,"all through, the whole time",Tôi ngủ suốt cả ngày.,,I slept all day.
+447,cơ hội,,noun,"chance, opportunity",Đây là cơ hội tốt.,,This is a good opportunity.
+448,đàn ông,,noun,"man, men",Ông ấy là một người đàn ông tốt.,,He's a good man.
+449,chồng,,noun,husband,Chị ấy đi với chồng.,,She went with her husband.
+450,đông,,adj,crowded; east; winter,Chợ đông quá.,,The market is so crowded.
+451,hình như,,adv,"it seems, apparently",Anh ấy hình như không ở nhà.,,He doesn't seem to be home.
+452,tiếc,,verb,regret; be a pity,Thật là tiếc quá.,,What a shame.
+453,dành,,verb,spend (time); set aside,Tôi muốn dành thời gian cho gia đình.,,I want to spend time with family.
+454,bữa,,noun,meal,Cảm ơn anh vì bữa tối.,,Thanks for dinner.
+455,lái,,verb,drive,Tôi không biết lái ô tô.,,I can't drive a car.
+456,chả,,adv,"not (casual, north); grilled pork",Tôi chả biết nữa.,,I have no idea.
+457,thân,,adj,close (friends); body,Anh ấy là bạn thân của tôi.,,He's my best friend.
+458,triệu,,num,million,Phòng này một triệu một đêm.,,This room is a million dong a night.
+459,thay đổi,,verb,change,Kế hoạch thay đổi rồi.,,The plan has changed.
+460,màu,,noun,color,Anh thích màu gì?,,What color do you like?
+461,buồn,,adj,sad; (buồn ngủ) sleepy,Sao trông anh buồn thế?,,Why do you look so sad?
+462,đỡ,,verb,feel better; help with,Tôi thấy đỡ hơn rồi.,,I feel better now.
+463,biển,,noun,sea; sign,Mình đi biển nhé!,,Let's go to the beach!
+464,dài,,adj,long,Đường còn dài lắm.,,There's still a long way to go.
+465,im,,adj,"silent, quiet",Sao anh im thế?,,Why are you so quiet?
+466,xe máy,,noun,"motorbike, scooter",Anh biết lái xe máy không?,,Can you ride a motorbike?
+467,quanh,,prep,around,Có quán ăn nào quanh đây không?,,Are there any places to eat around here?
+468,riêng,,adj,"own, private, separate",Tôi muốn phòng riêng.,,I'd like a private room.
+469,hôn,,verb,kiss,Anh ấy hôn cô ấy.,,He kissed her.
+470,thẳng,,adj,straight,Đi thẳng rồi rẽ phải.,,"Go straight, then turn right."
+471,đem,,verb,"bring, take",Anh đem theo ô nhé.,,Take an umbrella with you.
+472,cố gắng,,verb,"try hard, do your best",Tôi sẽ cố gắng học thêm.,,I'll try to study more.
+473,may mắn,,adj,lucky; luck,Chúc anh may mắn!,,Good luck!
+474,bình thường,,adj,"normal, ordinary; usually",Hôm nay bình thường thôi.,,Today was just normal.
+475,cầm,,verb,hold,Anh cầm giúp tôi cái túi.,,Could you hold my bag?
+476,mơ,,verb,dream,Tối qua tôi mơ thấy anh.,,I dreamed about you last night.
+477,ghét,,verb,"hate, dislike",Tôi ghét trời mưa.,,I hate rainy weather.
+478,quen,,verb,know (someone); be used to,Tôi chưa quen ăn cay.,,I'm not used to spicy food yet.
+479,dạy,,verb,teach,Anh dạy tôi câu này nhé.,,Teach me this phrase.
+480,yêu cầu,,verb,"request, require; a request",Anh có yêu cầu gì không?,,Do you have any requests?
+481,tình yêu,,noun,love (romantic),Bài hát này nói về tình yêu.,,This song is about love.
+482,thiếu,,verb,"lack, be short",Còn thiếu một người.,,We're still one person short.
+483,cắt,,verb,cut,Anh cắt đôi giúp tôi.,,Could you cut it in half?
+484,thậm chí,,adv,even,Anh ấy thậm chí không chào tôi.,,He didn't even say hello to me.
+485,hôm qua,,noun,yesterday,Tôi gặp anh ấy hôm qua.,,I met him yesterday.
+486,chia,,verb,"divide, share",Mình chia đôi nhé.,,Let's split it.
+487,vàng,,adj,yellow; gold,Cái áo vàng kia đẹp quá.,,That yellow shirt is so nice.
+488,nhân viên,,noun,"employee, staff",Tôi là nhân viên văn phòng.,,I'm an office worker.
+489,cưới,,verb,marry; wedding,Anh cưới vợ chưa?,,Are you married?
+490,cũ,,adj,old (of things),Điện thoại này cũ rồi.,,This phone is old.
+491,ghi,,verb,"write down, note; score",Anh ghi lại giúp tôi.,,Could you write it down for me?
+492,đen,,adj,black,Cho tôi một cà phê đen.,,"A black coffee, please."
+493,ly,,noun,glass (south; north cốc),Cho tôi một ly nước.,,"A glass of water, please."
+494,cô gái,,noun,"girl, young woman",Anh có quen cô gái kia không?,,Do you know that girl?
+495,tiệc,,noun,party,Tối nay có tiệc ở nhà tôi.,,There's a party at my place tonight.
+496,dám,,verb,dare,Tôi không dám ăn món đó.,,I don't dare eat that dish.
+497,bao lâu,,pron,how long,Anh ở đây bao lâu?,,How long are you here for?
+498,nhắc,,verb,remind; repeat,Anh nhắc lại được không?,,Could you repeat that?
+499,tai,,noun,ear,Tôi bị đau tai.,,My ear hurts.
+500,thành phố,,noun,city,Tôi thích thành phố này.,,I like this city.

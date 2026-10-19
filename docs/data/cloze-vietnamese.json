@@ -1,0 +1,4006 @@
+{
+ "language": "vietnamese",
+ "bcp47": "vi-VN",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "Bạn ____ là người Hà Nội.",
+   "answer": "tôi",
+   "en": "My friend is from Hanoi.",
+   "gloss": "I, me (polite, neutral)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "Anh có khỏe ____?",
+   "answer": "không",
+   "en": "Are you well?",
+   "gloss": "no, not; ends yes/no questions"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "Đây ____ bạn tôi.",
+   "answer": "là",
+   "en": "This is my friend.",
+   "gloss": "to be (joins two nouns)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "Ở đây ____ wifi không?",
+   "answer": "có",
+   "en": "Is there wifi here?",
+   "gloss": "have; there is; yes (in answers)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "Cảm ơn ____ nhiều.",
+   "answer": "anh",
+   "en": "Thanks a lot (to a man).",
+   "gloss": "older brother; you (older or same-age man)"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "Cái này là ____ tôi.",
+   "answer": "của",
+   "en": "This one is mine.",
+   "gloss": "of, belonging to"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "Mình ____ ăn đi.",
+   "answer": "đi",
+   "en": "Let's go eat.",
+   "gloss": "go; also softens a suggestion"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "Tôi ____ ăn sáng rồi.",
+   "answer": "đã",
+   "en": "I've already had breakfast.",
+   "gloss": "already (marks the past)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "Quán ____ ngon lắm.",
+   "answer": "đó",
+   "en": "That place is really good.",
+   "gloss": "that, there"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "Mai tôi ____ gọi lại.",
+   "answer": "sẽ",
+   "en": "I'll call back tomorrow.",
+   "gloss": "will (future)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "Anh muốn ăn ____?",
+   "answer": "gì",
+   "en": "What do you want to eat?",
+   "gloss": "what; anything"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "Cho tôi ____ cốc cà phê.",
+   "answer": "một",
+   "en": "A coffee, please.",
+   "gloss": "one; a, an"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "Tôi ngồi đây ____ không?",
+   "answer": "được",
+   "en": "Can I sit here?",
+   "gloss": "can, may; okay; get"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "Tôi thích phở ____ bún chả.",
+   "answer": "và",
+   "en": "I like pho and bun cha.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "Chào ____, cô khỏe không ạ?",
+   "answer": "cô",
+   "en": "Hello, how are you? (to an older woman)",
+   "gloss": "aunt; you (woman your parents' age); Miss"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "Anh ____ gì ở đây?",
+   "answer": "làm",
+   "en": "What are you doing here?",
+   "gloss": "do, make; work"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "Tôi ____ về sớm.",
+   "answer": "phải",
+   "en": "I have to go home early.",
+   "gloss": "must, have to; right (side)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "Bây giờ ____ làm gì?",
+   "answer": "ta",
+   "en": "What do we do now?",
+   "gloss": "we (including you); I (proud, in films)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "Tôi hiểu ____.",
+   "answer": "rồi",
+   "en": "Got it.",
+   "gloss": "already; then; done"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "Quán này đông ____ quá.",
+   "answer": "người",
+   "en": "This place is so crowded.",
+   "gloss": "person, people"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "Món ____ tên là gì?",
+   "answer": "này",
+   "en": "What's this dish called?",
+   "gloss": "this (after a noun)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "Anh ____ tôi mượn bút nhé.",
+   "answer": "cho",
+   "en": "Can I borrow your pen?",
+   "gloss": "give; for; let"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "Cảm ơn ____ nhé.",
+   "answer": "em",
+   "en": "Thanks (to someone younger).",
+   "gloss": "younger sibling; you, I (with someone younger)"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "Anh ngồi ____ nhé.",
+   "answer": "đây",
+   "en": "Have a seat here.",
+   "gloss": "here; this (pointing)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "Nhà tôi có một ____ mèo.",
+   "answer": "con",
+   "en": "We have a cat at home.",
+   "gloss": "child; classifier for animals"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "Không ____ đâu, đừng lo.",
+   "answer": "sao",
+   "en": "It's fine, don't worry.",
+   "gloss": "why, how; star"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "Tôi không ____ nói thế nào.",
+   "answer": "biết",
+   "en": "I don't know how to say it.",
+   "gloss": "know"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "Anh ____ tiếng Anh được không?",
+   "answer": "nói",
+   "en": "Can you speak English?",
+   "gloss": "say, speak, talk"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "Tôi thích ____ lắm.",
+   "answer": "nó",
+   "en": "I really like it.",
+   "gloss": "it; he, she (casual)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "Cháu hỏi ____ một chút được không ạ?",
+   "answer": "ông",
+   "en": "May I ask you something, sir?",
+   "gloss": "grandfather; you (elderly man); he"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "Anh sống ____ đâu?",
+   "answer": "ở",
+   "en": "Where do you live?",
+   "gloss": "at, in; live, stay"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "Anh đi ____ ai?",
+   "answer": "với",
+   "en": "Who are you going with?",
+   "gloss": "with; and"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "Hôm nay ____ rảnh không?",
+   "answer": "cậu",
+   "en": "Are you free today?",
+   "gloss": "you (between friends); mother's younger brother"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "Anh sao ____?",
+   "answer": "thế",
+   "en": "What's wrong?",
+   "gloss": "so, like that (north; south vậy)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "Mai tôi ____ đến.",
+   "answer": "lại",
+   "en": "I'll come again tomorrow.",
+   "gloss": "again; back; come over"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "Nếu ____ thì tốt quá.",
+   "answer": "vậy",
+   "en": "If so, that's great.",
+   "gloss": "so, like that (more southern)"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "Tôi ____ ngoài một chút.",
+   "answer": "ra",
+   "en": "I'm stepping out for a bit.",
+   "gloss": "go out; out"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "Anh ____ nói chậm hơn không?",
+   "answer": "có thể",
+   "en": "Could you speak more slowly?",
+   "gloss": "can, be able to; maybe"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "Tôi học ____ nói chuyện với bạn.",
+   "answer": "để",
+   "en": "I study so I can talk with you.",
+   "gloss": "so that, in order to; let; put"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "Anh ở khách sạn ____?",
+   "answer": "nào",
+   "en": "Which hotel are you staying at?",
+   "gloss": "which; any"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "Bây giờ ____ đi đâu?",
+   "answer": "chúng ta",
+   "en": "Where do we go now?",
+   "gloss": "we, us (including you)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "Cô ____ là bạn tôi.",
+   "answer": "ấy",
+   "en": "She's my friend.",
+   "gloss": "that (just mentioned); anh ấy = he"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "Cho tôi ____ này.",
+   "answer": "cái",
+   "en": "I'll have this one.",
+   "gloss": "thing; classifier for objects"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "Anh ____ làm gì đấy?",
+   "answer": "đang",
+   "en": "What are you up to?",
+   "gloss": "be doing (-ing)"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "Tôi ____ đi Hội An.",
+   "answer": "muốn",
+   "en": "I want to go to Hoi An.",
+   "gloss": "want"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "Món này ngon ____ rẻ.",
+   "answer": "mà",
+   "en": "This dish is tasty and cheap.",
+   "gloss": "but, yet; that, which"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "Điện thoại ở ____ túi.",
+   "answer": "trong",
+   "en": "The phone is in the bag.",
+   "gloss": "in, inside"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "Anh làm ____ thế này nhé.",
+   "answer": "như",
+   "en": "Do it like this.",
+   "gloss": "like, as"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "Tôi muốn đi, ____ tôi bận.",
+   "answer": "nhưng",
+   "en": "I want to go, but I'm busy.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "Tôi thích ____ quán nhỏ.",
+   "answer": "những",
+   "en": "I like small places.",
+   "gloss": "plural marker (these, those)"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "Mấy giờ xe ____?",
+   "answer": "đến",
+   "en": "What time does the bus come?",
+   "gloss": "come, arrive; to"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "Tôi sẽ gọi ____ tôi đến.",
+   "answer": "khi",
+   "en": "I'll call when I arrive.",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "Nhà vệ sinh ở ____?",
+   "answer": "đâu",
+   "en": "Where's the restroom?",
+   "gloss": "where; (not) at all"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "Anh chụp ảnh cho ____ nhé.",
+   "answer": "chúng tôi",
+   "en": "Could you take a photo of us?",
+   "gloss": "we, us (not including you)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "Tôi ____ nói được một chút.",
+   "answer": "chỉ",
+   "en": "I can only speak a little.",
+   "gloss": "only; point, show"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "Tôi ở đây ____ tuần.",
+   "answer": "cả",
+   "en": "I'm here the whole week.",
+   "gloss": "all, whole; even"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "Mấy giờ anh ____?",
+   "answer": "về",
+   "en": "What time are you going home?",
+   "gloss": "go home, return; about"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "Nếu mưa ____ mình ở nhà.",
+   "answer": "thì",
+   "en": "If it rains, we'll stay home.",
+   "gloss": "then; as for (marks the topic)"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "Tôi không quen ____.",
+   "answer": "họ",
+   "en": "I don't know them.",
+   "gloss": "they, them; family name"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "Tôi ____ hơi lạnh.",
+   "answer": "thấy",
+   "en": "I feel a bit cold.",
+   "gloss": "see; feel, find"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "Quán ____ mở không?",
+   "answer": "còn",
+   "en": "Is the place still open?",
+   "gloss": "still; remain; and what about"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "Tôi uống nước ____.",
+   "answer": "thôi",
+   "en": "Just water for me.",
+   "gloss": "just, only; stop; that's all"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "Tôi ____ thích cà phê.",
+   "answer": "cũng",
+   "en": "I like coffee too.",
+   "gloss": "also, too"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "Mời anh ____.",
+   "answer": "vào",
+   "en": "Please come in.",
+   "gloss": "enter, go in; into"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "Chào ____ bạn!",
+   "answer": "các",
+   "en": "Hi, everyone!",
+   "gloss": "plural marker (all the)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "Tôi ____ cảm.",
+   "answer": "bị",
+   "en": "I have a cold.",
+   "gloss": "suffer; marks bad things that happen"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "Tôi ____ là được.",
+   "answer": "nghĩ",
+   "en": "I think it's fine.",
+   "gloss": "think"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "Anh đang ở đâu ____?",
+   "answer": "đấy",
+   "en": "Where are you right now?",
+   "gloss": "there; that; adds emphasis (north)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "Anh nói ____ à?",
+   "answer": "thật",
+   "en": "Are you serious?",
+   "gloss": "real, true; really"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "Người kia là ____?",
+   "answer": "ai",
+   "en": "Who is that person?",
+   "gloss": "who; anyone"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "Tôi không tin ____.",
+   "answer": "hắn",
+   "en": "I don't trust him.",
+   "gloss": "he, that guy (cold or hostile)"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "Gọi tôi ____ cần nhé.",
+   "answer": "nếu",
+   "en": "Call me if you need anything.",
+   "gloss": "if"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "Tối nay ____ rảnh.",
+   "answer": "mình",
+   "en": "I'm free tonight.",
+   "gloss": "I, we (friendly); oneself"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "Anh muốn ăn gì ____ không?",
+   "answer": "nữa",
+   "en": "Anything else to eat?",
+   "gloss": "more; again; else"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "Món này ____ ngon.",
+   "answer": "rất",
+   "en": "This dish is very good.",
+   "gloss": "very"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "Tôi đến muộn ____ tắc đường.",
+   "answer": "vì",
+   "en": "I'm late because of traffic.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "Có ____ gì vậy?",
+   "answer": "chuyện",
+   "en": "What's going on?",
+   "gloss": "story, matter, what's going on"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "Anh có ____ giúp không?",
+   "answer": "cần",
+   "en": "Do you need help?",
+   "gloss": "need"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "Bây ____ là mấy giờ?",
+   "answer": "giờ",
+   "en": "What time is it now?",
+   "gloss": "hour, o'clock; now (short for bây giờ)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "Được ____, anh cứ ngồi.",
+   "answer": "chứ",
+   "en": "Sure, go ahead and sit.",
+   "gloss": "of course; surely (in questions)"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "Anh là người Hà Nội ____?",
+   "answer": "à",
+   "en": "Oh, you're from Hanoi?",
+   "gloss": "oh? (checks or shows surprise)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "Đó là ____ quan trọng nhất.",
+   "answer": "điều",
+   "en": "That's the most important thing.",
+   "gloss": "thing (abstract), point"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "Tuần ____ tôi đi Huế.",
+   "answer": "tới",
+   "en": "Next week I'm going to Hue.",
+   "gloss": "come, arrive; next"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "Anh rảnh vào ____ bảy không?",
+   "answer": "thứ",
+   "en": "Are you free on Saturday?",
+   "gloss": "thing; -th; day of the week"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "Tôi về ____ đây.",
+   "answer": "nhà",
+   "en": "I'm heading home.",
+   "gloss": "house, home"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "Cho tôi ____ một cốc nước.",
+   "answer": "xin",
+   "en": "Could I have a glass of water?",
+   "gloss": "ask for; please (polite opener)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "Anh đến ____?",
+   "answer": "chưa",
+   "en": "Are you here yet?",
+   "gloss": "not yet; (ends a question) yet?"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "Anh nói ____.",
+   "answer": "đúng",
+   "en": "You're right.",
+   "gloss": "correct, right; exactly"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "Tôi đến ____ Mỹ.",
+   "answer": "từ",
+   "en": "I'm from the US.",
+   "gloss": "from; word"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "Mời anh ____ xe.",
+   "answer": "lên",
+   "en": "Please get in.",
+   "gloss": "go up, get on"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "Đây là ____ tôi.",
+   "answer": "mẹ",
+   "en": "This is my mother.",
+   "gloss": "mother"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "Anh ____ tôi nói không?",
+   "answer": "nghe",
+   "en": "Can you hear me?",
+   "gloss": "hear, listen"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "Rất vui được gặp ____.",
+   "answer": "bạn",
+   "en": "Nice to meet you.",
+   "gloss": "friend; you (to a peer)"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "Cái này rẻ ____.",
+   "answer": "hơn",
+   "en": "This one is cheaper.",
+   "gloss": "more, -er (than)"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Đợi ____ với!",
+   "answer": "tớ",
+   "en": "Wait for me!",
+   "gloss": "I (to a close friend, north)"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "Ê, ____ đi đâu đấy?",
+   "answer": "mày",
+   "en": "Hey, where are you off to?",
+   "gloss": "you (rude, or between close friends)"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "Tôi đói ____ mất.",
+   "answer": "chết",
+   "en": "I'm starving.",
+   "gloss": "die; (as a cry) oh no"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "Anh ____ mang áo mưa.",
+   "answer": "nên",
+   "en": "You should bring a raincoat.",
+   "gloss": "should; so, therefore"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "Anh ____ nói với ai nhé.",
+   "answer": "đừng",
+   "en": "Don't tell anyone, okay?",
+   "gloss": "don't"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "Tôi đang ____ khách sạn.",
+   "answer": "tìm",
+   "en": "I'm looking for a hotel.",
+   "gloss": "look for, find"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "Anh ấy là người ____.",
+   "answer": "tốt",
+   "en": "He's a good person.",
+   "gloss": "good"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "Anh ____ gọi cho tôi.",
+   "answer": "hãy",
+   "en": "Please call me.",
+   "gloss": "do (polite command); let's"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "Tôi không ____ được.",
+   "answer": "tin",
+   "en": "I can't believe it.",
+   "gloss": "believe, trust; news"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "Anh nói nhanh ____.",
+   "answer": "quá",
+   "en": "You're speaking too fast.",
+   "gloss": "too, so (very)"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "Ở đây ____ xe máy quá.",
+   "answer": "nhiều",
+   "en": "There are so many motorbikes here.",
+   "gloss": "many, much, a lot"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "Tôi đợi anh ở ____ khách sạn.",
+   "answer": "trước",
+   "en": "I'll wait for you in front of the hotel.",
+   "gloss": "before; in front of"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "Cái này ____ bán bao nhiêu ạ?",
+   "answer": "bà",
+   "en": "How much is this, ma'am?",
+   "gloss": "grandmother; you (elderly woman); Mrs"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "Tôi không hiểu ____ anh.",
+   "answer": "ý",
+   "en": "I don't get what you mean.",
+   "gloss": "idea, meaning, intention"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "Món nào ngon ____?",
+   "answer": "nhất",
+   "en": "Which dish is the best?",
+   "gloss": "most, -est; first"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "Anh uống trà ____ cà phê?",
+   "answer": "hay",
+   "en": "Tea or coffee?",
+   "gloss": "or (in questions); interesting, good"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "Đây là ____ tôi.",
+   "answer": "bố",
+   "en": "This is my dad.",
+   "gloss": "father (north; south ba)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "Để ____ trả.",
+   "answer": "tao",
+   "en": "Let me pay.",
+   "gloss": "I (rude, or between close friends)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "Chìa khóa ở ____ bàn.",
+   "answer": "trên",
+   "en": "The key is on the table.",
+   "gloss": "on, above"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "Anh ____ là gì?",
+   "answer": "tên",
+   "en": "What's your name?",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "Vâng, ____ chị.",
+   "answer": "cảm ơn",
+   "en": "Yes, thank you (to a woman).",
+   "gloss": "thank you (also cám ơn)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "Hôm nay tôi nhiều ____ quá.",
+   "answer": "việc",
+   "en": "I have so much work today.",
+   "gloss": "work, job; matter"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "Tôi ở đây năm ____.",
+   "answer": "ngày",
+   "en": "I'm here for five days.",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "Tôi ____, tôi quên mất.",
+   "answer": "xin lỗi",
+   "en": "I'm sorry, I forgot.",
+   "gloss": "sorry; excuse me"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Tôi muốn đổi cái ____.",
+   "answer": "khác",
+   "en": "I'd like to swap it for another one.",
+   "gloss": "other, different"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "Bác ơi, ____ hỏi chút ạ.",
+   "answer": "cháu",
+   "en": "Excuse me, may I ask something? (to an elder)",
+   "gloss": "grandchild, niece, nephew; I (to elders)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "Hẹn gặp lại ____ nhé.",
+   "answer": "sau",
+   "en": "See you later.",
+   "gloss": "after; behind; next"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "Mai ____ trời mưa.",
+   "answer": "chắc",
+   "en": "It'll probably rain tomorrow.",
+   "gloss": "surely, probably"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "Cho tôi ____ cái áo này.",
+   "answer": "xem",
+   "en": "Let me see this shirt.",
+   "gloss": "watch, see, look"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "Anh đi ____ tôi.",
+   "answer": "theo",
+   "en": "Follow me.",
+   "gloss": "follow; according to"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "Rất vui được ____ chị.",
+   "answer": "gặp",
+   "en": "Nice to meet you (to a woman).",
+   "gloss": "meet, see"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "Anh ____ ngồi đi.",
+   "answer": "cứ",
+   "en": "Go ahead, sit down.",
+   "gloss": "just go ahead; keep on"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "Tôi ____ chưa hiểu.",
+   "answer": "vẫn",
+   "en": "I still don't understand.",
+   "gloss": "still"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "Mình đi ____ nhé?",
+   "answer": "cùng",
+   "en": "Shall we go together?",
+   "gloss": "together; same"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "Tôi ____ ăn cay.",
+   "answer": "thích",
+   "en": "I like spicy food.",
+   "gloss": "like"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "Ga ____ đây bao xa?",
+   "answer": "cách",
+   "en": "How far is the station from here?",
+   "gloss": "way, method; away from"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "Anh ____ em.",
+   "answer": "yêu",
+   "en": "I love you (man to woman).",
+   "gloss": "love"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "Anh ____ kìa, đẹp quá!",
+   "answer": "nhìn",
+   "en": "Look, it's beautiful!",
+   "gloss": "look at"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "Tối nay ____ mình đi ăn nhé.",
+   "answer": "bọn",
+   "en": "Let's go eat tonight.",
+   "gloss": "group, bunch (bọn mình = we)"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "Đi ____ cầu rồi rẽ trái.",
+   "answer": "qua",
+   "en": "Cross the bridge, then turn left.",
+   "gloss": "cross, pass; via; over"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "Tôi ____ ở California.",
+   "answer": "sống",
+   "en": "I live in California.",
+   "gloss": "live"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "Tôi đến ____.",
+   "answer": "ngay",
+   "en": "I'm coming right away.",
+   "gloss": "right away; right (there)"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "Anh gọi ____ tôi đang ngủ.",
+   "answer": "lúc",
+   "en": "You called while I was asleep.",
+   "gloss": "moment, time; at (a time)"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "Tôi ____ đến hôm qua.",
+   "answer": "mới",
+   "en": "I just arrived yesterday.",
+   "gloss": "new; just (recently)"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "Anh ấy ____ tôi bằng tiếng Việt.",
+   "answer": "chào",
+   "en": "He greeted me in Vietnamese.",
+   "gloss": "hello, goodbye; greet"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "Phở ở đây ngon ____.",
+   "answer": "lắm",
+   "en": "The pho here is really good.",
+   "gloss": "very, a lot (after the word)"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "Anh ____ tôi ra sân bay nhé.",
+   "answer": "đưa",
+   "en": "Take me to the airport, please.",
+   "gloss": "give, hand; take (someone)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "Để tôi ____ taxi.",
+   "answer": "gọi",
+   "en": "Let me call a taxi.",
+   "gloss": "call; order (food)"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "Xin lỗi, ____ phòng rồi.",
+   "answer": "hết",
+   "en": "Sorry, no rooms left.",
+   "gloss": "finish, run out; all"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "Mẹ ____ tôi về sớm.",
+   "answer": "bảo",
+   "en": "My mom told me to come home early.",
+   "gloss": "tell (someone to), say"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "Tôi nghĩ ____ anh đúng.",
+   "answer": "rằng",
+   "en": "I think you're right.",
+   "gloss": "that (after say, think)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "Cho tôi ____ bát phở.",
+   "answer": "hai",
+   "en": "Two bowls of pho, please.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "Anh ____ tôi được không?",
+   "answer": "giúp",
+   "en": "Can you help me?",
+   "gloss": "help"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "Anh ____ ý tôi không?",
+   "answer": "hiểu",
+   "en": "Do you get what I mean?",
+   "gloss": "understand"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "Anh ____ giúp tôi cốc nước.",
+   "answer": "lấy",
+   "en": "Could you get me a glass of water?",
+   "gloss": "take, get"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "Tối nay mình ____ gì?",
+   "answer": "ăn",
+   "en": "What are we eating tonight?",
+   "gloss": "eat"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "Tôi lấy ____.",
+   "answer": "tất cả",
+   "en": "I'll take all of them.",
+   "gloss": "all, everything"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "Tôi gọi anh ba ____ rồi.",
+   "answer": "lần",
+   "en": "I've called you three times.",
+   "gloss": "time (occurrence)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "Anh rửa ____ đi.",
+   "answer": "tay",
+   "en": "Go wash your hands.",
+   "gloss": "hand, arm"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "Tôi ____ thuốc lá rồi.",
+   "answer": "bỏ",
+   "en": "I quit smoking.",
+   "gloss": "leave, drop, quit; put in"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "Anh thấy Hà Nội ____?",
+   "answer": "thế nào",
+   "en": "What do you think of Hanoi?",
+   "gloss": "how; what (something) is like"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "Tôi ____ ví rồi.",
+   "answer": "mất",
+   "en": "I've lost my wallet.",
+   "gloss": "lose; take (time); pass away"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "Anh đi luôn ____?",
+   "answer": "hả",
+   "en": "You're leaving already?",
+   "gloss": "huh? (casual question)"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "Tôi học được hai ____ rồi.",
+   "answer": "năm",
+   "en": "I've been learning for two years.",
+   "gloss": "year; five"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "Tôi hơi đau ____.",
+   "answer": "đầu",
+   "en": "I have a slight headache.",
+   "gloss": "head; start, beginning"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "Anh có ____ thẻ không?",
+   "answer": "nhận",
+   "en": "Do you take cards?",
+   "gloss": "receive, accept"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "Tôi đi ____ máy.",
+   "answer": "xe",
+   "en": "I ride a motorbike.",
+   "gloss": "vehicle (car, bike, bus)"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "Ông ấy là ____ của Lan.",
+   "answer": "cha",
+   "en": "He's Lan's father.",
+   "gloss": "father (formal, or southern)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "Tôi ____ ốm rồi.",
+   "answer": "khỏi",
+   "en": "I've recovered from being sick.",
+   "gloss": "out of, away from; get over (illness)"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Anh ____ ở bao lâu?",
+   "answer": "định",
+   "en": "How long do you plan to stay?",
+   "gloss": "intend, plan to"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "Tôi ____ thích Hà Nội.",
+   "answer": "thực sự",
+   "en": "I really like Hanoi.",
+   "gloss": "really, truly (also thật sự)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "Tôi không mang ____ mặt.",
+   "answer": "tiền",
+   "en": "I didn't bring cash.",
+   "gloss": "money"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "Mai gặp ____!",
+   "answer": "nhé",
+   "en": "See you tomorrow!",
+   "gloss": "okay? (friendly, softens)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "Cái áo này ____ quá.",
+   "answer": "bé",
+   "en": "This shirt is too small.",
+   "gloss": "small (north); baby, little one"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "Anh biết ____ không?",
+   "answer": "đường",
+   "en": "Do you know the way?",
+   "gloss": "road, street, way; sugar"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "Tôi nhớ ____ nhưng quên tên.",
+   "answer": "mặt",
+   "en": "I remember the face but forgot the name.",
+   "gloss": "face; side, surface"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "Chuyến bay bị hủy ____ bão.",
+   "answer": "do",
+   "en": "The flight was canceled because of the storm.",
+   "gloss": "because of, due to; by"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "Chào ____!",
+   "answer": "mọi người",
+   "en": "Hi, everyone!",
+   "gloss": "everyone, everybody"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "Phòng anh ở tầng ____?",
+   "answer": "mấy",
+   "en": "What floor is your room on?",
+   "gloss": "how many (small number); a few"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "Dạ ____, tôi hiểu rồi.",
+   "answer": "vâng",
+   "en": "Yes, I understand.",
+   "gloss": "yes (polite, north; south dạ)"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Tôi ____ dậy sớm.",
+   "answer": "luôn",
+   "en": "I always get up early.",
+   "gloss": "always; right away; too"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Tôi không nhớ ____ bài hát.",
+   "answer": "lời",
+   "en": "I don't remember the lyrics.",
+   "gloss": "words, what someone says; lyrics"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "Xin lỗi ____, ga ở đâu ạ?",
+   "answer": "chị",
+   "en": "Excuse me, where's the station?",
+   "gloss": "older sister; you (woman a bit older)"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "Tôi ____ ở đây.",
+   "answer": "xuống",
+   "en": "I'll get off here.",
+   "gloss": "go down, get off"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Hai người biết ____ à?",
+   "answer": "nhau",
+   "en": "You two know each other?",
+   "gloss": "each other"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "Tôi quên ____ trên xe.",
+   "answer": "đồ",
+   "en": "I left something in the car.",
+   "gloss": "stuff, things; clothes"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "Anh ở phòng ____ mấy?",
+   "answer": "số",
+   "en": "What's your room number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "Mình ngồi ____ nhé.",
+   "answer": "ngoài",
+   "en": "Let's sit outside.",
+   "gloss": "outside; besides"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "Đây là ____ tôi thích nhất.",
+   "answer": "nơi",
+   "en": "This is my favorite place.",
+   "gloss": "place"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "Tôi phải đi ____.",
+   "answer": "bây giờ",
+   "en": "I have to go now.",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "Vâng, ____ cô.",
+   "answer": "thưa",
+   "en": "Yes, ma'am.",
+   "gloss": "respectful address (sir, madam)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "Anh ấy ____ bác sĩ rồi.",
+   "answer": "thành",
+   "en": "He became a doctor.",
+   "gloss": "become; city (thành phố)"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "Tôi ____ sống ở Nhật một năm.",
+   "answer": "từng",
+   "en": "I once lived in Japan for a year.",
+   "gloss": "once, ever (have done); each"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "Tôi muốn đặt một ____.",
+   "answer": "phòng",
+   "en": "I'd like to book a room.",
+   "gloss": "room"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "Anh biết ____ đó không?",
+   "answer": "thằng",
+   "en": "Do you know that guy?",
+   "gloss": "guy (rude word for a male)"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "Tôi ____ hiểu gì cả.",
+   "answer": "chẳng",
+   "en": "I don't understand a thing.",
+   "gloss": "not (at all), emphatic"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "Tôi đi ____ xe buýt.",
+   "answer": "bằng",
+   "en": "I'm going by bus.",
+   "gloss": "by, with (means); equal"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "Tôi ____ nhà quá.",
+   "answer": "nhớ",
+   "en": "I really miss home.",
+   "gloss": "remember; miss"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "Cảm ơn ____ ạ.",
+   "answer": "chú",
+   "en": "Thank you (to a middle-aged man).",
+   "gloss": "uncle; you (man younger than your parents)"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "Tôi đang tìm ____ đỗ xe.",
+   "answer": "chỗ",
+   "en": "I'm looking for a place to park.",
+   "gloss": "place, spot, seat"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "Tôi ____ mỗi ngày một chút.",
+   "answer": "học",
+   "en": "I study a little every day.",
+   "gloss": "study, learn"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "Anh đi ____ quá.",
+   "answer": "nhanh",
+   "en": "You're walking too fast.",
+   "gloss": "fast, quick"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "Tôi sẽ ____ lại sau.",
+   "answer": "quay",
+   "en": "I'll come back later.",
+   "gloss": "turn; come back; film"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "Cho tôi ____ một chút.",
+   "answer": "hỏi",
+   "en": "Can I ask you something?",
+   "gloss": "ask"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "Mọi thứ ____ chứ?",
+   "answer": "ổn",
+   "en": "Is everything okay?",
+   "gloss": "okay, fine"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "Làm ơn ____ tôi với!",
+   "answer": "cứu",
+   "en": "Please, help me!",
+   "gloss": "save, rescue; help!"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "Chị ____, cho em một cốc trà đá.",
+   "answer": "ơi",
+   "en": "Excuse me, an iced tea please.",
+   "gloss": "hey (after a name or title: anh ơi)"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "Nhà vệ sinh ở ____ trái.",
+   "answer": "bên",
+   "en": "The restroom is on the left.",
+   "gloss": "side"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "Hôm qua ____ lắm.",
+   "answer": "vui",
+   "en": "Yesterday was really fun.",
+   "gloss": "happy, fun"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "Tôi ____ bằng tiền mặt.",
+   "answer": "trả",
+   "en": "I'll pay in cash.",
+   "gloss": "pay; give back"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "Chúng tôi ____ thích phở.",
+   "answer": "đều",
+   "en": "We all like pho.",
+   "gloss": "all, both; evenly"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "Tôi thích ____ với anh.",
+   "answer": "nói chuyện",
+   "en": "I like talking with you.",
+   "gloss": "talk, chat"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "Tôi ở đây ____ ngày.",
+   "answer": "vài",
+   "en": "I'm here for a few days.",
+   "gloss": "a few, several"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "Anh biết ____ đàn không?",
+   "answer": "đánh",
+   "en": "Can you play an instrument?",
+   "gloss": "hit, beat; play (an instrument)"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "Anh trông ____ bố quá.",
+   "answer": "giống",
+   "en": "You look just like your dad.",
+   "gloss": "similar, alike, like"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "Chuyện gì ____ vậy?",
+   "answer": "xảy ra",
+   "en": "What happened?",
+   "gloss": "happen"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "Cho tôi một chai ____.",
+   "answer": "nước",
+   "en": "A bottle of water, please.",
+   "gloss": "water; country"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "Anh có rảnh ____ nay không?",
+   "answer": "tối",
+   "en": "Are you free tonight?",
+   "gloss": "evening, night; dark"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "Cuối tuần mình đi ____ nhé.",
+   "answer": "chơi",
+   "en": "Let's go out this weekend.",
+   "gloss": "play; go out, hang out"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "Anh ____ cái này giúp tôi nhé.",
+   "answer": "giữ",
+   "en": "Could you hold this for me?",
+   "gloss": "keep, hold"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "Anh đọc lại ____ này nhé.",
+   "answer": "câu",
+   "en": "Please read this sentence again.",
+   "gloss": "sentence; phrase"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "Cái ____ đẹp hơn.",
+   "answer": "kia",
+   "en": "That one is nicer.",
+   "gloss": "that (over there)"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "Tôi phải ____ xe buýt.",
+   "answer": "bắt",
+   "en": "I have to catch the bus.",
+   "gloss": "catch, grab; make (someone do)"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "Mời anh ____ nhà.",
+   "answer": "vô",
+   "en": "Please come in.",
+   "gloss": "go in (southern for vào)"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "Anh định ____ về nước?",
+   "answer": "bao giờ",
+   "en": "When are you planning to go home?",
+   "gloss": "when; ever"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "Anh ____ ở đâu?",
+   "answer": "làm việc",
+   "en": "Where do you work?",
+   "gloss": "work"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "Tôi không hiểu ____.",
+   "answer": "tại sao",
+   "en": "I don't understand why.",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "Tôi ____ ăn xong.",
+   "answer": "vừa",
+   "en": "I just finished eating.",
+   "gloss": "just (now); fit; both...and"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "Tôi đợi một ____ rồi.",
+   "answer": "tiếng",
+   "en": "I've been waiting an hour.",
+   "gloss": "language; sound; hour (colloquial)"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "Tôi đọc ____ mỗi sáng.",
+   "answer": "báo",
+   "en": "I read the news every morning.",
+   "gloss": "newspaper; report, let know"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "Tôi ____ anh lâu lắm rồi.",
+   "answer": "chờ",
+   "en": "I've been waiting for you a long time.",
+   "gloss": "wait"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "Hội An ____ quá!",
+   "answer": "đẹp",
+   "en": "Hoi An is so beautiful!",
+   "gloss": "beautiful, nice"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "Đừng ____, tôi ổn.",
+   "answer": "lo",
+   "en": "Don't worry, I'm fine.",
+   "gloss": "worry; take care of"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "Món này ____ tiền.",
+   "answer": "đáng",
+   "en": "This dish is worth the money.",
+   "gloss": "be worth; deserve"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "Ở đây ____ đều rẻ.",
+   "answer": "mọi thứ",
+   "en": "Everything here is cheap.",
+   "gloss": "everything"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "Thế là ____ rồi.",
+   "answer": "đủ",
+   "en": "That's enough.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "Nhà anh ____ quá.",
+   "answer": "lớn",
+   "en": "Your house is so big.",
+   "gloss": "big; grown-up"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "Mai tôi đi từ ____ sớm.",
+   "answer": "sáng",
+   "en": "I'm leaving early tomorrow morning.",
+   "gloss": "morning; bright"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "Tất cả là ____ anh.",
+   "answer": "tại",
+   "en": "It's all your fault.",
+   "gloss": "at (formal); because of, the fault of"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "Cháu mời ____ uống trà.",
+   "answer": "bác",
+   "en": "Please have some tea (to an elder).",
+   "gloss": "uncle, aunt (older than your parents); you"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "Cháu cảm ơn bà ____.",
+   "answer": "ạ",
+   "en": "Thank you (to an elderly woman).",
+   "gloss": "polite particle (to elders, at the end)"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "Không có ____ gì.",
+   "answer": "vấn đề",
+   "en": "No problem at all.",
+   "gloss": "problem, issue"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "Tôi ____ chó.",
+   "answer": "sợ",
+   "en": "I'm afraid of dogs.",
+   "gloss": "be afraid, fear"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "Anh đợi ____ chưa?",
+   "answer": "lâu",
+   "en": "Have you been waiting long?",
+   "gloss": "long (time)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "Anh đóng ____ giúp tôi.",
+   "answer": "cửa",
+   "en": "Could you shut the door for me?",
+   "gloss": "door; shop front"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "Đây ____ là quán tôi nói.",
+   "answer": "chính",
+   "en": "This is exactly the place I mentioned.",
+   "gloss": "main; exactly, precisely"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "Anh nói ____ hơn được không?",
+   "answer": "rõ",
+   "en": "Could you say it more clearly?",
+   "gloss": "clear, clearly"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "Tôi phải gọi ____.",
+   "answer": "cảnh sát",
+   "en": "I have to call the police.",
+   "gloss": "police, police officer"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "Mẹ ____ con lắm.",
+   "answer": "thương",
+   "en": "Mom loves you so much.",
+   "gloss": "love, care for (warmly); pity"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "Anh ____ gì ạ?",
+   "answer": "dùng",
+   "en": "What would you like?",
+   "gloss": "use; have (food, polite)"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "Tôi sẽ ____.",
+   "answer": "cố",
+   "en": "I'll try.",
+   "gloss": "try, make an effort"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "Cái đó không ____.",
+   "answer": "quan trọng",
+   "en": "That's not important.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "Anh ấy ____ sẽ đến muộn.",
+   "answer": "có lẽ",
+   "en": "He might be late.",
+   "gloss": "perhaps, maybe"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "Xe buýt ____ chưa?",
+   "answer": "chạy",
+   "en": "Has the bus left?",
+   "gloss": "run; (vehicle) leave, (machine) work"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "Anh có mấy ____ con?",
+   "answer": "đứa",
+   "en": "How many kids do you have?",
+   "gloss": "classifier for children"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "Cho tôi ____ vé.",
+   "answer": "ba",
+   "en": "Three tickets, please.",
+   "gloss": "three; dad (south)"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "Tối qua tôi ____ không ngon.",
+   "answer": "ngủ",
+   "en": "I didn't sleep well last night.",
+   "gloss": "sleep"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "Đợi ____ nhé.",
+   "answer": "một chút",
+   "en": "Wait a moment, please.",
+   "gloss": "a little, a moment"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "Hôm nay ____ đẹp quá.",
+   "answer": "trời",
+   "en": "The weather is lovely today.",
+   "gloss": "sky; weather; heavens (oh my)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "Đó là ngày vui nhất ____ tôi.",
+   "answer": "đời",
+   "en": "That was the happiest day of my life.",
+   "gloss": "life, lifetime"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "Cho tôi ____ đá.",
+   "answer": "thêm",
+   "en": "More ice, please.",
+   "gloss": "add; more"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "Tôi không có ____.",
+   "answer": "thời gian",
+   "en": "I don't have time.",
+   "gloss": "time (amount of time)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "Tôi ____ quà cho anh.",
+   "answer": "mang",
+   "en": "I brought you a gift.",
+   "gloss": "carry, bring"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "Cho tôi cỡ ____.",
+   "answer": "nhỏ",
+   "en": "A small size, please.",
+   "gloss": "small, little"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "Từ này ____ là gì?",
+   "answer": "nghĩa",
+   "en": "What does this word mean?",
+   "gloss": "meaning"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "Tôi vẫn đi ____ trời mưa.",
+   "answer": "dù",
+   "en": "I'm still going even though it's raining.",
+   "gloss": "although; even if (also mặc dù)"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "Mấy giờ anh ____?",
+   "answer": "bay",
+   "en": "What time is your flight?",
+   "gloss": "fly"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "Bố mẹ tôi vẫn còn ____.",
+   "answer": "trẻ",
+   "en": "My parents are still young.",
+   "gloss": "young"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "Nhà tôi ở ____ đây.",
+   "answer": "gần",
+   "en": "I live near here.",
+   "gloss": "near, close"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "Em học ____ nào?",
+   "answer": "trường",
+   "en": "Which school do you go to?",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "Tôi làm việc đến nửa ____.",
+   "answer": "đêm",
+   "en": "I worked until midnight.",
+   "gloss": "night"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "Tôi ____ anh là người Hà Nội.",
+   "answer": "tưởng",
+   "en": "I thought you were from Hanoi.",
+   "gloss": "think (wrongly), assume"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "Anh ____ tôi ở đây nhé.",
+   "answer": "đợi",
+   "en": "Wait for me here, okay?",
+   "gloss": "wait (north)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "Hôm nay đẹp trời ____.",
+   "answer": "nhỉ",
+   "en": "Nice weather today, isn't it?",
+   "gloss": "isn't it? right? (north)"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "Em ____ tiền giúp anh nhé.",
+   "answer": "tính",
+   "en": "Could you bring the check?",
+   "gloss": "calculate; plan to; character"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "Tôi yêu ____ nước này.",
+   "answer": "đất",
+   "en": "I love this country.",
+   "gloss": "land, earth, ground"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Anh ____ đây chờ tôi.",
+   "answer": "đứng",
+   "en": "Stand here and wait for me.",
+   "gloss": "stand"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "Mấy giờ phim ____?",
+   "answer": "bắt đầu",
+   "en": "What time does the film start?",
+   "gloss": "begin, start"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "Tôi mua một ____ áo mới.",
+   "answer": "chiếc",
+   "en": "I bought a new shirt.",
+   "gloss": "classifier for vehicles and single items"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "Mời anh ____.",
+   "answer": "ngồi",
+   "en": "Please have a seat.",
+   "gloss": "sit"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "Tôi rủ, nó ____ luôn.",
+   "answer": "ừ",
+   "en": "I asked him along, and he said yeah right away.",
+   "gloss": "yeah, okay (casual, to friends or younger)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "Ở đây ____ ăn sáng sớm.",
+   "answer": "người ta",
+   "en": "People here eat breakfast early.",
+   "gloss": "people, they (in general)"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "Phở nổi tiếng khắp ____.",
+   "answer": "thế giới",
+   "en": "Pho is famous all over the world.",
+   "gloss": "world"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "Anh ____ khỏe lắm.",
+   "answer": "trông",
+   "en": "You look really well.",
+   "gloss": "look (appear); look after"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "Anh ____ tiếp đi.",
+   "answer": "kể",
+   "en": "Go on, tell me more.",
+   "gloss": "tell (a story)"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "Tiếng Việt ____ quá.",
+   "answer": "khó",
+   "en": "Vietnamese is so hard.",
+   "gloss": "difficult, hard"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "Anh ____ mệt.",
+   "answer": "có vẻ",
+   "en": "You seem tired.",
+   "gloss": "seem, look"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "Anh chụp ____ giúp tôi được không?",
+   "answer": "ảnh",
+   "en": "Could you take a photo for me?",
+   "gloss": "photo; he (southern, for anh ấy)"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "Đi bộ có ____ không?",
+   "answer": "xa",
+   "en": "Is it far to walk?",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "Tối nay ____ phim không?",
+   "answer": "coi",
+   "en": "Watch a movie tonight?",
+   "gloss": "watch, look (south; north xem)"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "Nóng quá, tôi ____ không nổi.",
+   "answer": "chịu",
+   "en": "It's so hot, I can't stand it.",
+   "gloss": "bear, stand; give in"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "Tôi ____ thể dục mỗi sáng.",
+   "answer": "tập",
+   "en": "I work out every morning.",
+   "gloss": "practise, exercise"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "Cái này ____ bao nhiêu?",
+   "answer": "giá",
+   "en": "How much does this cost?",
+   "gloss": "price"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "Anh ____ lại giúp tôi.",
+   "answer": "kiểm tra",
+   "en": "Could you check again for me?",
+   "gloss": "check, test"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "Mình đi thứ bảy ____ chủ nhật.",
+   "answer": "hoặc",
+   "en": "We'll go Saturday or Sunday.",
+   "gloss": "or (in statements)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "Phim ____ bắt đầu.",
+   "answer": "sắp",
+   "en": "The film is about to start.",
+   "gloss": "about to, soon"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "Anh ____ cửa sổ giúp tôi.",
+   "answer": "mở",
+   "en": "Could you open the window?",
+   "gloss": "open; turn on"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "Tàu ____ ở ga này bao lâu?",
+   "answer": "dừng",
+   "en": "How long does the train stop here?",
+   "gloss": "stop"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "Tôi ____ tiền cho anh nhé.",
+   "answer": "chuyển",
+   "en": "I'll transfer you the money.",
+   "gloss": "move, transfer"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Anh ____ gì?",
+   "answer": "uống",
+   "en": "What will you have to drink?",
+   "gloss": "drink"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "Anh làm ____ chưa?",
+   "answer": "xong",
+   "en": "Are you done?",
+   "gloss": "finish; done"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "Tôi đợi anh ở ____ nhà.",
+   "answer": "dưới",
+   "en": "I'll wait for you downstairs.",
+   "gloss": "under, below"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "Anh ____ đi.",
+   "answer": "chọn",
+   "en": "You choose.",
+   "gloss": "choose"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "Cho ____ đường thôi.",
+   "answer": "ít",
+   "en": "Just a little sugar, please.",
+   "gloss": "few, little; less"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "Anh ____ quá!",
+   "answer": "cao",
+   "en": "You're so tall!",
+   "gloss": "tall, high"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "Anh ăn ____ món này đi.",
+   "answer": "thử",
+   "en": "Try this dish.",
+   "gloss": "try"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "Anh ấy ____ được nhiều tiền.",
+   "answer": "kiếm",
+   "en": "He earns a lot of money.",
+   "gloss": "look for; earn"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "Cô ấy có đôi ____ đẹp.",
+   "answer": "mắt",
+   "en": "She has beautiful eyes.",
+   "gloss": "eye"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "Tắc đường làm tôi phát ____.",
+   "answer": "điên",
+   "en": "Traffic jams drive me crazy.",
+   "gloss": "crazy"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Đây là ____ của anh.",
+   "answer": "phần",
+   "en": "This is your share.",
+   "gloss": "part, portion"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Anh sống với ____ à?",
+   "answer": "gia đình",
+   "en": "Do you live with your family?",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "Anh thích ____ nào?",
+   "answer": "loại",
+   "en": "Which kind do you like?",
+   "gloss": "kind, type"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "Cà phê này ____ quá.",
+   "answer": "mạnh",
+   "en": "This coffee is really strong.",
+   "gloss": "strong"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "Gần đây có hiệu ____ không?",
+   "answer": "thuốc",
+   "en": "Is there a pharmacy nearby?",
+   "gloss": "medicine; cigarette"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "Thế thì ____ quá!",
+   "answer": "tuyệt",
+   "en": "That's great!",
+   "gloss": "great, excellent"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "Tôi cần gặp ____.",
+   "answer": "bác sĩ",
+   "en": "I need to see a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "Anh ____ đúng.",
+   "answer": "hoàn toàn",
+   "en": "You're completely right.",
+   "gloss": "completely"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "Món này ____ nấu lắm.",
+   "answer": "dễ",
+   "en": "This dish is easy to make.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "Rẽ ____ ở ngã tư.",
+   "answer": "trái",
+   "en": "Turn left at the intersection.",
+   "gloss": "left; fruit (south; north quả)"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "Đây là ____ tôi.",
+   "answer": "vợ",
+   "en": "This is my wife.",
+   "gloss": "wife"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "Ga ở ____ nào?",
+   "answer": "phía",
+   "en": "Which way is the station?",
+   "gloss": "side, direction"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "Dạo này ____ thế nào?",
+   "answer": "công việc",
+   "en": "How's work these days?",
+   "gloss": "work, job"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "Anh thấy ____ ở đây thế nào?",
+   "answer": "cuộc sống",
+   "en": "How do you find life here?",
+   "gloss": "life (daily living)"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "Hôm nay không ____ lắm.",
+   "answer": "tệ",
+   "en": "Today wasn't too bad.",
+   "gloss": "bad, terrible"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "Tôi muốn mua một ____ xoài.",
+   "answer": "quả",
+   "en": "I'd like to buy a mango.",
+   "gloss": "fruit (north); classifier for round things"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "Tôi bị ____ bụng.",
+   "answer": "đau",
+   "en": "I have a stomachache.",
+   "gloss": "hurt, sore, painful"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "Năm ____ nữa tôi đến.",
+   "answer": "phút",
+   "en": "I'll be there in five minutes.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "Tôi nói ____ à?",
+   "answer": "sai",
+   "en": "Did I say it wrong?",
+   "gloss": "wrong"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "Tôi ____ cho anh.",
+   "answer": "mừng",
+   "en": "I'm happy for you.",
+   "gloss": "glad"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "Tôi sẽ ____ năm sau.",
+   "answer": "trở lại",
+   "en": "I'll come back next year.",
+   "gloss": "come back, return"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "Thời tiết ____ thế nào?",
+   "answer": "hôm nay",
+   "en": "What's the weather like today?",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "Chuyện này ____ lạ thật.",
+   "answer": "kỳ",
+   "en": "This is really strange.",
+   "gloss": "strange (kỳ lạ); period, term"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "Tôi ____ mất tên anh.",
+   "answer": "quên",
+   "en": "I forgot your name.",
+   "gloss": "forget"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "Anh ____ chưa?",
+   "answer": "quyết định",
+   "en": "Have you decided?",
+   "gloss": "decide; decision"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "Hôm nay tôi ____ mệt.",
+   "answer": "hơi",
+   "en": "I'm a bit tired today.",
+   "gloss": "a bit, slightly; steam"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "Tôi ở Hà Nội một ____.",
+   "answer": "tuần",
+   "en": "I'm in Hanoi for a week.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "Đây là ____ tôi.",
+   "answer": "con gái",
+   "en": "This is my daughter.",
+   "gloss": "daughter; girl"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "Anh ____ thế nào?",
+   "answer": "cảm thấy",
+   "en": "How do you feel?",
+   "gloss": "feel"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "Tôi đi bộ nhiều nên đau ____.",
+   "answer": "chân",
+   "en": "I walked a lot, so my feet hurt.",
+   "gloss": "leg, foot"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "Anh ____ chưa?",
+   "answer": "sẵn sàng",
+   "en": "Are you ready?",
+   "gloss": "ready"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "Tôi muốn ____ cái này.",
+   "answer": "mua",
+   "en": "I want to buy this.",
+   "gloss": "buy"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "Tôi thích đi ____ đêm.",
+   "answer": "tàu",
+   "en": "I like taking the night train.",
+   "gloss": "train; ship"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "Xe buýt đến ____!",
+   "answer": "kìa",
+   "en": "There's the bus!",
+   "gloss": "look, over there (pointing)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "Tôi uống cà phê ____ sáng.",
+   "answer": "mỗi",
+   "en": "I drink coffee every morning.",
+   "gloss": "each, every"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "Tôi có hẹn vào ____ chiều.",
+   "answer": "buổi",
+   "en": "I have an appointment in the afternoon.",
+   "gloss": "session; part of the day"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "Tôi thích ____ hát này.",
+   "answer": "bài",
+   "en": "I like this song.",
+   "gloss": "lesson; classifier for songs, articles"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "Tôi đã ____ phòng rồi.",
+   "answer": "đặt",
+   "en": "I've already booked a room.",
+   "gloss": "book, order; put"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "Anh ____ không?",
+   "answer": "chắc chắn",
+   "en": "Are you sure?",
+   "gloss": "surely, certain"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "Tôi đến Việt Nam ____ trước.",
+   "answer": "tháng",
+   "en": "I came to Vietnam last month.",
+   "gloss": "month"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "Tôi ăn không ____ nữa.",
+   "answer": "nổi",
+   "en": "I can't eat any more.",
+   "gloss": "manage to (after a verb); float"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "Tôi gửi ____ cho anh rồi.",
+   "answer": "thư",
+   "en": "I sent you the letter.",
+   "gloss": "letter, mail"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "Hôm nay anh ____ đẹp quá.",
+   "answer": "mặc",
+   "en": "You look sharp today.",
+   "gloss": "wear (clothes)"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "Anh nói ____ lên được không?",
+   "answer": "to",
+   "en": "Could you speak up?",
+   "gloss": "big; loud"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "Tôi muốn mua một ____ giày.",
+   "answer": "đôi",
+   "en": "I'd like to buy a pair of shoes.",
+   "gloss": "pair; couple"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Chuyện đó ____ tôi buồn.",
+   "answer": "khiến",
+   "en": "That made me sad.",
+   "gloss": "make, cause"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "Tôi ở nhà ____ trời mưa.",
+   "answer": "bởi vì",
+   "en": "I stayed home because it rained.",
+   "gloss": "because"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "Anh ngồi ____ một chút.",
+   "answer": "yên",
+   "en": "Sit still for a moment.",
+   "gloss": "quiet, still"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "Anh bao nhiêu ____?",
+   "answer": "tuổi",
+   "en": "How old are you?",
+   "gloss": "age, years old"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "Anh ____ tôi đi được không?",
+   "answer": "dẫn",
+   "en": "Could you take me there?",
+   "gloss": "lead, take (someone)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "Món ____ này ngon quá.",
+   "answer": "cá",
+   "en": "This fish dish is so good.",
+   "gloss": "fish"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "Anh ____ chỉ đường giúp tôi.",
+   "answer": "làm ơn",
+   "en": "Could you please show me the way?",
+   "gloss": "please (asking a favor)"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "Đây là lần ____ tôi ăn phở.",
+   "answer": "đầu tiên",
+   "en": "This is my first time eating pho.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "Để tôi đi ____.",
+   "answer": "thay",
+   "en": "Let me go instead.",
+   "gloss": "replace; instead of"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "Tôi muốn ____ tiền.",
+   "answer": "đổi",
+   "en": "I want to exchange money.",
+   "gloss": "change, exchange (money)"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "Tôi đang đọc một cuốn ____ hay.",
+   "answer": "sách",
+   "en": "I'm reading a good book.",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "Cho tôi một ____ hai người.",
+   "answer": "bàn",
+   "en": "A table for two, please.",
+   "gloss": "table, desk"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "Anh đi ____ lên!",
+   "answer": "mau",
+   "en": "Hurry up!",
+   "gloss": "quick (mau lên = hurry up)"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Nhà anh có nuôi ____ không?",
+   "answer": "chó",
+   "en": "Do you have a dog?",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "Cháu ____ bác mạnh khỏe.",
+   "answer": "chúc",
+   "en": "I wish you good health (to an elder).",
+   "gloss": "wish"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "Tôi làm cho một ____ Mỹ.",
+   "answer": "công ty",
+   "en": "I work for an American company.",
+   "gloss": "company"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "Được chứ, ____ rồi.",
+   "answer": "tất nhiên",
+   "en": "Sure, of course.",
+   "gloss": "of course"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "Nên ____ giờ cao điểm.",
+   "answer": "tránh",
+   "en": "Better to avoid rush hour.",
+   "gloss": "avoid; get out of the way"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "Đội nào ____?",
+   "answer": "thắng",
+   "en": "Which team won?",
+   "gloss": "win"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "Tôi ____ đến lịch sử Việt Nam.",
+   "answer": "quan tâm",
+   "en": "I'm interested in Vietnamese history.",
+   "gloss": "care about, be interested in"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "Hôm nay trời ____.",
+   "answer": "xấu",
+   "en": "The weather is bad today.",
+   "gloss": "bad; ugly"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "Vé đi Huế ____ tiền?",
+   "answer": "bao nhiêu",
+   "en": "How much is a ticket to Hue?",
+   "gloss": "how much, how many"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "Tôi ở ____ Phố Cổ.",
+   "answer": "khu",
+   "en": "I'm staying in the Old Quarter.",
+   "gloss": "area, zone"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "Cái ____ này bao nhiêu?",
+   "answer": "áo",
+   "en": "How much is this shirt?",
+   "gloss": "shirt, top, jacket"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "Anh cứ ____ đi.",
+   "answer": "tiếp tục",
+   "en": "Go ahead, carry on.",
+   "gloss": "continue, keep going"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "Ngồi dưới gốc ____ cho mát.",
+   "answer": "cây",
+   "en": "Sit under the tree to keep cool.",
+   "gloss": "tree, plant; classifier for long things"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "Anh gọi vào ____ tôi nhé.",
+   "answer": "máy",
+   "en": "Call my phone.",
+   "gloss": "machine; phone (casual)"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "Tôi phải hỏi ____ đã.",
+   "answer": "sếp",
+   "en": "I need to ask my boss first.",
+   "gloss": "boss"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "Tôi quên ____ ở nhà.",
+   "answer": "điện thoại",
+   "en": "I left my phone at home.",
+   "gloss": "telephone, phone"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "Tiếng Anh của anh ____ tốt.",
+   "answer": "khá",
+   "en": "Your English is quite good.",
+   "gloss": "fairly, quite"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "Tôi bị đau ____.",
+   "answer": "cổ",
+   "en": "My neck hurts.",
+   "gloss": "neck; old, ancient"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "Tôi ____ dậy lúc sáu giờ.",
+   "answer": "thường",
+   "en": "I usually get up at six.",
+   "gloss": "usually, often"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "Ở đây có ____ sim không?",
+   "answer": "bán",
+   "en": "Do you sell SIM cards here?",
+   "gloss": "sell"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "Tôi không biết ____.",
+   "answer": "lý do",
+   "en": "I don't know the reason.",
+   "gloss": "reason"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "Anh ____ xem!",
+   "answer": "đoán",
+   "en": "Guess!",
+   "gloss": "guess"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "Cái áo này ____ với anh.",
+   "answer": "hợp",
+   "en": "This shirt suits you.",
+   "gloss": "suit, match (hợp với = go well with)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Tôi ____ anh một cốc bia.",
+   "answer": "mời",
+   "en": "Let me buy you a beer.",
+   "gloss": "invite; please (have, come in)"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "Mấy giờ tàu ____ ga?",
+   "answer": "rời",
+   "en": "What time does the train leave?",
+   "gloss": "leave"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "Tôi ____ sẽ quay lại.",
+   "answer": "hứa",
+   "en": "I promise I'll come back.",
+   "gloss": "promise"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "Chúc anh ngủ ____.",
+   "answer": "ngon",
+   "en": "Sleep well.",
+   "gloss": "delicious, tasty; (sleep) well"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "Nhớ ____ mũ bảo hiểm nhé.",
+   "answer": "đội",
+   "en": "Remember to wear your helmet.",
+   "gloss": "wear (on the head); team"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "Mai tôi phải dậy ____.",
+   "answer": "sớm",
+   "en": "I have to get up early tomorrow.",
+   "gloss": "early, soon"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "Khách sạn ____ ở đâu?",
+   "answer": "nằm",
+   "en": "Where is the hotel?",
+   "gloss": "lie (down); be located"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "Đó là ____.",
+   "answer": "sự thật",
+   "en": "That's the truth.",
+   "gloss": "truth"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "Tôi ____ tiếng Việt chưa tốt.",
+   "answer": "viết",
+   "en": "My written Vietnamese isn't good yet.",
+   "gloss": "write"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "Tôi ____ với anh.",
+   "answer": "đồng ý",
+   "en": "I agree with you.",
+   "gloss": "agree"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "Món này ____!",
+   "answer": "tuyệt vời",
+   "en": "This dish is amazing!",
+   "gloss": "wonderful, amazing"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "Anh có ____ gì chưa?",
+   "answer": "kế hoạch",
+   "en": "Do you have any plans yet?",
+   "gloss": "plan"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "Tôi ____ mai trời đẹp.",
+   "answer": "hy vọng",
+   "en": "I hope it's nice tomorrow.",
+   "gloss": "hope (also spelled hi vọng)"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "Dạo này anh ____ không?",
+   "answer": "khỏe",
+   "en": "How have you been lately?",
+   "gloss": "healthy, well, strong"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "Anh ngồi ở ____ nhé.",
+   "answer": "giữa",
+   "en": "You sit in the middle.",
+   "gloss": "between; middle"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "Mình ____ một chút nhé.",
+   "answer": "nghỉ",
+   "en": "Let's take a short break.",
+   "gloss": "rest; take time off"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "Mấy giờ anh ____?",
+   "answer": "dậy",
+   "en": "What time do you get up?",
+   "gloss": "get up, wake up"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "Đi xe máy có ____ không?",
+   "answer": "an toàn",
+   "en": "Is riding a motorbike safe?",
+   "gloss": "safe"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "Anh nói tiếng Việt ____ quá!",
+   "answer": "giỏi",
+   "en": "Your Vietnamese is so good!",
+   "gloss": "good at, skilled"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "Đi ____ này đúng không?",
+   "answer": "hướng",
+   "en": "Is this the right way?",
+   "gloss": "direction"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "Ông ấy bị đau ____.",
+   "answer": "tim",
+   "en": "He has heart trouble.",
+   "gloss": "heart (the organ)"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "Đây là lần ____.",
+   "answer": "cuối cùng",
+   "en": "This is the last time.",
+   "gloss": "last; finally"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "Anh ____ giúp tôi cái này.",
+   "answer": "đọc",
+   "en": "Could you read this for me?",
+   "gloss": "read"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "Anh thích xem ____ gì?",
+   "answer": "phim",
+   "en": "What kind of movies do you like?",
+   "gloss": "film, movie"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "Tôi thích ____ này.",
+   "answer": "kiểu",
+   "en": "I like this style.",
+   "gloss": "style, kind"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "Tôi đi Huế ____.",
+   "answer": "ngày mai",
+   "en": "I'm going to Hue tomorrow.",
+   "gloss": "tomorrow (often just mai)"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "Sao anh ____?",
+   "answer": "cười",
+   "en": "Why are you laughing?",
+   "gloss": "laugh, smile"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "Cẩn thận, ____ chậm thôi.",
+   "answer": "bước",
+   "en": "Careful, step slowly.",
+   "gloss": "step"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "Tôi không uống ____.",
+   "answer": "rượu",
+   "en": "I don't drink alcohol.",
+   "gloss": "alcohol, liquor"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "Ở đây ____ cũng đi xe máy.",
+   "answer": "phụ nữ",
+   "en": "Women ride motorbikes here too.",
+   "gloss": "woman, women"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "Anh có ____ không?",
+   "answer": "con trai",
+   "en": "Do you have a son?",
+   "gloss": "son; boy"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "Món này ____ quá.",
+   "answer": "lạ",
+   "en": "This dish is so unusual.",
+   "gloss": "strange; unfamiliar"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "Bưu điện ____ cửa rồi.",
+   "answer": "đóng",
+   "en": "The post office is closed.",
+   "gloss": "close, shut"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "Đi đêm có ____ không?",
+   "answer": "nguy hiểm",
+   "en": "Is it dangerous to go out at night?",
+   "gloss": "dangerous"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "Tôi mua ____ cho mẹ.",
+   "answer": "hoa",
+   "en": "I bought flowers for my mom.",
+   "gloss": "flower"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "Tôi thấy mình ____ quá.",
+   "answer": "ngốc",
+   "en": "I feel so silly.",
+   "gloss": "silly, foolish"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "Anh nói rất ____.",
+   "answer": "chính xác",
+   "en": "You're exactly right.",
+   "gloss": "exact, accurate; exactly"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "Ăn ____ nhiều càng thích.",
+   "answer": "càng",
+   "en": "The more I eat, the more I like it.",
+   "gloss": "the more (càng... càng)"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "Hôm nay quán đông ____.",
+   "answer": "khách",
+   "en": "The place is busy today.",
+   "gloss": "guest, customer"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "Mấy giờ buổi họp ____?",
+   "answer": "kết thúc",
+   "en": "What time does the meeting end?",
+   "gloss": "end, finish"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "Tôi thấy mình ____ rồi.",
+   "answer": "già",
+   "en": "I feel old.",
+   "gloss": "old (of people)"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "Tôi gọi điện cho ____ mỗi tuần.",
+   "answer": "bố mẹ",
+   "en": "I call my parents every week.",
+   "gloss": "parents"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "Năm mươi nghìn ____ một bát.",
+   "answer": "đồng",
+   "en": "Fifty thousand dong a bowl.",
+   "gloss": "dong (Vietnamese money); copper"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "Hôm nay có món gì ____?",
+   "answer": "đặc biệt",
+   "en": "What's special today?",
+   "gloss": "special; especially"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "Tôi ____ gặp lại anh.",
+   "answer": "mong",
+   "en": "I hope to see you again.",
+   "gloss": "hope, look forward to"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "Anh ____ địa chỉ cho tôi nhé.",
+   "answer": "gửi",
+   "en": "Send me the address.",
+   "gloss": "send"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "Anh ____ lại được không?",
+   "answer": "giải thích",
+   "en": "Could you explain it again?",
+   "gloss": "explain"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "Anh ____ đã.",
+   "answer": "bình tĩnh",
+   "en": "Calm down first.",
+   "gloss": "calm"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "Anh ____ à?",
+   "answer": "đùa",
+   "en": "Are you kidding?",
+   "gloss": "joke, kid"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "Tôi có ____ lúc ba giờ.",
+   "answer": "hẹn",
+   "en": "I have an appointment at three.",
+   "gloss": "make a date; appointment"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "Tôi đang ____ đi.",
+   "answer": "chuẩn bị",
+   "en": "I'm getting ready to go.",
+   "gloss": "prepare, get ready"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "Anh biết ____ không?",
+   "answer": "nhảy",
+   "en": "Can you dance?",
+   "gloss": "jump; dance"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Anh đi ____ nhé.",
+   "answer": "cẩn thận",
+   "en": "Take care on the way.",
+   "gloss": "careful"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "Anh ____ cửa chưa?",
+   "answer": "khóa",
+   "en": "Did you lock the door?",
+   "gloss": "lock; course"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "Đi mất ____ mười phút.",
+   "answer": "khoảng",
+   "en": "It takes about ten minutes.",
+   "gloss": "about, around"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "Tôi học với một ____ ở Hà Nội.",
+   "answer": "thầy",
+   "en": "I study with a teacher in Hanoi.",
+   "gloss": "teacher (male); master"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "Xe buýt ____ người.",
+   "answer": "đầy",
+   "en": "The bus is packed.",
+   "gloss": "full"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "Anh gọi ____ chưa?",
+   "answer": "món",
+   "en": "Have you ordered yet?",
+   "gloss": "dish (of food)"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "Mấy giờ ____ cất cánh?",
+   "answer": "máy bay",
+   "en": "What time does the plane take off?",
+   "gloss": "airplane"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "Anh ấy chưa ____ tin nhắn.",
+   "answer": "trả lời",
+   "en": "He hasn't replied to the message.",
+   "gloss": "answer, reply"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "Chúc hai bạn ____.",
+   "answer": "hạnh phúc",
+   "en": "Wishing you both happiness.",
+   "gloss": "happy; happiness"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "Tôi ngủ ____ cả ngày.",
+   "answer": "suốt",
+   "en": "I slept all day.",
+   "gloss": "all through, the whole time"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "Đây là ____ tốt.",
+   "answer": "cơ hội",
+   "en": "This is a good opportunity.",
+   "gloss": "chance, opportunity"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Ông ấy là một người ____ tốt.",
+   "answer": "đàn ông",
+   "en": "He's a good man.",
+   "gloss": "man, men"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "Chị ấy đi với ____.",
+   "answer": "chồng",
+   "en": "She went with her husband.",
+   "gloss": "husband"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "Chợ ____ quá.",
+   "answer": "đông",
+   "en": "The market is so crowded.",
+   "gloss": "crowded; east; winter"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "Anh ấy ____ không ở nhà.",
+   "answer": "hình như",
+   "en": "He doesn't seem to be home.",
+   "gloss": "it seems, apparently"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "Thật là ____ quá.",
+   "answer": "tiếc",
+   "en": "What a shame.",
+   "gloss": "regret; be a pity"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "Tôi muốn ____ thời gian cho gia đình.",
+   "answer": "dành",
+   "en": "I want to spend time with family.",
+   "gloss": "spend (time); set aside"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "Cảm ơn anh vì ____ tối.",
+   "answer": "bữa",
+   "en": "Thanks for dinner.",
+   "gloss": "meal"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "Tôi không biết ____ ô tô.",
+   "answer": "lái",
+   "en": "I can't drive a car.",
+   "gloss": "drive"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "Tôi ____ biết nữa.",
+   "answer": "chả",
+   "en": "I have no idea.",
+   "gloss": "not (casual, north); grilled pork"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "Anh ấy là bạn ____ của tôi.",
+   "answer": "thân",
+   "en": "He's my best friend.",
+   "gloss": "close (friends); body"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "Phòng này một ____ một đêm.",
+   "answer": "triệu",
+   "en": "This room is a million dong a night.",
+   "gloss": "million"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "Kế hoạch ____ rồi.",
+   "answer": "thay đổi",
+   "en": "The plan has changed.",
+   "gloss": "change"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "Anh thích ____ gì?",
+   "answer": "màu",
+   "en": "What color do you like?",
+   "gloss": "color"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "Sao trông anh ____ thế?",
+   "answer": "buồn",
+   "en": "Why do you look so sad?",
+   "gloss": "sad; (buồn ngủ) sleepy"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "Tôi thấy ____ hơn rồi.",
+   "answer": "đỡ",
+   "en": "I feel better now.",
+   "gloss": "feel better; help with"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "Mình đi ____ nhé!",
+   "answer": "biển",
+   "en": "Let's go to the beach!",
+   "gloss": "sea; sign"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "Đường còn ____ lắm.",
+   "answer": "dài",
+   "en": "There's still a long way to go.",
+   "gloss": "long"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "Sao anh ____ thế?",
+   "answer": "im",
+   "en": "Why are you so quiet?",
+   "gloss": "silent, quiet"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "Anh biết lái ____ không?",
+   "answer": "xe máy",
+   "en": "Can you ride a motorbike?",
+   "gloss": "motorbike, scooter"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "Có quán ăn nào ____ đây không?",
+   "answer": "quanh",
+   "en": "Are there any places to eat around here?",
+   "gloss": "around"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "Tôi muốn phòng ____.",
+   "answer": "riêng",
+   "en": "I'd like a private room.",
+   "gloss": "own, private, separate"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "Anh ấy ____ cô ấy.",
+   "answer": "hôn",
+   "en": "He kissed her.",
+   "gloss": "kiss"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "Đi ____ rồi rẽ phải.",
+   "answer": "thẳng",
+   "en": "Go straight, then turn right.",
+   "gloss": "straight"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "Anh ____ theo ô nhé.",
+   "answer": "đem",
+   "en": "Take an umbrella with you.",
+   "gloss": "bring, take"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "Tôi sẽ ____ học thêm.",
+   "answer": "cố gắng",
+   "en": "I'll try to study more.",
+   "gloss": "try hard, do your best"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "Chúc anh ____!",
+   "answer": "may mắn",
+   "en": "Good luck!",
+   "gloss": "lucky; luck"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "Hôm nay ____ thôi.",
+   "answer": "bình thường",
+   "en": "Today was just normal.",
+   "gloss": "normal, ordinary; usually"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "Anh ____ giúp tôi cái túi.",
+   "answer": "cầm",
+   "en": "Could you hold my bag?",
+   "gloss": "hold"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "Tối qua tôi ____ thấy anh.",
+   "answer": "mơ",
+   "en": "I dreamed about you last night.",
+   "gloss": "dream"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "Tôi ____ trời mưa.",
+   "answer": "ghét",
+   "en": "I hate rainy weather.",
+   "gloss": "hate, dislike"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "Tôi chưa ____ ăn cay.",
+   "answer": "quen",
+   "en": "I'm not used to spicy food yet.",
+   "gloss": "know (someone); be used to"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "Anh ____ tôi câu này nhé.",
+   "answer": "dạy",
+   "en": "Teach me this phrase.",
+   "gloss": "teach"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "Anh có ____ gì không?",
+   "answer": "yêu cầu",
+   "en": "Do you have any requests?",
+   "gloss": "request, require; a request"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "Bài hát này nói về ____.",
+   "answer": "tình yêu",
+   "en": "This song is about love.",
+   "gloss": "love (romantic)"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "Còn ____ một người.",
+   "answer": "thiếu",
+   "en": "We're still one person short.",
+   "gloss": "lack, be short"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "Anh ____ đôi giúp tôi.",
+   "answer": "cắt",
+   "en": "Could you cut it in half?",
+   "gloss": "cut"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "Anh ấy ____ không chào tôi.",
+   "answer": "thậm chí",
+   "en": "He didn't even say hello to me.",
+   "gloss": "even"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "Tôi gặp anh ấy ____.",
+   "answer": "hôm qua",
+   "en": "I met him yesterday.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "Mình ____ đôi nhé.",
+   "answer": "chia",
+   "en": "Let's split it.",
+   "gloss": "divide, share"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "Cái áo ____ kia đẹp quá.",
+   "answer": "vàng",
+   "en": "That yellow shirt is so nice.",
+   "gloss": "yellow; gold"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "Tôi là ____ văn phòng.",
+   "answer": "nhân viên",
+   "en": "I'm an office worker.",
+   "gloss": "employee, staff"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "Anh ____ vợ chưa?",
+   "answer": "cưới",
+   "en": "Are you married?",
+   "gloss": "marry; wedding"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "Điện thoại này ____ rồi.",
+   "answer": "cũ",
+   "en": "This phone is old.",
+   "gloss": "old (of things)"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "Anh ____ lại giúp tôi.",
+   "answer": "ghi",
+   "en": "Could you write it down for me?",
+   "gloss": "write down, note; score"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "Cho tôi một cà phê ____.",
+   "answer": "đen",
+   "en": "A black coffee, please.",
+   "gloss": "black"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "Cho tôi một ____ nước.",
+   "answer": "ly",
+   "en": "A glass of water, please.",
+   "gloss": "glass (south; north cốc)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "Anh có quen ____ kia không?",
+   "answer": "cô gái",
+   "en": "Do you know that girl?",
+   "gloss": "girl, young woman"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "Tối nay có ____ ở nhà tôi.",
+   "answer": "tiệc",
+   "en": "There's a party at my place tonight.",
+   "gloss": "party"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "Tôi không ____ ăn món đó.",
+   "answer": "dám",
+   "en": "I don't dare eat that dish.",
+   "gloss": "dare"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "Anh ở đây ____?",
+   "answer": "bao lâu",
+   "en": "How long are you here for?",
+   "gloss": "how long"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "Anh ____ lại được không?",
+   "answer": "nhắc",
+   "en": "Could you repeat that?",
+   "gloss": "remind; repeat"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "Tôi bị đau ____.",
+   "answer": "tai",
+   "en": "My ear hurts.",
+   "gloss": "ear"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "Tôi thích ____ này.",
+   "answer": "thành phố",
+   "en": "I like this city.",
+   "gloss": "city"
+  }
+ ]
+}

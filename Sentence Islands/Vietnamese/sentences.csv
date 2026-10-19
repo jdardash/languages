@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hello! (to a man your age or a bit older),Chào anh!,,0,,0,SEED
+2,greetings,Hello! (to someone older than your parents),Cháu chào bác ạ.,,0,,0,SEED
+3,greetings,How are you? (to a woman a bit older),Chị khỏe không?,,0,,0,ASK
+4,greetings,"I'm fine, thanks. And you?","Tôi khỏe, cảm ơn chị. Còn chị?",,0,,0,SEED
+5,greetings,Nice to meet you.,Rất vui được gặp anh.,,0,,0,SEED
+6,greetings,What's your name? (to a woman a bit older),Chị tên là gì?,,0,,0,ASK
+7,greetings,Have you eaten yet? (a friendly greeting),Anh ăn cơm chưa?,,0,,0,SEED
+8,greetings,Long time no see!,Lâu lắm rồi không gặp anh!,,0,,0,SEED
+9,greetings,How have you been lately?,Dạo này anh thế nào?,,0,,0,ASK
+10,greetings,"Goodbye, see you again!","Tạm biệt, hẹn gặp lại!",,0,,0,SEED
+11,learning,"Sorry, could you speak a bit more slowly?","Xin lỗi, anh nói chậm một chút được không?",,0,,0,SEED
+12,learning,Could you say that again?,Anh nói lại được không?,,0,,0,SEED
+13,learning,"What does ""nhậu"" mean?","""Nhậu"" nghĩa là gì?",,0,,0,ASK
+14,learning,"How do you say ""spoon"" in Vietnamese?","""Spoon"" tiếng Việt là gì?",,0,,0,ASK
+15,learning,I'm learning Vietnamese.,Tôi đang học tiếng Việt.,,0,,0,SEED
+16,learning,I'm learning so I can talk with you.,Tôi học để có thể nói chuyện với anh.,,0,,0,SEED
+17,learning,Please correct me if I get it wrong.,"Nếu tôi nói sai, anh sửa giúp tôi nhé.",,0,,0,SEED
+18,learning,I only understand a little.,Tôi chỉ hiểu một chút thôi.,,0,,0,SEED
+19,learning,"Sorry, I don't understand.","Xin lỗi, tôi không hiểu.",,0,,0,SEED
+20,learning,How do you write that word?,Từ đó viết thế nào?,,0,,0,ASK
+21,about-me,I'm American.,Tôi là người Mỹ.,,0,,0,SEED
+22,about-me,This is my first time in Vietnam.,Đây là lần đầu tôi đến Việt Nam.,,0,,0,SEED
+23,about-me,I'm not married yet.,Tôi chưa lập gia đình.,,0,,0,SEED
+24,about-me,I have one younger sister.,Tôi có một em gái.,,0,,0,SEED
+25,about-me,I live alone.,Tôi sống một mình.,,0,,0,SEED
+26,about-me,In my free time I like to cook.,"Lúc rảnh, tôi thích nấu ăn.",,0,,0,SEED
+27,about-me,I really love to travel.,Tôi rất thích đi du lịch.,,0,,0,SEED
+28,about-me,Where's your hometown?,Quê anh ở đâu?,,0,,0,ASK
+29,about-me,How many brothers and sisters do you have?,Anh có mấy anh chị em?,,0,,0,ASK
+30,about-me,What do you usually do in your free time?,Lúc rảnh anh thường làm gì?,,0,,0,ASK
+31,food,"A bowl of beef pho, please.",Cho tôi một bát phở bò.,,0,,0,SEED
+32,food,"Just a little spicy, please.",Cho tôi ít cay thôi nhé.,,0,,0,SEED
+33,food,What's good here?,Ở đây có món gì ngon?,,0,,0,ASK
+34,food,This is delicious!,Món này ngon quá!,,0,,0,SEED
+35,food,I'm allergic to peanuts.,Tôi bị dị ứng lạc.,,0,,0,SEED
+36,food,"The check, please. (to a young server)","Em ơi, tính tiền nhé.",,0,,0,SEED
+37,food,What do people in Hanoi eat for breakfast?,Người Hà Nội thường ăn sáng gì?,,0,,0,ASK
+38,food,"I'm full, thank you.","Tôi no rồi, cảm ơn anh.",,0,,0,SEED
+39,food,What's your favorite dish?,Anh thích món gì nhất?,,0,,0,ASK
+40,food,How do you make this dish?,Món này nấu thế nào?,,0,,0,ASK
+41,directions,"Excuse me, where's the restroom?","Xin lỗi, nhà vệ sinh ở đâu?",,0,,0,SEED
+42,directions,Which way to Hoan Kiem Lake?,Đến hồ Hoàn Kiếm đi đường nào?,,0,,0,SEED
+43,directions,Is it far from here?,Từ đây có xa không?,,0,,0,SEED
+44,directions,"Go straight, then turn left.","Đi thẳng, rồi rẽ trái.",,0,,0,SEED
+45,directions,It's just on the right.,Nó ở ngay bên tay phải.,,0,,0,SEED
+46,directions,Can I walk there?,Đi bộ đến đó được không?,,0,,0,SEED
+47,directions,Please take me to this address.,Anh chở tôi đến địa chỉ này nhé.,,0,,0,SEED
+48,directions,"Let me off here, please.",Anh cho tôi xuống đây nhé.,,0,,0,SEED
+49,directions,I'm lost.,Tôi bị lạc đường rồi.,,0,,0,SEED
+50,directions,Is there anywhere nice to visit around here?,Quanh đây có chỗ nào đẹp không?,,0,,0,ASK
+51,shopping,How much is this?,Cái này bao nhiêu tiền?,,0,,0,SEED
+52,shopping,That's too expensive! (to a woman vendor),"Đắt quá, chị ơi!",,0,,0,SEED
+53,shopping,Could you give me a little discount?,Chị bớt cho em một chút được không?,,0,,0,SEED
+54,shopping,Can I try it on?,Tôi mặc thử được không?,,0,,0,SEED
+55,shopping,Do you have a bigger size?,Có cỡ to hơn không?,,0,,0,SEED
+56,shopping,"I'm just looking, thanks.","Tôi chỉ xem thôi, cảm ơn.",,0,,0,SEED
+57,shopping,I'll take this one.,Tôi lấy cái này.,,0,,0,SEED
+58,shopping,Can I pay by card?,Tôi trả bằng thẻ được không?,,0,,0,SEED
+59,shopping,Where's a good place to buy souvenirs?,Mua quà lưu niệm ở đâu thì tốt?,,0,,0,ASK
+60,shopping,Which one do you think looks nicer?,Anh thấy cái nào đẹp hơn?,,0,,0,ASK
+61,time,What time is it?,Mấy giờ rồi?,,0,,0,SEED
+62,time,It's half past three.,Ba giờ rưỡi rồi.,,0,,0,SEED
+63,time,What day is it today?,Hôm nay là thứ mấy?,,0,,0,SEED
+64,time,See you tomorrow morning.,Sáng mai gặp nhau nhé.,,0,,0,SEED
+65,time,What time does it open?,Mấy giờ mở cửa?,,0,,0,SEED
+66,time,Sorry I'm late.,"Xin lỗi, tôi đến muộn.",,0,,0,SEED
+67,time,I'm free this weekend.,Cuối tuần này tôi rảnh.,,0,,0,SEED
+68,time,How long does it take to get there?,Đi mất bao lâu?,,0,,0,SEED
+69,time,When are you free?,Khi nào anh rảnh?,,0,,0,ASK
+70,time,How long have you lived in Hanoi?,Anh sống ở Hà Nội bao lâu rồi?,,0,,0,ASK
+71,plans,What are you doing tonight?,Tối nay anh làm gì?,,0,,0,ASK
+72,plans,Let's go get coffee.,Mình đi uống cà phê đi.,,0,,0,SEED
+73,plans,Are you free tomorrow?,Mai anh có rảnh không?,,0,,0,SEED
+74,plans,I'm going to Ha Long Bay next week.,Tuần sau tôi đi vịnh Hạ Long.,,0,,0,SEED
+75,plans,Let's meet at seven.,Bảy giờ mình gặp nhau nhé.,,0,,0,SEED
+76,plans,"Sorry, I'm busy that day.","Xin lỗi, hôm đó tôi bận.",,0,,0,SEED
+77,plans,Where shall we meet?,Mình gặp nhau ở đâu?,,0,,0,ASK
+78,plans,I'll call you in a bit.,Lát nữa tôi gọi cho anh.,,0,,0,SEED
+79,plans,What do you want to do this weekend?,Cuối tuần này anh muốn làm gì?,,0,,0,ASK
+80,plans,Maybe next time.,Để lần sau nhé.,,0,,0,SEED
+81,feelings,I'm so tired.,Tôi mệt quá.,,0,,0,SEED
+82,feelings,I'm really happy.,Tôi vui lắm.,,0,,0,SEED
+83,feelings,I'm a bit nervous.,Tôi hơi hồi hộp.,,0,,0,SEED
+84,feelings,I'm hungry.,Tôi đói rồi.,,0,,0,SEED
+85,feelings,I don't feel well.,Tôi thấy trong người không khỏe.,,0,,0,SEED
+86,feelings,Don't worry.,Anh đừng lo.,,0,,0,SEED
+87,feelings,Are you okay?,Anh có sao không?,,0,,0,SEED
+88,feelings,I miss my family.,Tôi nhớ gia đình.,,0,,0,SEED
+89,feelings,How are you feeling today?,Hôm nay anh thấy thế nào?,,0,,0,ASK
+90,feelings,What makes you happiest?,Điều gì làm anh vui nhất?,,0,,0,ASK
+91,work,What do you do for work?,Anh làm nghề gì?,,0,,0,ASK
+92,work,I work in an office.,Tôi làm văn phòng.,,0,,0,SEED
+93,work,I'm an engineer.,Tôi là kỹ sư.,,0,,0,SEED
+94,work,I work from home.,Tôi làm việc ở nhà.,,0,,0,SEED
+95,work,I'm here on a business trip.,Tôi sang đây đi công tác.,,0,,0,SEED
+96,work,What do you like about your job?,Anh thích gì ở công việc của mình?,,0,,0,ASK
+97,work,I start work at nine.,Tôi bắt đầu làm lúc chín giờ.,,0,,0,SEED
+98,work,I have a meeting this afternoon.,Chiều nay tôi có cuộc họp.,,0,,0,SEED
+99,work,I'm looking for a new job.,Tôi đang tìm việc mới.,,0,,0,SEED
+100,work,How long have you worked there?,Anh làm ở đó bao lâu rồi?,,0,,0,ASK
+101,travel,I'd like to book a room for two nights.,Tôi muốn đặt phòng hai đêm.,,0,,0,SEED
+102,travel,Does the room price include breakfast?,Giá phòng có bao gồm bữa sáng không?,,0,,0,SEED
+103,travel,Where can I buy a SIM card?,Mua sim điện thoại ở đâu?,,0,,0,SEED
+104,travel,I'd like to rent a motorbike.,Tôi muốn thuê xe máy.,,0,,0,SEED
+105,travel,What time is the train to Hue?,Mấy giờ có tàu đi Huế?,,0,,0,SEED
+106,travel,"One ticket to Da Nang, please.",Cho tôi một vé đi Đà Nẵng.,,0,,0,SEED
+107,travel,What's the wifi password?,Mật khẩu wifi là gì?,,0,,0,SEED
+108,travel,Where should I go in Vietnam?,Ở Việt Nam tôi nên đi đâu?,,0,,0,ASK
+109,travel,Have you ever been to America?,Anh đã đến Mỹ bao giờ chưa?,,0,,0,ASK
+110,travel,What's the weather like in Da Lat now?,Đà Lạt bây giờ thời tiết thế nào?,,0,,0,ASK
+111,small-talk,What's new?,Có gì mới không?,,0,,0,ASK
+112,small-talk,"It's so hot today, huh?",Hôm nay nóng quá nhỉ.,,0,,0,SEED
+113,small-talk,What did you do last weekend?,Cuối tuần trước bạn làm gì?,,0,,0,ASK
+114,small-talk,Want to go out drinking tonight?,Tối nay đi nhậu không?,,0,,0,SEED
+115,small-talk,Really? I can't believe it!,Thật à? Không thể tin được!,,0,,0,SEED
+116,small-talk,Me too.,Mình cũng thế.,,0,,0,SEED
+117,small-talk,What kind of music do you like?,Bạn thích nghe nhạc gì?,,0,,0,ASK
+118,small-talk,That's so funny!,Buồn cười quá!,,0,,0,SEED
+119,small-talk,I don't know either.,Mình cũng không biết.,,0,,0,SEED
+120,small-talk,Let's hang out again sometime.,Hôm nào lại đi chơi nhé.,,0,,0,SEED

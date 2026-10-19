@@ -1,0 +1,1107 @@
+{
+ "language": "vietnamese",
+ "label": "Vietnamese",
+ "bcp47": "vi-VN",
+ "resources": [
+  {
+   "label": "DLI Vietnamese Basic Course - public domain, Hanoi speech, with audio",
+   "url": "https://www.livelingua.com/course/dli/Vietnamese_Language_Course_-_Basic_Course",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Complete Vietnamese - Healy (Teach Yourself)",
+  "free": "DLI Vietnamese Basic Course (Hanoi)"
+ },
+ "fsiHours": 1760,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello! (to a man your age or a bit older)",
+   "target": "Chào anh!",
+   "topic": "greetings",
+   "audio": "audio/vietnamese/t-1.mp3",
+   "promptAudio": "audio/vietnamese/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Hello! (to someone older than your parents)",
+   "target": "Cháu chào bác ạ.",
+   "topic": "greetings",
+   "audio": "audio/vietnamese/t-2.mp3",
+   "promptAudio": "audio/vietnamese/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "How are you? (to a woman a bit older)",
+   "target": "Chị khỏe không?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/vietnamese/t-3.mp3",
+   "promptAudio": "audio/vietnamese/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "I'm fine, thanks. And you?",
+   "target": "Tôi khỏe, cảm ơn chị. Còn chị?",
+   "topic": "greetings",
+   "audio": "audio/vietnamese/t-4.mp3",
+   "promptAudio": "audio/vietnamese/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Nice to meet you.",
+   "target": "Rất vui được gặp anh.",
+   "topic": "greetings",
+   "audio": "audio/vietnamese/t-5.mp3",
+   "promptAudio": "audio/vietnamese/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "What's your name? (to a woman a bit older)",
+   "target": "Chị tên là gì?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/vietnamese/t-6.mp3",
+   "promptAudio": "audio/vietnamese/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Have you eaten yet? (a friendly greeting)",
+   "target": "Anh ăn cơm chưa?",
+   "topic": "greetings",
+   "audio": "audio/vietnamese/t-7.mp3",
+   "promptAudio": "audio/vietnamese/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Long time no see!",
+   "target": "Lâu lắm rồi không gặp anh!",
+   "topic": "greetings",
+   "audio": "audio/vietnamese/t-8.mp3",
+   "promptAudio": "audio/vietnamese/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "How have you been lately?",
+   "target": "Dạo này anh thế nào?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/vietnamese/t-9.mp3",
+   "promptAudio": "audio/vietnamese/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Goodbye, see you again!",
+   "target": "Tạm biệt, hẹn gặp lại!",
+   "topic": "greetings",
+   "audio": "audio/vietnamese/t-10.mp3",
+   "promptAudio": "audio/vietnamese/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Sorry, could you speak a bit more slowly?",
+   "target": "Xin lỗi, anh nói chậm một chút được không?",
+   "topic": "learning",
+   "audio": "audio/vietnamese/t-11.mp3",
+   "promptAudio": "audio/vietnamese/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that again?",
+   "target": "Anh nói lại được không?",
+   "topic": "learning",
+   "audio": "audio/vietnamese/t-12.mp3",
+   "promptAudio": "audio/vietnamese/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does \"nhậu\" mean?",
+   "target": "\"Nhậu\" nghĩa là gì?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/vietnamese/t-13.mp3",
+   "promptAudio": "audio/vietnamese/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "How do you say \"spoon\" in Vietnamese?",
+   "target": "\"Spoon\" tiếng Việt là gì?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/vietnamese/t-14.mp3",
+   "promptAudio": "audio/vietnamese/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Vietnamese.",
+   "target": "Tôi đang học tiếng Việt.",
+   "topic": "learning",
+   "audio": "audio/vietnamese/t-15.mp3",
+   "promptAudio": "audio/vietnamese/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I'm learning so I can talk with you.",
+   "target": "Tôi học để có thể nói chuyện với anh.",
+   "topic": "learning",
+   "audio": "audio/vietnamese/t-16.mp3",
+   "promptAudio": "audio/vietnamese/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "Please correct me if I get it wrong.",
+   "target": "Nếu tôi nói sai, anh sửa giúp tôi nhé.",
+   "topic": "learning",
+   "audio": "audio/vietnamese/t-17.mp3",
+   "promptAudio": "audio/vietnamese/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I only understand a little.",
+   "target": "Tôi chỉ hiểu một chút thôi.",
+   "topic": "learning",
+   "audio": "audio/vietnamese/t-18.mp3",
+   "promptAudio": "audio/vietnamese/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Sorry, I don't understand.",
+   "target": "Xin lỗi, tôi không hiểu.",
+   "topic": "learning",
+   "audio": "audio/vietnamese/t-19.mp3",
+   "promptAudio": "audio/vietnamese/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "How do you write that word?",
+   "target": "Từ đó viết thế nào?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/vietnamese/t-20.mp3",
+   "promptAudio": "audio/vietnamese/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm American.",
+   "target": "Tôi là người Mỹ.",
+   "topic": "about-me",
+   "audio": "audio/vietnamese/t-21.mp3",
+   "promptAudio": "audio/vietnamese/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "This is my first time in Vietnam.",
+   "target": "Đây là lần đầu tôi đến Việt Nam.",
+   "topic": "about-me",
+   "audio": "audio/vietnamese/t-22.mp3",
+   "promptAudio": "audio/vietnamese/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I'm not married yet.",
+   "target": "Tôi chưa lập gia đình.",
+   "topic": "about-me",
+   "audio": "audio/vietnamese/t-23.mp3",
+   "promptAudio": "audio/vietnamese/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I have one younger sister.",
+   "target": "Tôi có một em gái.",
+   "topic": "about-me",
+   "audio": "audio/vietnamese/t-24.mp3",
+   "promptAudio": "audio/vietnamese/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I live alone.",
+   "target": "Tôi sống một mình.",
+   "topic": "about-me",
+   "audio": "audio/vietnamese/t-25.mp3",
+   "promptAudio": "audio/vietnamese/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "In my free time I like to cook.",
+   "target": "Lúc rảnh, tôi thích nấu ăn.",
+   "topic": "about-me",
+   "audio": "audio/vietnamese/t-26.mp3",
+   "promptAudio": "audio/vietnamese/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I really love to travel.",
+   "target": "Tôi rất thích đi du lịch.",
+   "topic": "about-me",
+   "audio": "audio/vietnamese/t-27.mp3",
+   "promptAudio": "audio/vietnamese/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "Where's your hometown?",
+   "target": "Quê anh ở đâu?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/vietnamese/t-28.mp3",
+   "promptAudio": "audio/vietnamese/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "How many brothers and sisters do you have?",
+   "target": "Anh có mấy anh chị em?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/vietnamese/t-29.mp3",
+   "promptAudio": "audio/vietnamese/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "What do you usually do in your free time?",
+   "target": "Lúc rảnh anh thường làm gì?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/vietnamese/t-30.mp3",
+   "promptAudio": "audio/vietnamese/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "A bowl of beef pho, please.",
+   "target": "Cho tôi một bát phở bò.",
+   "topic": "food",
+   "audio": "audio/vietnamese/t-31.mp3",
+   "promptAudio": "audio/vietnamese/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "Just a little spicy, please.",
+   "target": "Cho tôi ít cay thôi nhé.",
+   "topic": "food",
+   "audio": "audio/vietnamese/t-32.mp3",
+   "promptAudio": "audio/vietnamese/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "What's good here?",
+   "target": "Ở đây có món gì ngon?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/vietnamese/t-33.mp3",
+   "promptAudio": "audio/vietnamese/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "This is delicious!",
+   "target": "Món này ngon quá!",
+   "topic": "food",
+   "audio": "audio/vietnamese/t-34.mp3",
+   "promptAudio": "audio/vietnamese/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "I'm allergic to peanuts.",
+   "target": "Tôi bị dị ứng lạc.",
+   "topic": "food",
+   "audio": "audio/vietnamese/t-35.mp3",
+   "promptAudio": "audio/vietnamese/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "The check, please. (to a young server)",
+   "target": "Em ơi, tính tiền nhé.",
+   "topic": "food",
+   "audio": "audio/vietnamese/t-36.mp3",
+   "promptAudio": "audio/vietnamese/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "What do people in Hanoi eat for breakfast?",
+   "target": "Người Hà Nội thường ăn sáng gì?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/vietnamese/t-37.mp3",
+   "promptAudio": "audio/vietnamese/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "I'm full, thank you.",
+   "target": "Tôi no rồi, cảm ơn anh.",
+   "topic": "food",
+   "audio": "audio/vietnamese/t-38.mp3",
+   "promptAudio": "audio/vietnamese/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What's your favorite dish?",
+   "target": "Anh thích món gì nhất?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/vietnamese/t-39.mp3",
+   "promptAudio": "audio/vietnamese/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "How do you make this dish?",
+   "target": "Món này nấu thế nào?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/vietnamese/t-40.mp3",
+   "promptAudio": "audio/vietnamese/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where's the restroom?",
+   "target": "Xin lỗi, nhà vệ sinh ở đâu?",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-41.mp3",
+   "promptAudio": "audio/vietnamese/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "Which way to Hoan Kiem Lake?",
+   "target": "Đến hồ Hoàn Kiếm đi đường nào?",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-42.mp3",
+   "promptAudio": "audio/vietnamese/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "Từ đây có xa không?",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-43.mp3",
+   "promptAudio": "audio/vietnamese/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Go straight, then turn left.",
+   "target": "Đi thẳng, rồi rẽ trái.",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-44.mp3",
+   "promptAudio": "audio/vietnamese/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "It's just on the right.",
+   "target": "Nó ở ngay bên tay phải.",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-45.mp3",
+   "promptAudio": "audio/vietnamese/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Can I walk there?",
+   "target": "Đi bộ đến đó được không?",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-46.mp3",
+   "promptAudio": "audio/vietnamese/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Please take me to this address.",
+   "target": "Anh chở tôi đến địa chỉ này nhé.",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-47.mp3",
+   "promptAudio": "audio/vietnamese/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Let me off here, please.",
+   "target": "Anh cho tôi xuống đây nhé.",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-48.mp3",
+   "promptAudio": "audio/vietnamese/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "I'm lost.",
+   "target": "Tôi bị lạc đường rồi.",
+   "topic": "directions",
+   "audio": "audio/vietnamese/t-49.mp3",
+   "promptAudio": "audio/vietnamese/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Is there anywhere nice to visit around here?",
+   "target": "Quanh đây có chỗ nào đẹp không?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/vietnamese/t-50.mp3",
+   "promptAudio": "audio/vietnamese/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "Cái này bao nhiêu tiền?",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-51.mp3",
+   "promptAudio": "audio/vietnamese/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive! (to a woman vendor)",
+   "target": "Đắt quá, chị ơi!",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-52.mp3",
+   "promptAudio": "audio/vietnamese/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Could you give me a little discount?",
+   "target": "Chị bớt cho em một chút được không?",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-53.mp3",
+   "promptAudio": "audio/vietnamese/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Can I try it on?",
+   "target": "Tôi mặc thử được không?",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-54.mp3",
+   "promptAudio": "audio/vietnamese/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Do you have a bigger size?",
+   "target": "Có cỡ to hơn không?",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-55.mp3",
+   "promptAudio": "audio/vietnamese/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "I'm just looking, thanks.",
+   "target": "Tôi chỉ xem thôi, cảm ơn.",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-56.mp3",
+   "promptAudio": "audio/vietnamese/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "I'll take this one.",
+   "target": "Tôi lấy cái này.",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-57.mp3",
+   "promptAudio": "audio/vietnamese/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Can I pay by card?",
+   "target": "Tôi trả bằng thẻ được không?",
+   "topic": "shopping",
+   "audio": "audio/vietnamese/t-58.mp3",
+   "promptAudio": "audio/vietnamese/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where's a good place to buy souvenirs?",
+   "target": "Mua quà lưu niệm ở đâu thì tốt?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/vietnamese/t-59.mp3",
+   "promptAudio": "audio/vietnamese/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "Which one do you think looks nicer?",
+   "target": "Anh thấy cái nào đẹp hơn?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/vietnamese/t-60.mp3",
+   "promptAudio": "audio/vietnamese/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "Mấy giờ rồi?",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-61.mp3",
+   "promptAudio": "audio/vietnamese/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's half past three.",
+   "target": "Ba giờ rưỡi rồi.",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-62.mp3",
+   "promptAudio": "audio/vietnamese/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What day is it today?",
+   "target": "Hôm nay là thứ mấy?",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-63.mp3",
+   "promptAudio": "audio/vietnamese/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "See you tomorrow morning.",
+   "target": "Sáng mai gặp nhau nhé.",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-64.mp3",
+   "promptAudio": "audio/vietnamese/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "What time does it open?",
+   "target": "Mấy giờ mở cửa?",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-65.mp3",
+   "promptAudio": "audio/vietnamese/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Sorry I'm late.",
+   "target": "Xin lỗi, tôi đến muộn.",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-66.mp3",
+   "promptAudio": "audio/vietnamese/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "I'm free this weekend.",
+   "target": "Cuối tuần này tôi rảnh.",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-67.mp3",
+   "promptAudio": "audio/vietnamese/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "How long does it take to get there?",
+   "target": "Đi mất bao lâu?",
+   "topic": "time",
+   "audio": "audio/vietnamese/t-68.mp3",
+   "promptAudio": "audio/vietnamese/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "When are you free?",
+   "target": "Khi nào anh rảnh?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/vietnamese/t-69.mp3",
+   "promptAudio": "audio/vietnamese/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "How long have you lived in Hanoi?",
+   "target": "Anh sống ở Hà Nội bao lâu rồi?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/vietnamese/t-70.mp3",
+   "promptAudio": "audio/vietnamese/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing tonight?",
+   "target": "Tối nay anh làm gì?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/vietnamese/t-71.mp3",
+   "promptAudio": "audio/vietnamese/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Let's go get coffee.",
+   "target": "Mình đi uống cà phê đi.",
+   "topic": "plans",
+   "audio": "audio/vietnamese/t-72.mp3",
+   "promptAudio": "audio/vietnamese/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Are you free tomorrow?",
+   "target": "Mai anh có rảnh không?",
+   "topic": "plans",
+   "audio": "audio/vietnamese/t-73.mp3",
+   "promptAudio": "audio/vietnamese/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "I'm going to Ha Long Bay next week.",
+   "target": "Tuần sau tôi đi vịnh Hạ Long.",
+   "topic": "plans",
+   "audio": "audio/vietnamese/t-74.mp3",
+   "promptAudio": "audio/vietnamese/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Let's meet at seven.",
+   "target": "Bảy giờ mình gặp nhau nhé.",
+   "topic": "plans",
+   "audio": "audio/vietnamese/t-75.mp3",
+   "promptAudio": "audio/vietnamese/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Sorry, I'm busy that day.",
+   "target": "Xin lỗi, hôm đó tôi bận.",
+   "topic": "plans",
+   "audio": "audio/vietnamese/t-76.mp3",
+   "promptAudio": "audio/vietnamese/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Where shall we meet?",
+   "target": "Mình gặp nhau ở đâu?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/vietnamese/t-77.mp3",
+   "promptAudio": "audio/vietnamese/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "I'll call you in a bit.",
+   "target": "Lát nữa tôi gọi cho anh.",
+   "topic": "plans",
+   "audio": "audio/vietnamese/t-78.mp3",
+   "promptAudio": "audio/vietnamese/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "What do you want to do this weekend?",
+   "target": "Cuối tuần này anh muốn làm gì?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/vietnamese/t-79.mp3",
+   "promptAudio": "audio/vietnamese/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Maybe next time.",
+   "target": "Để lần sau nhé.",
+   "topic": "plans",
+   "audio": "audio/vietnamese/t-80.mp3",
+   "promptAudio": "audio/vietnamese/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm so tired.",
+   "target": "Tôi mệt quá.",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-81.mp3",
+   "promptAudio": "audio/vietnamese/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm really happy.",
+   "target": "Tôi vui lắm.",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-82.mp3",
+   "promptAudio": "audio/vietnamese/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a bit nervous.",
+   "target": "Tôi hơi hồi hộp.",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-83.mp3",
+   "promptAudio": "audio/vietnamese/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I'm hungry.",
+   "target": "Tôi đói rồi.",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-84.mp3",
+   "promptAudio": "audio/vietnamese/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I don't feel well.",
+   "target": "Tôi thấy trong người không khỏe.",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-85.mp3",
+   "promptAudio": "audio/vietnamese/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "Don't worry.",
+   "target": "Anh đừng lo.",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-86.mp3",
+   "promptAudio": "audio/vietnamese/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "Are you okay?",
+   "target": "Anh có sao không?",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-87.mp3",
+   "promptAudio": "audio/vietnamese/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "I miss my family.",
+   "target": "Tôi nhớ gia đình.",
+   "topic": "feelings",
+   "audio": "audio/vietnamese/t-88.mp3",
+   "promptAudio": "audio/vietnamese/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "How are you feeling today?",
+   "target": "Hôm nay anh thấy thế nào?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/vietnamese/t-89.mp3",
+   "promptAudio": "audio/vietnamese/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "What makes you happiest?",
+   "target": "Điều gì làm anh vui nhất?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/vietnamese/t-90.mp3",
+   "promptAudio": "audio/vietnamese/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "Anh làm nghề gì?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/vietnamese/t-91.mp3",
+   "promptAudio": "audio/vietnamese/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work in an office.",
+   "target": "Tôi làm văn phòng.",
+   "topic": "work",
+   "audio": "audio/vietnamese/t-92.mp3",
+   "promptAudio": "audio/vietnamese/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I'm an engineer.",
+   "target": "Tôi là kỹ sư.",
+   "topic": "work",
+   "audio": "audio/vietnamese/t-93.mp3",
+   "promptAudio": "audio/vietnamese/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I work from home.",
+   "target": "Tôi làm việc ở nhà.",
+   "topic": "work",
+   "audio": "audio/vietnamese/t-94.mp3",
+   "promptAudio": "audio/vietnamese/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I'm here on a business trip.",
+   "target": "Tôi sang đây đi công tác.",
+   "topic": "work",
+   "audio": "audio/vietnamese/t-95.mp3",
+   "promptAudio": "audio/vietnamese/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "What do you like about your job?",
+   "target": "Anh thích gì ở công việc của mình?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/vietnamese/t-96.mp3",
+   "promptAudio": "audio/vietnamese/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "I start work at nine.",
+   "target": "Tôi bắt đầu làm lúc chín giờ.",
+   "topic": "work",
+   "audio": "audio/vietnamese/t-97.mp3",
+   "promptAudio": "audio/vietnamese/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I have a meeting this afternoon.",
+   "target": "Chiều nay tôi có cuộc họp.",
+   "topic": "work",
+   "audio": "audio/vietnamese/t-98.mp3",
+   "promptAudio": "audio/vietnamese/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I'm looking for a new job.",
+   "target": "Tôi đang tìm việc mới.",
+   "topic": "work",
+   "audio": "audio/vietnamese/t-99.mp3",
+   "promptAudio": "audio/vietnamese/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "How long have you worked there?",
+   "target": "Anh làm ở đó bao lâu rồi?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/vietnamese/t-100.mp3",
+   "promptAudio": "audio/vietnamese/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'd like to book a room for two nights.",
+   "target": "Tôi muốn đặt phòng hai đêm.",
+   "topic": "travel",
+   "audio": "audio/vietnamese/t-101.mp3",
+   "promptAudio": "audio/vietnamese/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "Does the room price include breakfast?",
+   "target": "Giá phòng có bao gồm bữa sáng không?",
+   "topic": "travel",
+   "audio": "audio/vietnamese/t-102.mp3",
+   "promptAudio": "audio/vietnamese/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Where can I buy a SIM card?",
+   "target": "Mua sim điện thoại ở đâu?",
+   "topic": "travel",
+   "audio": "audio/vietnamese/t-103.mp3",
+   "promptAudio": "audio/vietnamese/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "I'd like to rent a motorbike.",
+   "target": "Tôi muốn thuê xe máy.",
+   "topic": "travel",
+   "audio": "audio/vietnamese/t-104.mp3",
+   "promptAudio": "audio/vietnamese/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "What time is the train to Hue?",
+   "target": "Mấy giờ có tàu đi Huế?",
+   "topic": "travel",
+   "audio": "audio/vietnamese/t-105.mp3",
+   "promptAudio": "audio/vietnamese/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "One ticket to Da Nang, please.",
+   "target": "Cho tôi một vé đi Đà Nẵng.",
+   "topic": "travel",
+   "audio": "audio/vietnamese/t-106.mp3",
+   "promptAudio": "audio/vietnamese/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "What's the wifi password?",
+   "target": "Mật khẩu wifi là gì?",
+   "topic": "travel",
+   "audio": "audio/vietnamese/t-107.mp3",
+   "promptAudio": "audio/vietnamese/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Where should I go in Vietnam?",
+   "target": "Ở Việt Nam tôi nên đi đâu?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/vietnamese/t-108.mp3",
+   "promptAudio": "audio/vietnamese/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Have you ever been to America?",
+   "target": "Anh đã đến Mỹ bao giờ chưa?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/vietnamese/t-109.mp3",
+   "promptAudio": "audio/vietnamese/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "What's the weather like in Da Lat now?",
+   "target": "Đà Lạt bây giờ thời tiết thế nào?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/vietnamese/t-110.mp3",
+   "promptAudio": "audio/vietnamese/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "What's new?",
+   "target": "Có gì mới không?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/vietnamese/t-111.mp3",
+   "promptAudio": "audio/vietnamese/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "It's so hot today, huh?",
+   "target": "Hôm nay nóng quá nhỉ.",
+   "topic": "small-talk",
+   "audio": "audio/vietnamese/t-112.mp3",
+   "promptAudio": "audio/vietnamese/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "What did you do last weekend?",
+   "target": "Cuối tuần trước bạn làm gì?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/vietnamese/t-113.mp3",
+   "promptAudio": "audio/vietnamese/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Want to go out drinking tonight?",
+   "target": "Tối nay đi nhậu không?",
+   "topic": "small-talk",
+   "audio": "audio/vietnamese/t-114.mp3",
+   "promptAudio": "audio/vietnamese/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Really? I can't believe it!",
+   "target": "Thật à? Không thể tin được!",
+   "topic": "small-talk",
+   "audio": "audio/vietnamese/t-115.mp3",
+   "promptAudio": "audio/vietnamese/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Me too.",
+   "target": "Mình cũng thế.",
+   "topic": "small-talk",
+   "audio": "audio/vietnamese/t-116.mp3",
+   "promptAudio": "audio/vietnamese/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "What kind of music do you like?",
+   "target": "Bạn thích nghe nhạc gì?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/vietnamese/t-117.mp3",
+   "promptAudio": "audio/vietnamese/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "That's so funny!",
+   "target": "Buồn cười quá!",
+   "topic": "small-talk",
+   "audio": "audio/vietnamese/t-118.mp3",
+   "promptAudio": "audio/vietnamese/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "I don't know either.",
+   "target": "Mình cũng không biết.",
+   "topic": "small-talk",
+   "audio": "audio/vietnamese/t-119.mp3",
+   "promptAudio": "audio/vietnamese/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Let's hang out again sometime.",
+   "target": "Hôm nào lại đi chơi nhé.",
+   "topic": "small-talk",
+   "audio": "audio/vietnamese/t-120.mp3",
+   "promptAudio": "audio/vietnamese/e-120.mp3"
+  }
+ ]
+}
