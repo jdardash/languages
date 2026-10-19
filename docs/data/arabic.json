@@ -1,0 +1,1237 @@
+{
+ "language": "arabic",
+ "label": "Arabic",
+ "bcp47": "ar-EG",
+ "resources": [
+  {
+   "label": "Language Transfer - free audio course, Egyptian Arabic",
+   "url": "https://www.languagetransfer.org",
+   "kind": "listening"
+  },
+  {
+   "label": "FSI Arabic courses - public domain, with audio",
+   "url": "https://www.livelingua.com",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Mastering Arabic 1 - Wightwick and Gaafar",
+  "free": "Language Transfer Introduction to Arabic (Egyptian)"
+ },
+ "dir": "rtl",
+ "fsiHours": 3520,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hi, how are you?",
+   "target": "أهلا، إزيك؟",
+   "topic": "greetings",
+   "roman": "ahlan, izzayyak?",
+   "audio": "audio/arabic/t-1.mp3",
+   "promptAudio": "audio/arabic/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Thank God, I'm fine.",
+   "target": "الحمد لله، كويس.",
+   "topic": "greetings",
+   "roman": "il-7amdu lillaah, kwayyis.",
+   "audio": "audio/arabic/t-2.mp3",
+   "promptAudio": "audio/arabic/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "Good morning, how's it going?",
+   "target": "صباح الخير، عامل إيه؟",
+   "topic": "greetings",
+   "roman": "sabaa7 il-kheer, 3aamil eeh?",
+   "audio": "audio/arabic/t-3.mp3",
+   "promptAudio": "audio/arabic/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Peace be upon you.",
+   "target": "السلام عليكم.",
+   "topic": "greetings",
+   "roman": "is-salaamu 3aleekum.",
+   "audio": "audio/arabic/t-4.mp3",
+   "promptAudio": "audio/arabic/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Nice to meet you.",
+   "target": "فرصة سعيدة.",
+   "topic": "greetings",
+   "roman": "fursa sa3iida.",
+   "audio": "audio/arabic/t-5.mp3",
+   "promptAudio": "audio/arabic/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "What's new?",
+   "target": "إيه الأخبار؟",
+   "topic": "greetings",
+   "roman": "eeh il-akhbaar?",
+   "ask": true,
+   "audio": "audio/arabic/t-6.mp3",
+   "promptAudio": "audio/arabic/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "How was your day?",
+   "target": "يومك كان عامل إيه؟",
+   "topic": "greetings",
+   "roman": "yoomak kaan 3aamil eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-7.mp3",
+   "promptAudio": "audio/arabic/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Long time no see!",
+   "target": "من زمان مشفتكش!",
+   "topic": "greetings",
+   "roman": "min zamaan mashuftaksh!",
+   "audio": "audio/arabic/t-8.mp3",
+   "promptAudio": "audio/arabic/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "How's the family?",
+   "target": "العيلة عاملة إيه؟",
+   "topic": "greetings",
+   "roman": "il-3eela 3amla eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-9.mp3",
+   "promptAudio": "audio/arabic/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "Bye, see you later.",
+   "target": "مع السلامة، أشوفك بعدين.",
+   "topic": "greetings",
+   "roman": "ma3as-salaama, ashuufak ba3deen.",
+   "audio": "audio/arabic/t-10.mp3",
+   "promptAudio": "audio/arabic/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Please speak slowly.",
+   "target": "لو سمحت، اتكلم بالراحة.",
+   "topic": "learning",
+   "roman": "law sama7t, itkallim bir-raa7a.",
+   "audio": "audio/arabic/t-11.mp3",
+   "promptAudio": "audio/arabic/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Can you say that again?",
+   "target": "ممكن تقول تاني؟",
+   "topic": "learning",
+   "roman": "mumkin ti2uul taani?",
+   "audio": "audio/arabic/t-12.mp3",
+   "promptAudio": "audio/arabic/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this word mean?",
+   "target": "الكلمة دي يعني إيه؟",
+   "topic": "learning",
+   "roman": "il-kilma di ya3ni eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-13.mp3",
+   "promptAudio": "audio/arabic/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "What's this called in Arabic?",
+   "target": "دي اسمها إيه بالعربي؟",
+   "topic": "learning",
+   "roman": "di ismaha eeh bil-3arabi?",
+   "ask": true,
+   "audio": "audio/arabic/t-14.mp3",
+   "promptAudio": "audio/arabic/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Arabic so I can talk with you.",
+   "target": "بتعلم عربي عشان أقدر أتكلم معاك.",
+   "topic": "learning",
+   "roman": "bat3allim 3arabi 3ashaan a2dar atkallim ma3aak.",
+   "audio": "audio/arabic/t-15.mp3",
+   "promptAudio": "audio/arabic/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "I only understand a little.",
+   "target": "بفهم شوية بس.",
+   "topic": "learning",
+   "roman": "bafham shwayya bass.",
+   "audio": "audio/arabic/t-16.mp3",
+   "promptAudio": "audio/arabic/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "Sorry, I didn't understand.",
+   "target": "معلش، مفهمتش.",
+   "topic": "learning",
+   "roman": "ma3lesh, mafhimtish.",
+   "audio": "audio/arabic/t-17.mp3",
+   "promptAudio": "audio/arabic/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "If I get it wrong, correct me.",
+   "target": "لو غلطت، صححلي.",
+   "topic": "learning",
+   "roman": "law ghilitt, sa77a7li.",
+   "audio": "audio/arabic/t-18.mp3",
+   "promptAudio": "audio/arabic/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "How did you learn English?",
+   "target": "اتعلمت إنجليزي إزاي؟",
+   "topic": "learning",
+   "roman": "it3allimt ingiliizi izzaay?",
+   "ask": true,
+   "audio": "audio/arabic/t-19.mp3",
+   "promptAudio": "audio/arabic/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "Write it down for me, please.",
+   "target": "اكتبهالي، لو سمحت.",
+   "topic": "learning",
+   "roman": "iktibhaali, law sama7t.",
+   "audio": "audio/arabic/t-20.mp3",
+   "promptAudio": "audio/arabic/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "What's your name?",
+   "target": "اسمك إيه؟",
+   "topic": "about-me",
+   "roman": "ismak eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-21.mp3",
+   "promptAudio": "audio/arabic/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "My name is Josh.",
+   "target": "اسمي جوش.",
+   "topic": "about-me",
+   "roman": "ismi josh.",
+   "audio": "audio/arabic/t-22.mp3",
+   "promptAudio": "audio/arabic/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I'm from California.",
+   "target": "أنا من كاليفورنيا.",
+   "topic": "about-me",
+   "roman": "ana min kaliforniya.",
+   "audio": "audio/arabic/t-23.mp3",
+   "promptAudio": "audio/arabic/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "Where are you from?",
+   "target": "إنت منين؟",
+   "topic": "about-me",
+   "roman": "inta mneen?",
+   "ask": true,
+   "audio": "audio/arabic/t-24.mp3",
+   "promptAudio": "audio/arabic/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I study computer science in Santa Cruz.",
+   "target": "بدرس علوم الكمبيوتر في سانتا كروز.",
+   "topic": "about-me",
+   "roman": "badris 3uluum il-kombyuutar fi santa kruuz.",
+   "audio": "audio/arabic/t-25.mp3",
+   "promptAudio": "audio/arabic/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I'm interested in artificial intelligence.",
+   "target": "أنا مهتم بالذكاء الاصطناعي.",
+   "topic": "about-me",
+   "roman": "ana muhtamm biz-zakaa2 il-istinaa3i.",
+   "audio": "audio/arabic/t-26.mp3",
+   "promptAudio": "audio/arabic/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "What do you do for work?",
+   "target": "بتشتغل إيه؟",
+   "topic": "about-me",
+   "roman": "bitishtaghal eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-27.mp3",
+   "promptAudio": "audio/arabic/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "What do you do in your free time?",
+   "target": "بتعمل إيه في وقت فراغك؟",
+   "topic": "about-me",
+   "roman": "biti3mil eeh fi wa2t faraaghak?",
+   "ask": true,
+   "audio": "audio/arabic/t-28.mp3",
+   "promptAudio": "audio/arabic/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "I like reading and music.",
+   "target": "بحب القراية والمزيكا.",
+   "topic": "about-me",
+   "roman": "ba7ibb il-2iraaya wil-mazziika.",
+   "audio": "audio/arabic/t-29.mp3",
+   "promptAudio": "audio/arabic/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "My family lives in California.",
+   "target": "عيلتي عايشة في كاليفورنيا.",
+   "topic": "about-me",
+   "roman": "3eelti 3aysha fi kaliforniya.",
+   "audio": "audio/arabic/t-30.mp3",
+   "promptAudio": "audio/arabic/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm really hungry.",
+   "target": "أنا جعان أوي.",
+   "topic": "food",
+   "roman": "ana ga3aan awi.",
+   "audio": "audio/arabic/t-31.mp3",
+   "promptAudio": "audio/arabic/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "What do you recommend?",
+   "target": "تنصحني بإيه؟",
+   "topic": "food",
+   "roman": "tinsa7ni bi-eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-32.mp3",
+   "promptAudio": "audio/arabic/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "What's your favorite food?",
+   "target": "أكلتك المفضلة إيه؟",
+   "topic": "food",
+   "roman": "aklitak il-mufaddala eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-33.mp3",
+   "promptAudio": "audio/arabic/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "I'd like a glass of orange juice.",
+   "target": "عايز كوباية عصير برتقان.",
+   "topic": "food",
+   "roman": "3aayiz kubbaayit 3asiir burtu2aan.",
+   "audio": "audio/arabic/t-34.mp3",
+   "promptAudio": "audio/arabic/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "Without meat, please.",
+   "target": "من غير لحمة، لو سمحت.",
+   "topic": "food",
+   "roman": "min gheer la7ma, law sama7t.",
+   "audio": "audio/arabic/t-35.mp3",
+   "promptAudio": "audio/arabic/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "Bless your hands, the food is amazing.",
+   "target": "تسلم إيدك، الأكل تحفة.",
+   "topic": "food",
+   "roman": "tislam iidak, il-akl tu7fa.",
+   "audio": "audio/arabic/t-36.mp3",
+   "promptAudio": "audio/arabic/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "Rice and salad with the chicken, please.",
+   "target": "رز وسلطة مع الفراخ، لو سمحت.",
+   "topic": "food",
+   "roman": "rozz wi salata ma3a il-firaakh, law sama7t.",
+   "audio": "audio/arabic/t-37.mp3",
+   "promptAudio": "audio/arabic/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "How do you make koshari?",
+   "target": "الكشري بيتعمل إزاي؟",
+   "topic": "food",
+   "roman": "il-koshari biyit3imil izzaay?",
+   "ask": true,
+   "audio": "audio/arabic/t-38.mp3",
+   "promptAudio": "audio/arabic/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "What do you usually have for breakfast?",
+   "target": "بتفطر إيه عادة؟",
+   "topic": "food",
+   "roman": "bitiftar eeh 3aadatan?",
+   "ask": true,
+   "audio": "audio/arabic/t-39.mp3",
+   "promptAudio": "audio/arabic/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "Is this food spicy?",
+   "target": "الأكل ده حامي؟",
+   "topic": "food",
+   "roman": "il-akl da 7aami?",
+   "audio": "audio/arabic/t-40.mp3",
+   "promptAudio": "audio/arabic/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Excuse me, where's the metro?",
+   "target": "لو سمحت، المترو فين؟",
+   "topic": "directions",
+   "roman": "law sama7t, il-metro feen?",
+   "audio": "audio/arabic/t-41.mp3",
+   "promptAudio": "audio/arabic/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "What's worth seeing around here?",
+   "target": "فيه إيه حلو نشوفه هنا؟",
+   "topic": "directions",
+   "roman": "fiih eeh 7ilw nishuufu hina?",
+   "ask": true,
+   "audio": "audio/arabic/t-42.mp3",
+   "promptAudio": "audio/arabic/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Go straight, then turn right.",
+   "target": "امشي على طول، وبعدين خد يمين.",
+   "topic": "directions",
+   "roman": "imshi 3ala tuul, wi ba3deen khud yimiin.",
+   "audio": "audio/arabic/t-43.mp3",
+   "promptAudio": "audio/arabic/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "It's on the left, next to the bank.",
+   "target": "على الشمال، جنب البنك.",
+   "topic": "directions",
+   "roman": "3ash-shimaal, gamb il-bank.",
+   "audio": "audio/arabic/t-44.mp3",
+   "promptAudio": "audio/arabic/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "How do I get to Tahrir Square?",
+   "target": "أروح ميدان التحرير إزاي؟",
+   "topic": "directions",
+   "roman": "aruu7 midaan it-ta7riir izzaay?",
+   "audio": "audio/arabic/t-45.mp3",
+   "promptAudio": "audio/arabic/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "I think I'm lost.",
+   "target": "أظن إني تايه.",
+   "topic": "directions",
+   "roman": "azunn inni taayih.",
+   "audio": "audio/arabic/t-46.mp3",
+   "promptAudio": "audio/arabic/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Is there a pharmacy near here?",
+   "target": "فيه صيدلية قريبة من هنا؟",
+   "topic": "directions",
+   "roman": "fiih saydaliyya 2urayyiba min hina?",
+   "audio": "audio/arabic/t-47.mp3",
+   "promptAudio": "audio/arabic/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Pull over here, please.",
+   "target": "على جنب هنا، لو سمحت.",
+   "topic": "directions",
+   "roman": "3ala gamb hina, law sama7t.",
+   "audio": "audio/arabic/t-48.mp3",
+   "promptAudio": "audio/arabic/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "How many minutes' walk is it?",
+   "target": "كام دقيقة مشي؟",
+   "topic": "directions",
+   "roman": "kaam di2ii2a mashy?",
+   "audio": "audio/arabic/t-49.mp3",
+   "promptAudio": "audio/arabic/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "What's the best way to get there?",
+   "target": "إيه أحسن طريقة أروح بيها؟",
+   "topic": "directions",
+   "roman": "eeh a7san tarii2a aruu7 biiha?",
+   "ask": true,
+   "audio": "audio/arabic/t-50.mp3",
+   "promptAudio": "audio/arabic/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "ده بكام؟",
+   "topic": "shopping",
+   "roman": "da bi-kaam?",
+   "audio": "audio/arabic/t-51.mp3",
+   "promptAudio": "audio/arabic/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive.",
+   "target": "ده غالي أوي.",
+   "topic": "shopping",
+   "roman": "da ghaali awi.",
+   "audio": "audio/arabic/t-52.mp3",
+   "promptAudio": "audio/arabic/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Can you bring the price down a little?",
+   "target": "ممكن تنزل شوية في السعر؟",
+   "topic": "shopping",
+   "roman": "mumkin tinazzil shwayya fis-si3r?",
+   "audio": "audio/arabic/t-53.mp3",
+   "promptAudio": "audio/arabic/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "Do you have this in another color?",
+   "target": "عندك ده بلون تاني؟",
+   "topic": "shopping",
+   "roman": "3andak da bi-loon taani?",
+   "audio": "audio/arabic/t-54.mp3",
+   "promptAudio": "audio/arabic/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "I'm just looking, thanks.",
+   "target": "بتفرج بس، شكرا.",
+   "topic": "shopping",
+   "roman": "batfarrag bass, shukran.",
+   "audio": "audio/arabic/t-55.mp3",
+   "promptAudio": "audio/arabic/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Can I pay by card?",
+   "target": "ممكن أدفع بالكارت؟",
+   "topic": "shopping",
+   "roman": "mumkin adfa3 bil-kart?",
+   "audio": "audio/arabic/t-56.mp3",
+   "promptAudio": "audio/arabic/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Is there anything cheaper?",
+   "target": "فيه حاجة أرخص؟",
+   "topic": "shopping",
+   "roman": "fiih 7aaga arkhas?",
+   "audio": "audio/arabic/t-57.mp3",
+   "promptAudio": "audio/arabic/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "OK, I'll take it.",
+   "target": "تمام، هاخده.",
+   "topic": "shopping",
+   "roman": "tamaam, haakhdu.",
+   "audio": "audio/arabic/t-58.mp3",
+   "promptAudio": "audio/arabic/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where do you usually shop?",
+   "target": "بتشتري حاجتك منين عادة؟",
+   "topic": "shopping",
+   "roman": "bitishtiri 7agtak mneen 3aadatan?",
+   "ask": true,
+   "audio": "audio/arabic/t-59.mp3",
+   "promptAudio": "audio/arabic/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "What's a good gift to bring from Egypt?",
+   "target": "إيه أحلى هدية من مصر؟",
+   "topic": "shopping",
+   "roman": "eeh a7la hidiyya min masr?",
+   "ask": true,
+   "audio": "audio/arabic/t-60.mp3",
+   "promptAudio": "audio/arabic/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "الساعة كام؟",
+   "topic": "time",
+   "roman": "is-saa3a kaam?",
+   "audio": "audio/arabic/t-61.mp3",
+   "promptAudio": "audio/arabic/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three thirty.",
+   "target": "الساعة تلاتة ونص.",
+   "topic": "time",
+   "roman": "is-saa3a talaata wi nuss.",
+   "audio": "audio/arabic/t-62.mp3",
+   "promptAudio": "audio/arabic/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time are we meeting?",
+   "target": "نتقابل الساعة كام؟",
+   "topic": "time",
+   "roman": "nit2aabil is-saa3a kaam?",
+   "audio": "audio/arabic/t-63.mp3",
+   "promptAudio": "audio/arabic/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "Sorry I'm late.",
+   "target": "آسف إني اتأخرت.",
+   "topic": "time",
+   "roman": "aasif inni it2akhkhart.",
+   "audio": "audio/arabic/t-64.mp3",
+   "promptAudio": "audio/arabic/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "See you Thursday.",
+   "target": "أشوفك يوم الخميس.",
+   "topic": "time",
+   "roman": "ashuufak yoom il-khamiis.",
+   "audio": "audio/arabic/t-65.mp3",
+   "promptAudio": "audio/arabic/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "What do you do on your days off?",
+   "target": "بتعمل إيه في الأجازة؟",
+   "topic": "time",
+   "roman": "biti3mil eeh fil-agaaza?",
+   "ask": true,
+   "audio": "audio/arabic/t-66.mp3",
+   "promptAudio": "audio/arabic/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "I'll be there in ten minutes.",
+   "target": "هكون هناك كمان عشر دقايق.",
+   "topic": "time",
+   "roman": "hakuun hinaak kamaan 3ashar da2aayi2.",
+   "audio": "audio/arabic/t-67.mp3",
+   "promptAudio": "audio/arabic/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "When are you free?",
+   "target": "إنت فاضي إمتى؟",
+   "topic": "time",
+   "roman": "inta faadi imta?",
+   "audio": "audio/arabic/t-68.mp3",
+   "promptAudio": "audio/arabic/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "What's your favorite time of year?",
+   "target": "إيه أحلى وقت في السنة عندك؟",
+   "topic": "time",
+   "roman": "eeh a7la wa2t fis-sana 3andak?",
+   "ask": true,
+   "audio": "audio/arabic/t-69.mp3",
+   "promptAudio": "audio/arabic/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "I wake up early every day.",
+   "target": "بصحى بدري كل يوم.",
+   "topic": "time",
+   "roman": "bas7a badri kull yoom.",
+   "audio": "audio/arabic/t-70.mp3",
+   "promptAudio": "audio/arabic/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing tomorrow?",
+   "target": "هتعمل إيه بكرة؟",
+   "topic": "plans",
+   "roman": "hati3mil eeh bukra?",
+   "ask": true,
+   "audio": "audio/arabic/t-71.mp3",
+   "promptAudio": "audio/arabic/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Would you like to get coffee?",
+   "target": "تحب نشرب قهوة؟",
+   "topic": "plans",
+   "roman": "ti7ibb nishrab 2ahwa?",
+   "audio": "audio/arabic/t-72.mp3",
+   "promptAudio": "audio/arabic/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "Let's go to the movies on Saturday.",
+   "target": "يلا نروح السينما يوم السبت.",
+   "topic": "plans",
+   "roman": "yalla niruu7 is-sinima yoom is-sabt.",
+   "audio": "audio/arabic/t-73.mp3",
+   "promptAudio": "audio/arabic/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "I'm planning to visit Egypt next year.",
+   "target": "ناوي أزور مصر السنة الجاية.",
+   "topic": "plans",
+   "roman": "naawi azuur masr is-sana ig-gayya.",
+   "audio": "audio/arabic/t-74.mp3",
+   "promptAudio": "audio/arabic/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "What would you like to do?",
+   "target": "تحب نعمل إيه؟",
+   "topic": "plans",
+   "roman": "ti7ibb ni3mil eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-75.mp3",
+   "promptAudio": "audio/arabic/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Sounds good, I'm in.",
+   "target": "تمام، أنا معاك.",
+   "topic": "plans",
+   "roman": "tamaam, ana ma3aak.",
+   "audio": "audio/arabic/t-76.mp3",
+   "promptAudio": "audio/arabic/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Sorry, I can't make it today.",
+   "target": "آسف، مش هقدر النهارده.",
+   "topic": "plans",
+   "roman": "aasif, mish ha2dar in-naharda.",
+   "audio": "audio/arabic/t-77.mp3",
+   "promptAudio": "audio/arabic/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "What are your plans for the summer?",
+   "target": "ناوي تعمل إيه في الصيف؟",
+   "topic": "plans",
+   "roman": "naawi ti3mil eeh fis-seef?",
+   "ask": true,
+   "audio": "audio/arabic/t-78.mp3",
+   "promptAudio": "audio/arabic/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Send me a message when you head out.",
+   "target": "ابعتلي رسالة لما تنزل.",
+   "topic": "plans",
+   "roman": "ib3atli risaala lamma tinzil.",
+   "audio": "audio/arabic/t-79.mp3",
+   "promptAudio": "audio/arabic/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "OK, where should we meet?",
+   "target": "طيب، نتقابل فين؟",
+   "topic": "plans",
+   "roman": "tayyib, nit2aabil feen?",
+   "audio": "audio/arabic/t-80.mp3",
+   "promptAudio": "audio/arabic/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm really happy today.",
+   "target": "أنا مبسوط أوي النهارده.",
+   "topic": "feelings",
+   "roman": "ana mabsuut awi in-naharda.",
+   "audio": "audio/arabic/t-81.mp3",
+   "promptAudio": "audio/arabic/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm a little tired.",
+   "target": "أنا تعبان شوية.",
+   "topic": "feelings",
+   "roman": "ana ta3baan shwayya.",
+   "audio": "audio/arabic/t-82.mp3",
+   "promptAudio": "audio/arabic/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "How are you feeling today?",
+   "target": "إنت حاسس بإيه النهارده؟",
+   "topic": "feelings",
+   "roman": "inta 7aasis bi-eeh in-naharda?",
+   "ask": true,
+   "audio": "audio/arabic/t-83.mp3",
+   "promptAudio": "audio/arabic/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Don't worry, everything's fine.",
+   "target": "متقلقش، كله تمام.",
+   "topic": "feelings",
+   "roman": "mati2la2sh, kullu tamaam.",
+   "audio": "audio/arabic/t-84.mp3",
+   "promptAudio": "audio/arabic/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I'm nervous about the exam.",
+   "target": "أنا قلقان من الامتحان.",
+   "topic": "feelings",
+   "roman": "ana 2al2aan min il-imti7aan.",
+   "audio": "audio/arabic/t-85.mp3",
+   "promptAudio": "audio/arabic/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I miss my family.",
+   "target": "عيلتي وحشاني.",
+   "topic": "feelings",
+   "roman": "3eelti wa7shaani.",
+   "audio": "audio/arabic/t-86.mp3",
+   "promptAudio": "audio/arabic/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "That makes me really happy.",
+   "target": "ده بيفرحني أوي.",
+   "topic": "feelings",
+   "roman": "da biyfarra7ni awi.",
+   "audio": "audio/arabic/t-87.mp3",
+   "promptAudio": "audio/arabic/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "What makes you happy?",
+   "target": "إيه اللي بيفرحك؟",
+   "topic": "feelings",
+   "roman": "eeh illi biyfarra7ak?",
+   "ask": true,
+   "audio": "audio/arabic/t-88.mp3",
+   "promptAudio": "audio/arabic/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Why are you upset?",
+   "target": "إنت زعلان ليه؟",
+   "topic": "feelings",
+   "roman": "inta za3laan leeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-89.mp3",
+   "promptAudio": "audio/arabic/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "I'm proud of you.",
+   "target": "أنا فخور بيك.",
+   "topic": "feelings",
+   "roman": "ana fakhuur biik.",
+   "audio": "audio/arabic/t-90.mp3",
+   "promptAudio": "audio/arabic/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "I'm looking for a job in AI.",
+   "target": "بدور على شغل في الذكاء الاصطناعي.",
+   "topic": "work",
+   "roman": "badawwar 3ala shughl fiz-zakaa2 il-istinaa3i.",
+   "audio": "audio/arabic/t-91.mp3",
+   "promptAudio": "audio/arabic/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "Do you like your job?",
+   "target": "بتحب شغلك؟",
+   "topic": "work",
+   "roman": "biti7ibb shughlak?",
+   "ask": true,
+   "audio": "audio/arabic/t-92.mp3",
+   "promptAudio": "audio/arabic/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I'm busy this week.",
+   "target": "أنا مشغول الأسبوع ده.",
+   "topic": "work",
+   "roman": "ana mashghuul il-usbuu3 da.",
+   "audio": "audio/arabic/t-93.mp3",
+   "promptAudio": "audio/arabic/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I have a meeting in an hour.",
+   "target": "عندي اجتماع كمان ساعة.",
+   "topic": "work",
+   "roman": "3andi igtimaa3 kamaan saa3a.",
+   "audio": "audio/arabic/t-94.mp3",
+   "promptAudio": "audio/arabic/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "My manager is very understanding.",
+   "target": "المدير بتاعي متفاهم أوي.",
+   "topic": "work",
+   "roman": "il-mudiir bitaa3i mitfaahim awi.",
+   "audio": "audio/arabic/t-95.mp3",
+   "promptAudio": "audio/arabic/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I write code all day.",
+   "target": "بكتب كود طول اليوم.",
+   "topic": "work",
+   "roman": "baktib kood tuul il-yoom.",
+   "audio": "audio/arabic/t-96.mp3",
+   "promptAudio": "audio/arabic/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "How long have you been at this job?",
+   "target": "بقالك قد إيه في الشغل ده؟",
+   "topic": "work",
+   "roman": "ba2aalak 2add eeh fish-shughl da?",
+   "ask": true,
+   "audio": "audio/arabic/t-97.mp3",
+   "promptAudio": "audio/arabic/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "What's the hardest part of your job?",
+   "target": "إيه أصعب حاجة في شغلك؟",
+   "topic": "work",
+   "roman": "eeh as3ab 7aaga fi shughlak?",
+   "ask": true,
+   "audio": "audio/arabic/t-98.mp3",
+   "promptAudio": "audio/arabic/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I finish work at five.",
+   "target": "بخلص شغل الساعة خمسة.",
+   "topic": "work",
+   "roman": "bakhallas shughl is-saa3a khamsa.",
+   "audio": "audio/arabic/t-99.mp3",
+   "promptAudio": "audio/arabic/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "My coworker helps me a lot.",
+   "target": "زميلي في الشغل بيساعدني كتير.",
+   "topic": "work",
+   "roman": "zamiili fish-shughl biysaa3idni kitiir.",
+   "audio": "audio/arabic/t-100.mp3",
+   "promptAudio": "audio/arabic/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "This is my first time in Egypt.",
+   "target": "دي أول مرة أجي مصر.",
+   "topic": "travel",
+   "roman": "di awwil marra aagi masr.",
+   "audio": "audio/arabic/t-101.mp3",
+   "promptAudio": "audio/arabic/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "I have a reservation for two nights.",
+   "target": "عندي حجز لليلتين.",
+   "topic": "travel",
+   "roman": "3andi 7agz li-leelteen.",
+   "audio": "audio/arabic/t-102.mp3",
+   "promptAudio": "audio/arabic/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "Is breakfast included?",
+   "target": "الفطار داخل في السعر؟",
+   "topic": "travel",
+   "roman": "il-fitaar daakhil fis-si3r?",
+   "audio": "audio/arabic/t-103.mp3",
+   "promptAudio": "audio/arabic/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "Where can I buy a SIM card?",
+   "target": "أشتري خط موبايل منين؟",
+   "topic": "travel",
+   "roman": "ashtiri khatt mobaayil mneen?",
+   "audio": "audio/arabic/t-104.mp3",
+   "promptAudio": "audio/arabic/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "How much is a taxi to the airport?",
+   "target": "التاكسي للمطار بكام؟",
+   "topic": "travel",
+   "roman": "it-taksi lil-mataar bi-kaam?",
+   "audio": "audio/arabic/t-105.mp3",
+   "promptAudio": "audio/arabic/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Where's my passport?",
+   "target": "فين الباسبور بتاعي؟",
+   "topic": "travel",
+   "roman": "feen il-basboor bitaa3i?",
+   "audio": "audio/arabic/t-106.mp3",
+   "promptAudio": "audio/arabic/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "What's the most beautiful place you've visited?",
+   "target": "إيه أحلى مكان زرته؟",
+   "topic": "travel",
+   "roman": "eeh a7la makaan zurtu?",
+   "ask": true,
+   "audio": "audio/arabic/t-107.mp3",
+   "promptAudio": "audio/arabic/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "What do I have to see in Egypt?",
+   "target": "إيه اللي لازم أشوفه في مصر؟",
+   "topic": "travel",
+   "roman": "eeh illi laazim ashuufu fi masr?",
+   "ask": true,
+   "audio": "audio/arabic/t-108.mp3",
+   "promptAudio": "audio/arabic/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "The train leaves at eight.",
+   "target": "القطر بيقوم الساعة تمانية.",
+   "topic": "travel",
+   "roman": "il-2atr biy2uum is-saa3a tamanya.",
+   "audio": "audio/arabic/t-109.mp3",
+   "promptAudio": "audio/arabic/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Have you ever traveled outside Egypt?",
+   "target": "سافرت برة مصر قبل كده؟",
+   "topic": "travel",
+   "roman": "saafirt barra masr 2abl kida?",
+   "ask": true,
+   "audio": "audio/arabic/t-110.mp3",
+   "promptAudio": "audio/arabic/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "The weather is really nice today.",
+   "target": "الجو حلو أوي النهارده.",
+   "topic": "small-talk",
+   "roman": "ig-gaw 7ilw awi in-naharda.",
+   "audio": "audio/arabic/t-111.mp3",
+   "promptAudio": "audio/arabic/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "It's so hot!",
+   "target": "الدنيا حر أوي!",
+   "topic": "small-talk",
+   "roman": "id-dunya 7arr awi!",
+   "audio": "audio/arabic/t-112.mp3",
+   "promptAudio": "audio/arabic/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Do you follow soccer?",
+   "target": "بتتابع كورة؟",
+   "topic": "small-talk",
+   "roman": "bititaabi3 koora?",
+   "ask": true,
+   "audio": "audio/arabic/t-113.mp3",
+   "promptAudio": "audio/arabic/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "Ahly or Zamalek?",
+   "target": "أهلي ولا زمالك؟",
+   "topic": "small-talk",
+   "roman": "ahli walla zamaalik?",
+   "ask": true,
+   "audio": "audio/arabic/t-114.mp3",
+   "promptAudio": "audio/arabic/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Seen any good movies lately?",
+   "target": "شفت أفلام حلوة اليومين دول؟",
+   "topic": "small-talk",
+   "roman": "shuft aflaam 7ilwa il-yomeen dool?",
+   "ask": true,
+   "audio": "audio/arabic/t-115.mp3",
+   "promptAudio": "audio/arabic/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Really? I didn't know that.",
+   "target": "بجد؟ مكنتش أعرف.",
+   "topic": "small-talk",
+   "roman": "bi-gadd? makuntish a3raf.",
+   "audio": "audio/arabic/t-116.mp3",
+   "promptAudio": "audio/arabic/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "You speak English really well.",
+   "target": "إنت بتتكلم إنجليزي كويس أوي.",
+   "topic": "small-talk",
+   "roman": "inta bititkallim ingiliizi kwayyis awi.",
+   "audio": "audio/arabic/t-117.mp3",
+   "promptAudio": "audio/arabic/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "What's your favorite series?",
+   "target": "مسلسلك المفضل إيه؟",
+   "topic": "small-talk",
+   "roman": "musalsalak il-mufaddal eeh?",
+   "ask": true,
+   "audio": "audio/arabic/t-118.mp3",
+   "promptAudio": "audio/arabic/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "The traffic is terrible today.",
+   "target": "الزحمة النهارده فظيعة.",
+   "topic": "small-talk",
+   "roman": "iz-za7ma in-naharda fazii3a.",
+   "audio": "audio/arabic/t-119.mp3",
+   "promptAudio": "audio/arabic/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "I really enjoyed talking with you.",
+   "target": "اتبسطت أوي إني اتكلمت معاك.",
+   "topic": "small-talk",
+   "roman": "itbasatt awi inni itkallimt ma3aak.",
+   "audio": "audio/arabic/t-120.mp3",
+   "promptAudio": "audio/arabic/e-120.mp3"
+  }
+ ]
+}

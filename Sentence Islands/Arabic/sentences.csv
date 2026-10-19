@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,"Hi, how are you?",أهلا، إزيك؟,"ahlan, izzayyak?",0,,0,SEED
+2,greetings,"Thank God, I'm fine.",الحمد لله، كويس.,"il-7amdu lillaah, kwayyis.",0,,0,SEED
+3,greetings,"Good morning, how's it going?",صباح الخير، عامل إيه؟,"sabaa7 il-kheer, 3aamil eeh?",0,,0,SEED
+4,greetings,Peace be upon you.,السلام عليكم.,is-salaamu 3aleekum.,0,,0,SEED
+5,greetings,Nice to meet you.,فرصة سعيدة.,fursa sa3iida.,0,,0,SEED
+6,greetings,What's new?,إيه الأخبار؟,eeh il-akhbaar?,0,,0,ASK
+7,greetings,How was your day?,يومك كان عامل إيه؟,yoomak kaan 3aamil eeh?,0,,0,ASK
+8,greetings,Long time no see!,من زمان مشفتكش!,min zamaan mashuftaksh!,0,,0,SEED
+9,greetings,How's the family?,العيلة عاملة إيه؟,il-3eela 3amla eeh?,0,,0,ASK
+10,greetings,"Bye, see you later.",مع السلامة، أشوفك بعدين.,"ma3as-salaama, ashuufak ba3deen.",0,,0,SEED
+11,learning,Please speak slowly.,لو سمحت، اتكلم بالراحة.,"law sama7t, itkallim bir-raa7a.",0,,0,SEED
+12,learning,Can you say that again?,ممكن تقول تاني؟,mumkin ti2uul taani?,0,,0,SEED
+13,learning,What does this word mean?,الكلمة دي يعني إيه؟,il-kilma di ya3ni eeh?,0,,0,ASK
+14,learning,What's this called in Arabic?,دي اسمها إيه بالعربي؟,di ismaha eeh bil-3arabi?,0,,0,ASK
+15,learning,I'm learning Arabic so I can talk with you.,بتعلم عربي عشان أقدر أتكلم معاك.,bat3allim 3arabi 3ashaan a2dar atkallim ma3aak.,0,,0,SEED
+16,learning,I only understand a little.,بفهم شوية بس.,bafham shwayya bass.,0,,0,SEED
+17,learning,"Sorry, I didn't understand.",معلش، مفهمتش.,"ma3lesh, mafhimtish.",0,,0,SEED
+18,learning,"If I get it wrong, correct me.",لو غلطت، صححلي.,"law ghilitt, sa77a7li.",0,,0,SEED
+19,learning,How did you learn English?,اتعلمت إنجليزي إزاي؟,it3allimt ingiliizi izzaay?,0,,0,ASK
+20,learning,"Write it down for me, please.",اكتبهالي، لو سمحت.,"iktibhaali, law sama7t.",0,,0,SEED
+21,about-me,What's your name?,اسمك إيه؟,ismak eeh?,0,,0,ASK
+22,about-me,My name is Josh.,اسمي جوش.,ismi josh.,0,,0,SEED
+23,about-me,I'm from California.,أنا من كاليفورنيا.,ana min kaliforniya.,0,,0,SEED
+24,about-me,Where are you from?,إنت منين؟,inta mneen?,0,,0,ASK
+25,about-me,I study computer science in Santa Cruz.,بدرس علوم الكمبيوتر في سانتا كروز.,badris 3uluum il-kombyuutar fi santa kruuz.,0,,0,SEED
+26,about-me,I'm interested in artificial intelligence.,أنا مهتم بالذكاء الاصطناعي.,ana muhtamm biz-zakaa2 il-istinaa3i.,0,,0,SEED
+27,about-me,What do you do for work?,بتشتغل إيه؟,bitishtaghal eeh?,0,,0,ASK
+28,about-me,What do you do in your free time?,بتعمل إيه في وقت فراغك؟,biti3mil eeh fi wa2t faraaghak?,0,,0,ASK
+29,about-me,I like reading and music.,بحب القراية والمزيكا.,ba7ibb il-2iraaya wil-mazziika.,0,,0,SEED
+30,about-me,My family lives in California.,عيلتي عايشة في كاليفورنيا.,3eelti 3aysha fi kaliforniya.,0,,0,SEED
+31,food,I'm really hungry.,أنا جعان أوي.,ana ga3aan awi.,0,,0,SEED
+32,food,What do you recommend?,تنصحني بإيه؟,tinsa7ni bi-eeh?,0,,0,ASK
+33,food,What's your favorite food?,أكلتك المفضلة إيه؟,aklitak il-mufaddala eeh?,0,,0,ASK
+34,food,I'd like a glass of orange juice.,عايز كوباية عصير برتقان.,3aayiz kubbaayit 3asiir burtu2aan.,0,,0,SEED
+35,food,"Without meat, please.",من غير لحمة، لو سمحت.,"min gheer la7ma, law sama7t.",0,,0,SEED
+36,food,"Bless your hands, the food is amazing.",تسلم إيدك، الأكل تحفة.,"tislam iidak, il-akl tu7fa.",0,,0,SEED
+37,food,"Rice and salad with the chicken, please.",رز وسلطة مع الفراخ، لو سمحت.,"rozz wi salata ma3a il-firaakh, law sama7t.",0,,0,SEED
+38,food,How do you make koshari?,الكشري بيتعمل إزاي؟,il-koshari biyit3imil izzaay?,0,,0,ASK
+39,food,What do you usually have for breakfast?,بتفطر إيه عادة؟,bitiftar eeh 3aadatan?,0,,0,ASK
+40,food,Is this food spicy?,الأكل ده حامي؟,il-akl da 7aami?,0,,0,SEED
+41,directions,"Excuse me, where's the metro?",لو سمحت، المترو فين؟,"law sama7t, il-metro feen?",0,,0,SEED
+42,directions,What's worth seeing around here?,فيه إيه حلو نشوفه هنا؟,fiih eeh 7ilw nishuufu hina?,0,,0,ASK
+43,directions,"Go straight, then turn right.",امشي على طول، وبعدين خد يمين.,"imshi 3ala tuul, wi ba3deen khud yimiin.",0,,0,SEED
+44,directions,"It's on the left, next to the bank.",على الشمال، جنب البنك.,"3ash-shimaal, gamb il-bank.",0,,0,SEED
+45,directions,How do I get to Tahrir Square?,أروح ميدان التحرير إزاي؟,aruu7 midaan it-ta7riir izzaay?,0,,0,SEED
+46,directions,I think I'm lost.,أظن إني تايه.,azunn inni taayih.,0,,0,SEED
+47,directions,Is there a pharmacy near here?,فيه صيدلية قريبة من هنا؟,fiih saydaliyya 2urayyiba min hina?,0,,0,SEED
+48,directions,"Pull over here, please.",على جنب هنا، لو سمحت.,"3ala gamb hina, law sama7t.",0,,0,SEED
+49,directions,How many minutes' walk is it?,كام دقيقة مشي؟,kaam di2ii2a mashy?,0,,0,SEED
+50,directions,What's the best way to get there?,إيه أحسن طريقة أروح بيها؟,eeh a7san tarii2a aruu7 biiha?,0,,0,ASK
+51,shopping,How much is this?,ده بكام؟,da bi-kaam?,0,,0,SEED
+52,shopping,That's too expensive.,ده غالي أوي.,da ghaali awi.,0,,0,SEED
+53,shopping,Can you bring the price down a little?,ممكن تنزل شوية في السعر؟,mumkin tinazzil shwayya fis-si3r?,0,,0,SEED
+54,shopping,Do you have this in another color?,عندك ده بلون تاني؟,3andak da bi-loon taani?,0,,0,SEED
+55,shopping,"I'm just looking, thanks.",بتفرج بس، شكرا.,"batfarrag bass, shukran.",0,,0,SEED
+56,shopping,Can I pay by card?,ممكن أدفع بالكارت؟,mumkin adfa3 bil-kart?,0,,0,SEED
+57,shopping,Is there anything cheaper?,فيه حاجة أرخص؟,fiih 7aaga arkhas?,0,,0,SEED
+58,shopping,"OK, I'll take it.",تمام، هاخده.,"tamaam, haakhdu.",0,,0,SEED
+59,shopping,Where do you usually shop?,بتشتري حاجتك منين عادة؟,bitishtiri 7agtak mneen 3aadatan?,0,,0,ASK
+60,shopping,What's a good gift to bring from Egypt?,إيه أحلى هدية من مصر؟,eeh a7la hidiyya min masr?,0,,0,ASK
+61,time,What time is it?,الساعة كام؟,is-saa3a kaam?,0,,0,SEED
+62,time,It's three thirty.,الساعة تلاتة ونص.,is-saa3a talaata wi nuss.,0,,0,SEED
+63,time,What time are we meeting?,نتقابل الساعة كام؟,nit2aabil is-saa3a kaam?,0,,0,SEED
+64,time,Sorry I'm late.,آسف إني اتأخرت.,aasif inni it2akhkhart.,0,,0,SEED
+65,time,See you Thursday.,أشوفك يوم الخميس.,ashuufak yoom il-khamiis.,0,,0,SEED
+66,time,What do you do on your days off?,بتعمل إيه في الأجازة؟,biti3mil eeh fil-agaaza?,0,,0,ASK
+67,time,I'll be there in ten minutes.,هكون هناك كمان عشر دقايق.,hakuun hinaak kamaan 3ashar da2aayi2.,0,,0,SEED
+68,time,When are you free?,إنت فاضي إمتى؟,inta faadi imta?,0,,0,SEED
+69,time,What's your favorite time of year?,إيه أحلى وقت في السنة عندك؟,eeh a7la wa2t fis-sana 3andak?,0,,0,ASK
+70,time,I wake up early every day.,بصحى بدري كل يوم.,bas7a badri kull yoom.,0,,0,SEED
+71,plans,What are you doing tomorrow?,هتعمل إيه بكرة؟,hati3mil eeh bukra?,0,,0,ASK
+72,plans,Would you like to get coffee?,تحب نشرب قهوة؟,ti7ibb nishrab 2ahwa?,0,,0,SEED
+73,plans,Let's go to the movies on Saturday.,يلا نروح السينما يوم السبت.,yalla niruu7 is-sinima yoom is-sabt.,0,,0,SEED
+74,plans,I'm planning to visit Egypt next year.,ناوي أزور مصر السنة الجاية.,naawi azuur masr is-sana ig-gayya.,0,,0,SEED
+75,plans,What would you like to do?,تحب نعمل إيه؟,ti7ibb ni3mil eeh?,0,,0,ASK
+76,plans,"Sounds good, I'm in.",تمام، أنا معاك.,"tamaam, ana ma3aak.",0,,0,SEED
+77,plans,"Sorry, I can't make it today.",آسف، مش هقدر النهارده.,"aasif, mish ha2dar in-naharda.",0,,0,SEED
+78,plans,What are your plans for the summer?,ناوي تعمل إيه في الصيف؟,naawi ti3mil eeh fis-seef?,0,,0,ASK
+79,plans,Send me a message when you head out.,ابعتلي رسالة لما تنزل.,ib3atli risaala lamma tinzil.,0,,0,SEED
+80,plans,"OK, where should we meet?",طيب، نتقابل فين؟,"tayyib, nit2aabil feen?",0,,0,SEED
+81,feelings,I'm really happy today.,أنا مبسوط أوي النهارده.,ana mabsuut awi in-naharda.,0,,0,SEED
+82,feelings,I'm a little tired.,أنا تعبان شوية.,ana ta3baan shwayya.,0,,0,SEED
+83,feelings,How are you feeling today?,إنت حاسس بإيه النهارده؟,inta 7aasis bi-eeh in-naharda?,0,,0,ASK
+84,feelings,"Don't worry, everything's fine.",متقلقش، كله تمام.,"mati2la2sh, kullu tamaam.",0,,0,SEED
+85,feelings,I'm nervous about the exam.,أنا قلقان من الامتحان.,ana 2al2aan min il-imti7aan.,0,,0,SEED
+86,feelings,I miss my family.,عيلتي وحشاني.,3eelti wa7shaani.,0,,0,SEED
+87,feelings,That makes me really happy.,ده بيفرحني أوي.,da biyfarra7ni awi.,0,,0,SEED
+88,feelings,What makes you happy?,إيه اللي بيفرحك؟,eeh illi biyfarra7ak?,0,,0,ASK
+89,feelings,Why are you upset?,إنت زعلان ليه؟,inta za3laan leeh?,0,,0,ASK
+90,feelings,I'm proud of you.,أنا فخور بيك.,ana fakhuur biik.,0,,0,SEED
+91,work,I'm looking for a job in AI.,بدور على شغل في الذكاء الاصطناعي.,badawwar 3ala shughl fiz-zakaa2 il-istinaa3i.,0,,0,SEED
+92,work,Do you like your job?,بتحب شغلك؟,biti7ibb shughlak?,0,,0,ASK
+93,work,I'm busy this week.,أنا مشغول الأسبوع ده.,ana mashghuul il-usbuu3 da.,0,,0,SEED
+94,work,I have a meeting in an hour.,عندي اجتماع كمان ساعة.,3andi igtimaa3 kamaan saa3a.,0,,0,SEED
+95,work,My manager is very understanding.,المدير بتاعي متفاهم أوي.,il-mudiir bitaa3i mitfaahim awi.,0,,0,SEED
+96,work,I write code all day.,بكتب كود طول اليوم.,baktib kood tuul il-yoom.,0,,0,SEED
+97,work,How long have you been at this job?,بقالك قد إيه في الشغل ده؟,ba2aalak 2add eeh fish-shughl da?,0,,0,ASK
+98,work,What's the hardest part of your job?,إيه أصعب حاجة في شغلك؟,eeh as3ab 7aaga fi shughlak?,0,,0,ASK
+99,work,I finish work at five.,بخلص شغل الساعة خمسة.,bakhallas shughl is-saa3a khamsa.,0,,0,SEED
+100,work,My coworker helps me a lot.,زميلي في الشغل بيساعدني كتير.,zamiili fish-shughl biysaa3idni kitiir.,0,,0,SEED
+101,travel,This is my first time in Egypt.,دي أول مرة أجي مصر.,di awwil marra aagi masr.,0,,0,SEED
+102,travel,I have a reservation for two nights.,عندي حجز لليلتين.,3andi 7agz li-leelteen.,0,,0,SEED
+103,travel,Is breakfast included?,الفطار داخل في السعر؟,il-fitaar daakhil fis-si3r?,0,,0,SEED
+104,travel,Where can I buy a SIM card?,أشتري خط موبايل منين؟,ashtiri khatt mobaayil mneen?,0,,0,SEED
+105,travel,How much is a taxi to the airport?,التاكسي للمطار بكام؟,it-taksi lil-mataar bi-kaam?,0,,0,SEED
+106,travel,Where's my passport?,فين الباسبور بتاعي؟,feen il-basboor bitaa3i?,0,,0,SEED
+107,travel,What's the most beautiful place you've visited?,إيه أحلى مكان زرته؟,eeh a7la makaan zurtu?,0,,0,ASK
+108,travel,What do I have to see in Egypt?,إيه اللي لازم أشوفه في مصر؟,eeh illi laazim ashuufu fi masr?,0,,0,ASK
+109,travel,The train leaves at eight.,القطر بيقوم الساعة تمانية.,il-2atr biy2uum is-saa3a tamanya.,0,,0,SEED
+110,travel,Have you ever traveled outside Egypt?,سافرت برة مصر قبل كده؟,saafirt barra masr 2abl kida?,0,,0,ASK
+111,small-talk,The weather is really nice today.,الجو حلو أوي النهارده.,ig-gaw 7ilw awi in-naharda.,0,,0,SEED
+112,small-talk,It's so hot!,الدنيا حر أوي!,id-dunya 7arr awi!,0,,0,SEED
+113,small-talk,Do you follow soccer?,بتتابع كورة؟,bititaabi3 koora?,0,,0,ASK
+114,small-talk,Ahly or Zamalek?,أهلي ولا زمالك؟,ahli walla zamaalik?,0,,0,ASK
+115,small-talk,Seen any good movies lately?,شفت أفلام حلوة اليومين دول؟,shuft aflaam 7ilwa il-yomeen dool?,0,,0,ASK
+116,small-talk,Really? I didn't know that.,بجد؟ مكنتش أعرف.,bi-gadd? makuntish a3raf.,0,,0,SEED
+117,small-talk,You speak English really well.,إنت بتتكلم إنجليزي كويس أوي.,inta bititkallim ingiliizi kwayyis awi.,0,,0,SEED
+118,small-talk,What's your favorite series?,مسلسلك المفضل إيه؟,musalsalak il-mufaddal eeh?,0,,0,ASK
+119,small-talk,The traffic is terrible today.,الزحمة النهارده فظيعة.,iz-za7ma in-naharda fazii3a.,0,,0,SEED
+120,small-talk,I really enjoyed talking with you.,اتبسطت أوي إني اتكلمت معاك.,itbasatt awi inni itkallimt ma3aak.,0,,0,SEED

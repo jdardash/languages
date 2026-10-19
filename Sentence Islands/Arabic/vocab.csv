@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,إن,inn,conj,"that (as in ""I know that"")",أنا عارف إن ده صعب.,ana 3aarif inn da sa3b.,I know that this is hard.
+2,ده,da,pron,"this, that (masculine) (MSA هذا، ذلك)",ده بيتي الجديد.,da beeti ig-gidiid.,This is my new house.
+3,لأ,la2,interj,no (MSA لا، كلا),لأ، مش عايز، شكرا.,"la2, mish 3aayiz, shukran.","No, I don't want any, thanks."
+4,من,min,prep,"from, of; since (MSA also منذ)",أنا من أمريكا.,ana min amriika.,I'm from America.
+5,كان,kaan,verb,"was (kaan, yikuun; to be)",كان يوم طويل.,kaan yoom tawiil.,It was a long day.
+6,في,fi,prep,"in, at",أنا في البيت دلوقتي.,ana fil-beet dilwa2ti.,I'm at home now.
+7,إيه,eeh,pron,what (MSA ماذا، ما),إنت عايز إيه؟,inta 3aayiz eeh?,What do you want?
+8,أنا,ana,pron,"I, me",أنا بحب القهوة.,ana ba7ibb il-2ahwa.,I love coffee.
+9,بس,bass,conj,"only, just; but; enough (MSA فقط، لكن)",واحد قهوة بس، لو سمحت.,"waa7id 2ahwa bass, law sama7t.","Just one coffee, please."
+10,على,3ala,prep,"on, about, to",الكتاب على الترابيزة.,il-kitaab 3at-tarabeeza.,The book is on the table.
+11,مش,mish,part,not (MSA ليس، لن),ده مش صعب.,da mish sa3b.,This isn't hard.
+12,عارف,3aarif,adj,knowing; ana 3aarif = I know (verb 3irif),أنا مش عارف الطريق.,ana mish 3aarif it-tarii2.,I don't know the way.
+13,و,wi,conj,and,قهوة وشاي، لو سمحت.,"2ahwa wi shaay, law sama7t.","A coffee and a tea, please."
+14,حاجة,7aaga,noun,"thing, something (MSA شيء)",عايز تشرب حاجة؟,3aayiz tishrab 7aaga?,Do you want something to drink?
+15,عمل,3amal,verb,"did, made (3amal, yi3mil; MSA فعل)",عملت إيه النهارده؟,3amalt eeh in-naharda?,What did you do today?
+16,يا,ya,part,"calls someone: ya Ahmad, hey Ahmad",يا أحمد، تعالى هنا.,"ya a7mad, ta3aala hina.","Ahmad, come here."
+17,أيوه,aywa,interj,yes (MSA نعم، أجل),أيوه، ده صح.,"aywa, da sa77.","Yes, that's right."
+18,إنت,inta,pron,you (to a man),إنت ساكن فين؟,inta saakin feen?,Where do you live?
+19,طيب,tayyib,interj,"OK, well, fine (MSA حسنا)",طيب، يلا بينا.,"tayyib, yalla biina.","OK, let's go."
+20,كل,kull,adj,"every, all; kullu = all of it",بشرب قهوة كل يوم.,bashrab 2ahwa kull yoom.,I drink coffee every day.
+21,دي,di,pron,"this, that (feminine) (MSA هذه، تلك)",دي أختي الصغيرة.,di ukhti is-sughayyara.,This is my little sister.
+22,لازم,laazim,adj,"must, have to (MSA يجب)",لازم أمشي دلوقتي.,laazim amshi dilwa2ti.,I have to go now.
+23,اللي,illi,pron,"who, which, that (MSA الذي، التي)",فين الكتاب اللي اشتريته؟,feen il-kitaab illi ishtareetu?,Where's the book I bought?
+24,هنا,hina,adv,here,الأكل هنا حلو أوي.,il-akl hina 7ilw awi.,The food here is really good.
+25,عن,3an,prep,"about, from (MSA also حول، بشأن)",بنتكلم عن الشغل.,binitkallim 3an ish-shughl.,We're talking about work.
+26,عشان,3ashaan,conj,"because; so that, for (MSA لأن، لكي)",جيت عشان أشوفك.,geet 3ashaan ashuufak.,I came to see you.
+27,عندي,3andi,prep,I have; 3andak = you have (MSA لدي),عندي سؤال صغير.,3andi su2aal sughayyar.,I have a small question.
+28,عايز,3aayiz,adj,"want, wanting (MSA أريد)",عايز قهوة، لو سمحت.,"3aayiz 2ahwa, law sama7t.","I'd like a coffee, please."
+29,هو,huwwa,pron,"he, it",هو مش هنا دلوقتي.,huwwa mish hina dilwa2ti.,He's not here now.
+30,قال,2aal,verb,"said, told (2aal, yi2uul)",قال إنه جاي.,2aal innu gaay.,He said he's coming.
+31,ممكن,mumkin,adj,"possible; can I, could you (MSA يمكن)",ممكن أسألك سؤال؟,mumkin as2alak su2aal?,Can I ask you a question?
+32,لو,law,conj,if (MSA إذا),لو عندك وقت، كلمني.,"law 3andak wa2t, kallimni.","If you have time, call me."
+33,دلوقتي,dilwa2ti,adv,now (MSA الآن),الساعة كام دلوقتي؟,is-saa3a kaam dilwa2ti?,What time is it now?
+34,هناك,hinaak,adv,there,المطعم هناك على الشمال.,il-mat3am hinaak 3ash-shimaal.,The restaurant is there on the left.
+35,أظن,azunn,verb,I think (MSA أعتقد),أظن إنه مش هنا.,azunn innu mish hina.,I think he's not here.
+36,أي,ayy,adj,"any, whichever",أي حاجة تمام.,ayy 7aaga tamaam.,Anything is fine.
+37,حد,7add,pron,"someone, anyone (MSA أحد، شخص)",فيه حد هنا؟,fiih 7add hina?,Is anyone here?
+38,كويس,kwayyis,adj,"good, fine, well (MSA جيد، بخير)",الأكل ده كويس أوي.,il-akl da kwayyis awi.,This food is really good.
+39,راح,raa7,verb,"went (raa7, yiruu7; MSA ذهب)",راح الشغل بدري.,raa7 ish-shughl badri.,He went to work early.
+40,تاني,taani,adj,"other, another; again; second (MSA آخر)",قول تاني، لو سمحت.,"2uul taani, law sama7t.","Say it again, please."
+41,مع,ma3a,prep,with,أنا مع صاحبي.,ana ma3a saa7bi.,I'm with my friend.
+42,ليك,liik,prep,"for you, to you (MSA لك)",الهدية دي ليك.,il-hidiyya di liik.,This gift is for you.
+43,لما,lamma,conj,when (not in questions) (MSA عندما),كلمني لما توصل.,kallimni lamma tiwsal.,Call me when you arrive.
+44,زي,zayy,prep,"like, the same as (MSA مثل)",إنت زي أخويا.,inta zayy akhuuya.,You're like a brother to me.
+45,راجل,raagil,noun,man (MSA رجل),الراجل ده جاري.,ir-raagil da gaari.,That man is my neighbor.
+46,إزاي,izzaay,adv,how (MSA كيف),أروح المحطة إزاي؟,aruu7 il-ma7atta izzaay?,How do I get to the station?
+47,يلا,yalla,interj,"come on, let's go (MSA هيا)",يلا بينا نتغدى.,yalla biina nitghadda.,"Come on, let's have lunch."
+48,أوي,awi,adv,"very, a lot (MSA جدا)",الجو حر أوي النهارده.,ig-gaw 7arr awi in-naharda.,It's really hot today.
+49,ليا,liyya,prep,"for me, to me (MSA لي)",ده ليا؟ شكرا!,da liyya? shukran!,This is for me? Thanks!
+50,أقدر,a2dar,verb,"I can (2idir, yi2dar; MSA أستطيع)",أقدر أساعدك في حاجة؟,a2dar asaa3dak fi 7aaga?,Can I help you with something?
+51,هي,hiyya,pron,"she, it",هي أختي الكبيرة.,hiyya ukhti il-kibiira.,She's my older sister.
+52,بعض,ba3d,pron,each other; ma3a ba3d = together,إحنا نعرف بعض من زمان.,i7na ni3raf ba3d min zamaan.,We've known each other a long time.
+53,شاف,shaaf,verb,"saw (shaaf, yishuuf; MSA رأى)",شفت الفيلم ده؟,shuft il-film da?,Did you see this movie?
+54,إحنا,i7na,pron,"we, us (MSA نحن)",إحنا من كاليفورنيا.,i7na min kaliforniya.,We're from California.
+55,هـ,ha-,part,"will (future prefix: haruu7, I'll go; MSA سوف)",هكلمك بكرة الصبح.,hakallimak bukra is-sub7.,I'll call you tomorrow morning.
+56,ليه,leeh,adv,why (MSA لماذا),ليه مجتش امبارح؟,leeh magitsh imbaari7?,Why didn't you come yesterday?
+57,بقى,bi2a,verb,"became; so, then (bi2a, yib2a; MSA أصبح، إذن)",الجو بقى برد.,ig-gaw bi2a bard.,The weather got cold.
+58,بعد,ba3d,prep,after,نتكلم بعد الشغل.,nitkallim ba3d ish-shughl.,Let's talk after work.
+59,حصل,7asal,verb,"happened (7asal, yi7sal; MSA حدث)",إيه اللي حصل؟,eeh illi 7asal?,What happened?
+60,وقت,wa2t,noun,time,عندك وقت النهارده؟,3andak wa2t in-naharda?,Do you have time today?
+61,أهلا,ahlan,interj,"hi, welcome (MSA مرحبا)",أهلا، اتفضل ادخل.,"ahlan, itfaddal udkhul.","Hi, come on in."
+62,حتى,7atta,prep,even; until,حتى الأكل كان حلو.,7atta il-akl kaan 7ilw.,Even the food was good.
+63,أو,aw,conj,or,ممكن بكرة أو بعده.,mumkin bukra aw ba3du.,Maybe tomorrow or the day after.
+64,شكرا,shukran,interj,thanks,شكرا على المساعدة.,shukran 3al-musaa3da.,Thanks for the help.
+65,غير,gheer,prep,other than; min gheer = without (MSA بدون),قهوة من غير سكر.,2ahwa min gheer sukkar.,Coffee without sugar.
+66,فين,feen,adv,where (MSA أين),فين أقرب محطة مترو؟,feen a2rab ma7attit metro?,Where's the nearest metro station?
+67,شكل,shakl,noun,"look, shape; shaklu = it seems (MSA يبدو)",شكلك تعبان النهارده.,shaklak ta3baan in-naharda.,You look tired today.
+68,يعني,ya3ni,verb,means; I mean (MSA أعني),يعني إيه زحمة؟,ya3ni eeh za7ma?,What does za7ma mean?
+69,آسف,aasif,adj,sorry (aasfa from a woman),آسف، اتأخرت شوية.,"aasif, it2akhkhart shwayya.","Sorry, I'm a bit late."
+70,يمكن,yimkin,adv,maybe (MSA ربما),يمكن أجي بكرة.,yimkin aagi bukra.,Maybe I'll come tomorrow.
+71,نفس,nafs,noun,same; self; nifsi = I'd love to,عندنا نفس الاسم.,3andina nafs il-ism.,We have the same name.
+72,كتير,kitiir,adv,"a lot, much, many (MSA كثيرا)",بشتغل كتير الأسبوع ده.,bashtaghal kitiir il-usbuu3 da.,I'm working a lot this week.
+73,أكتر,aktar,adv,"more, most (MSA أكثر)",بحب الشاي أكتر من القهوة.,ba7ibb ish-shaay aktar min il-2ahwa.,I like tea more than coffee.
+74,واحد,waa7id,num,one; someone,واحد شاي، لو سمحت.,"waa7id shaay, law sama7t.","One tea, please."
+75,قبل,2abl,prep,before,كلمني قبل ما تيجي.,kallimni 2abl ma tiigi.,Call me before you come.
+76,بجد,bi-gadd,adv,"really, seriously (MSA حقا)",الفيلم ده حلو بجد.,il-film da 7ilw bi-gadd.,This movie is really good.
+77,تحفة,tu7fa,adj,"great, amazing (MSA رائع)",المكان ده تحفة.,il-makaan da tu7fa.,This place is amazing.
+78,اتكلم,itkallim,verb,"spoke (itkallim, yitkallim; MSA تحدث)",إنت بتتكلم إنجليزي؟,inta bititkallim ingiliizi?,Do you speak English?
+79,بيت,beet,noun,"house, home (MSA منزل)",تعالى البيت بكرة.,ta3aala il-beet bukra.,Come over to the house tomorrow.
+80,مكان,makaan,noun,place,ده أحلى مكان في البلد.,da a7la makaan fil-balad.,This is the nicest place in town.
+81,صح,sa77,adj,"right, correct (MSA صحيح)",أنا قلتها صح؟,ana 2ultaha sa77?,Did I say it right?
+82,بص,buss,verb,"look! (bass, yibuss; MSA انظر)",بص، الأتوبيس جه.,"buss, il-utubiis geh.","Look, the bus is here."
+83,مرة,marra,noun,"time, once (as in ""one time"")",دي أول مرة أجي هنا.,di awwil marra aagi hina.,This is my first time here.
+84,استنى,istanna,verb,"wait (istanna, yistanna; MSA انتظر)",استنى دقيقة، لو سمحت.,"istanna di2ii2a, law sama7t.","Wait a minute, please."
+85,إنتي,inti,pron,you (to a woman),إنتي اسمك إيه؟,inti ismik eeh?,What's your name? (to a woman)
+86,بابا,baaba,noun,dad (MSA أبي، والدي),بابا بيشتغل في بنك.,baaba biyishtaghal fi bank.,My dad works at a bank.
+87,محتاج,mi7taag,adj,needing; ana mi7taag = I need (MSA أحتاج),إنت محتاج مساعدة؟,inta mi7taag musaa3da?,Do you need help?
+88,لو سمحت,law sama7t,interj,please; excuse me (MSA من فضلك),لو سمحت، الحساب.,"law sama7t, il-7isaab.","Excuse me, the check."
+89,حياة,7ayaa,noun,life,الحياة هنا هادية.,il-7ayaa hina hadya.,Life here is calm.
+90,أحسن,a7san,adj,"better, best (MSA أفضل)",ده أحسن مطعم هنا.,da a7san mat3am hina.,This is the best restaurant here.
+91,شغل,shughl,noun,"work, job (MSA العمل)",عندي شغل كتير النهارده.,3andi shughl kitiir in-naharda.,I have a lot of work today.
+92,سنة,sana,noun,year,بتعلم عربي من سنة.,bat3allim 3arabi min sana.,I've been learning Arabic for a year.
+93,حب,7abb,verb,"loved, liked (7abb, yi7ibb); love",بحب الأكل المصري.,ba7ibb il-akl il-masri.,I love Egyptian food.
+94,فندم,fandim,noun,"sir, ma'am (ya fandim; MSA سيدي)",أيوه يا فندم.,aywa ya fandim.,"Yes, sir."
+95,ناس,naas,noun,people (MSA الناس، أشخاص),الناس هنا لطاف أوي.,in-naas hina lutaaf awi.,People here are really nice.
+96,يوم,yoom,noun,day,يوم الجمعة أجازة.,yoom ig-gum3a agaaza.,Friday is a day off.
+97,ماما,maama,noun,mom (MSA أمي، والدتي),ماما بتطبخ أحلى أكل.,maama bitutbukh a7la akl.,Mom cooks the best food.
+98,أستاذ,ustaaz,noun,"Mr., sir; teacher (MSA السيد)",صباح الخير يا أستاذ.,sabaa7 il-kheer ya ustaaz.,"Good morning, sir."
+99,جه,geh,verb,"came (geh, yiigi; MSA جاء)",صاحبي جه امبارح.,saa7bi geh imbaari7.,My friend came yesterday.
+100,ولا,walla,conj,or (in questions); not even,شاي ولا قهوة؟,shaay walla 2ahwa?,Tea or coffee?
+101,حقيقي,7a2ii2i,adj,"real, true; il-7a2ii2a = the truth",دي قصة حقيقية.,di 2issa 7a2ii2iyya.,This is a true story.
+102,حاسس,7aasis,adj,feeling; ana 7aasis = I feel (MSA أشعر),إنت حاسس بإيه دلوقتي؟,inta 7aasis bi-eeh dilwa2ti?,How are you feeling now?
+103,كبير,kibiir,adj,big; old (of people),البيت ده كبير أوي.,il-beet da kibiir awi.,This house is really big.
+104,سمع,simi3,verb,"heard, listened (simi3, yisma3)",سمعت الأغنية دي؟,simi3t il-ughniyya di?,Have you heard this song?
+105,حاول,7aawil,verb,"tried (7aawil, yi7aawil)",حاول تاني، مش صعب.,"7aawil taani, mish sa3b.","Try again, it's not hard."
+106,النهارده,in-naharda,adv,today (MSA اليوم),النهارده الجو حلو.,in-naharda ig-gaw 7ilw.,The weather's nice today.
+107,ست,sitt,noun,"woman, lady (MSA امرأة، سيدة)",الست دي مدرسة عربي.,is-sitt di mudarrisit 3arabi.,That lady is an Arabic teacher.
+108,رجع,rigi3,verb,"came back (rigi3, yirga3; MSA عاد)",رجعت من الشغل بدري.,rigi3t min ish-shughl badri.,I came back from work early.
+109,بعدين,ba3deen,adv,"then, later (MSA ثم، لاحقا)",مش دلوقتي، بعدين.,"mish dilwa2ti, ba3deen.","Not now, later."
+110,لسه,lissa,adv,"still, yet; just now (MSA للتو)",الأكل لسه سخن.,il-akl lissa sukhn.,The food's still hot.
+111,ليلة,leela,noun,night; il-leela = tonight,إيه رأيك نخرج الليلة؟,eeh ra2yak nukhrug il-leela?,How about we go out tonight?
+112,أول,awwil,adj,first,أول مرة آكل كشري.,awwil marra aakul koshari.,It's my first time eating koshari.
+113,بنت,bint,noun,girl; daughter,البنت دي أختي.,il-bint di ukhti.,That girl is my sister.
+114,كام,kaam,adv,how many; bi-kaam = how much (MSA كم),التذكرة دي بكام؟,it-tazkara di bi-kaam?,How much is this ticket?
+115,أكيد,akiid,adv,"sure, definitely (MSA بالتأكيد)",أكيد، مفيش مشكلة.,"akiid, mafiish mushkila.","Sure, no problem."
+116,فيه,fiih,verb,"there is, there are (MSA يوجد)",فيه مطعم قريب من هنا؟,fiih mat3am 2urayyib min hina?,Is there a restaurant near here?
+117,صاحب,saa7ib,noun,friend (MSA صديق),ده صاحبي من الجامعة.,da saa7bi min ig-gam3a.,This is my friend from university.
+118,ربنا,rabbina,noun,God (lit. our Lord) (MSA إلهي),شكرا، ربنا يخليك.,"shukran, rabbina yikhalliik.","Thanks, bless you."
+119,أبدا,abadan,adv,"never, ever",مش بشرب قهوة أبدا.,mish bashrab 2ahwa abadan.,I never drink coffee.
+120,تمام,tamaam,adj,"fine, OK, perfect (MSA تماما)",تمام، أشوفك بكرة.,"tamaam, ashuufak bukra.","OK, see you tomorrow."
+121,اشتغل,ishtaghal,verb,"worked (ishtaghal, yishtaghal; MSA عمل)",اشتغلت هنا سنتين.,ishtaghalt hina sanateen.,I worked here for two years.
+122,خد,khad,verb,"took (khad, yaakhud; MSA أخذ)",خد الشنطة دي.,khud ish-shanta di.,Take this bag.
+123,لقى,li2i,verb,"found (li2i, yilaa2i; MSA وجد)",لقيت مفاتيحي في العربية!,li2iit mafatii7i fil-3arabiyya!,I found my keys in the car!
+124,وقف,wi2if,verb,"stopped, stood (wi2if, yu2af; MSA توقف)",الأتوبيس وقف فجأة.,il-utubiis wi2if fag2a.,The bus stopped suddenly.
+125,فهم,fihim,verb,"understood (fihim, yifham)",إنت فهمت قصدي؟,inta fihimt 2asdi?,Do you get what I mean?
+126,خرج,kharag,verb,"went out (kharag, yukhrug)",خرجنا امبارح بالليل.,kharagna imbaari7 bil-leel.,We went out last night.
+127,دايما,daayman,adv,always (MSA دائما),دايما بصحى بدري.,daayman bas7a badri.,I always wake up early.
+128,جديد,gidiid,adj,new,عندي تليفون جديد.,3andi tilifoon gidiid.,I have a new phone.
+129,بدأ,bada2,verb,"started (bada2, yibda2)",الفيلم بدأ خلاص.,il-film bada2 khalaas.,The movie already started.
+130,شوية,shwayya,adv,"a little, a bit (MSA قليلا)",بتكلم عربي شوية.,batkallim 3arabi shwayya.,I speak a little Arabic.
+131,معاك,ma3aak,prep,with you (MSA معك),ممكن آجي معاك؟,mumkin aagi ma3aak?,Can I come with you?
+132,كده,kida,adv,"like this, so, that way (MSA هكذا)",لأ، مش كده.,"la2, mish kida.","No, not like that."
+133,صغير,sughayyar,adj,"small, young",الشقة صغيرة بس حلوة.,ish-sha22a sughayyara bass 7ilwa.,The apartment is small but nice.
+134,عيال,3iyaal,noun,kids (MSA أطفال),العيال بيلعبوا برة.,il-3iyaal biyil3abu barra.,The kids are playing outside.
+135,حبيبي,7abiibi,noun,"my dear, darling; buddy",إزيك يا حبيبي؟,izzayyak ya 7abiibi?,"How are you, buddy?"
+136,ساب,saab,verb,"left, let (saab, yisiib; MSA ترك، دع)",ساب الشغل الشهر اللي فات.,saab ish-shughl ish-shahr illi faat.,He left his job last month.
+137,عربية,3arabiyya,noun,car (MSA سيارة),عربيتي في الشارع.,3arabiiti fish-shaari3.,My car is on the street.
+138,مشكلة,mushkila,noun,problem,مفيش مشكلة خالص.,mafiish mushkila khaalis.,No problem at all.
+139,طريق,tarii2,noun,"road, way",الطريق زحمة النهارده.,it-tarii2 za7ma in-naharda.,The road is jammed today.
+140,فات,faat,verb,passed; illi faat = last (MSA الماضي),الأسبوع اللي فات كان صعب.,il-usbuu3 illi faat kaan sa3b.,Last week was hard.
+141,بين,been,prep,between,البنك بين المطعم والصيدلية.,il-bank been il-mat3am wis-saydaliyya.,The bank is between the restaurant and the pharmacy.
+142,حلو,7ilw,adj,"nice, pretty, sweet (MSA جميل)",القميص ده حلو أوي.,il-2amiis da 7ilw awi.,This shirt is really nice.
+143,فكر,fakkar,verb,"thought (fakkar, yifakkar)",فكرت في كلامك.,fakkart fi kalaamak.,I thought about what you said.
+144,كلم,kallim,verb,"talked to, called (kallim, yikallim)",كلمت ماما امبارح.,kallimt maama imbaari7.,I called Mom yesterday.
+145,معايا,ma3aaya,prep,with me (MSA معي),تعالى معايا السوق.,ta3aala ma3aaya is-suu2.,Come with me to the market.
+146,طريقة,tarii2a,noun,"way, method",دي طريقة سهلة.,di tarii2a sahla.,This is an easy way.
+147,طبعا,tab3an,adv,of course (MSA بالطبع),طبعا، تعالى في أي وقت.,"tab3an, ta3aala fi ayy wa2t.","Of course, come any time."
+148,آخر,aakhir,adj,"last, end (MSA الأخير، النهاية)",ده آخر أتوبيس النهارده.,da aakhir utubiis in-naharda.,This is the last bus today.
+149,برة,barra,adv,outside; abroad,الجو برة حلو.,ig-gaw barra 7ilw.,It's nice outside.
+150,الدنيا,id-dunya,noun,"the world; life, things",الدنيا برد النهارده.,id-dunya bard in-naharda.,It's cold today.
+151,طول,tuul,noun,"length; 3ala tuul = straight on, right away",امشي على طول.,imshi 3ala tuul.,Go straight ahead.
+152,بلد,balad,noun,country; town (MSA مدينة، بلاد),مصر بلد جميلة.,masr balad gamiila.,Egypt is a beautiful country.
+153,فعلا,fi3lan,adv,"really, indeed, actually",إنت فعلا عندك حق.,inta fi3lan 3andak 7a2.,You're really right.
+154,ساعد,saa3id,verb,"helped (saa3id, yisaa3id)",ساعدني لو سمحت.,saa3idni law sama7t.,"Help me, please."
+155,فلوس,filuus,noun,money (MSA المال، النقود),معايا فلوس كفاية.,ma3aaya filuus kifaaya.,I have enough money on me.
+156,تعالى,ta3aala,verb,come! (to a man),تعالى هنا شوية.,ta3aala hina shwayya.,Come here for a second.
+157,وصل,wisil,verb,"arrived (wisil, yiwsal)",وصلت البيت ولا لسه؟,wisilt il-beet walla lissa?,Did you get home yet?
+158,سبب,sabab,noun,reason,مفيش سبب، كده بس.,"mafiish sabab, kida bass.","No reason, just because."
+159,اسم,ism,noun,name,اسم المطعم ده إيه؟,ism il-mat3am da eeh?,What's this restaurant called?
+160,جاي,gaay,adj,coming; next (il-usbuu3 ig-gaay),الأسبوع الجاي عندي أجازة.,il-usbuu3 ig-gaay 3andi agaaza.,Next week I'm on vacation.
+161,ساعة,saa3a,noun,"hour; clock, watch",استنيت ساعة كاملة.,istanneet saa3a kamla.,I waited a whole hour.
+162,وحش,wi7ish,adj,"bad, ugly (MSA سيء)",الجو وحش النهارده.,ig-gaw wi7ish in-naharda.,The weather's bad today.
+163,نوع,noo3,noun,"kind, type",ده نوع جديد من الشاي.,da noo3 gidiid min ish-shaay.,This is a new kind of tea.
+164,ولد,walad,noun,boy; kid,الولد ده ابن جاري.,il-walad da ibn gaari.,That boy is my neighbor's son.
+165,فكرة,fikra,noun,idea; 3ala fikra = by the way,دي فكرة حلوة أوي.,di fikra 7ilwa awi.,That's a really good idea.
+166,مبسوط,mabsuut,adj,"happy, pleased (MSA سعيد)",أنا مبسوط إنك هنا.,ana mabsuut innak hina.,I'm glad you're here.
+167,تحت,ta7t,prep,"under, downstairs",الشنطة تحت الكرسي.,ish-shanta ta7t il-kursi.,The bag is under the chair.
+168,قعد,2a3ad,verb,"sat, stayed (2a3ad, yu23ud; MSA بقي، جلس)",قعدنا في القهوة ساعتين.,2a3adna fil-2ahwa sa3teen.,We sat in the cafe for two hours.
+169,هم,humma,pron,"they, them",هم جايين بكرة.,humma gayyiin bukra.,They're coming tomorrow.
+170,بسرعة,bi-sur3a,adv,"quickly, fast",إنت بتتكلم بسرعة أوي.,inta bititkallim bi-sur3a awi.,You speak really fast.
+171,تلاتة,talaata,num,three,تلاتة شاي، لو سمحت.,"talaata shaay, law sama7t.","Three teas, please."
+172,دكتور,doktoor,noun,doctor (MSA طبيب),لازم أروح للدكتور.,laazim aruu7 lid-doktoor.,I have to go to the doctor.
+173,الصبح,is-sub7,noun,"morning, in the morning (MSA الصباح)",بصحى الساعة سبعة الصبح.,bas7a is-saa3a sab3a is-sub7.,I wake up at seven in the morning.
+174,أكل,akl,noun,"food; to eat (akal, yaakul)",الأكل جاهز، يلا!,"il-akl gaahiz, yalla!","Food's ready, come on!"
+175,مدير,mudiir,noun,"manager, boss",المدير بتاعي لطيف.,il-mudiir bitaa3i latiif.,My boss is nice.
+176,دول,dool,pron,"these, those (MSA هؤلاء)",دول صحابي من الشغل.,dool sa7aabi min ish-shughl.,These are my friends from work.
+177,بتاع,bitaa3,adj,belonging to; il-kitaab bitaa3i = my book,الكتاب ده بتاعك؟,il-kitaab da bitaa3ak?,Is this book yours?
+178,أتمنى,atmanna,verb,"I hope, I wish",أتمنى أشوفك تاني.,atmanna ashuufak taani.,I hope to see you again.
+179,حق,7a2,noun,right; 3andak 7a2 = you're right,أيوه، عندك حق.,"aywa, 3andak 7a2.","Yes, you're right."
+180,دور,dawwar,verb,looked for (dawwar 3ala; MSA بحث),بدور على شقة.,badawwar 3ala sha22a.,I'm looking for an apartment.
+181,خلى,khalla,verb,"let, made, kept (khalla, yikhalli; MSA جعل)",خليني أفكر شوية.,khalliini afakkar shwayya.,Let me think for a bit.
+182,دخل,dakhal,verb,"went in (dakhal, yidkhul)",ادخل، الباب مفتوح.,"udkhul, il-baab maftuu7.","Come in, the door's open."
+183,دقيقة,di2ii2a,noun,minute,الأتوبيس جاي كمان دقيقة.,il-utubiis gaay kamaan di2ii2a.,The bus is coming in a minute.
+184,بعيد,bi3iid,adj,far,المطار بعيد من هنا؟,il-mataar bi3iid min hina?,Is the airport far from here?
+185,طويل,tawiil,adj,long; tall,أخويا طويل أوي.,akhuuya tawiil awi.,My brother is really tall.
+186,حط,7att,verb,"put (7att, yi7utt; MSA وضع)",حط الشنطة هنا.,7utt ish-shanta hina.,Put the bag here.
+187,أوضة,ooda,noun,room (MSA غرفة),الأوضة دي نضيفة.,il-ooda di nidiifa.,This room is clean.
+188,ابن,ibn,noun,son,ابن عمي ساكن هنا.,ibn 3ammi saakin hina.,My cousin lives here.
+189,جاب,gaab,verb,"brought (gaab, yigiib; MSA أحضر)",جبتلك هدية صغيرة.,gibtilak hidiyya sughayyara.,I brought you a little gift.
+190,إنتو,intu,pron,you (plural) (MSA أنتم),إنتو جايين إمتى؟,intu gayyiin imta?,When are you all coming?
+191,معلش,ma3lesh,interj,"never mind, it's OK, sorry (MSA لا بأس)",معلش، مش قصدي.,"ma3lesh, mish 2asdi.","Sorry, I didn't mean it."
+192,لحظة,la7za,noun,moment,لحظة واحدة، لو سمحت.,"la7za wa7da, law sama7t.","One moment, please."
+193,عيد,3iid,noun,"holiday, feast; 3iid milaad = birthday",عيد ميلاد سعيد!,3iid milaad sa3iid!,Happy birthday!
+194,بالنسبة,bin-nisba,prep,as for; bin-nisbaali = for me,بالنسبة لي، الشاي أحسن.,"bin-nisbaali, ish-shaay a7san.","For me, tea is better."
+195,إمتى,imta,adv,when? (MSA متى),الفيلم بيبدأ إمتى؟,il-film biyibda2 imta?,When does the movie start?
+196,عيلة,3eela,noun,family (MSA عائلة),عيلتي في كاليفورنيا.,3eelti fi kaliforniya.,My family is in California.
+197,طلب,talab,verb,"asked for, ordered (talab, yutlub)",طلبت أكل من برة.,talabt akl min barra.,I ordered takeout.
+198,أقل,a2all,adj,"less, least",ده أقل من عشرين جنيه.,da a2all min 3ishriin gineeh.,That's less than twenty pounds.
+199,جوه,guwwa,adv,inside (MSA داخل),الجو جوه أحسن.,ig-gaw guwwa a7san.,It's nicer inside.
+200,باب,baab,noun,door,اقفل الباب، لو سمحت.,"i2fil il-baab, law sama7t.","Close the door, please."
+201,الله,allaah,noun,God; il-7amdu lillaah = thank God,الحمد لله، كله تمام.,"il-7amdu lillaah, kullu tamaam.","Thank God, everything's fine."
+202,قريب,2urayyib,adj,near; soon,هشوفك قريب إن شاء الله.,hashuufak 2urayyib in shaa2 allaah.,"I'll see you soon, God willing."
+203,لعب,li3ib,verb,"played (li3ib, yil3ab); a game",إنت بتلعب كورة؟,inta bitil3ab koora?,Do you play soccer?
+204,إدى,idda,verb,"gave (idda, yiddi; iddiini = give me)",إديني الملح، لو سمحت.,"iddiini il-mal7, law sama7t.","Pass me the salt, please."
+205,كفاية,kifaaya,adj,enough (MSA يكفي),كفاية كده، شكرا.,"kifaaya kida, shukran.","That's enough, thanks."
+206,مراتي,miraati,noun,my wife (MSA زوجتي),دي مراتي، سارة.,"di miraati, saara.","This is my wife, Sara."
+207,إلا,illa,prep,except; talaata illa rub3 = quarter to three,الساعة تلاتة إلا ربع.,is-saa3a talaata illa rub3.,It's quarter to three.
+208,صورة,suura,noun,"picture, photo",ممكن تاخدلي صورة؟,mumkin taakhudli suura?,Could you take a photo of me?
+209,ساكن,saakin,adj,living (in a place) (MSA أعيش),أنا ساكن في سانتا كروز.,ana saakin fi santa kruuz.,I live in Santa Cruz.
+210,فاكر,faakir,adj,remembering; ana faakir = I remember,إنت فاكر اسمي؟,inta faakir ismi?,Do you remember my name?
+211,مع السلامة,ma3as-salaama,interj,goodbye (MSA وداعا),مع السلامة، أشوفك بكرة.,"ma3as-salaama, ashuufak bukra.","Bye, see you tomorrow."
+212,قلقان,2al2aan,adj,worried (MSA قلق),إنت قلقان ليه؟,inta 2al2aan leeh?,Why are you worried?
+213,أرض,ard,noun,"floor, ground",الشنطة على الأرض.,ish-shanta 3al-ard.,The bag is on the floor.
+214,أسبوع,usbuu3,noun,week,هسافر لمدة أسبوع.,hasaafir li-muddit usbuu3.,I'm traveling for a week.
+215,غريب,ghariib,adj,strange,ده غريب أوي.,da ghariib awi.,That's really strange.
+216,بكرة,bukra,adv,tomorrow (MSA غدا; in Egypt غدا is lunch),نتقابل بكرة الصبح؟,nit2aabil bukra is-sub7?,Shall we meet tomorrow morning?
+217,آه,aah,interj,yeah; oh,آه، فهمت دلوقتي.,"aah, fihimt dilwa2ti.","Oh, I get it now."
+218,نام,naam,verb,"slept (naam, yinaam)",نمت بدري امبارح.,nimt badri imbaari7.,I went to bed early last night.
+219,وش,wishsh,noun,face (MSA وجه),وشك أحمر، إنت كويس؟,"wishshak a7mar, inta kwayyis?","Your face is red, are you OK?"
+220,تليفون,tilifoon,noun,phone (MSA هاتف),رقم تليفونك كام؟,ra2am tilifoonak kaam?,What's your phone number?
+221,بالليل,bil-leel,adv,"at night, in the evening",بنخرج بالليل كتير.,binukhrug bil-leel kitiir.,We go out at night a lot.
+222,غلط,ghalat,noun,mistake; wrong (MSA خطأ),الرقم ده غلط.,ir-ra2am da ghalat.,This number is wrong.
+223,سؤال,su2aal,noun,question,ده سؤال صعب.,da su2aal sa3b.,That's a hard question.
+224,جاهز,gaahiz,adj,ready (MSA مستعد),إنت جاهز؟ يلا بينا.,inta gaahiz? yalla biina.,Are you ready? Let's go.
+225,حفلة,7afla,noun,party; concert,عندنا حفلة يوم السبت.,3andina 7afla yoom is-sabt.,We're having a party on Saturday.
+226,فوق,foo2,adv,"above, upstairs",أوضتي فوق على اليمين.,oodti foo2 3al-yimiin.,My room is upstairs on the right.
+227,عشرة,3ashara,num,ten,عشرة جنيه بس.,3ashara gineeh bass.,Only ten pounds.
+228,إيد,iid,noun,hand (MSA يد),اغسل إيدك قبل الأكل.,ighsil iidak 2abl il-akl.,Wash your hands before eating.
+229,راس,raas,noun,head (MSA رأس),راسي بتوجعني شوية.,raasi bitiwga3ni shwayya.,My head hurts a little.
+230,شهر,shahr,noun,month,بقالي شهر هنا.,ba2aali shahr hina.,I've been here a month.
+231,فرصة,fursa,noun,"chance, opportunity",دي فرصة كويسة ليك.,di fursa kwayyisa liik.,This is a good chance for you.
+232,رقم,ra2am,noun,number,رقم الأوضة كام؟,ra2am il-ooda kaam?,What's the room number?
+233,متجوز,mitgawwiz,adj,married (MSA متزوج),أخويا متجوز وعنده بنت.,akhuuya mitgawwiz wi 3andu bint.,My brother is married and has a daughter.
+234,دولار,dolaar,noun,dollar,ده بعشرة دولار.,da bi-3ashara dolaar.,This is ten dollars.
+235,جماعة,gamaa3a,noun,group; ya gamaa3a = guys,يلا يا جماعة!,yalla ya gamaa3a!,"Come on, guys!"
+236,مشي,mishi,verb,"left, walked (mishi, yimshi)",صاحبي مشي بدري.,saa7bi mishi badri.,My friend left early.
+237,شرب,shirib,verb,"drank (shirib, yishrab)",شربت قهوة كتير النهارده.,shiribt 2ahwa kitiir in-naharda.,I drank a lot of coffee today.
+238,خير,kheer,noun,good; sabaa7 il-kheer = good morning,خير؟ فيه حاجة؟,kheer? fiih 7aaga?,What's up? Is something wrong?
+239,خايف,khaayif,adj,afraid (MSA خائف),إنت خايف من الكلاب؟,inta khaayif min il-kilaab?,Are you afraid of dogs?
+240,ميه,mayya,noun,water (MSA ماء),ممكن إزازة ميه؟,mumkin izaazit mayya?,Can I have a bottle of water?
+241,مدرسة,madrasa,noun,school,أختي لسه في المدرسة.,ukhti lissa fil-madrasa.,My sister is still in school.
+242,قديم,2adiim,adj,old (things),دي عربية قديمة بس كويسة.,di 3arabiyya 2adiima bass kwayyisa.,"It's an old car, but a good one."
+243,تقريبا,ta2riiban,adv,"almost, about",الساعة سبعة تقريبا.,is-saa3a sab3a ta2riiban.,It's about seven.
+244,قلب,2alb,noun,heart,شكرا من كل قلبي.,shukran min kull 2albi.,Thank you with all my heart.
+245,صعب,sa3b,adj,"hard, difficult",العربي صعب بس حلو.,il-3arabi sa3b bass 7ilw.,Arabic is hard but fun.
+246,لطيف,latiif,adj,"nice, kind",جارنا لطيف أوي.,gaarna latiif awi.,Our neighbor is really nice.
+247,ورا,wara,prep,behind (MSA خلف),الجنينة ورا البيت.,ig-gineena wara il-beet.,The garden is behind the house.
+248,المفروض,il-mafruud,adj,supposed to (MSA المفترض),المفروض أكون هناك الساعة تمانية.,il-mafruud akuun hinaak is-saa3a tamanya.,I'm supposed to be there at eight.
+249,مكتب,maktab,noun,office; desk,المكتب في الدور التاني.,il-maktab fid-door it-taani.,The office is on the second floor.
+250,الاتنين,il-itneen,noun,Monday; itneen = two,عندي امتحان يوم الاتنين.,3andi imti7aan yoom il-itneen.,I have an exam on Monday.
+251,ماشي,maashi,interj,"OK, fine, deal (MSA اتفقنا)",ماشي، نتقابل هناك.,"maashi, nit2aabil hinaak.","OK, let's meet there."
+252,مجنون,magnuun,adj,crazy,إنت مجنون؟ ده غالي أوي!,inta magnuun? da ghaali awi!,Are you crazy? That's really expensive!
+253,بالظبط,biz-zabt,adv,exactly (MSA بالضبط),بالظبط، ده اللي أقصده.,"biz-zabt, da illi a2sudu.","Exactly, that's what I mean."
+254,شباب,shabaab,noun,young people; ya shabaab = guys,صباح الخير يا شباب.,sabaa7 il-kheer ya shabaab.,"Good morning, guys."
+255,فريق,farii2,noun,team,إنت بتشجع أنهي فريق؟,inta bitshagga3 anhi farii2?,Which team do you support?
+256,نص,nuss,noun,half (MSA نصف),نص ساعة وأكون هناك.,nuss saa3a wi akuun hinaak.,I'll be there in half an hour.
+257,ثانية,sanya,noun,second (of time),استنى ثانية واحدة بس.,istanna sanya wa7da bass.,Just wait one second.
+258,كتاب,kitaab,noun,book,بقرا كتاب حلو دلوقتي.,ba2ra kitaab 7ilw dilwa2ti.,I'm reading a good book right now.
+259,خمسة,khamsa,num,five,الأوضة رقم خمسة.,il-ooda ra2am khamsa.,It's room number five.
+260,جنب,gamb,prep,next to (MSA بجانب),البنك جنب المحطة.,il-bank gamb il-ma7atta.,The bank is next to the station.
+261,خلاص,khalaas,interj,"that's it, done, enough",خلاص، مش مهم.,"khalaas, mish muhimm.","Never mind, it doesn't matter."
+262,جوز,gooz,noun,husband (MSA زوج); goozi = my husband,جوز أختي مهندس.,gooz ukhti muhandis.,My sister's husband is an engineer.
+263,قوي,2awi,adj,strong,القهوة دي قوية أوي.,il-2ahwa di 2awiyya awi.,This coffee is really strong.
+264,امبارح,imbaari7,adv,yesterday (MSA أمس),كنت فين امبارح؟,kunt feen imbaari7?,Where were you yesterday?
+265,قصة,2issa,noun,story,احكيلي القصة من الأول.,i7kiili il-2issa min il-awwil.,Tell me the story from the start.
+266,واضح,waadi7,adj,"clear, obvious",الكلام ده واضح؟,il-kalaam da waadi7?,Is that clear?
+267,مين,miin,pron,who (MSA من),مين اللي عمل كده؟,miin illi 3amal kida?,Who did this?
+268,مهم,muhimm,adj,important,ده مهم أوي ليا.,da muhimm awi liyya.,This is really important to me.
+269,رسالة,risaala,noun,"message, letter",بعتلك رسالة امبارح.,ba3attilak risaala imbaari7.,I sent you a message yesterday.
+270,حظ,7azz,noun,luck,حظك حلو النهارده.,7azzak 7ilw in-naharda.,You're lucky today.
+271,شركة,shirka,noun,company,بشتغل في شركة صغيرة.,bashtaghal fi shirka sughayyara.,I work at a small company.
+272,خلص,khilis,verb,"finished, ran out (khilis, yikhlas)",الشغل خلص، يلا بينا.,"ish-shughl khilis, yalla biina.","Work's done, let's go."
+273,بعت,ba3at,verb,"sent (ba3at, yib3at; MSA أرسل)",ابعتلي العنوان، لو سمحت.,"ib3atli il-3inwaan, law sama7t.","Send me the address, please."
+274,ساعات,saa3aat,adv,sometimes (MSA أحيانا); hours,ساعات بطبخ في البيت.,saa3aat batbukh fil-beet.,Sometimes I cook at home.
+275,مختلف,mukhtalif,adj,different,الأكل هنا مختلف خالص.,il-akl hina mukhtalif khaalis.,The food here is totally different.
+276,كلب,kalb,noun,dog,عندي كلب صغير.,3andi kalb sughayyar.,I have a small dog.
+277,خطر,khatar,noun,danger; dangerous,الشارع ده خطر بالليل.,ish-shaari3 da khatar bil-leel.,This street is dangerous at night.
+278,شال,shaal,verb,"carried, picked up (shaal, yishiil)",شيل الشنطة دي معايا.,shiil ish-shanta di ma3aaya.,Help me carry this bag.
+279,رأي,ra2y,noun,opinion; ra2yak eeh? = what do you think?,إيه رأيك في الفيلم؟,eeh ra2yak fil-film?,What did you think of the movie?
+280,استعمل,ista3mil,verb,"used (ista3mil, yista3mil; MSA استخدم)",ممكن أستعمل الحمام؟,mumkin asta3mil il-7ammaam?,Can I use the bathroom?
+281,خالص,khaalis,adv,"at all, completely",مش بعيد خالص.,mish bi3iid khaalis.,It's not far at all.
+282,أخ,akh,noun,brother; akhuuya = my brother,ده أخويا الصغير.,da akhuuya is-sughayyar.,This is my little brother.
+283,عشا,3asha,noun,dinner (MSA عشاء),العشا الساعة تمانية.,il-3asha is-saa3a tamanya.,Dinner is at eight.
+284,لوحدي,liwa7di,adv,"alone, by myself (MSA وحدي)",بحب أسافر لوحدي.,ba7ibb asaafir liwa7di.,I like traveling alone.
+285,صدق,sadda2,verb,"believed (sadda2, yisadda2)",صدقني، ده حقيقي.,"sadda2ni, da 7a2ii2i.","Believe me, it's true."
+286,صوت,soot,noun,"voice, sound",صوتك حلو أوي.,sootak 7ilw awi.,You have a really nice voice.
+287,نسي,nisi,verb,"forgot (nisi, yinsa)",نسيت مفاتيحي في البيت.,nisiit mafatii7i fil-beet.,I forgot my keys at home.
+288,ألف,alf,num,thousand,ده بألف جنيه.,da bi-alf gineeh.,This costs a thousand pounds.
+289,أربعة,arba3a,num,four,ترابيزة لأربعة، لو سمحت.,"tarabeeza li-arba3a, law sama7t.","A table for four, please."
+290,اتفضل,itfaddal,interj,"please, go ahead, here you are",اتفضل، اقعد هنا.,"itfaddal, u23ud hina.","Please, sit here."
+291,خطة,khitta,noun,plan,إيه الخطة النهارده؟,eeh il-khitta in-naharda?,What's the plan today?
+292,ضحك,di7ik,verb,"laughed (di7ik, yid7ak)",ضحكنا كتير امبارح.,di7ikna kitiir imbaari7.,We laughed a lot yesterday.
+293,فيلم,film,noun,movie,نتفرج على فيلم الليلة؟,nitfarrag 3ala film il-leela?,Shall we watch a movie tonight?
+294,زعلان,za3laan,adj,"upset, sad (MSA حزين، غاضب)",إنت زعلان مني؟,inta za3laan minni?,Are you upset with me?
+295,مليون,milyoon,num,million,شكرا مليون مرة.,shukran milyoon marra.,Thanks a million.
+296,قرر,2arrar,verb,"decided (2arrar, yi2arrar)",قررت أتعلم عربي.,2arrart at3allim 3arabi.,I decided to learn Arabic.
+297,أخبار,akhbaar,noun,news; eeh il-akhbaar? = what's new?,عندك أخبار حلوة؟,3andak akhbaar 7ilwa?,Do you have good news?
+298,موجود,mawguud,adj,"here, present, available",الأستاذ أحمد موجود؟,il-ustaaz a7mad mawguud?,Is Mr. Ahmad in?
+299,اشترى,ishtara,verb,"bought (ishtara, yishtiri)",اشتريت هدوم جديدة.,ishtareet huduum gidiida.,I bought new clothes.
+300,عيان,3ayyaan,adj,sick (MSA مريض),صاحبي عيان النهارده.,saa7bi 3ayyaan in-naharda.,My friend is sick today.
+301,دفع,dafa3,verb,"paid (dafa3, yidfa3)",دفعت الحساب خلاص.,dafa3t il-7isaab khalaas.,I already paid the bill.
+302,ضيع,dayya3,verb,"lost, wasted (dayya3, yidayya3)",ضيعت مفتاح الشقة.,dayya3t muftaa7 ish-sha22a.,I lost the apartment key.
+303,تالت,taalit,adj,third,دي تالت مرة أجي هنا.,di taalit marra aagi hina.,This is my third time here.
+304,ناحية,na7ya,noun,"side, direction; towards",المحطة ناحية اليمين.,il-ma7atta na7yit il-yimiin.,The station is off to the right.
+305,قابل,2aabil,verb,"met (2aabil, yi2aabil)",قابلت صاحبك امبارح.,2aabilt saa7bak imbaari7.,I met your friend yesterday.
+306,اختار,ikhtaar,verb,"chose (ikhtaar, yikhtaar)",اختار اللي إنت عايزه.,ikhtaar illi inta 3ayzu.,Choose whatever you want.
+307,شارع,shaari3,noun,street,الشارع ده زحمة دايما.,ish-shaari3 da za7ma daayman.,This street is always busy.
+308,طيارة,tayyaara,noun,plane (MSA طائرة),الطيارة الساعة عشرة.,it-tayyaara is-saa3a 3ashara.,The plane is at ten.
+309,عين,3een,noun,eye,عيني بتوجعني من الكمبيوتر.,3eeni bitiwga3ni min il-kombyuutar.,My eyes hurt from the computer.
+310,سهل,sahl,adj,easy,السؤال ده سهل.,is-su2aal da sahl.,This question is easy.
+311,رحلة,ri7la,noun,trip,الرحلة كانت حلوة أوي.,ir-ri7la kaanit 7ilwa awi.,The trip was really nice.
+312,كلام,kalaam,noun,"talk, words, what someone says",ده كلام حلو، شكرا.,"da kalaam 7ilw, shukran.","That's kind of you to say, thanks."
+313,هدوم,huduum,noun,clothes (MSA ملابس),لازم أغسل هدومي.,laazim aghsil huduumi.,I need to wash my clothes.
+314,كتب,katab,verb,"wrote (katab, yiktib)",اكتب اسمك هنا.,iktib ismak hina.,Write your name here.
+315,قرا,2ara,verb,"read (2ara, yi2ra)",قريت الرسالة بتاعتي؟,2areet ir-risaala bita3ti?,Did you read my message?
+316,نور,nuur,noun,light,اطفي النور، لو سمحت.,"itfi in-nuur, law sama7t.","Turn off the light, please."
+317,قهوة,2ahwa,noun,coffee; café,تعالى نشرب قهوة.,ta3aala nishrab 2ahwa.,"Come on, let's have a coffee."
+318,كره,kirih,verb,"hated (kirih, yikrah)",بكره الزحمة الصبح.,bakrah iz-za7ma is-sub7.,I hate the morning traffic.
+319,قايمة,2ayma,noun,list; menu (MSA قائمة),ممكن القايمة، لو سمحت؟,"mumkin il-2ayma, law sama7t?","Can I have the menu, please?"
+320,لبس,libis,verb,"wore, put on (libis, yilbis)",البس حاجة تقيلة، الجو برد.,"ilbis 7aaga ti2iila, ig-gaw bard.","Wear something warm, it's cold."
+321,قدام,2uddaam,prep,in front of (MSA أمام),أنا قدام البيت.,ana 2uddaam il-beet.,I'm in front of the house.
+322,جد,gidd,noun,grandfather; gidda = grandmother,جدي عنده تمانين سنة.,giddi 3andu tamaniin sana.,My grandfather is eighty.
+323,لحمة,la7ma,noun,meat (MSA لحم),أنا مباكلش لحمة.,ana mabakulsh la7ma.,I don't eat meat.
+324,هادي,haadi,adj,"calm, quiet (MSA هادئ)",المكان ده هادي أوي.,il-makaan da haadi awi.,This place is really quiet.
+325,فندق,fundu2,noun,hotel,الفندق قريب من البحر.,il-fundu2 2urayyib min il-ba7r.,The hotel is close to the sea.
+326,ميعاد,mi3aad,noun,"appointment, set time (MSA موعد)",عندي ميعاد الساعة اتنين.,3andi mi3aad is-saa3a itneen.,I have an appointment at two.
+327,مستحيل,musta7iil,adj,impossible,مستحيل ألاقي تاكسي دلوقتي.,musta7iil alaa2i taksi dilwa2ti.,No way I'll find a taxi now.
+328,شمس,shams,noun,sun,الشمس حامية النهارده.,ish-shams 7amya in-naharda.,The sun is strong today.
+329,هزر,hazzar,verb,"joked (hazzar, yihazzar; MSA مزح)",بهزر معاك، متزعلش!,"bahazzar ma3aak, matiz3alsh!","I'm just kidding, don't be upset!"
+330,رد,radd,verb,"answered, replied (radd, yirudd)",مبيردش على التليفون.,mabiyruddish 3at-tilifoon.,He's not answering the phone.
+331,زمان,zamaan,adv,long ago; min zamaan = for ages,زمان كنت بلعب كورة.,zamaan kunt bal3ab koora.,I used to play soccer.
+332,بسيط,basiit,adj,simple,الأكل بسيط بس حلو.,il-akl basiit bass 7ilw.,The food is simple but good.
+333,سما,sama,noun,sky (MSA السماء),السما صافية النهارده.,is-sama safya in-naharda.,The sky is clear today.
+334,شمال,shimaal,noun,left; north (MSA يسار),خد شمال عند الإشارة.,khud shimaal 3and il-ishaara.,Turn left at the light.
+335,جرب,garrab,verb,"tried (out) (garrab, yigarrab)",جرب الكشري، تحفة!,"garrab il-koshari, tu7fa!","Try the koshari, it's amazing!"
+336,عمر,3umr,noun,"age, life; 3umri ma = I have never",عمري ما شفت كده.,3umri ma shuft kida.,I've never seen anything like it.
+337,كورة,koora,noun,ball; football (MSA كرة),بنلعب كورة يوم الجمعة.,binil3ab koora yoom ig-gum3a.,We play soccer on Fridays.
+338,ستة,sitta,num,six,الساعة ستة ونص.,is-saa3a sitta wi nuss.,It's six thirty.
+339,مستشفى,mustashfa,noun,hospital,فين أقرب مستشفى؟,feen a2rab mustashfa?,Where's the nearest hospital?
+340,فتح,fata7,verb,"opened (fata7, yifta7)",افتح الشباك، الجو حر.,"ifta7 ish-shibbaak, ig-gaw 7arr.","Open the window, it's hot."
+341,مستقبل,musta2bal,noun,future,بفكر في المستقبل كتير.,bafakkar fil-musta2bal kitiir.,I think about the future a lot.
+342,تمن,taman,noun,price (MSA ثمن),تمن التذكرة كام؟,taman it-tazkara kaam?,What's the price of the ticket?
+343,قصاد,2usaad,prep,"opposite, facing (MSA مقابل)",الصيدلية قصاد البنك.,is-saydaliyya 2usaad il-bank.,The pharmacy is across from the bank.
+344,إسود,iswid,adj,black (MSA أسود),القميص الإسود ده بكام؟,il-2amiis il-iswid da bi-kaam?,How much is this black shirt?
+345,فصل,fasl,noun,"class, classroom",الفصل فيه عشرين طالب.,il-fasl fiih 3ishriin taalib.,There are twenty students in the class.
+346,مفتاح,muftaa7,noun,key,فين مفتاح العربية؟,feen muftaa7 il-3arabiyya?,Where's the car key?
+347,شنطة,shanta,noun,bag (MSA حقيبة),الشنطة دي تقيلة أوي.,ish-shanta di ti2iila awi.,This bag is really heavy.
+348,محل,ma7all,noun,"shop, store (MSA متجر)",المحل بيقفل الساعة كام؟,il-ma7all biyi2fil is-saa3a kaam?,What time does the shop close?
+349,نادي,naadi,noun,club; gym,بروح النادي كل يوم.,baruu7 in-naadi kull yoom.,I go to the gym every day.
+350,أبيض,abyad,adj,white,القميص الأبيض أحلى.,il-2amiis il-abyad a7la.,The white shirt is nicer.
+351,رقص,ra2as,verb,"danced (ra2as, yur2us)",رقصنا طول الليل.,ra2asna tuul il-leel.,We danced all night.
+352,سأل,sa2al,verb,"asked (sa2al, yis2al)",سأل عليك امبارح.,sa2al 3aleek imbaari7.,He asked about you yesterday.
+353,جامعة,gam3a,noun,university,بدرس في الجامعة.,badris fig-gam3a.,I study at the university.
+354,ممتاز,mumtaaz,adj,excellent,الأكل كان ممتاز.,il-akl kaan mumtaaz.,The food was excellent.
+355,سرير,siriir,noun,bed,السرير ده مريح أوي.,is-siriir da murii7 awi.,This bed is really comfortable.
+356,مطعم,mat3am,noun,restaurant,نروح مطعم الليلة؟,niruu7 mat3am il-leela?,Shall we go to a restaurant tonight?
+357,سافر,saafir,verb,"traveled (saafir, yisaafir)",سافرت مصر قبل كده؟,saafirt masr 2abl kida?,Have you been to Egypt before?
+358,شاطر,shaatir,adj,"clever, good at something (MSA ذكي)",إنت شاطر في العربي.,inta shaatir fil-3arabi.,You're good at Arabic.
+359,أغنية,ughniyya,noun,song,الأغنية دي حلوة أوي.,il-ughniyya di 7ilwa awi.,This song is really nice.
+360,حلم,7ilm,noun,dream,حلمي أزور مصر.,7ilmi azuur masr.,My dream is to visit Egypt.
+361,الجو,ig-gaw,noun,the weather; the mood,الجو عامل إيه عندكم؟,ig-gaw 3aamil eeh 3andukum?,How's the weather where you are?
+362,بحر,ba7r,noun,sea,بحب البحر في الصيف.,ba7ibb il-ba7r fis-seef.,I love the sea in summer.
+363,مزيكا,mazziika,noun,music (MSA الموسيقى),بتسمع مزيكا إيه؟,bitisma3 mazziika eeh?,What music do you listen to?
+364,غدا,ghada,noun,lunch (MSA غداء),الغدا عندنا الساعة تلاتة.,il-ghada 3andina is-saa3a talaata.,We have lunch at three.
+365,عنوان,3inwaan,noun,address,ممكن تكتبلي العنوان؟,mumkin tiktibli il-3inwaan?,Could you write down the address for me?
+366,عادي,3aadi,adj,"normal, ordinary; it's fine",عادي، مفيش مشكلة.,"3aadi, mafiish mushkila.","It's fine, no problem."
+367,حلويات,7alawiyyaat,noun,"sweets, dessert (MSA حلوى)",بحب الحلويات المصرية.,ba7ibb il-7alawiyyaat il-masriyya.,I love Egyptian sweets.
+368,برنامج,barnaamig,noun,"program, app; TV show",البرنامج ده مفيد.,il-barnaamig da mufiid.,This app is useful.
+369,حمام,7ammaam,noun,bathroom,الحمام على الشمال.,il-7ammaam 3ash-shimaal.,The bathroom is on the left.
+370,نزل,nizil,verb,"went down, got off (nizil, yinzil)",انزل في المحطة الجاية.,inzil fil-ma7atta ig-gayya.,Get off at the next station.
+371,الباقي,il-baa2i,noun,the rest; the change,خلي الباقي، شكرا.,"khalli il-baa2i, shukran.","Keep the change, thanks."
+372,اتفرج,itfarrag,verb,watched (itfarrag 3ala; MSA شاهد),بتتفرج على إيه؟,bititfarrag 3ala eeh?,What are you watching?
+373,هدية,hidiyya,noun,gift,جبت هدية لماما.,gibt hidiyya li-maama.,I got a gift for Mom.
+374,بدري,badri,adv,early (MSA مبكرا),لسه بدري، استنى شوية.,"lissa badri, istanna shwayya.","It's still early, stay a bit."
+375,عادة,3aada,noun,habit; 3aadatan = usually,دي عادة كويسة.,di 3aada kwayyisa.,That's a good habit.
+376,عم,3amm,noun,uncle (father's brother); polite to older men,عمي ساكن في إسكندرية.,3ammi saakin fi iskindiriyya.,My uncle lives in Alexandria.
+377,فجأة,fag2a,adv,suddenly,النور قطع فجأة.,in-nuur 2ata3 fag2a.,The power went out suddenly.
+378,عيط,3ayyat,verb,"cried (3ayyat, yi3ayyat; MSA بكى)",الولد عيط طول الليل.,il-walad 3ayyat tuul il-leel.,The boy cried all night.
+379,أخت,ukht,noun,sister,أختي ساكنة في نيويورك.,ukhti sakna fi nyuu yoork.,My sister lives in New York.
+380,صحي,si7i,verb,"woke up (si7i, yis7a; MSA استيقظ)",صحيت بدري النهارده.,si7iit badri in-naharda.,I woke up early today.
+381,كمبيوتر,kombyuutar,noun,computer (MSA حاسوب),بشتغل على الكمبيوتر طول اليوم.,bashtaghal 3al-kombyuutar tuul il-yoom.,I work on the computer all day.
+382,أهل,ahl,noun,"family, parents; folks",أهلي في كاليفورنيا.,ahli fi kaliforniya.,My parents are in California.
+383,تعبان,ta3baan,adj,tired (MSA متعب),إنت تعبان؟ اقعد شوية.,inta ta3baan? u23ud shwayya.,Are you tired? Sit down a bit.
+384,باع,baa3,verb,"sold (baa3, yibii3)",باع عربيته القديمة.,baa3 3arabiyyitu il-2adiima.,He sold his old car.
+385,كوباية,kubbaaya,noun,"glass, cup (MSA كوب)",كوباية شاي، لو سمحت.,"kubbaayit shaay, law sama7t.","A glass of tea, please."
+386,شقة,sha22a,noun,apartment,الشقة دي فيها كام أوضة؟,ish-sha22a di fiiha kaam ooda?,How many rooms does this apartment have?
+387,طعم,ta3m,noun,taste; ta3mu 7ilw = it tastes good,طعمه حلو أوي.,ta3mu 7ilw awi.,It tastes really good.
+388,كارت,kart,noun,card (MSA بطاقة),ممكن أدفع بالكارت؟,mumkin adfa3 bil-kart?,Can I pay by card?
+389,متأخر,mit2akhkhar,adj,late,الأتوبيس متأخر النهارده.,il-utubiis mit2akhkhar in-naharda.,The bus is late today.
+390,مية,miyya,num,hundred; miit before a noun (MSA مائة),قلتلك مية مرة!,2ultilak miit marra!,I've told you a hundred times!
+391,وسط,wist,noun,"middle, center",المطعم في وسط البلد.,il-mat3am fi wist il-balad.,The restaurant is downtown.
+392,جنينة,gineena,noun,"garden, park (MSA حديقة)",نتمشى في الجنينة شوية؟,nitmashsha fig-gineena shwayya?,Shall we walk in the park a bit?
+393,مكسور,maksuur,adj,broken,الكرسي ده مكسور.,il-kursi da maksuur.,This chair is broken.
+394,إجابة,igaaba,noun,answer,الإجابة دي صح.,il-igaaba di sa77.,That answer is right.
+395,امتحان,imti7aan,noun,"exam, test",الامتحان كان سهل.,il-imti7aan kaan sahl.,The exam was easy.
+396,إنترنت,internet,noun,internet,فيه إنترنت هنا؟,fiih internet hina?,Is there internet here?
+397,شجر,shagar,noun,trees,الشارع ده فيه شجر كتير.,ish-shaari3 da fiih shagar kitiir.,This street has a lot of trees.
+398,مشروع,mashruu3,noun,project,بشتغل على مشروع جديد.,bashtaghal 3ala mashruu3 gidiid.,I'm working on a new project.
+399,قطر,2atr,noun,train (MSA قطار),القطر بيقوم الساعة كام؟,il-2atr biy2uum is-saa3a kaam?,What time does the train leave?
+400,برافو,braavo,interj,well done (MSA أحسنت),برافو عليك، كده صح!,"braavo 3aleek, kida sa77!","Well done, that's right!"
+401,تليفزيون,tilivizyoon,noun,TV (MSA التلفاز),بتتفرج على التليفزيون كتير؟,bititfarrag 3at-tilivizyoon kitiir?,Do you watch a lot of TV?
+402,بيانات,bayanaat,noun,data,بشتغل في تحليل البيانات.,bashtaghal fi ta7liil il-bayanaat.,I work in data analysis.
+403,خدمة,khidma,noun,"favor, service",ممكن تعملي خدمة؟,mumkin ti3milli khidma?,Could you do me a favor?
+404,جعان,ga3aan,adj,hungry (MSA جائع),إنت جعان؟ الأكل جاهز.,inta ga3aan? il-akl gaahiz.,Are you hungry? Food's ready.
+405,سمك,samak,noun,fish,بحب السمك المشوي.,ba7ibb is-samak il-mashwi.,I love grilled fish.
+406,درس,daras,verb,"studied (daras, yidris)",درست إيه في الجامعة؟,darast eeh fig-gam3a?,What did you study at university?
+407,اتعلم,it3allim,verb,"learned (it3allim, yit3allim)",اتعلمت عربي فين؟,it3allimt 3arabi feen?,Where did you learn Arabic?
+408,أتوبيس,utubiis,noun,bus (MSA حافلة),الأتوبيس ده رايح فين؟,il-utubiis da raayi7 feen?,Where's this bus going?
+409,كلية,kulliyya,noun,"college, faculty",أخويا في كلية الطب.,akhuuya fi kulliyyit it-tibb.,My brother is in medical school.
+410,سبعة,sab3a,num,seven,الساعة سبعة بالظبط.,is-saa3a sab3a biz-zabt.,It's exactly seven.
+411,اجتماع,igtimaa3,noun,meeting,عندي اجتماع الساعة عشرة.,3andi igtimaa3 is-saa3a 3ashara.,I have a meeting at ten.
+412,مطبخ,matbakh,noun,kitchen,ماما في المطبخ.,maama fil-matbakh.,Mom's in the kitchen.
+413,مبروك,mabruuk,interj,congratulations,مبروك على الشغل الجديد!,mabruuk 3ash-shughl ig-gidiid!,Congrats on the new job!
+414,طبيعي,tabii3i,adj,"normal, natural",ده طبيعي، متقلقش.,"da tabii3i, mati2la2sh.","That's normal, don't worry."
+415,مشغول,mashghuul,adj,busy,إنت مشغول بكرة؟,inta mashghuul bukra?,Are you busy tomorrow?
+416,الضهر,id-duhr,noun,"noon, early afternoon (MSA الظهر)",نتقابل بكرة الضهر؟,nit2aabil bukra id-duhr?,Shall we meet tomorrow at noon?
+417,مسك,misik,verb,"held, caught (misik, yimsik)",امسك ده لحظة.,imsik da la7za.,Hold this for a second.
+418,جار,gaar,noun,neighbor,جاري عنده كلب كبير.,gaari 3andu kalb kibiir.,My neighbor has a big dog.
+419,أجازة,agaaza,noun,"vacation, day off (MSA عطلة)",هاخد أجازة الشهر الجاي.,haakhud agaaza ish-shahr ig-gaay.,I'm taking a vacation next month.
+420,عشرين,3ishriin,num,twenty,عندي عشرين سنة.,3andi 3ishriin sana.,I'm twenty.
+421,ضعيف,da3iif,adj,weak,الإنترنت ضعيف هنا.,il-internet da3iif hina.,The internet is weak here.
+422,محطة,ma7atta,noun,station,فين محطة الأتوبيس؟,feen ma7attit il-utubiis?,Where's the bus stop?
+423,ترابيزة,tarabeeza,noun,table (MSA طاولة),الترابيزة دي فاضية؟,it-tarabeeza di fadya?,Is this table free?
+424,سوق,suu2,noun,market,بروح السوق يوم الجمعة.,baruu7 is-suu2 yoom ig-gum3a.,I go to the market on Fridays.
+425,خلي بالك,khalli baalak,interj,"be careful, watch out (MSA احذر)",خلي بالك، الأرض مبلولة.,"khalli baalak, il-ard mabluula.","Careful, the floor is wet."
+426,تمانية,tamanya,num,eight,الفطار الساعة تمانية.,il-fitaar is-saa3a tamanya.,Breakfast is at eight.
+427,تقرير,ta2riir,noun,report,لازم أخلص التقرير النهارده.,laazim akhallas it-ta2riir in-naharda.,I have to finish the report today.
+428,شباك,shibbaak,noun,window (MSA نافذة),ممكن أقعد جنب الشباك؟,mumkin a23ud gamb ish-shibbaak?,Can I sit by the window?
+429,بنك,bank,noun,bank,لازم أروح البنك بكرة.,laazim aruu7 il-bank bukra.,I have to go to the bank tomorrow.
+430,شاي,shaay,noun,tea,شاي بلبن، لو سمحت.,"shaay bi-laban, law sama7t.","Tea with milk, please."
+431,مليان,malyaan,adj,full (MSA ممتلئ),المطعم مليان النهارده.,il-mat3am malyaan in-naharda.,The restaurant is full today.
+432,فطار,fitaar,noun,breakfast (MSA الإفطار),بحب الفول في الفطار.,ba7ibb il-fuul fil-fitaar.,I love fuul for breakfast.
+433,إشارة,ishaara,noun,traffic light; sign,ادخل يمين بعد الإشارة.,udkhul yimiin ba3d il-ishaara.,Turn right after the light.
+434,تسعة,tis3a,num,nine,بشتغل من تسعة لخمسة.,bashtaghal min tis3a li-khamsa.,I work nine to five.
+435,الحساب,il-7isaab,noun,"the bill, the check",الحساب كام، لو سمحت؟,"il-7isaab kaam, law sama7t?","How much is the bill, please?"
+436,بيض,beed,noun,eggs,عندك بيض في التلاجة؟,3andak beed fit-tallaaga?,Do you have eggs in the fridge?
+437,ساقع,saa2i3,adj,"cold (drinks, food) (MSA بارد)",العصير ده ساقع؟,il-3asiir da saa2i3?,Is this juice cold?
+438,قفل,2afal,verb,"closed, locked (2afal, yi2fil)",قفلت باب الشقة؟,2afalt baab ish-sha22a?,Did you lock the apartment door?
+439,قصير,2usayyar,adj,short,الفيلم ده قصير، ساعة بس.,"il-film da 2usayyar, saa3a bass.","This movie is short, just an hour."
+440,بالراحة,bir-raa7a,adv,"slowly, gently (MSA ببطء)",بالراحة، لو سمحت.,"bir-raa7a, law sama7t.","Slowly, please."
+441,لون,loon,noun,color,لونك المفضل إيه؟,loonak il-mufaddal eeh?,What's your favorite color?
+442,الصيف,is-seef,noun,summer,الصيف هنا حر أوي.,is-seef hina 7arr awi.,Summer here is really hot.
+443,فراخ,firaakh,noun,chicken (MSA دجاج),الفراخ دي طعمها حلو.,il-firaakh di ta3maha 7ilw.,This chicken tastes good.
+444,بصراحة,bi-saraa7a,adv,honestly,بصراحة، الفيلم ده وحش.,"bi-saraa7a, il-film da wi7ish.","Honestly, that movie is bad."
+445,مطار,mataar,noun,airport,خدني المطار، لو سمحت.,"khudni il-mataar, law sama7t.","Take me to the airport, please."
+446,مدرس,mudarris,noun,teacher (MSA معلم),المدرس بتاعي مصري.,il-mudarris bitaa3i masri.,My teacher is Egyptian.
+447,يمين,yimiin,noun,right (direction),خد يمين هنا.,khud yimiin hina.,Turn right here.
+448,لغة,lugha,noun,language,العربي لغة حلوة.,il-3arabi lugha 7ilwa.,Arabic is a beautiful language.
+449,كوبري,kubri,noun,bridge (MSA جسر),عدي الكوبري وبعدين يمين.,3addi il-kubri wi ba3deen yimiin.,"Cross the bridge, then go right."
+450,نضيف,nidiif,adj,clean (MSA نظيف),الفندق ده نضيف أوي.,il-fundu2 da nidiif awi.,This hotel is really clean.
+451,سعر,si3r,noun,price,السعر ده كويس.,is-si3r da kwayyis.,That's a good price.
+452,عيش,3eesh,noun,bread (MSA خبز),ممكن عيش كمان؟,mumkin 3eesh kamaan?,Can we have more bread?
+453,حاضر,7aadir,interj,"sure, will do (polite yes)",حاضر يا ماما.,7aadir ya maama.,"OK, Mom, will do."
+454,مفيش,mafiish,verb,"there isn't, there's no (MSA لا يوجد)",مفيش حد في البيت.,mafiish 7add fil-beet.,There's nobody home.
+455,زبون,zibuun,noun,"customer, client",الزبون عايز الحساب.,iz-zibuun 3aayiz il-7isaab.,The customer wants the check.
+456,لبن,laban,noun,milk (MSA حليب),بتشرب القهوة بلبن؟,bitishrab il-2ahwa bi-laban?,Do you take your coffee with milk?
+457,السبت,is-sabt,noun,Saturday,فاضي يوم السبت؟,faadi yoom is-sabt?,Are you free on Saturday?
+458,سكر,sukkar,noun,sugar,من غير سكر، لو سمحت.,"min gheer sukkar, law sama7t.","No sugar, please."
+459,زحمة,za7ma,noun,"traffic, crowd (MSA زحام)",الشوارع زحمة أوي.,ish-shawaari3 za7ma awi.,The streets are really crowded.
+460,الجمعة,ig-gum3a,noun,Friday,يوم الجمعة بنتغدى مع العيلة.,yoom ig-gum3a binitghadda ma3a il-3eela.,On Fridays we have lunch with the family.
+461,عزومة,3azuuma,noun,"invitation, dinner invite (MSA دعوة)",عندنا عزومة بكرة بالليل.,3andina 3azuuma bukra bil-leel.,We're invited to dinner tomorrow night.
+462,مسرح,masra7,noun,theater,نروح المسرح الأسبوع الجاي؟,niruu7 il-masra7 il-usbuu3 ig-gaay?,Shall we go to the theater next week?
+463,ناوي,naawi,adj,intending; ana naawi = I plan (MSA أنوي),ناوي تعمل إيه بكرة؟,naawi ti3mil eeh bukra?,What are you planning to do tomorrow?
+464,أمريكاني,amrikaani,adj,American (MSA أمريكي),صاحبي أمريكاني بس بيتكلم عربي.,saa7bi amrikaani bass biyitkallim 3arabi.,My friend is American but speaks Arabic.
+465,أصلا,aslan,adv,"originally; actually, anyway",أنا أصلا من كاليفورنيا.,ana aslan min kaliforniya.,I'm originally from California.
+466,وسخ,wisikh,adj,dirty (MSA قذر),القميص ده وسخ.,il-2amiis da wisikh.,This shirt is dirty.
+467,صلح,salla7,verb,"fixed (salla7, yisalla7; MSA أصلح)",صلحت العربية امبارح.,salla7t il-3arabiyya imbaari7.,I fixed the car yesterday.
+468,معقول,ma32uul,adj,reasonable; ma32uul? = really?,السعر ده معقول.,is-si3r da ma32uul.,That price is reasonable.
+469,طالب,taalib,noun,student,أنا طالب في الجامعة.,ana taalib fig-gam3a.,I'm a university student.
+470,طلع,tili3,verb,"went up, came out (tili3, yitla3)",اطلع الدور التالت.,itla3 id-door it-taalit.,Go up to the third floor.
+471,خريطة,khariita,noun,map,ممكن توريني على الخريطة؟,mumkin tiwarriini 3al-khariita?,Can you show me on the map?
+472,عوم,3oom,noun,swimming (MSA السباحة),بحب العوم في البحر.,ba7ibb il-3oom fil-ba7r.,I love swimming in the sea.
+473,مقاس,ma2aas,noun,size (clothes),عندك مقاس أكبر؟,3andak ma2aas akbar?,Do you have a bigger size?
+474,مطر,matar,noun,rain,مفيش مطر كتير هنا.,mafiish matar kitiir hina.,There isn't much rain here.
+475,سخن,sukhn,adj,hot (to the touch) (MSA ساخن),الشاي سخن أوي.,ish-shaay sukhn awi.,The tea is really hot.
+476,متحمس,mit7ammis,adj,excited,إنت متحمس للرحلة؟,inta mit7ammis lir-ri7la?,Are you excited for the trip?
+477,فخور,fakhuur,adj,proud,بابا فخور بيك أوي.,baaba fakhuur biik awi.,Dad is really proud of you.
+478,إنجليزي,ingiliizi,adj,English,الفيلم ده إنجليزي ولا عربي؟,il-film da ingiliizi walla 3arabi?,Is this movie in English or Arabic?
+479,قطة,2utta,noun,cat,القطة دي بتاعتك؟,il-2utta di bita3titak?,Is this cat yours?
+480,مكتبة,maktaba,noun,library; bookstore,بذاكر في المكتبة.,bazaakir fil-maktaba.,I study in the library.
+481,حجز,7agz,noun,"reservation, booking",عندي حجز الليلة دي.,3andi 7agz il-leela di.,I have a reservation for tonight.
+482,أحمر,a7mar,adj,red,النور الأحمر يعني استنى.,in-nuur il-a7mar ya3ni istanna.,The red light means wait.
+483,مشهور,mashhuur,adj,famous,المطعم ده مشهور أوي.,il-mat3am da mashhuur awi.,This restaurant is really famous.
+484,الحد,il-7add,noun,Sunday (MSA الأحد),بنرتاح يوم الحد.,binirtaa7 yoom il-7add.,We rest on Sunday.
+485,رياضة,riyaada,noun,"sports, exercise",بلعب رياضة كل يوم الصبح.,bal3ab riyaada kull yoom is-sub7.,I exercise every morning.
+486,حامي,7aami,adj,"spicy, hot (MSA حار)",الأكل ده حامي أوي.,il-akl da 7aami awi.,This food is really spicy.
+487,تذكرة,tazkara,noun,ticket,فين التذكرة بتاعتك؟,feen it-tazkara bita3titak?,Where's your ticket?
+488,وحشتني,wa7ashtini,verb,"I missed you (wa7ash, to be missed)",وحشتني أوي يا صاحبي!,wa7ashtini awi ya saa7bi!,"I missed you so much, my friend!"
+489,مثلا,masalan,adv,for example,زي إيه مثلا؟,zayy eeh masalan?,"Like what, for example?"
+490,سلام,salaam,interj,"peace; hi, bye",سلام، أشوفك بعدين.,"salaam, ashuufak ba3deen.","Bye, see you later."
+491,كهربا,kahraba,noun,electricity (MSA الكهرباء),الكهربا قطعت تاني.,il-kahraba 2ata3it taani.,The power went out again.
+492,مسلسل,musalsal,noun,TV series,بتتفرج على مسلسل إيه دلوقتي؟,bititfarrag 3ala musalsal eeh dilwa2ti?,What series are you watching now?
+493,ذكاء,zakaa2,noun,intelligence; iz-zakaa2 il-istinaa3i = AI,بدرس الذكاء الاصطناعي.,badris iz-zakaa2 il-istinaa3i.,I study artificial intelligence.
+494,جبنة,gibna,noun,cheese (MSA جبن),بحب الجبنة البيضا في الفطار.,ba7ibb ig-gibna il-beeda fil-fitaar.,I love white cheese for breakfast.
+495,جري,gary,noun,running (MSA الجري),بحب الجري الصبح بدري.,ba7ibb ig-gary is-sub7 badri.,I like running early in the morning.
+496,حر,7arr,noun,heat; ig-gaw 7arr = it's hot,الحر ده مش طبيعي.,il-7arr da mish tabii3i.,This heat isn't normal.
+497,فاضي,faadi,adj,"free, not busy; empty (MSA فارغ)",إنت فاضي النهارده؟,inta faadi in-naharda?,Are you free today?
+498,طبخ,tabakh,verb,"cooked (tabakh, yutbukh)",مين اللي طبخ الأكل ده؟,miin illi tabakh il-akl da?,Who cooked this food?
+499,تقيل,ti2iil,adj,heavy (MSA ثقيل),الصندوق ده تقيل.,is-sanduu2 da ti2iil.,This box is heavy.
+500,غني,ghani,adj,rich,هو غني بس بسيط.,huwwa ghani bass basiit.,He's rich but down to earth.

@@ -1,0 +1,2630 @@
+{
+ "language": "arabic",
+ "bcp47": "ar-EG",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "أنا عارف ____ ده صعب.",
+   "answer": "إن",
+   "en": "I know that this is hard.",
+   "gloss": "that (as in \"I know that\")"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____ بيتي الجديد.",
+   "answer": "ده",
+   "en": "This is my new house.",
+   "gloss": "this, that (masculine) (MSA هذا، ذلك)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____، مش عايز، شكرا.",
+   "answer": "لأ",
+   "en": "No, I don't want any, thanks.",
+   "gloss": "no (MSA لا، كلا)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "أنا ____ أمريكا.",
+   "answer": "من",
+   "en": "I'm from America.",
+   "gloss": "from, of; since (MSA also منذ)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "____ يوم طويل.",
+   "answer": "كان",
+   "en": "It was a long day.",
+   "gloss": "was (kaan, yikuun; to be)"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "أنا ____ البيت دلوقتي.",
+   "answer": "في",
+   "en": "I'm at home now.",
+   "gloss": "in, at"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "إنت عايز ____؟",
+   "answer": "إيه",
+   "en": "What do you want?",
+   "gloss": "what (MSA ماذا، ما)"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "____ بحب القهوة.",
+   "answer": "أنا",
+   "en": "I love coffee.",
+   "gloss": "I, me"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "واحد قهوة ____، لو سمحت.",
+   "answer": "بس",
+   "en": "Just one coffee, please.",
+   "gloss": "only, just; but; enough (MSA فقط، لكن)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "الكتاب ____ الترابيزة.",
+   "answer": "على",
+   "en": "The book is on the table.",
+   "gloss": "on, about, to"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "ده ____ صعب.",
+   "answer": "مش",
+   "en": "This isn't hard.",
+   "gloss": "not (MSA ليس، لن)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "أنا مش ____ الطريق.",
+   "answer": "عارف",
+   "en": "I don't know the way.",
+   "gloss": "knowing; ana 3aarif = I know (verb 3irif)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "عايز تشرب ____؟",
+   "answer": "حاجة",
+   "en": "Do you want something to drink?",
+   "gloss": "thing, something (MSA شيء)"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "____ أحمد، تعالى هنا.",
+   "answer": "يا",
+   "en": "Ahmad, come here.",
+   "gloss": "calls someone: ya Ahmad, hey Ahmad"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "____، ده صح.",
+   "answer": "أيوه",
+   "en": "Yes, that's right.",
+   "gloss": "yes (MSA نعم، أجل)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____ ساكن فين؟",
+   "answer": "إنت",
+   "en": "Where do you live?",
+   "gloss": "you (to a man)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____، يلا بينا.",
+   "answer": "طيب",
+   "en": "OK, let's go.",
+   "gloss": "OK, well, fine (MSA حسنا)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "بشرب قهوة ____ يوم.",
+   "answer": "كل",
+   "en": "I drink coffee every day.",
+   "gloss": "every, all; kullu = all of it"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "____ أختي الصغيرة.",
+   "answer": "دي",
+   "en": "This is my little sister.",
+   "gloss": "this, that (feminine) (MSA هذه، تلك)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "____ أمشي دلوقتي.",
+   "answer": "لازم",
+   "en": "I have to go now.",
+   "gloss": "must, have to (MSA يجب)"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "فين الكتاب ____ اشتريته؟",
+   "answer": "اللي",
+   "en": "Where's the book I bought?",
+   "gloss": "who, which, that (MSA الذي، التي)"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "الأكل ____ حلو أوي.",
+   "answer": "هنا",
+   "en": "The food here is really good.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "بنتكلم ____ الشغل.",
+   "answer": "عن",
+   "en": "We're talking about work.",
+   "gloss": "about, from (MSA also حول، بشأن)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "جيت ____ أشوفك.",
+   "answer": "عشان",
+   "en": "I came to see you.",
+   "gloss": "because; so that, for (MSA لأن، لكي)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____ سؤال صغير.",
+   "answer": "عندي",
+   "en": "I have a small question.",
+   "gloss": "I have; 3andak = you have (MSA لدي)"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "____ قهوة، لو سمحت.",
+   "answer": "عايز",
+   "en": "I'd like a coffee, please.",
+   "gloss": "want, wanting (MSA أريد)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "____ مش هنا دلوقتي.",
+   "answer": "هو",
+   "en": "He's not here now.",
+   "gloss": "he, it"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "____ إنه جاي.",
+   "answer": "قال",
+   "en": "He said he's coming.",
+   "gloss": "said, told (2aal, yi2uul)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "____ أسألك سؤال؟",
+   "answer": "ممكن",
+   "en": "Can I ask you a question?",
+   "gloss": "possible; can I, could you (MSA يمكن)"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "____ عندك وقت، كلمني.",
+   "answer": "لو",
+   "en": "If you have time, call me.",
+   "gloss": "if (MSA إذا)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "الساعة كام ____؟",
+   "answer": "دلوقتي",
+   "en": "What time is it now?",
+   "gloss": "now (MSA الآن)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "المطعم ____ على الشمال.",
+   "answer": "هناك",
+   "en": "The restaurant is there on the left.",
+   "gloss": "there"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "____ إنه مش هنا.",
+   "answer": "أظن",
+   "en": "I think he's not here.",
+   "gloss": "I think (MSA أعتقد)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "____ حاجة تمام.",
+   "answer": "أي",
+   "en": "Anything is fine.",
+   "gloss": "any, whichever"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "فيه ____ هنا؟",
+   "answer": "حد",
+   "en": "Is anyone here?",
+   "gloss": "someone, anyone (MSA أحد، شخص)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "الأكل ده ____ أوي.",
+   "answer": "كويس",
+   "en": "This food is really good.",
+   "gloss": "good, fine, well (MSA جيد، بخير)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "____ الشغل بدري.",
+   "answer": "راح",
+   "en": "He went to work early.",
+   "gloss": "went (raa7, yiruu7; MSA ذهب)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "قول ____، لو سمحت.",
+   "answer": "تاني",
+   "en": "Say it again, please.",
+   "gloss": "other, another; again; second (MSA آخر)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "أنا ____ صاحبي.",
+   "answer": "مع",
+   "en": "I'm with my friend.",
+   "gloss": "with"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "الهدية دي ____.",
+   "answer": "ليك",
+   "en": "This gift is for you.",
+   "gloss": "for you, to you (MSA لك)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "كلمني ____ توصل.",
+   "answer": "لما",
+   "en": "Call me when you arrive.",
+   "gloss": "when (not in questions) (MSA عندما)"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "إنت ____ أخويا.",
+   "answer": "زي",
+   "en": "You're like a brother to me.",
+   "gloss": "like, the same as (MSA مثل)"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "أروح المحطة ____؟",
+   "answer": "إزاي",
+   "en": "How do I get to the station?",
+   "gloss": "how (MSA كيف)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "____ بينا نتغدى.",
+   "answer": "يلا",
+   "en": "Come on, let's have lunch.",
+   "gloss": "come on, let's go (MSA هيا)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "الجو حر ____ النهارده.",
+   "answer": "أوي",
+   "en": "It's really hot today.",
+   "gloss": "very, a lot (MSA جدا)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "ده ____؟ شكرا!",
+   "answer": "ليا",
+   "en": "This is for me? Thanks!",
+   "gloss": "for me, to me (MSA لي)"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "____ أساعدك في حاجة؟",
+   "answer": "أقدر",
+   "en": "Can I help you with something?",
+   "gloss": "I can (2idir, yi2dar; MSA أستطيع)"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____ أختي الكبيرة.",
+   "answer": "هي",
+   "en": "She's my older sister.",
+   "gloss": "she, it"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "إحنا نعرف ____ من زمان.",
+   "answer": "بعض",
+   "en": "We've known each other a long time.",
+   "gloss": "each other; ma3a ba3d = together"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "____ من كاليفورنيا.",
+   "answer": "إحنا",
+   "en": "We're from California.",
+   "gloss": "we, us (MSA نحن)"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "____ مجتش امبارح؟",
+   "answer": "ليه",
+   "en": "Why didn't you come yesterday?",
+   "gloss": "why (MSA لماذا)"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "الجو ____ برد.",
+   "answer": "بقى",
+   "en": "The weather got cold.",
+   "gloss": "became; so, then (bi2a, yib2a; MSA أصبح، إذن)"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "نتكلم ____ الشغل.",
+   "answer": "بعد",
+   "en": "Let's talk after work.",
+   "gloss": "after"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "إيه اللي ____؟",
+   "answer": "حصل",
+   "en": "What happened?",
+   "gloss": "happened (7asal, yi7sal; MSA حدث)"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "عندك ____ النهارده؟",
+   "answer": "وقت",
+   "en": "Do you have time today?",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____، اتفضل ادخل.",
+   "answer": "أهلا",
+   "en": "Hi, come on in.",
+   "gloss": "hi, welcome (MSA مرحبا)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "____ الأكل كان حلو.",
+   "answer": "حتى",
+   "en": "Even the food was good.",
+   "gloss": "even; until"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "ممكن بكرة ____ بعده.",
+   "answer": "أو",
+   "en": "Maybe tomorrow or the day after.",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "____ على المساعدة.",
+   "answer": "شكرا",
+   "en": "Thanks for the help.",
+   "gloss": "thanks"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "قهوة من ____ سكر.",
+   "answer": "غير",
+   "en": "Coffee without sugar.",
+   "gloss": "other than; min gheer = without (MSA بدون)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "____ أقرب محطة مترو؟",
+   "answer": "فين",
+   "en": "Where's the nearest metro station?",
+   "gloss": "where (MSA أين)"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "____ إيه زحمة؟",
+   "answer": "يعني",
+   "en": "What does za7ma mean?",
+   "gloss": "means; I mean (MSA أعني)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "____، اتأخرت شوية.",
+   "answer": "آسف",
+   "en": "Sorry, I'm a bit late.",
+   "gloss": "sorry (aasfa from a woman)"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "____ أجي بكرة.",
+   "answer": "يمكن",
+   "en": "Maybe I'll come tomorrow.",
+   "gloss": "maybe (MSA ربما)"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "عندنا ____ الاسم.",
+   "answer": "نفس",
+   "en": "We have the same name.",
+   "gloss": "same; self; nifsi = I'd love to"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "بشتغل ____ الأسبوع ده.",
+   "answer": "كتير",
+   "en": "I'm working a lot this week.",
+   "gloss": "a lot, much, many (MSA كثيرا)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "بحب الشاي ____ من القهوة.",
+   "answer": "أكتر",
+   "en": "I like tea more than coffee.",
+   "gloss": "more, most (MSA أكثر)"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "____ شاي، لو سمحت.",
+   "answer": "واحد",
+   "en": "One tea, please.",
+   "gloss": "one; someone"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "كلمني ____ ما تيجي.",
+   "answer": "قبل",
+   "en": "Call me before you come.",
+   "gloss": "before"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "الفيلم ده حلو ____.",
+   "answer": "بجد",
+   "en": "This movie is really good.",
+   "gloss": "really, seriously (MSA حقا)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "المكان ده ____.",
+   "answer": "تحفة",
+   "en": "This place is amazing.",
+   "gloss": "great, amazing (MSA رائع)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "ده أحلى ____ في البلد.",
+   "answer": "مكان",
+   "en": "This is the nicest place in town.",
+   "gloss": "place"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "أنا قلتها ____؟",
+   "answer": "صح",
+   "en": "Did I say it right?",
+   "gloss": "right, correct (MSA صحيح)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "____، الأتوبيس جه.",
+   "answer": "بص",
+   "en": "Look, the bus is here.",
+   "gloss": "look! (bass, yibuss; MSA انظر)"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "دي أول ____ أجي هنا.",
+   "answer": "مرة",
+   "en": "This is my first time here.",
+   "gloss": "time, once (as in \"one time\")"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "____ دقيقة، لو سمحت.",
+   "answer": "استنى",
+   "en": "Wait a minute, please.",
+   "gloss": "wait (istanna, yistanna; MSA انتظر)"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "____ اسمك إيه؟",
+   "answer": "إنتي",
+   "en": "What's your name? (to a woman)",
+   "gloss": "you (to a woman)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "____ بيشتغل في بنك.",
+   "answer": "بابا",
+   "en": "My dad works at a bank.",
+   "gloss": "dad (MSA أبي، والدي)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "إنت ____ مساعدة؟",
+   "answer": "محتاج",
+   "en": "Do you need help?",
+   "gloss": "needing; ana mi7taag = I need (MSA أحتاج)"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "____، الحساب.",
+   "answer": "لو سمحت",
+   "en": "Excuse me, the check.",
+   "gloss": "please; excuse me (MSA من فضلك)"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "ده ____ مطعم هنا.",
+   "answer": "أحسن",
+   "en": "This is the best restaurant here.",
+   "gloss": "better, best (MSA أفضل)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "عندي ____ كتير النهارده.",
+   "answer": "شغل",
+   "en": "I have a lot of work today.",
+   "gloss": "work, job (MSA العمل)"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "بتعلم عربي من ____.",
+   "answer": "سنة",
+   "en": "I've been learning Arabic for a year.",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "أيوه يا ____.",
+   "answer": "فندم",
+   "en": "Yes, sir.",
+   "gloss": "sir, ma'am (ya fandim; MSA سيدي)"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "____ الجمعة أجازة.",
+   "answer": "يوم",
+   "en": "Friday is a day off.",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "____ بتطبخ أحلى أكل.",
+   "answer": "ماما",
+   "en": "Mom cooks the best food.",
+   "gloss": "mom (MSA أمي، والدتي)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "صباح الخير يا ____.",
+   "answer": "أستاذ",
+   "en": "Good morning, sir.",
+   "gloss": "Mr., sir; teacher (MSA السيد)"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "صاحبي ____ امبارح.",
+   "answer": "جه",
+   "en": "My friend came yesterday.",
+   "gloss": "came (geh, yiigi; MSA جاء)"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "شاي ____ قهوة؟",
+   "answer": "ولا",
+   "en": "Tea or coffee?",
+   "gloss": "or (in questions); not even"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "إنت ____ بإيه دلوقتي؟",
+   "answer": "حاسس",
+   "en": "How are you feeling now?",
+   "gloss": "feeling; ana 7aasis = I feel (MSA أشعر)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "البيت ده ____ أوي.",
+   "answer": "كبير",
+   "en": "This house is really big.",
+   "gloss": "big; old (of people)"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "____ تاني، مش صعب.",
+   "answer": "حاول",
+   "en": "Try again, it's not hard.",
+   "gloss": "tried (7aawil, yi7aawil)"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "____ الجو حلو.",
+   "answer": "النهارده",
+   "en": "The weather's nice today.",
+   "gloss": "today (MSA اليوم)"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "مش دلوقتي، ____.",
+   "answer": "بعدين",
+   "en": "Not now, later.",
+   "gloss": "then, later (MSA ثم، لاحقا)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "الأكل ____ سخن.",
+   "answer": "لسه",
+   "en": "The food's still hot.",
+   "gloss": "still, yet; just now (MSA للتو)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "____ مرة آكل كشري.",
+   "answer": "أول",
+   "en": "It's my first time eating koshari.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "____، مفيش مشكلة.",
+   "answer": "أكيد",
+   "en": "Sure, no problem.",
+   "gloss": "sure, definitely (MSA بالتأكيد)"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "____ مطعم قريب من هنا؟",
+   "answer": "فيه",
+   "en": "Is there a restaurant near here?",
+   "gloss": "there is, there are (MSA يوجد)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "شكرا، ____ يخليك.",
+   "answer": "ربنا",
+   "en": "Thanks, bless you.",
+   "gloss": "God (lit. our Lord) (MSA إلهي)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "مش بشرب قهوة ____.",
+   "answer": "أبدا",
+   "en": "I never drink coffee.",
+   "gloss": "never, ever"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "____، أشوفك بكرة.",
+   "answer": "تمام",
+   "en": "OK, see you tomorrow.",
+   "gloss": "fine, OK, perfect (MSA تماما)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "____ الشنطة دي.",
+   "answer": "خد",
+   "en": "Take this bag.",
+   "gloss": "took (khad, yaakhud; MSA أخذ)"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "الأتوبيس ____ فجأة.",
+   "answer": "وقف",
+   "en": "The bus stopped suddenly.",
+   "gloss": "stopped, stood (wi2if, yu2af; MSA توقف)"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "____ بصحى بدري.",
+   "answer": "دايما",
+   "en": "I always wake up early.",
+   "gloss": "always (MSA دائما)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "عندي تليفون ____.",
+   "answer": "جديد",
+   "en": "I have a new phone.",
+   "gloss": "new"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "الفيلم ____ خلاص.",
+   "answer": "بدأ",
+   "en": "The movie already started.",
+   "gloss": "started (bada2, yibda2)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "بتكلم عربي ____.",
+   "answer": "شوية",
+   "en": "I speak a little Arabic.",
+   "gloss": "a little, a bit (MSA قليلا)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "ممكن آجي ____؟",
+   "answer": "معاك",
+   "en": "Can I come with you?",
+   "gloss": "with you (MSA معك)"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "لأ، مش ____.",
+   "answer": "كده",
+   "en": "No, not like that.",
+   "gloss": "like this, so, that way (MSA هكذا)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "إزيك يا ____؟",
+   "answer": "حبيبي",
+   "en": "How are you, buddy?",
+   "gloss": "my dear, darling; buddy"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "____ الشغل الشهر اللي فات.",
+   "answer": "ساب",
+   "en": "He left his job last month.",
+   "gloss": "left, let (saab, yisiib; MSA ترك، دع)"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "مفيش ____ خالص.",
+   "answer": "مشكلة",
+   "en": "No problem at all.",
+   "gloss": "problem"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "الأسبوع اللي ____ كان صعب.",
+   "answer": "فات",
+   "en": "Last week was hard.",
+   "gloss": "passed; illi faat = last (MSA الماضي)"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "البنك ____ المطعم والصيدلية.",
+   "answer": "بين",
+   "en": "The bank is between the restaurant and the pharmacy.",
+   "gloss": "between"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "القميص ده ____ أوي.",
+   "answer": "حلو",
+   "en": "This shirt is really nice.",
+   "gloss": "nice, pretty, sweet (MSA جميل)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "تعالى ____ السوق.",
+   "answer": "معايا",
+   "en": "Come with me to the market.",
+   "gloss": "with me (MSA معي)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "دي ____ سهلة.",
+   "answer": "طريقة",
+   "en": "This is an easy way.",
+   "gloss": "way, method"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "____، تعالى في أي وقت.",
+   "answer": "طبعا",
+   "en": "Of course, come any time.",
+   "gloss": "of course (MSA بالطبع)"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "ده ____ أتوبيس النهارده.",
+   "answer": "آخر",
+   "en": "This is the last bus today.",
+   "gloss": "last, end (MSA الأخير، النهاية)"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "الجو ____ حلو.",
+   "answer": "برة",
+   "en": "It's nice outside.",
+   "gloss": "outside; abroad"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "____ برد النهارده.",
+   "answer": "الدنيا",
+   "en": "It's cold today.",
+   "gloss": "the world; life, things"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "امشي على ____.",
+   "answer": "طول",
+   "en": "Go straight ahead.",
+   "gloss": "length; 3ala tuul = straight on, right away"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "مصر ____ جميلة.",
+   "answer": "بلد",
+   "en": "Egypt is a beautiful country.",
+   "gloss": "country; town (MSA مدينة، بلاد)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "إنت ____ عندك حق.",
+   "answer": "فعلا",
+   "en": "You're really right.",
+   "gloss": "really, indeed, actually"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "معايا ____ كفاية.",
+   "answer": "فلوس",
+   "en": "I have enough money on me.",
+   "gloss": "money (MSA المال، النقود)"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "____ هنا شوية.",
+   "answer": "تعالى",
+   "en": "Come here for a second.",
+   "gloss": "come! (to a man)"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "مفيش ____، كده بس.",
+   "answer": "سبب",
+   "en": "No reason, just because.",
+   "gloss": "reason"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "____ المطعم ده إيه؟",
+   "answer": "اسم",
+   "en": "What's this restaurant called?",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "استنيت ____ كاملة.",
+   "answer": "ساعة",
+   "en": "I waited a whole hour.",
+   "gloss": "hour; clock, watch"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "الجو ____ النهارده.",
+   "answer": "وحش",
+   "en": "The weather's bad today.",
+   "gloss": "bad, ugly (MSA سيء)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "ده ____ جديد من الشاي.",
+   "answer": "نوع",
+   "en": "This is a new kind of tea.",
+   "gloss": "kind, type"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "دي ____ حلوة أوي.",
+   "answer": "فكرة",
+   "en": "That's a really good idea.",
+   "gloss": "idea; 3ala fikra = by the way"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "أنا ____ إنك هنا.",
+   "answer": "مبسوط",
+   "en": "I'm glad you're here.",
+   "gloss": "happy, pleased (MSA سعيد)"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "الشنطة ____ الكرسي.",
+   "answer": "تحت",
+   "en": "The bag is under the chair.",
+   "gloss": "under, downstairs"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "____ جايين بكرة.",
+   "answer": "هم",
+   "en": "They're coming tomorrow.",
+   "gloss": "they, them"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "إنت بتتكلم ____ أوي.",
+   "answer": "بسرعة",
+   "en": "You speak really fast.",
+   "gloss": "quickly, fast"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "____ شاي، لو سمحت.",
+   "answer": "تلاتة",
+   "en": "Three teas, please.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "بصحى الساعة سبعة ____.",
+   "answer": "الصبح",
+   "en": "I wake up at seven in the morning.",
+   "gloss": "morning, in the morning (MSA الصباح)"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "____ صحابي من الشغل.",
+   "answer": "دول",
+   "en": "These are my friends from work.",
+   "gloss": "these, those (MSA هؤلاء)"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "____ أشوفك تاني.",
+   "answer": "أتمنى",
+   "en": "I hope to see you again.",
+   "gloss": "I hope, I wish"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "أيوه، عندك ____.",
+   "answer": "حق",
+   "en": "Yes, you're right.",
+   "gloss": "right; 3andak 7a2 = you're right"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "الأتوبيس جاي كمان ____.",
+   "answer": "دقيقة",
+   "en": "The bus is coming in a minute.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "المطار ____ من هنا؟",
+   "answer": "بعيد",
+   "en": "Is the airport far from here?",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "أخويا ____ أوي.",
+   "answer": "طويل",
+   "en": "My brother is really tall.",
+   "gloss": "long; tall"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "____ الشنطة هنا.",
+   "answer": "حط",
+   "en": "Put the bag here.",
+   "gloss": "put (7att, yi7utt; MSA وضع)"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "____ عمي ساكن هنا.",
+   "answer": "ابن",
+   "en": "My cousin lives here.",
+   "gloss": "son"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "____ جايين إمتى؟",
+   "answer": "إنتو",
+   "en": "When are you all coming?",
+   "gloss": "you (plural) (MSA أنتم)"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "____، مش قصدي.",
+   "answer": "معلش",
+   "en": "Sorry, I didn't mean it.",
+   "gloss": "never mind, it's OK, sorry (MSA لا بأس)"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "____ واحدة، لو سمحت.",
+   "answer": "لحظة",
+   "en": "One moment, please.",
+   "gloss": "moment"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "____ ميلاد سعيد!",
+   "answer": "عيد",
+   "en": "Happy birthday!",
+   "gloss": "holiday, feast; 3iid milaad = birthday"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "____ لي، الشاي أحسن.",
+   "answer": "بالنسبة",
+   "en": "For me, tea is better.",
+   "gloss": "as for; bin-nisbaali = for me"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "الفيلم بيبدأ ____؟",
+   "answer": "إمتى",
+   "en": "When does the movie start?",
+   "gloss": "when? (MSA متى)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "ده ____ من عشرين جنيه.",
+   "answer": "أقل",
+   "en": "That's less than twenty pounds.",
+   "gloss": "less, least"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "الجو ____ أحسن.",
+   "answer": "جوه",
+   "en": "It's nicer inside.",
+   "gloss": "inside (MSA داخل)"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "هشوفك ____ إن شاء الله.",
+   "answer": "قريب",
+   "en": "I'll see you soon, God willing.",
+   "gloss": "near; soon"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "____ كده، شكرا.",
+   "answer": "كفاية",
+   "en": "That's enough, thanks.",
+   "gloss": "enough (MSA يكفي)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "دي ____، سارة.",
+   "answer": "مراتي",
+   "en": "This is my wife, Sara.",
+   "gloss": "my wife (MSA زوجتي)"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "الساعة تلاتة ____ ربع.",
+   "answer": "إلا",
+   "en": "It's quarter to three.",
+   "gloss": "except; talaata illa rub3 = quarter to three"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "ممكن تاخدلي ____؟",
+   "answer": "صورة",
+   "en": "Could you take a photo of me?",
+   "gloss": "picture, photo"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "أنا ____ في سانتا كروز.",
+   "answer": "ساكن",
+   "en": "I live in Santa Cruz.",
+   "gloss": "living (in a place) (MSA أعيش)"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "إنت ____ اسمي؟",
+   "answer": "فاكر",
+   "en": "Do you remember my name?",
+   "gloss": "remembering; ana faakir = I remember"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "____، أشوفك بكرة.",
+   "answer": "مع السلامة",
+   "en": "Bye, see you tomorrow.",
+   "gloss": "goodbye (MSA وداعا)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "إنت ____ ليه؟",
+   "answer": "قلقان",
+   "en": "Why are you worried?",
+   "gloss": "worried (MSA قلق)"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "هسافر لمدة ____.",
+   "answer": "أسبوع",
+   "en": "I'm traveling for a week.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "ده ____ أوي.",
+   "answer": "غريب",
+   "en": "That's really strange.",
+   "gloss": "strange"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "نتقابل ____ الصبح؟",
+   "answer": "بكرة",
+   "en": "Shall we meet tomorrow morning?",
+   "gloss": "tomorrow (MSA غدا; in Egypt غدا is lunch)"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____، فهمت دلوقتي.",
+   "answer": "آه",
+   "en": "Oh, I get it now.",
+   "gloss": "yeah; oh"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "بنخرج ____ كتير.",
+   "answer": "بالليل",
+   "en": "We go out at night a lot.",
+   "gloss": "at night, in the evening"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "الرقم ده ____.",
+   "answer": "غلط",
+   "en": "This number is wrong.",
+   "gloss": "mistake; wrong (MSA خطأ)"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "ده ____ صعب.",
+   "answer": "سؤال",
+   "en": "That's a hard question.",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "إنت ____؟ يلا بينا.",
+   "answer": "جاهز",
+   "en": "Are you ready? Let's go.",
+   "gloss": "ready (MSA مستعد)"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "عندنا ____ يوم السبت.",
+   "answer": "حفلة",
+   "en": "We're having a party on Saturday.",
+   "gloss": "party; concert"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "أوضتي ____ على اليمين.",
+   "answer": "فوق",
+   "en": "My room is upstairs on the right.",
+   "gloss": "above, upstairs"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "____ جنيه بس.",
+   "answer": "عشرة",
+   "en": "Only ten pounds.",
+   "gloss": "ten"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "بقالي ____ هنا.",
+   "answer": "شهر",
+   "en": "I've been here a month.",
+   "gloss": "month"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "دي ____ كويسة ليك.",
+   "answer": "فرصة",
+   "en": "This is a good chance for you.",
+   "gloss": "chance, opportunity"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "____ الأوضة كام؟",
+   "answer": "رقم",
+   "en": "What's the room number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "أخويا ____ وعنده بنت.",
+   "answer": "متجوز",
+   "en": "My brother is married and has a daughter.",
+   "gloss": "married (MSA متزوج)"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "ده بعشرة ____.",
+   "answer": "دولار",
+   "en": "This is ten dollars.",
+   "gloss": "dollar"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "يلا يا ____!",
+   "answer": "جماعة",
+   "en": "Come on, guys!",
+   "gloss": "group; ya gamaa3a = guys"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "صاحبي ____ بدري.",
+   "answer": "مشي",
+   "en": "My friend left early.",
+   "gloss": "left, walked (mishi, yimshi)"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "____؟ فيه حاجة؟",
+   "answer": "خير",
+   "en": "What's up? Is something wrong?",
+   "gloss": "good; sabaa7 il-kheer = good morning"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "إنت ____ من الكلاب؟",
+   "answer": "خايف",
+   "en": "Are you afraid of dogs?",
+   "gloss": "afraid (MSA خائف)"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "ممكن إزازة ____؟",
+   "answer": "ميه",
+   "en": "Can I have a bottle of water?",
+   "gloss": "water (MSA ماء)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "الساعة سبعة ____.",
+   "answer": "تقريبا",
+   "en": "It's about seven.",
+   "gloss": "almost, about"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "العربي ____ بس حلو.",
+   "answer": "صعب",
+   "en": "Arabic is hard but fun.",
+   "gloss": "hard, difficult"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "جارنا ____ أوي.",
+   "answer": "لطيف",
+   "en": "Our neighbor is really nice.",
+   "gloss": "nice, kind"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "الجنينة ____ البيت.",
+   "answer": "ورا",
+   "en": "The garden is behind the house.",
+   "gloss": "behind (MSA خلف)"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "____ أكون هناك الساعة تمانية.",
+   "answer": "المفروض",
+   "en": "I'm supposed to be there at eight.",
+   "gloss": "supposed to (MSA المفترض)"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "عندي امتحان يوم ____.",
+   "answer": "الاتنين",
+   "en": "I have an exam on Monday.",
+   "gloss": "Monday; itneen = two"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____، نتقابل هناك.",
+   "answer": "ماشي",
+   "en": "OK, let's meet there.",
+   "gloss": "OK, fine, deal (MSA اتفقنا)"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "إنت ____؟ ده غالي أوي!",
+   "answer": "مجنون",
+   "en": "Are you crazy? That's really expensive!",
+   "gloss": "crazy"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "____، ده اللي أقصده.",
+   "answer": "بالظبط",
+   "en": "Exactly, that's what I mean.",
+   "gloss": "exactly (MSA بالضبط)"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "صباح الخير يا ____.",
+   "answer": "شباب",
+   "en": "Good morning, guys.",
+   "gloss": "young people; ya shabaab = guys"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "إنت بتشجع أنهي ____؟",
+   "answer": "فريق",
+   "en": "Which team do you support?",
+   "gloss": "team"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "____ ساعة وأكون هناك.",
+   "answer": "نص",
+   "en": "I'll be there in half an hour.",
+   "gloss": "half (MSA نصف)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "استنى ____ واحدة بس.",
+   "answer": "ثانية",
+   "en": "Just wait one second.",
+   "gloss": "second (of time)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "بقرا ____ حلو دلوقتي.",
+   "answer": "كتاب",
+   "en": "I'm reading a good book right now.",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "الأوضة رقم ____.",
+   "answer": "خمسة",
+   "en": "It's room number five.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "البنك ____ المحطة.",
+   "answer": "جنب",
+   "en": "The bank is next to the station.",
+   "gloss": "next to (MSA بجانب)"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "____، مش مهم.",
+   "answer": "خلاص",
+   "en": "Never mind, it doesn't matter.",
+   "gloss": "that's it, done, enough"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "____ أختي مهندس.",
+   "answer": "جوز",
+   "en": "My sister's husband is an engineer.",
+   "gloss": "husband (MSA زوج); goozi = my husband"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "كنت فين ____؟",
+   "answer": "امبارح",
+   "en": "Where were you yesterday?",
+   "gloss": "yesterday (MSA أمس)"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "الكلام ده ____؟",
+   "answer": "واضح",
+   "en": "Is that clear?",
+   "gloss": "clear, obvious"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "____ اللي عمل كده؟",
+   "answer": "مين",
+   "en": "Who did this?",
+   "gloss": "who (MSA من)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "ده ____ أوي ليا.",
+   "answer": "مهم",
+   "en": "This is really important to me.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "بعتلك ____ امبارح.",
+   "answer": "رسالة",
+   "en": "I sent you a message yesterday.",
+   "gloss": "message, letter"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "بشتغل في ____ صغيرة.",
+   "answer": "شركة",
+   "en": "I work at a small company.",
+   "gloss": "company"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "الشغل ____، يلا بينا.",
+   "answer": "خلص",
+   "en": "Work's done, let's go.",
+   "gloss": "finished, ran out (khilis, yikhlas)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "____ بطبخ في البيت.",
+   "answer": "ساعات",
+   "en": "Sometimes I cook at home.",
+   "gloss": "sometimes (MSA أحيانا); hours"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "الأكل هنا ____ خالص.",
+   "answer": "مختلف",
+   "en": "The food here is totally different.",
+   "gloss": "different"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "عندي ____ صغير.",
+   "answer": "كلب",
+   "en": "I have a small dog.",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "الشارع ده ____ بالليل.",
+   "answer": "خطر",
+   "en": "This street is dangerous at night.",
+   "gloss": "danger; dangerous"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "مش بعيد ____.",
+   "answer": "خالص",
+   "en": "It's not far at all.",
+   "gloss": "at all, completely"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "بحب أسافر ____.",
+   "answer": "لوحدي",
+   "en": "I like traveling alone.",
+   "gloss": "alone, by myself (MSA وحدي)"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "____، اقعد هنا.",
+   "answer": "اتفضل",
+   "en": "Please, sit here.",
+   "gloss": "please, go ahead, here you are"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "نتفرج على ____ الليلة؟",
+   "answer": "فيلم",
+   "en": "Shall we watch a movie tonight?",
+   "gloss": "movie"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "إنت ____ مني؟",
+   "answer": "زعلان",
+   "en": "Are you upset with me?",
+   "gloss": "upset, sad (MSA حزين، غاضب)"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "شكرا ____ مرة.",
+   "answer": "مليون",
+   "en": "Thanks a million.",
+   "gloss": "million"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "عندك ____ حلوة؟",
+   "answer": "أخبار",
+   "en": "Do you have good news?",
+   "gloss": "news; eeh il-akhbaar? = what's new?"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "الأستاذ أحمد ____؟",
+   "answer": "موجود",
+   "en": "Is Mr. Ahmad in?",
+   "gloss": "here, present, available"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "صاحبي ____ النهارده.",
+   "answer": "عيان",
+   "en": "My friend is sick today.",
+   "gloss": "sick (MSA مريض)"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "دي ____ مرة أجي هنا.",
+   "answer": "تالت",
+   "en": "This is my third time here.",
+   "gloss": "third"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "المحطة ____ اليمين.",
+   "answer": "ناحية",
+   "en": "The station is off to the right.",
+   "gloss": "side, direction; towards"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "____ اللي إنت عايزه.",
+   "answer": "اختار",
+   "en": "Choose whatever you want.",
+   "gloss": "chose (ikhtaar, yikhtaar)"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "السؤال ده ____.",
+   "answer": "سهل",
+   "en": "This question is easy.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "ده ____ حلو، شكرا.",
+   "answer": "كلام",
+   "en": "That's kind of you to say, thanks.",
+   "gloss": "talk, words, what someone says"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "تعالى نشرب ____.",
+   "answer": "قهوة",
+   "en": "Come on, let's have a coffee.",
+   "gloss": "coffee; café"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "أنا ____ البيت.",
+   "answer": "قدام",
+   "en": "I'm in front of the house.",
+   "gloss": "in front of (MSA أمام)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "أنا مباكلش ____.",
+   "answer": "لحمة",
+   "en": "I don't eat meat.",
+   "gloss": "meat (MSA لحم)"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "المكان ده ____ أوي.",
+   "answer": "هادي",
+   "en": "This place is really quiet.",
+   "gloss": "calm, quiet (MSA هادئ)"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "عندي ____ الساعة اتنين.",
+   "answer": "ميعاد",
+   "en": "I have an appointment at two.",
+   "gloss": "appointment, set time (MSA موعد)"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "____ ألاقي تاكسي دلوقتي.",
+   "answer": "مستحيل",
+   "en": "No way I'll find a taxi now.",
+   "gloss": "impossible"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "____ كنت بلعب كورة.",
+   "answer": "زمان",
+   "en": "I used to play soccer.",
+   "gloss": "long ago; min zamaan = for ages"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "الأكل ____ بس حلو.",
+   "answer": "بسيط",
+   "en": "The food is simple but good.",
+   "gloss": "simple"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "خد ____ عند الإشارة.",
+   "answer": "شمال",
+   "en": "Turn left at the light.",
+   "gloss": "left; north (MSA يسار)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "____ الكشري، تحفة!",
+   "answer": "جرب",
+   "en": "Try the koshari, it's amazing!",
+   "gloss": "tried (out) (garrab, yigarrab)"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "بنلعب ____ يوم الجمعة.",
+   "answer": "كورة",
+   "en": "We play soccer on Fridays.",
+   "gloss": "ball; football (MSA كرة)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "الساعة ____ ونص.",
+   "answer": "ستة",
+   "en": "It's six thirty.",
+   "gloss": "six"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "فين أقرب ____؟",
+   "answer": "مستشفى",
+   "en": "Where's the nearest hospital?",
+   "gloss": "hospital"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "____ التذكرة كام؟",
+   "answer": "تمن",
+   "en": "What's the price of the ticket?",
+   "gloss": "price (MSA ثمن)"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "الصيدلية ____ البنك.",
+   "answer": "قصاد",
+   "en": "The pharmacy is across from the bank.",
+   "gloss": "opposite, facing (MSA مقابل)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "فين ____ العربية؟",
+   "answer": "مفتاح",
+   "en": "Where's the car key?",
+   "gloss": "key"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "____ عليك امبارح.",
+   "answer": "سأل",
+   "en": "He asked about you yesterday.",
+   "gloss": "asked (sa2al, yis2al)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "الأكل كان ____.",
+   "answer": "ممتاز",
+   "en": "The food was excellent.",
+   "gloss": "excellent"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "نروح ____ الليلة؟",
+   "answer": "مطعم",
+   "en": "Shall we go to a restaurant tonight?",
+   "gloss": "restaurant"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "إنت ____ في العربي.",
+   "answer": "شاطر",
+   "en": "You're good at Arabic.",
+   "gloss": "clever, good at something (MSA ذكي)"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "____ عامل إيه عندكم؟",
+   "answer": "الجو",
+   "en": "How's the weather where you are?",
+   "gloss": "the weather; the mood"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "بتسمع ____ إيه؟",
+   "answer": "مزيكا",
+   "en": "What music do you listen to?",
+   "gloss": "music (MSA الموسيقى)"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "____، مفيش مشكلة.",
+   "answer": "عادي",
+   "en": "It's fine, no problem.",
+   "gloss": "normal, ordinary; it's fine"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "خلي ____، شكرا.",
+   "answer": "الباقي",
+   "en": "Keep the change, thanks.",
+   "gloss": "the rest; the change"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "جبت ____ لماما.",
+   "answer": "هدية",
+   "en": "I got a gift for Mom.",
+   "gloss": "gift"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "لسه ____، استنى شوية.",
+   "answer": "بدري",
+   "en": "It's still early, stay a bit.",
+   "gloss": "early (MSA مبكرا)"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "دي ____ كويسة.",
+   "answer": "عادة",
+   "en": "That's a good habit.",
+   "gloss": "habit; 3aadatan = usually"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "النور قطع ____.",
+   "answer": "فجأة",
+   "en": "The power went out suddenly.",
+   "gloss": "suddenly"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "الولد ____ طول الليل.",
+   "answer": "عيط",
+   "en": "The boy cried all night.",
+   "gloss": "cried (3ayyat, yi3ayyat; MSA بكى)"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "إنت ____؟ اقعد شوية.",
+   "answer": "تعبان",
+   "en": "Are you tired? Sit down a bit.",
+   "gloss": "tired (MSA متعب)"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "____ عربيته القديمة.",
+   "answer": "باع",
+   "en": "He sold his old car.",
+   "gloss": "sold (baa3, yibii3)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "____ شاي، لو سمحت.",
+   "answer": "كوباية",
+   "en": "A glass of tea, please.",
+   "gloss": "glass, cup (MSA كوب)"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "الأتوبيس ____ النهارده.",
+   "answer": "متأخر",
+   "en": "The bus is late today.",
+   "gloss": "late"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "قلتلك ____ مرة!",
+   "answer": "مية",
+   "en": "I've told you a hundred times!",
+   "gloss": "hundred; miit before a noun (MSA مائة)"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "المطعم في ____ البلد.",
+   "answer": "وسط",
+   "en": "The restaurant is downtown.",
+   "gloss": "middle, center"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "الكرسي ده ____.",
+   "answer": "مكسور",
+   "en": "This chair is broken.",
+   "gloss": "broken"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "فيه ____ هنا؟",
+   "answer": "إنترنت",
+   "en": "Is there internet here?",
+   "gloss": "internet"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "الشارع ده فيه ____ كتير.",
+   "answer": "شجر",
+   "en": "This street has a lot of trees.",
+   "gloss": "trees"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "بشتغل على ____ جديد.",
+   "answer": "مشروع",
+   "en": "I'm working on a new project.",
+   "gloss": "project"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "____ عليك، كده صح!",
+   "answer": "برافو",
+   "en": "Well done, that's right!",
+   "gloss": "well done (MSA أحسنت)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "ممكن تعملي ____؟",
+   "answer": "خدمة",
+   "en": "Could you do me a favor?",
+   "gloss": "favor, service"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "إنت ____؟ الأكل جاهز.",
+   "answer": "جعان",
+   "en": "Are you hungry? Food's ready.",
+   "gloss": "hungry (MSA جائع)"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "أخويا في ____ الطب.",
+   "answer": "كلية",
+   "en": "My brother is in medical school.",
+   "gloss": "college, faculty"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "الساعة ____ بالظبط.",
+   "answer": "سبعة",
+   "en": "It's exactly seven.",
+   "gloss": "seven"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "عندي ____ الساعة عشرة.",
+   "answer": "اجتماع",
+   "en": "I have a meeting at ten.",
+   "gloss": "meeting"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "____ على الشغل الجديد!",
+   "answer": "مبروك",
+   "en": "Congrats on the new job!",
+   "gloss": "congratulations"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "ده ____، متقلقش.",
+   "answer": "طبيعي",
+   "en": "That's normal, don't worry.",
+   "gloss": "normal, natural"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "إنت ____ بكرة؟",
+   "answer": "مشغول",
+   "en": "Are you busy tomorrow?",
+   "gloss": "busy"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "نتقابل بكرة ____؟",
+   "answer": "الضهر",
+   "en": "Shall we meet tomorrow at noon?",
+   "gloss": "noon, early afternoon (MSA الظهر)"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "هاخد ____ الشهر الجاي.",
+   "answer": "أجازة",
+   "en": "I'm taking a vacation next month.",
+   "gloss": "vacation, day off (MSA عطلة)"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "عندي ____ سنة.",
+   "answer": "عشرين",
+   "en": "I'm twenty.",
+   "gloss": "twenty"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "الإنترنت ____ هنا.",
+   "answer": "ضعيف",
+   "en": "The internet is weak here.",
+   "gloss": "weak"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "فين ____ الأتوبيس؟",
+   "answer": "محطة",
+   "en": "Where's the bus stop?",
+   "gloss": "station"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "____، الأرض مبلولة.",
+   "answer": "خلي بالك",
+   "en": "Careful, the floor is wet.",
+   "gloss": "be careful, watch out (MSA احذر)"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "الفطار الساعة ____.",
+   "answer": "تمانية",
+   "en": "Breakfast is at eight.",
+   "gloss": "eight"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "____ بلبن، لو سمحت.",
+   "answer": "شاي",
+   "en": "Tea with milk, please.",
+   "gloss": "tea"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "المطعم ____ النهارده.",
+   "answer": "مليان",
+   "en": "The restaurant is full today.",
+   "gloss": "full (MSA ممتلئ)"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "بشتغل من ____ لخمسة.",
+   "answer": "تسعة",
+   "en": "I work nine to five.",
+   "gloss": "nine"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "____ كام، لو سمحت؟",
+   "answer": "الحساب",
+   "en": "How much is the bill, please?",
+   "gloss": "the bill, the check"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "عندك ____ في التلاجة؟",
+   "answer": "بيض",
+   "en": "Do you have eggs in the fridge?",
+   "gloss": "eggs"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "العصير ده ____؟",
+   "answer": "ساقع",
+   "en": "Is this juice cold?",
+   "gloss": "cold (drinks, food) (MSA بارد)"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "الفيلم ده ____، ساعة بس.",
+   "answer": "قصير",
+   "en": "This movie is short, just an hour.",
+   "gloss": "short"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "____، لو سمحت.",
+   "answer": "بالراحة",
+   "en": "Slowly, please.",
+   "gloss": "slowly, gently (MSA ببطء)"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "____ هنا حر أوي.",
+   "answer": "الصيف",
+   "en": "Summer here is really hot.",
+   "gloss": "summer"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "____، الفيلم ده وحش.",
+   "answer": "بصراحة",
+   "en": "Honestly, that movie is bad.",
+   "gloss": "honestly"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "خد ____ هنا.",
+   "answer": "يمين",
+   "en": "Turn right here.",
+   "gloss": "right (direction)"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "العربي ____ حلوة.",
+   "answer": "لغة",
+   "en": "Arabic is a beautiful language.",
+   "gloss": "language"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "الفندق ده ____ أوي.",
+   "answer": "نضيف",
+   "en": "This hotel is really clean.",
+   "gloss": "clean (MSA نظيف)"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "ممكن ____ كمان؟",
+   "answer": "عيش",
+   "en": "Can we have more bread?",
+   "gloss": "bread (MSA خبز)"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____ يا ماما.",
+   "answer": "حاضر",
+   "en": "OK, Mom, will do.",
+   "gloss": "sure, will do (polite yes)"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "____ حد في البيت.",
+   "answer": "مفيش",
+   "en": "There's nobody home.",
+   "gloss": "there isn't, there's no (MSA لا يوجد)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "فاضي يوم ____؟",
+   "answer": "السبت",
+   "en": "Are you free on Saturday?",
+   "gloss": "Saturday"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "من غير ____، لو سمحت.",
+   "answer": "سكر",
+   "en": "No sugar, please.",
+   "gloss": "sugar"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "الشوارع ____ أوي.",
+   "answer": "زحمة",
+   "en": "The streets are really crowded.",
+   "gloss": "traffic, crowd (MSA زحام)"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "يوم ____ بنتغدى مع العيلة.",
+   "answer": "الجمعة",
+   "en": "On Fridays we have lunch with the family.",
+   "gloss": "Friday"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "عندنا ____ بكرة بالليل.",
+   "answer": "عزومة",
+   "en": "We're invited to dinner tomorrow night.",
+   "gloss": "invitation, dinner invite (MSA دعوة)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "____ تعمل إيه بكرة؟",
+   "answer": "ناوي",
+   "en": "What are you planning to do tomorrow?",
+   "gloss": "intending; ana naawi = I plan (MSA أنوي)"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "صاحبي ____ بس بيتكلم عربي.",
+   "answer": "أمريكاني",
+   "en": "My friend is American but speaks Arabic.",
+   "gloss": "American (MSA أمريكي)"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "أنا ____ من كاليفورنيا.",
+   "answer": "أصلا",
+   "en": "I'm originally from California.",
+   "gloss": "originally; actually, anyway"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "القميص ده ____.",
+   "answer": "وسخ",
+   "en": "This shirt is dirty.",
+   "gloss": "dirty (MSA قذر)"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "السعر ده ____.",
+   "answer": "معقول",
+   "en": "That price is reasonable.",
+   "gloss": "reasonable; ma32uul? = really?"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "أنا ____ في الجامعة.",
+   "answer": "طالب",
+   "en": "I'm a university student.",
+   "gloss": "student"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "عندك ____ أكبر؟",
+   "answer": "مقاس",
+   "en": "Do you have a bigger size?",
+   "gloss": "size (clothes)"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "مفيش ____ كتير هنا.",
+   "answer": "مطر",
+   "en": "There isn't much rain here.",
+   "gloss": "rain"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "الشاي ____ أوي.",
+   "answer": "سخن",
+   "en": "The tea is really hot.",
+   "gloss": "hot (to the touch) (MSA ساخن)"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "إنت ____ للرحلة؟",
+   "answer": "متحمس",
+   "en": "Are you excited for the trip?",
+   "gloss": "excited"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "بابا ____ بيك أوي.",
+   "answer": "فخور",
+   "en": "Dad is really proud of you.",
+   "gloss": "proud"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "الفيلم ده ____ ولا عربي؟",
+   "answer": "إنجليزي",
+   "en": "Is this movie in English or Arabic?",
+   "gloss": "English"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "عندي ____ الليلة دي.",
+   "answer": "حجز",
+   "en": "I have a reservation for tonight.",
+   "gloss": "reservation, booking"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "المطعم ده ____ أوي.",
+   "answer": "مشهور",
+   "en": "This restaurant is really famous.",
+   "gloss": "famous"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "بنرتاح يوم ____.",
+   "answer": "الحد",
+   "en": "We rest on Sunday.",
+   "gloss": "Sunday (MSA الأحد)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "بلعب ____ كل يوم الصبح.",
+   "answer": "رياضة",
+   "en": "I exercise every morning.",
+   "gloss": "sports, exercise"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "الأكل ده ____ أوي.",
+   "answer": "حامي",
+   "en": "This food is really spicy.",
+   "gloss": "spicy, hot (MSA حار)"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "____ أوي يا صاحبي!",
+   "answer": "وحشتني",
+   "en": "I missed you so much, my friend!",
+   "gloss": "I missed you (wa7ash, to be missed)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "زي إيه ____؟",
+   "answer": "مثلا",
+   "en": "Like what, for example?",
+   "gloss": "for example"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "____، أشوفك بعدين.",
+   "answer": "سلام",
+   "en": "Bye, see you later.",
+   "gloss": "peace; hi, bye"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "بتتفرج على ____ إيه دلوقتي؟",
+   "answer": "مسلسل",
+   "en": "What series are you watching now?",
+   "gloss": "TV series"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "إنت ____ النهارده؟",
+   "answer": "فاضي",
+   "en": "Are you free today?",
+   "gloss": "free, not busy; empty (MSA فارغ)"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "مين اللي ____ الأكل ده؟",
+   "answer": "طبخ",
+   "en": "Who cooked this food?",
+   "gloss": "cooked (tabakh, yutbukh)"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "الصندوق ده ____.",
+   "answer": "تقيل",
+   "en": "This box is heavy.",
+   "gloss": "heavy (MSA ثقيل)"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "هو ____ بس بسيط.",
+   "answer": "غني",
+   "en": "He's rich but down to earth.",
+   "gloss": "rich"
+  }
+ ]
+}
