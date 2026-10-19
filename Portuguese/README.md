@@ -1,5 +1,7 @@
 # Portuguese
 
+**Target:** B1, get by: travel, small talk, explain what you need; about 480 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)). After Spanish it comes fast. The path below goes further; B1 is the point to park it unless work or a person makes more worth it.
+
 **The book:** *Colloquial Portuguese of Brazil* (Routledge Colloquial series).
 The most complete single self-study course for Brazilian Portuguese; all audio free
 at https://routledgetextbooks.com/textbooks/colloquial — if European Portuguese ever

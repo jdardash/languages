@@ -1,5 +1,7 @@
 # Russian
 
+**Target:** B1, getting by: travel, small talk, explaining what you need; about 880 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)). The path below goes further; B1 is the point to park it unless a reason to go on turns up.
+
 **The book:** *The New Penguin Russian Course* — Nicholas J. Brown.
 The long-standing self-study default: complete, grammar-honest, written for learners
 without a classroom. Finish it with understanding and you hold a genuine A2-B1 base.

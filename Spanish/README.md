@@ -1,5 +1,7 @@
 # Spanish
 
+**Target:** C1, at ease on any everyday topic, with family or at work; about 1,200 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)).
+
 **The book:** *Complete Spanish Step-by-Step* — Barbara Bregstein (McGraw-Hill).
 The modern self-study consensus: full A1-B1 grammar progression with exercises, in one
 volume. Runner-up (and a classic worth knowing): *Madrigal's Magic Key to Spanish* —

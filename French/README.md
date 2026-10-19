@@ -1,5 +1,7 @@
 # French
 
+**Target:** B1, get by: travel, small talk, explain what you need; about 600 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)). After Spanish it comes fast. The path below goes further; B1 is the point to park it unless work or a person makes more worth it.
+
 **The book:** *Assimil — New French with Ease* — Anthony Bulger (English-base edition).
 The single most respected self-study course in any language: 113 short dialogue
 lessons with audio, passive wave then active wave, ending around B1-B2 comprehension.

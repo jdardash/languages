@@ -1,5 +1,7 @@
 # Arabic
 
+**Target:** B1, getting by: travel, small talk, explaining what you need; about 1,760 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)). The path below goes further; B1 is the point to park it unless a reason to go on turns up.
+
 **The book:** *Mastering Arabic 1* — Jane Wightwick & Mahmoud Gaafar.
 The consensus pick for self-learners: teaches the script from zero and reaches a
 solid Modern Standard Arabic (MSA) base, friendlier than the classroom-oriented

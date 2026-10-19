@@ -1,5 +1,7 @@
 # Hebrew
 
+**Target:** A2, survival: greetings, numbers, shops, directions; about 440 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)). The path below goes further; A2 is the point to park it unless a reason to go on turns up.
+
 **The book:** *Hebrew from Scratch, Part 1* (עברית מן ההתחלה) — Chayat, Israeli &
 Yerushalmi. The standard Israeli ulpan textbook and the consensus base for Modern
 Hebrew; immersive (Hebrew-forward) by design. If you want an English-scaffolded

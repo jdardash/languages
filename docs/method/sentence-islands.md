@@ -62,6 +62,23 @@ are brand new). `--all` ignores scheduling. `--stats` prints where you stand.
 **5. Feed the list.** Every time you want to say something and can't, it goes in
 the list that evening. That gap *is* the syllabus.
 
+## Adding any language
+
+Nineteen languages are registered in `tools/build_site_data.py`, each with its voices,
+Whisper code, FSI hours and target level. Adding a twentieth is one registry entry, three
+commands and one writing session:
+
+```powershell
+python "tools\new_language.py" Portuguese        # folder with empty CSVs
+# write the content: AUTHORING.md is the brief
+python "tools\check_content.py" Portuguese       # lint it against the brief
+python "tools\build_language.py" Portuguese      # data, sentence audio, deck audio
+```
+
+A language with no minimal-pairs data gets the course checklist automatically: audio course
+in the morning, island drill, audio in dead time, with a generic sound self-check. A family
+language (`--family`) also gets visit topics on the Family page.
+
 ## Anki instead of the drill script
 
 If you would rather keep everything in the one shared Anki session the main README

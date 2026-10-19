@@ -1,5 +1,7 @@
 # Japanese
 
+**Target:** A2, survival: greetings, numbers, shops, directions; about 880 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)). The path below goes further; A2 is the point to park it unless a reason to go on turns up.
+
 **The book:** *Genki I* (3rd ed.) — Banno, Ikeda, Ohno, Shinagawa, Tokashiki.
 The overwhelming consensus first textbook: kana, core grammar, dialogues, workbook.
 Finish both Genki volumes with understanding and you hold a genuine N4 base.

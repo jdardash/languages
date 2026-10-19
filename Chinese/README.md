@@ -1,5 +1,7 @@
 # Chinese (Mandarin)
 
+**Target:** B2, real conversations with strangers, with some gaps; about 2,640 hours ([why](../notes/heritage-and-lifetime-plan.md#target-levels-enough-to-communicate-not-fluent-everywhere)). The path below goes further; B2 is the point to park it unless a reason to go on turns up.
+
 **The book:** *Integrated Chinese, Volume 1* (4th ed.) — Liu, Yao, et al.
 The standard first-year university text and the safest complete base: characters,
 grammar, dialogues, workbook. Finish Volume 1 with understanding and you hold a real
