@@ -2,10 +2,6 @@
  "language": "french",
  "label": "French",
  "bcp47": "fr-FR",
- "book": {
-  "title": "Assimil New French with Ease",
-  "free": "FSI French Basic (livelingua.com)"
- },
  "resources": [
   {
    "label": "InnerFrench - intermediate podcast with transcripts",
@@ -23,6 +19,102 @@
    "kind": "tutor"
   }
  ],
+ "book": {
+  "title": "Assimil New French with Ease",
+  "free": "FSI French Basic (livelingua.com)"
+ },
+ "fsiHours": 1200,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
  "sentences": [
   {
    "id": "s-1",
@@ -47,6 +139,993 @@
    "topic": "evening",
    "audio": "audio/french/t-3.mp3",
    "promptAudio": "audio/french/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "Hello, how are you?",
+   "target": "Bonjour, comment allez-vous?",
+   "topic": "greetings",
+   "audio": "audio/french/t-4.mp3",
+   "promptAudio": "audio/french/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "Hi, how's it going?",
+   "target": "Salut, ça va?",
+   "topic": "greetings",
+   "audio": "audio/french/t-5.mp3",
+   "promptAudio": "audio/french/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "I'm fine, thanks. And you?",
+   "target": "Ça va bien, merci. Et vous?",
+   "topic": "greetings",
+   "audio": "audio/french/t-6.mp3",
+   "promptAudio": "audio/french/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "Nice to meet you, I've heard a lot about you.",
+   "target": "Enchanté, on m'a beaucoup parlé de vous.",
+   "topic": "greetings",
+   "audio": "audio/french/t-7.mp3",
+   "promptAudio": "audio/french/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "What's your name?",
+   "target": "Comment vous vous appelez?",
+   "topic": "greetings",
+   "audio": "audio/french/t-8.mp3",
+   "promptAudio": "audio/french/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "What's new?",
+   "target": "Quoi de neuf?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/french/t-9.mp3",
+   "promptAudio": "audio/french/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "How was your weekend?",
+   "target": "C'était comment, ton week-end?",
+   "topic": "greetings",
+   "ask": true,
+   "audio": "audio/french/t-10.mp3",
+   "promptAudio": "audio/french/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Sorry I'm late.",
+   "target": "Désolé, je suis en retard.",
+   "topic": "greetings",
+   "audio": "audio/french/t-11.mp3",
+   "promptAudio": "audio/french/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Thanks, have a good evening!",
+   "target": "Merci, bonne soirée!",
+   "topic": "greetings",
+   "audio": "audio/french/t-12.mp3",
+   "promptAudio": "audio/french/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "Bye, see you soon.",
+   "target": "Salut, à bientôt.",
+   "topic": "greetings",
+   "audio": "audio/french/t-13.mp3",
+   "promptAudio": "audio/french/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "Could you speak more slowly, please?",
+   "target": "Vous pourriez parler plus lentement, s'il vous plaît?",
+   "topic": "learning",
+   "audio": "audio/french/t-14.mp3",
+   "promptAudio": "audio/french/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "Could you say that again, please?",
+   "target": "Vous pouvez répéter, s'il vous plaît?",
+   "topic": "learning",
+   "audio": "audio/french/t-15.mp3",
+   "promptAudio": "audio/french/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "What does that mean?",
+   "target": "Qu'est-ce que ça veut dire?",
+   "topic": "learning",
+   "audio": "audio/french/t-16.mp3",
+   "promptAudio": "audio/french/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "How do you say that in French?",
+   "target": "Comment on dit ça en français?",
+   "topic": "learning",
+   "audio": "audio/french/t-17.mp3",
+   "promptAudio": "audio/french/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "I'm learning French so I can talk with people here.",
+   "target": "J'apprends le français pour parler avec les gens d'ici.",
+   "topic": "learning",
+   "audio": "audio/french/t-18.mp3",
+   "promptAudio": "audio/french/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Correct me if I get it wrong.",
+   "target": "Corrigez-moi si je me trompe.",
+   "topic": "learning",
+   "audio": "audio/french/t-19.mp3",
+   "promptAudio": "audio/french/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "I understand better than I speak.",
+   "target": "Je comprends mieux que je ne parle.",
+   "topic": "learning",
+   "audio": "audio/french/t-20.mp3",
+   "promptAudio": "audio/french/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "Sorry, I didn't understand.",
+   "target": "Pardon, je n'ai pas compris.",
+   "topic": "learning",
+   "audio": "audio/french/t-21.mp3",
+   "promptAudio": "audio/french/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "How would you say it?",
+   "target": "Vous le diriez comment, vous?",
+   "topic": "learning",
+   "ask": true,
+   "audio": "audio/french/t-22.mp3",
+   "promptAudio": "audio/french/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "Can you write it down for me?",
+   "target": "Vous pouvez me l'écrire?",
+   "topic": "learning",
+   "audio": "audio/french/t-23.mp3",
+   "promptAudio": "audio/french/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I'm American, from California.",
+   "target": "Je suis américain, de Californie.",
+   "topic": "about-me",
+   "audio": "audio/french/t-24.mp3",
+   "promptAudio": "audio/french/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "I study computer science in Santa Cruz.",
+   "target": "J'étudie l'informatique à Santa Cruz.",
+   "topic": "about-me",
+   "audio": "audio/french/t-25.mp3",
+   "promptAudio": "audio/french/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I'm especially interested in artificial intelligence.",
+   "target": "Je m'intéresse surtout à l'intelligence artificielle.",
+   "topic": "about-me",
+   "audio": "audio/french/t-26.mp3",
+   "promptAudio": "audio/french/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I've been learning French for a few months.",
+   "target": "J'apprends le français depuis quelques mois.",
+   "topic": "about-me",
+   "audio": "audio/french/t-27.mp3",
+   "promptAudio": "audio/french/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "On weekends I like to go for walks or read.",
+   "target": "Le week-end, j'aime me promener ou lire.",
+   "topic": "about-me",
+   "audio": "audio/french/t-28.mp3",
+   "promptAudio": "audio/french/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "Honestly, I don't have much free time.",
+   "target": "Franchement, je n'ai pas beaucoup de temps libre.",
+   "topic": "about-me",
+   "audio": "audio/french/t-29.mp3",
+   "promptAudio": "audio/french/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "And you, where are you from?",
+   "target": "Et vous, vous venez d'où?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/french/t-30.mp3",
+   "promptAudio": "audio/french/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "What do you do for a living?",
+   "target": "Qu'est-ce que vous faites dans la vie?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/french/t-31.mp3",
+   "promptAudio": "audio/french/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "I'd really love to visit Paris one day.",
+   "target": "J'aimerais beaucoup visiter Paris un jour.",
+   "topic": "about-me",
+   "audio": "audio/french/t-32.mp3",
+   "promptAudio": "audio/french/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "And you, what do you like doing on weekends?",
+   "target": "Et vous, qu'est-ce que vous aimez faire le week-end?",
+   "topic": "about-me",
+   "ask": true,
+   "audio": "audio/french/t-33.mp3",
+   "promptAudio": "audio/french/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "A table for two, please.",
+   "target": "Une table pour deux, s'il vous plaît.",
+   "topic": "food",
+   "audio": "audio/french/t-34.mp3",
+   "promptAudio": "audio/french/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "What do you recommend?",
+   "target": "Qu'est-ce que vous me conseillez?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/french/t-35.mp3",
+   "promptAudio": "audio/french/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "I'll have the dish of the day.",
+   "target": "Je vais prendre le plat du jour.",
+   "topic": "food",
+   "audio": "audio/french/t-36.mp3",
+   "promptAudio": "audio/french/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "The check, please.",
+   "target": "L'addition, s'il vous plaît.",
+   "topic": "food",
+   "audio": "audio/french/t-37.mp3",
+   "promptAudio": "audio/french/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "Is there any meat in it?",
+   "target": "Il y a de la viande dedans?",
+   "topic": "food",
+   "audio": "audio/french/t-38.mp3",
+   "promptAudio": "audio/french/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "It's delicious, thank you.",
+   "target": "C'est délicieux, merci.",
+   "topic": "food",
+   "audio": "audio/french/t-39.mp3",
+   "promptAudio": "audio/french/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "What's the typical dish from your region?",
+   "target": "Quel est le plat typique de votre région?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/french/t-40.mp3",
+   "promptAudio": "audio/french/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "How do you make this sauce?",
+   "target": "Comment vous faites cette sauce?",
+   "topic": "food",
+   "ask": true,
+   "audio": "audio/french/t-41.mp3",
+   "promptAudio": "audio/french/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "I'm hungry, shall we eat?",
+   "target": "J'ai faim, on mange?",
+   "topic": "food",
+   "audio": "audio/french/t-42.mp3",
+   "promptAudio": "audio/french/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Could I have a jug of tap water?",
+   "target": "Je pourrais avoir une carafe d'eau?",
+   "topic": "food",
+   "audio": "audio/french/t-43.mp3",
+   "promptAudio": "audio/french/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Excuse me, which way is the station?",
+   "target": "Excusez-moi, la gare, c'est par où?",
+   "topic": "directions",
+   "audio": "audio/french/t-44.mp3",
+   "promptAudio": "audio/french/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "Is it far on foot?",
+   "target": "C'est loin à pied?",
+   "topic": "directions",
+   "audio": "audio/french/t-45.mp3",
+   "promptAudio": "audio/french/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "Go straight ahead, then turn left.",
+   "target": "Allez tout droit, puis tournez à gauche.",
+   "topic": "directions",
+   "audio": "audio/french/t-46.mp3",
+   "promptAudio": "audio/french/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "It's on the right, next to the bakery.",
+   "target": "C'est à droite, à côté de la boulangerie.",
+   "topic": "directions",
+   "audio": "audio/french/t-47.mp3",
+   "promptAudio": "audio/french/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "Is there a pharmacy near here?",
+   "target": "Il y a une pharmacie près d'ici?",
+   "topic": "directions",
+   "audio": "audio/french/t-48.mp3",
+   "promptAudio": "audio/french/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "How do I get to the museum, please?",
+   "target": "Pour aller au musée, s'il vous plaît?",
+   "topic": "directions",
+   "audio": "audio/french/t-49.mp3",
+   "promptAudio": "audio/french/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "Which metro line should I take?",
+   "target": "Je dois prendre quelle ligne de métro?",
+   "topic": "directions",
+   "audio": "audio/french/t-50.mp3",
+   "promptAudio": "audio/french/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "I think I'm lost.",
+   "target": "Je crois que je suis perdu.",
+   "topic": "directions",
+   "audio": "audio/french/t-51.mp3",
+   "promptAudio": "audio/french/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "Can you show me on the map?",
+   "target": "Vous pouvez me montrer sur le plan?",
+   "topic": "directions",
+   "audio": "audio/french/t-52.mp3",
+   "promptAudio": "audio/french/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "What's worth seeing around here?",
+   "target": "Qu'est-ce qu'il y a à voir dans le coin?",
+   "topic": "directions",
+   "ask": true,
+   "audio": "audio/french/t-53.mp3",
+   "promptAudio": "audio/french/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "How much is this sweater?",
+   "target": "Ça coûte combien, ce pull?",
+   "topic": "shopping",
+   "audio": "audio/french/t-54.mp3",
+   "promptAudio": "audio/french/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "I'm just looking, thanks.",
+   "target": "Je jette juste un œil, merci.",
+   "topic": "shopping",
+   "audio": "audio/french/t-55.mp3",
+   "promptAudio": "audio/french/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "Do you have it in another size?",
+   "target": "Vous l'avez dans une autre taille?",
+   "topic": "shopping",
+   "audio": "audio/french/t-56.mp3",
+   "promptAudio": "audio/french/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Can I try it on?",
+   "target": "Je peux l'essayer?",
+   "topic": "shopping",
+   "audio": "audio/french/t-57.mp3",
+   "promptAudio": "audio/french/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "It's a bit too expensive for me.",
+   "target": "C'est un peu trop cher pour moi.",
+   "topic": "shopping",
+   "audio": "audio/french/t-58.mp3",
+   "promptAudio": "audio/french/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Do you take cards?",
+   "target": "Vous prenez la carte?",
+   "topic": "shopping",
+   "audio": "audio/french/t-59.mp3",
+   "promptAudio": "audio/french/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "I'd like a bag, please.",
+   "target": "Je voudrais un sac, s'il vous plaît.",
+   "topic": "shopping",
+   "audio": "audio/french/t-60.mp3",
+   "promptAudio": "audio/french/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "Where can I find a good bakery?",
+   "target": "Où est-ce que je peux trouver une bonne boulangerie?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/french/t-61.mp3",
+   "promptAudio": "audio/french/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "What would you suggest as a gift?",
+   "target": "Qu'est-ce que vous conseillez comme cadeau?",
+   "topic": "shopping",
+   "ask": true,
+   "audio": "audio/french/t-62.mp3",
+   "promptAudio": "audio/french/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "I'll take it.",
+   "target": "Je le prends.",
+   "topic": "shopping",
+   "audio": "audio/french/t-63.mp3",
+   "promptAudio": "audio/french/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "What time is it?",
+   "target": "Il est quelle heure?",
+   "topic": "time",
+   "audio": "audio/french/t-64.mp3",
+   "promptAudio": "audio/french/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "It's half past three.",
+   "target": "Il est trois heures et demie.",
+   "topic": "time",
+   "audio": "audio/french/t-65.mp3",
+   "promptAudio": "audio/french/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "What time do you open tomorrow?",
+   "target": "Vous ouvrez à quelle heure demain?",
+   "topic": "time",
+   "audio": "audio/french/t-66.mp3",
+   "promptAudio": "audio/french/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "I'm free on Saturday afternoon.",
+   "target": "Je suis libre samedi après-midi.",
+   "topic": "time",
+   "audio": "audio/french/t-67.mp3",
+   "promptAudio": "audio/french/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "See you at eight in front of the cinema.",
+   "target": "Rendez-vous à huit heures devant le cinéma.",
+   "topic": "time",
+   "audio": "audio/french/t-68.mp3",
+   "promptAudio": "audio/french/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "I'm running a bit late.",
+   "target": "J'ai un peu de retard.",
+   "topic": "time",
+   "audio": "audio/french/t-69.mp3",
+   "promptAudio": "audio/french/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "What day is it today?",
+   "target": "On est quel jour aujourd'hui?",
+   "topic": "time",
+   "audio": "audio/french/t-70.mp3",
+   "promptAudio": "audio/french/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "I've been waiting for twenty minutes.",
+   "target": "J'attends depuis vingt minutes.",
+   "topic": "time",
+   "audio": "audio/french/t-71.mp3",
+   "promptAudio": "audio/french/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "When are you free this week?",
+   "target": "Tu es libre quand cette semaine?",
+   "topic": "time",
+   "ask": true,
+   "audio": "audio/french/t-72.mp3",
+   "promptAudio": "audio/french/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "How long does it take to get there?",
+   "target": "Il faut combien de temps pour y aller?",
+   "topic": "time",
+   "audio": "audio/french/t-73.mp3",
+   "promptAudio": "audio/french/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "What are you doing tonight?",
+   "target": "Tu fais quoi ce soir?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/french/t-74.mp3",
+   "promptAudio": "audio/french/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Do you want to grab a coffee?",
+   "target": "Tu veux prendre un café?",
+   "topic": "plans",
+   "audio": "audio/french/t-75.mp3",
+   "promptAudio": "audio/french/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "Shall we go to the movies on Friday?",
+   "target": "On va au cinéma vendredi?",
+   "topic": "plans",
+   "audio": "audio/french/t-76.mp3",
+   "promptAudio": "audio/french/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "I'm seeing some friends this weekend.",
+   "target": "Je vais voir des amis ce week-end.",
+   "topic": "plans",
+   "audio": "audio/french/t-77.mp3",
+   "promptAudio": "audio/french/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "Unfortunately, I can't make it tonight.",
+   "target": "Malheureusement, je ne peux pas ce soir.",
+   "topic": "plans",
+   "audio": "audio/french/t-78.mp3",
+   "promptAudio": "audio/french/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Maybe next week?",
+   "target": "Peut-être la semaine prochaine?",
+   "topic": "plans",
+   "audio": "audio/french/t-79.mp3",
+   "promptAudio": "audio/french/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "What do you feel like doing?",
+   "target": "Qu'est-ce que tu as envie de faire?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/french/t-80.mp3",
+   "promptAudio": "audio/french/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'll call you to confirm.",
+   "target": "Je t'appelle pour confirmer.",
+   "topic": "plans",
+   "audio": "audio/french/t-81.mp3",
+   "promptAudio": "audio/french/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "Do you have any plans for the holidays?",
+   "target": "Tu as des projets pour les vacances?",
+   "topic": "plans",
+   "ask": true,
+   "audio": "audio/french/t-82.mp3",
+   "promptAudio": "audio/french/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "Let's meet at the station.",
+   "target": "On se retrouve à la gare.",
+   "topic": "plans",
+   "audio": "audio/french/t-83.mp3",
+   "promptAudio": "audio/french/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "I'm tired today.",
+   "target": "Je suis fatigué aujourd'hui.",
+   "topic": "feelings",
+   "audio": "audio/french/t-84.mp3",
+   "promptAudio": "audio/french/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I'm really happy to be here.",
+   "target": "Je suis vraiment content d'être ici.",
+   "topic": "feelings",
+   "audio": "audio/french/t-85.mp3",
+   "promptAudio": "audio/french/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "I'm a bit stressed this week.",
+   "target": "Je suis un peu stressé cette semaine.",
+   "topic": "feelings",
+   "audio": "audio/french/t-86.mp3",
+   "promptAudio": "audio/french/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "Honestly, I'm a bit bored.",
+   "target": "Honnêtement, je m'ennuie un peu.",
+   "topic": "feelings",
+   "audio": "audio/french/t-87.mp3",
+   "promptAudio": "audio/french/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "How are you feeling?",
+   "target": "Comment tu te sens?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/french/t-88.mp3",
+   "promptAudio": "audio/french/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Don't worry, it's fine.",
+   "target": "Ne t'inquiète pas, ça va.",
+   "topic": "feelings",
+   "audio": "audio/french/t-89.mp3",
+   "promptAudio": "audio/french/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "I miss my family a bit.",
+   "target": "Ma famille me manque un peu.",
+   "topic": "feelings",
+   "audio": "audio/french/t-90.mp3",
+   "promptAudio": "audio/french/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "That makes me really happy.",
+   "target": "Ça me fait vraiment plaisir.",
+   "topic": "feelings",
+   "audio": "audio/french/t-91.mp3",
+   "promptAudio": "audio/french/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "What do you do to relax?",
+   "target": "Qu'est-ce que tu fais pour te détendre?",
+   "topic": "feelings",
+   "ask": true,
+   "audio": "audio/french/t-92.mp3",
+   "promptAudio": "audio/french/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "Phew, I'm relieved!",
+   "target": "Ouf, je suis soulagé!",
+   "topic": "feelings",
+   "audio": "audio/french/t-93.mp3",
+   "promptAudio": "audio/french/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "I'm looking for an internship this summer.",
+   "target": "Je cherche un stage pour cet été.",
+   "topic": "work",
+   "audio": "audio/french/t-94.mp3",
+   "promptAudio": "audio/french/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "I'm working on a machine learning project.",
+   "target": "Je travaille sur un projet d'apprentissage automatique.",
+   "topic": "work",
+   "audio": "audio/french/t-95.mp3",
+   "promptAudio": "audio/french/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "My code still doesn't work.",
+   "target": "Mon code ne marche toujours pas.",
+   "topic": "work",
+   "audio": "audio/french/t-96.mp3",
+   "promptAudio": "audio/french/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "I have a meeting at ten.",
+   "target": "J'ai une réunion à dix heures.",
+   "topic": "work",
+   "audio": "audio/french/t-97.mp3",
+   "promptAudio": "audio/french/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "What exactly do you do at work?",
+   "target": "Vous faites quoi, exactement, au travail?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/french/t-98.mp3",
+   "promptAudio": "audio/french/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "Do you like your job?",
+   "target": "Vous aimez votre travail?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/french/t-99.mp3",
+   "promptAudio": "audio/french/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "I've got a lot of work this week.",
+   "target": "J'ai beaucoup de boulot cette semaine.",
+   "topic": "work",
+   "audio": "audio/french/t-100.mp3",
+   "promptAudio": "audio/french/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I'm working from home today.",
+   "target": "Je télétravaille aujourd'hui.",
+   "topic": "work",
+   "audio": "audio/french/t-101.mp3",
+   "promptAudio": "audio/french/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "How long have you worked here?",
+   "target": "Vous travaillez ici depuis combien de temps?",
+   "topic": "work",
+   "ask": true,
+   "audio": "audio/french/t-102.mp3",
+   "promptAudio": "audio/french/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "I finish at six, then I'm free.",
+   "target": "Je finis à six heures, après je suis libre.",
+   "topic": "work",
+   "audio": "audio/french/t-103.mp3",
+   "promptAudio": "audio/french/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "A one-way ticket to Bordeaux, please.",
+   "target": "Un aller simple pour Bordeaux, s'il vous plaît.",
+   "topic": "travel",
+   "audio": "audio/french/t-104.mp3",
+   "promptAudio": "audio/french/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "Which platform does the train leave from?",
+   "target": "Le train part de quel quai?",
+   "topic": "travel",
+   "audio": "audio/french/t-105.mp3",
+   "promptAudio": "audio/french/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "I have a reservation for two nights.",
+   "target": "J'ai une réservation pour deux nuits.",
+   "topic": "travel",
+   "audio": "audio/french/t-106.mp3",
+   "promptAudio": "audio/french/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "Is breakfast included?",
+   "target": "Le petit-déjeuner est compris?",
+   "topic": "travel",
+   "audio": "audio/french/t-107.mp3",
+   "promptAudio": "audio/french/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Where can I leave my suitcase?",
+   "target": "Où est-ce que je peux laisser ma valise?",
+   "topic": "travel",
+   "audio": "audio/french/t-108.mp3",
+   "promptAudio": "audio/french/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "Is this seat taken?",
+   "target": "Cette place est prise?",
+   "topic": "travel",
+   "audio": "audio/french/t-109.mp3",
+   "promptAudio": "audio/french/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "What should I visit in your city?",
+   "target": "Qu'est-ce qu'il faut visiter dans votre ville?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/french/t-110.mp3",
+   "promptAudio": "audio/french/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "Have you ever been to the United States?",
+   "target": "Vous connaissez les États-Unis?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/french/t-111.mp3",
+   "promptAudio": "audio/french/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "The train is twenty minutes late.",
+   "target": "Le train a vingt minutes de retard.",
+   "topic": "travel",
+   "audio": "audio/french/t-112.mp3",
+   "promptAudio": "audio/french/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "Where did you go on your last vacation?",
+   "target": "C'était où, vos dernières vacances?",
+   "topic": "travel",
+   "ask": true,
+   "audio": "audio/french/t-113.mp3",
+   "promptAudio": "audio/french/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "What lovely weather today!",
+   "target": "Quel beau temps aujourd'hui!",
+   "topic": "small-talk",
+   "audio": "audio/french/t-114.mp3",
+   "promptAudio": "audio/french/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "What did you do this weekend?",
+   "target": "Tu as fait quoi ce week-end?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/french/t-115.mp3",
+   "promptAudio": "audio/french/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Have you seen any good movies lately?",
+   "target": "Tu as vu un bon film récemment?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/french/t-116.mp3",
+   "promptAudio": "audio/french/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "I'm reading a really good book right now.",
+   "target": "Je lis un très bon livre en ce moment.",
+   "topic": "small-talk",
+   "audio": "audio/french/t-117.mp3",
+   "promptAudio": "audio/french/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "It's been ages!",
+   "target": "Ça fait une éternité!",
+   "topic": "small-talk",
+   "audio": "audio/french/t-118.mp3",
+   "promptAudio": "audio/french/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "How's your family?",
+   "target": "Comment va ta famille?",
+   "topic": "small-talk",
+   "ask": true,
+   "audio": "audio/french/t-119.mp3",
+   "promptAudio": "audio/french/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "It's so hot today.",
+   "target": "Il fait tellement chaud aujourd'hui.",
+   "topic": "small-talk",
+   "audio": "audio/french/t-120.mp3",
+   "promptAudio": "audio/french/e-120.mp3"
+  },
+  {
+   "id": "s-121",
+   "en": "Did you watch the game last night?",
+   "target": "Tu as regardé le match hier soir?",
+   "topic": "small-talk",
+   "audio": "audio/french/t-121.mp3",
+   "promptAudio": "audio/french/e-121.mp3"
+  },
+  {
+   "id": "s-122",
+   "en": "I love this neighborhood.",
+   "target": "J'adore ce quartier.",
+   "topic": "small-talk",
+   "audio": "audio/french/t-122.mp3",
+   "promptAudio": "audio/french/e-122.mp3"
+  },
+  {
+   "id": "s-123",
+   "en": "Let's keep in touch!",
+   "target": "On reste en contact!",
+   "topic": "small-talk",
+   "audio": "audio/french/t-123.mp3",
+   "promptAudio": "audio/french/e-123.mp3"
   }
  ]
 }

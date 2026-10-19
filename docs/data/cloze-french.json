@@ -1,0 +1,3638 @@
+{
+ "language": "french",
+ "bcp47": "fr-FR",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "____ café est prêt.",
+   "answer": "Le",
+   "en": "The coffee is ready.",
+   "gloss": "the (la fem., l' before vowel, les plural)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "Il ____ très gentil.",
+   "answer": "est",
+   "en": "He is very nice.",
+   "gloss": "is (être, to be; je suis, ils sont)"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "____ travaille demain matin.",
+   "answer": "Je",
+   "en": "I work tomorrow morning.",
+   "gloss": "I (j' before a vowel)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "C'est la voiture ____ mon frère.",
+   "answer": "de",
+   "en": "It's my brother's car.",
+   "gloss": "of, from (d' before a vowel)"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "Elle ____ deux enfants.",
+   "answer": "a",
+   "en": "She has two children.",
+   "gloss": "has (avoir, to have; j'ai, tu as)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "Je pense ____ c'est vrai.",
+   "answer": "que",
+   "en": "I think it's true.",
+   "gloss": "that; what (qu' before a vowel)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "Je ne sais ____.",
+   "answer": "pas",
+   "en": "I don't know.",
+   "gloss": "not (ne ... pas)"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "____ fait froid ce matin.",
+   "answer": "Il",
+   "en": "It's cold this morning.",
+   "gloss": "he, it (ils = they)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "____ parlez anglais?",
+   "answer": "Vous",
+   "en": "Do you speak English?",
+   "gloss": "you (polite, or more than one)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "____ veux un café?",
+   "answer": "Tu",
+   "en": "Do you want a coffee?",
+   "gloss": "you (a friend, family, a child)"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "Je vais ____ Paris demain.",
+   "answer": "à",
+   "en": "I'm going to Paris tomorrow.",
+   "gloss": "to, at, in (a city)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "Un café ____ un croissant, s'il vous plaît.",
+   "answer": "et",
+   "en": "A coffee and a croissant, please.",
+   "gloss": "and"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "Comment ça ____?",
+   "answer": "va",
+   "en": "How are you?",
+   "gloss": "goes (aller, to go; je vais)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "Il ____ beau aujourd'hui.",
+   "answer": "fait",
+   "en": "The weather is nice today.",
+   "gloss": "does, makes (faire, to do, make)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____ coûte combien?",
+   "answer": "Ça",
+   "en": "How much does that cost?",
+   "gloss": "that, it (spoken form of cela)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "Je suis ____ retard.",
+   "answer": "en",
+   "en": "I'm late.",
+   "gloss": "in, by; some, of it (pronoun)"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "____ y va?",
+   "answer": "On",
+   "en": "Shall we go?",
+   "gloss": "we (spoken); one, people"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "Tu peux ____ répéter ça?",
+   "answer": "me",
+   "en": "Can you repeat that for me?",
+   "gloss": "me, to me, myself (m' before a vowel)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "C'est ____ toi.",
+   "answer": "pour",
+   "en": "It's for you.",
+   "gloss": "for; in order to"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "Je ____ présente ma sœur.",
+   "answer": "te",
+   "en": "Let me introduce my sister.",
+   "gloss": "you, to you, yourself (t' before a vowel)"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "Je ____ vous aider?",
+   "answer": "peux",
+   "en": "Can I help you?",
+   "gloss": "can (pouvoir; il peut = he can)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "Qu'est-ce qu'il a ____?",
+   "answer": "dit",
+   "en": "What did he say?",
+   "gloss": "said, says (dire, to say)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____ va bien.",
+   "answer": "Tout",
+   "en": "Everything's fine.",
+   "gloss": "all, everything (tous, toute, toutes)"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "J'ai acheté ____ pommes.",
+   "answer": "des",
+   "en": "I bought some apples.",
+   "gloss": "some (plural of un); of the"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "Je ____ rentrer à la maison.",
+   "answer": "veux",
+   "en": "I want to go home.",
+   "gloss": "want (vouloir; il veut)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "____ veut du café?",
+   "answer": "Qui",
+   "en": "Who wants coffee?",
+   "gloss": "who; which, that"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "C'est cher, ____ c'est bon.",
+   "answer": "mais",
+   "en": "It's expensive, but it's good.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "____ parle trois langues.",
+   "answer": "Elle",
+   "en": "She speaks three languages.",
+   "gloss": "she, her, it (elles = they, fem.)"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "Tu ____ nager?",
+   "answer": "sais",
+   "en": "Can you swim?",
+   "gloss": "know (savoir: a fact, or how to)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "Le train part ____ dix minutes.",
+   "answer": "dans",
+   "en": "The train leaves in ten minutes.",
+   "gloss": "in, inside; in (time from now)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "____ habitons ici depuis deux ans.",
+   "answer": "Nous",
+   "en": "We've lived here for two years.",
+   "gloss": "we, us"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "Tu as ____ dormi?",
+   "answer": "bien",
+   "en": "Did you sleep well?",
+   "gloss": "well, good; really"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "____ tu veux, on y va.",
+   "answer": "Si",
+   "en": "If you want, we'll go.",
+   "gloss": "if; so; yes (to a negative question)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "On se retrouve ____ café?",
+   "answer": "au",
+   "en": "Shall we meet at the café?",
+   "gloss": "to/at the (à + le; aux plural)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "Tu veux ____ pain?",
+   "answer": "du",
+   "en": "Do you want some bread?",
+   "gloss": "some; of the (de + le)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "Il ____ a un problème.",
+   "answer": "y",
+   "en": "There's a problem.",
+   "gloss": "there; it (il y a = there is)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "____ merci, ça va.",
+   "answer": "Non",
+   "en": "No thanks, I'm fine.",
+   "gloss": "no"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "Tu viens ____ moi?",
+   "answer": "avec",
+   "en": "Are you coming with me?",
+   "gloss": "with"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "Elle cherche ____ téléphone.",
+   "answer": "son",
+   "en": "She's looking for her phone.",
+   "gloss": "his, her, its (sa fem., ses plural)"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "Je ____ partir maintenant.",
+   "answer": "dois",
+   "en": "I have to leave now.",
+   "gloss": "must, have to (devoir; il doit)"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "Je n'ai ____ faim.",
+   "answer": "plus",
+   "en": "I'm not hungry anymore.",
+   "gloss": "more; ne ... plus = no longer"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "On va ____ un film?",
+   "answer": "voir",
+   "en": "Shall we go see a movie?",
+   "gloss": "to see (vu = seen)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "C'est ____ sac?",
+   "answer": "ton",
+   "en": "Is this your bag?",
+   "gloss": "your, to a friend (ta fem., tes plural)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "C'est pour ____?",
+   "answer": "moi",
+   "en": "Is it for me?",
+   "gloss": "me (stressed); moi aussi = me too"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "____, bien sûr.",
+   "answer": "Oui",
+   "en": "Yes, of course.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "Tes clés sont ____ la table.",
+   "answer": "sur",
+   "en": "Your keys are on the table.",
+   "gloss": "on; about"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "Tu fais ____ ce soir?",
+   "answer": "quoi",
+   "en": "What are you doing tonight?",
+   "gloss": "what (spoken, after a verb or alone)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "Voici ____ chambre.",
+   "answer": "votre",
+   "en": "Here is your room.",
+   "gloss": "your, polite or plural (vos plural)"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "____ tu veux.",
+   "answer": "Comme",
+   "en": "As you like.",
+   "gloss": "like, as; how (in exclamations)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "Tu ____ ce soir?",
+   "answer": "viens",
+   "en": "Are you coming tonight?",
+   "gloss": "come (venir; il vient)"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "Ce gâteau est très ____.",
+   "answer": "bon",
+   "en": "This cake is very good.",
+   "gloss": "good (bonne fem.); bon = well then"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "J'habite ____ depuis un an.",
+   "answer": "ici",
+   "en": "I've lived here for a year.",
+   "gloss": "here"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "Et ____, ça va?",
+   "answer": "toi",
+   "en": "And you, how are you?",
+   "gloss": "you (stressed, to a friend)"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ tu as faim?",
+   "answer": "Est-ce que",
+   "en": "Are you hungry?",
+   "gloss": "question marker (lit. \"is it that\")"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "Je ____ parle demain.",
+   "answer": "lui",
+   "en": "I'll talk to him tomorrow.",
+   "gloss": "him; to him, to her"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "____ tu ris?",
+   "answer": "Pourquoi",
+   "en": "Why are you laughing?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "J'ai oublié quelque ____.",
+   "answer": "chose",
+   "en": "I forgot something.",
+   "gloss": "thing (quelque chose = something)"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "Je ____ à toi.",
+   "answer": "pense",
+   "en": "I'm thinking of you.",
+   "gloss": "think (penser, to think)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "Vous pouvez ____ plus lentement?",
+   "answer": "parler",
+   "en": "Can you speak more slowly?",
+   "gloss": "to speak, to talk"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "____ sont les toilettes?",
+   "answer": "Où",
+   "en": "Where is the restroom?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "Il n'est pas ____.",
+   "answer": "là",
+   "en": "He's not here.",
+   "gloss": "there; here (spoken)"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "Je n'ai ____ compris.",
+   "answer": "rien",
+   "en": "I didn't understand anything.",
+   "gloss": "nothing; de rien = you're welcome"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "Je vais ____ un café.",
+   "answer": "prendre",
+   "en": "I'll have a coffee.",
+   "gloss": "to take; to have (food, drink)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "Tu rentres ____?",
+   "answer": "quand",
+   "en": "When are you coming home?",
+   "gloss": "when"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "J'ai ____ une bonne journée.",
+   "answer": "passé",
+   "en": "I had a good day.",
+   "gloss": "spent, passed (passer); noun: the past"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "Tu veux une ____ bière?",
+   "answer": "autre",
+   "en": "Do you want another beer?",
+   "gloss": "other, another"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "____, on y va?",
+   "answer": "Alors",
+   "en": "So, shall we go?",
+   "gloss": "so, then"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "____ tu t'appelles?",
+   "answer": "Comment",
+   "en": "What's your name?",
+   "gloss": "how; comment? = sorry, what?"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "On passe ____ Lyon.",
+   "answer": "par",
+   "en": "We're going through Lyon.",
+   "gloss": "by, through; per"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "Je ____ qu'il pleut.",
+   "answer": "crois",
+   "en": "I think it's raining.",
+   "gloss": "believe, think (croire)"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "J'____ beaucoup ce quartier.",
+   "answer": "aime",
+   "en": "I really like this neighborhood.",
+   "gloss": "love, like (aimer)"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "Voici ____ appartement.",
+   "answer": "notre",
+   "en": "Here is our apartment.",
+   "gloss": "our (nos plural)"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "Thé ____ café?",
+   "answer": "ou",
+   "en": "Tea or coffee?",
+   "gloss": "or (no accent; où = where)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "____ beaucoup pour le dîner.",
+   "answer": "Merci",
+   "en": "Thanks a lot for dinner.",
+   "gloss": "thank you, thanks"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "____ un petit peu, merci.",
+   "answer": "Juste",
+   "en": "Just a little, thanks.",
+   "gloss": "just, only; also adj: fair, right"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "La soupe est ____ chaude.",
+   "answer": "très",
+   "en": "The soup is very hot.",
+   "gloss": "very"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "J'ai ____ mes clés!",
+   "answer": "trouvé",
+   "en": "I found my keys!",
+   "gloss": "found (trouver, to find)"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "Tu peux ____ la porte ouverte.",
+   "answer": "laisser",
+   "en": "You can leave the door open.",
+   "gloss": "to leave, to let"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "Je ne bois ____ de café.",
+   "answer": "jamais",
+   "en": "I never drink coffee.",
+   "gloss": "never (ne ... jamais); ever"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "Moi ____, j'ai faim.",
+   "answer": "aussi",
+   "en": "I'm hungry too.",
+   "gloss": "also, too; as (aussi ... que)"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "On a le ____ âge.",
+   "answer": "même",
+   "en": "We're the same age.",
+   "gloss": "same; even"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "Bonjour ____, vous désirez?",
+   "answer": "monsieur",
+   "en": "Hello sir, what would you like?",
+   "gloss": "sir, Mr. (written M.; messieurs plural)"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "C'est ____ délicieux.",
+   "answer": "vraiment",
+   "en": "It's really delicious.",
+   "gloss": "really, truly"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "Le train ____ à quelle heure?",
+   "answer": "arrive",
+   "en": "What time does the train arrive?",
+   "gloss": "arrive; happen (arriver)"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "Il ____ partir maintenant.",
+   "answer": "faut",
+   "en": "We have to leave now.",
+   "gloss": "must, it's necessary (il faut; falloir)"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "Je suis libre ____.",
+   "answer": "maintenant",
+   "en": "I'm free now.",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "J'____ le bus depuis vingt minutes.",
+   "answer": "attends",
+   "en": "I've been waiting for the bus for twenty minutes.",
+   "gloss": "wait, wait for (attendre)"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "____ cafés, s'il vous plaît.",
+   "answer": "Deux",
+   "en": "Two coffees, please.",
+   "gloss": "two"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "Je vais te ____ mon adresse.",
+   "answer": "donner",
+   "en": "I'll give you my address.",
+   "gloss": "to give"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "Je parle un ____ français.",
+   "answer": "peu",
+   "en": "I speak a little French.",
+   "gloss": "little, not much; un peu = a little"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "Je n'ai pas le ____.",
+   "answer": "temps",
+   "en": "I don't have time.",
+   "gloss": "time; weather"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "Je m'____ Paul, et vous?",
+   "answer": "appelle",
+   "en": "My name is Paul, and you?",
+   "gloss": "call (appeler); je m'appelle = my name is"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "On a un ____ appartement.",
+   "answer": "petit",
+   "en": "We have a small apartment.",
+   "gloss": "small, little (petite fem.)"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "Je ____ à la maison ce soir.",
+   "answer": "reste",
+   "en": "I'm staying home tonight.",
+   "gloss": "stay, remain (rester)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "Il est ____ en retard.",
+   "answer": "toujours",
+   "en": "He's always late.",
+   "gloss": "always; still"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "____ un peu de café?",
+   "answer": "Encore",
+   "en": "A bit more coffee?",
+   "gloss": "again; still; more"
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "____, il neige!",
+   "answer": "Regarde",
+   "en": "Look, it's snowing!",
+   "gloss": "look, watch (regarder)"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "J'ai ____ d'aide.",
+   "answer": "besoin",
+   "en": "I need help.",
+   "gloss": "need (avoir besoin de = to need)"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "Cet ____ est mon voisin.",
+   "answer": "homme",
+   "en": "That man is my neighbor.",
+   "gloss": "man"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "C'est la ____.",
+   "answer": "vie",
+   "en": "That's life.",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "Bien ____, avec plaisir.",
+   "answer": "sûr",
+   "en": "Of course, with pleasure.",
+   "gloss": "sure (sûre fem.); bien sûr = of course"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "Je ____ ai donné les clés.",
+   "answer": "leur",
+   "en": "I gave them the keys.",
+   "gloss": "to them; their (leurs plural)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "____, à demain.",
+   "answer": "D'accord",
+   "en": "Okay, see you tomorrow.",
+   "gloss": "okay, agreed"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "Vous pouvez m'____, s'il vous plaît?",
+   "answer": "aider",
+   "en": "Can you help me, please?",
+   "gloss": "to help (aide = help)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "Il n'y a ____.",
+   "answer": "personne",
+   "en": "There's nobody here.",
+   "gloss": "person; nobody (ne ... personne)"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "____ de rire!",
+   "answer": "Arrête",
+   "en": "Stop laughing!",
+   "gloss": "stop (arrêter); arrête! = stop it!"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "Je vais ____ un pull.",
+   "answer": "mettre",
+   "en": "I'm going to put on a sweater.",
+   "gloss": "to put, to put on (mis = put)"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "____ demain, on verra.",
+   "answer": "Peut-être",
+   "en": "Maybe tomorrow, we'll see.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "____ à ta mère.",
+   "answer": "Demande",
+   "en": "Ask your mother.",
+   "gloss": "ask (demander, to ask)"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "On doit ____ à huit heures.",
+   "answer": "partir",
+   "en": "We have to leave at eight.",
+   "gloss": "to leave, to go away (parti = left)"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "Il vit ____ à Paris.",
+   "answer": "seul",
+   "en": "He lives alone in Paris.",
+   "gloss": "alone; only (seule fem.)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "Sa ____ est médecin.",
+   "answer": "femme",
+   "en": "His wife is a doctor.",
+   "gloss": "woman; wife"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "Je l'ai vu deux ____.",
+   "answer": "fois",
+   "en": "I've seen it twice.",
+   "gloss": "time, occurrence (une fois = once)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "Mon téléphone est ____.",
+   "answer": "mort",
+   "en": "My phone is dead.",
+   "gloss": "dead (morte fem.); noun: death"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "Je suis ____, je suis en retard.",
+   "answer": "désolé",
+   "en": "I'm sorry, I'm late.",
+   "gloss": "sorry (désolée fem.)"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "Tu ____ un bon restaurant?",
+   "answer": "connais",
+   "en": "Do you know a good restaurant?",
+   "gloss": "know (connaître: a person or place)"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "Il pleut, ____ on reste ici.",
+   "answer": "donc",
+   "en": "It's raining, so we're staying here.",
+   "gloss": "so, therefore"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "Un café ____ sucre, s'il vous plaît.",
+   "answer": "sans",
+   "en": "A coffee without sugar, please.",
+   "gloss": "without"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "Il y a du ____ ici.",
+   "answer": "monde",
+   "en": "It's crowded here.",
+   "gloss": "world; people (tout le monde = everyone)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "Je ne ____ pas.",
+   "answer": "comprends",
+   "en": "I don't understand.",
+   "gloss": "understand (comprendre)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "Tu veux ____ ce soir?",
+   "answer": "sortir",
+   "en": "Do you want to go out tonight?",
+   "gloss": "to go out, to leave"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "C'est ____, tu as raison.",
+   "answer": "vrai",
+   "en": "That's true, you're right.",
+   "gloss": "true, real (vraie fem.)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "C'est mon meilleur ____.",
+   "answer": "ami",
+   "en": "He's my best friend.",
+   "gloss": "friend (amie fem.)"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "Je t'appelle ____ de partir.",
+   "answer": "avant",
+   "en": "I'll call you before I leave.",
+   "gloss": "before"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "Leur ____ a six ans.",
+   "answer": "fille",
+   "en": "Their daughter is six.",
+   "gloss": "girl; daughter"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "J'ai ____ mangé.",
+   "answer": "trop",
+   "en": "I ate too much.",
+   "gloss": "too, too much"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "____ parle anglais ici?",
+   "answer": "Quelqu'un",
+   "en": "Does anyone speak English here?",
+   "gloss": "someone, anyone"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "Mon ____ est à la retraite.",
+   "answer": "père",
+   "en": "My father is retired.",
+   "gloss": "father"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "J'____ de comprendre.",
+   "answer": "essaie",
+   "en": "I'm trying to understand.",
+   "gloss": "try (essayer; also spelled essaye)"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "____, j'ai une idée.",
+   "answer": "Écoute",
+   "en": "Listen, I have an idea.",
+   "gloss": "listen (écouter); écoute! = listen!"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "Mon ____, quelle chaleur!",
+   "answer": "Dieu",
+   "en": "My God, it's so hot!",
+   "gloss": "God; mon Dieu = my God"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "On mange ____ le film?",
+   "answer": "après",
+   "en": "Shall we eat after the movie?",
+   "gloss": "after; afterwards"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "____, pas de problème.",
+   "answer": "Ouais",
+   "en": "Yeah, no problem.",
+   "gloss": "yeah (casual oui)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "Je prends ____-là.",
+   "answer": "celui",
+   "en": "I'll take that one.",
+   "gloss": "the one (celle fem., ceux plural)"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "Tu as ____ ce bruit?",
+   "answer": "entendu",
+   "en": "Did you hear that noise?",
+   "gloss": "heard (entendre); bien entendu = of course"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "J'ai ____ au ventre.",
+   "answer": "mal",
+   "en": "My stomach hurts.",
+   "gloss": "badly; avoir mal = to hurt"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "On dîne ____ moi?",
+   "answer": "chez",
+   "en": "Shall we have dinner at my place?",
+   "gloss": "at the home of, at (a shop)"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "Tu as ____ mangé?",
+   "answer": "déjà",
+   "en": "Have you already eaten?",
+   "gloss": "already; ever"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "J'apprends le français ____ un an.",
+   "answer": "depuis",
+   "en": "I've been learning French for a year.",
+   "gloss": "since, for (time)"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "Il y a ____ de monde.",
+   "answer": "beaucoup",
+   "en": "There are a lot of people.",
+   "gloss": "a lot, much, many"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "Ton fils est ____ maintenant!",
+   "answer": "grand",
+   "en": "Your son is big now!",
+   "gloss": "big, tall, great (grande fem.)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "Ma ____ cuisine très bien.",
+   "answer": "mère",
+   "en": "My mother cooks very well.",
+   "gloss": "mother"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "Ça va ____ aujourd'hui?",
+   "answer": "mieux",
+   "en": "Feeling better today?",
+   "gloss": "better"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "____, c'est pour toi.",
+   "answer": "Tiens",
+   "en": "Here, this is for you.",
+   "gloss": "hold (tenir); tiens! = here, take this"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "Les ____ sont sympas ici.",
+   "answer": "gens",
+   "en": "People are nice here.",
+   "gloss": "people"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "On se voit à quelle ____?",
+   "answer": "heure",
+   "en": "What time shall we meet?",
+   "gloss": "hour; o'clock, time"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "Je viens te ____ à huit heures.",
+   "answer": "chercher",
+   "en": "I'll pick you up at eight.",
+   "gloss": "to look for; to pick up"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "Ça te ____?",
+   "answer": "plaît",
+   "en": "Do you like it?",
+   "gloss": "pleases (plaire); s'il vous plaît = please"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "Je rentre à la ____.",
+   "answer": "maison",
+   "en": "I'm going home.",
+   "gloss": "house, home (à la maison = at home)"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "____ votre café.",
+   "answer": "Voilà",
+   "en": "Here's your coffee.",
+   "gloss": "there it is, here you are; that's it"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "C'est le ____ train?",
+   "answer": "dernier",
+   "en": "Is this the last train?",
+   "gloss": "last (dernière fem.)"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "Pas de ____.",
+   "answer": "problème",
+   "en": "No problem.",
+   "gloss": "problem"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "J'ai ____ mon portefeuille.",
+   "answer": "perdu",
+   "en": "I lost my wallet.",
+   "gloss": "lost (perdre, to lose)"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "Je ____ dans cinq minutes.",
+   "answer": "reviens",
+   "en": "I'll be back in five minutes.",
+   "gloss": "come back (revenir)"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "Je travaille le ____.",
+   "answer": "soir",
+   "en": "I work in the evenings.",
+   "gloss": "evening (ce soir = tonight)"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "____ dépend du prix.",
+   "answer": "Cela",
+   "en": "That depends on the price.",
+   "gloss": "that (careful form of ça)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "Quel est votre ____ de famille?",
+   "answer": "nom",
+   "en": "What's your last name?",
+   "gloss": "name; noun"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "Tu as ____ ton travail?",
+   "answer": "fini",
+   "en": "Have you finished your work?",
+   "gloss": "finished (finir, to finish)"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "Les enfants aiment ____ dehors.",
+   "answer": "jouer",
+   "en": "The kids like playing outside.",
+   "gloss": "to play"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "Tu as ____.",
+   "answer": "raison",
+   "en": "You're right.",
+   "gloss": "reason; avoir raison = to be right"
+  },
+  {
+   "id": "z-w-176",
+   "rank": 176,
+   "text": "Bonne ____, dors bien.",
+   "answer": "nuit",
+   "en": "Good night, sleep well.",
+   "gloss": "night (bonne nuit = good night)"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "____, ça va?",
+   "answer": "Salut",
+   "en": "Hi, how's it going?",
+   "gloss": "hi; bye (casual)"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "C'est le bon ____?",
+   "answer": "moment",
+   "en": "Is this a good time?",
+   "gloss": "moment, while"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "Je n'ai pas d'____ sur moi.",
+   "answer": "argent",
+   "en": "I don't have any money on me.",
+   "gloss": "money; silver"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "Je dois ____ demain.",
+   "answer": "travailler",
+   "en": "I have to work tomorrow.",
+   "gloss": "to work (je travaille)"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "C'est quoi, ce ____?",
+   "answer": "truc",
+   "en": "What's this thing?",
+   "gloss": "thing, thingy (casual)"
+  },
+  {
+   "id": "z-w-183",
+   "rank": 183,
+   "text": "____, vous allez bien?",
+   "answer": "Bonjour",
+   "en": "Hello, how are you?",
+   "gloss": "hello, good morning"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "Le film ____ à neuf heures.",
+   "answer": "commence",
+   "en": "The movie starts at nine.",
+   "gloss": "starts, begins (commencer)"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "Merci, ____, bonne journée.",
+   "answer": "madame",
+   "en": "Thank you, ma'am, have a good day.",
+   "gloss": "madam, Mrs. (written Mme; mesdames plural)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "Ça coûte ____ cher ici.",
+   "answer": "moins",
+   "en": "It's cheaper here.",
+   "gloss": "less, fewer; minus"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "J'appelle ____ ce soir.",
+   "answer": "maman",
+   "en": "I'm calling Mom tonight.",
+   "gloss": "mom"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "Tu as l'____ fatigué.",
+   "answer": "air",
+   "en": "You look tired.",
+   "gloss": "air; look (avoir l'air = to seem)"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "Mon téléphone ne ____ pas.",
+   "answer": "marche",
+   "en": "My phone isn't working.",
+   "gloss": "walks; works, runs (marcher)"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "____ nous, c'est trop cher.",
+   "answer": "Entre",
+   "en": "Between us, it's too expensive.",
+   "gloss": "between, among"
+  },
+  {
+   "id": "z-w-191",
+   "rank": 191,
+   "text": "Je dois voir le ____.",
+   "answer": "docteur",
+   "en": "I need to see the doctor.",
+   "gloss": "doctor (written Dr)"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "____ rentre à six heures.",
+   "answer": "Papa",
+   "en": "Dad gets home at six.",
+   "gloss": "dad"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "Je veux ____, il est tard.",
+   "answer": "rentrer",
+   "en": "I want to go home, it's late.",
+   "gloss": "to go home, to come back in"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "Je dois ____ ce livre.",
+   "answer": "rendre",
+   "en": "I have to return this book.",
+   "gloss": "to give back; to make (feel)"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "Ma ____ habite en Californie.",
+   "answer": "famille",
+   "en": "My family lives in California.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "J'ai ____ des chiens.",
+   "answer": "peur",
+   "en": "I'm afraid of dogs.",
+   "gloss": "fear (avoir peur = to be afraid)"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "Je peux vous poser une ____?",
+   "answer": "question",
+   "en": "Can I ask you a question?",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "Bonne ____, on y va!",
+   "answer": "idée",
+   "en": "Good idea, let's go!",
+   "gloss": "idea"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "Je travaille ____ six heures.",
+   "answer": "jusqu'à",
+   "en": "I work until six.",
+   "gloss": "until, up to, as far as"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "C'est un ____ sympa.",
+   "answer": "mec",
+   "en": "He's a nice guy.",
+   "gloss": "guy (casual)"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "On y va en ____?",
+   "answer": "voiture",
+   "en": "Shall we drive there?",
+   "gloss": "car"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "Salut les ____!",
+   "answer": "gars",
+   "en": "Hi guys!",
+   "gloss": "guy, guys (casual)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "Je vais au ____ à pied.",
+   "answer": "travail",
+   "en": "I walk to work.",
+   "gloss": "work, job"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "J'ai mal à la ____.",
+   "answer": "tête",
+   "en": "I have a headache.",
+   "gloss": "head"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "Mon ____ a dix ans.",
+   "answer": "fils",
+   "en": "My son is ten.",
+   "gloss": "son (said \"fiss\")"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "____, où est la gare?",
+   "answer": "Excusez-moi",
+   "en": "Excuse me, where is the station?",
+   "gloss": "excuse me (excuser; excuse-moi to a friend)"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "J'ai ____ mon parapluie.",
+   "answer": "oublié",
+   "en": "I forgot my umbrella.",
+   "gloss": "forgot, forgotten (oublier, to forget)"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "Je suis ____, on y va.",
+   "answer": "prêt",
+   "en": "I'm ready, let's go.",
+   "gloss": "ready (prête fem.)"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "Il est ____ heures.",
+   "answer": "trois",
+   "en": "It's three o'clock.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "Tu as ____ d'argent?",
+   "answer": "assez",
+   "en": "Do you have enough money?",
+   "gloss": "enough; fairly, quite"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "Je dois ____ de train à Lyon.",
+   "answer": "changer",
+   "en": "I have to change trains in Lyon.",
+   "gloss": "to change"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "Bonne ____ pour demain!",
+   "answer": "chance",
+   "en": "Good luck for tomorrow!",
+   "gloss": "luck; chance"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "Tu peux me donner un ____ de main?",
+   "answer": "coup",
+   "en": "Can you give me a hand?",
+   "gloss": "blow, knock; coup de main = a hand"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "Tu peux fermer la ____?",
+   "answer": "porte",
+   "en": "Can you close the door?",
+   "gloss": "door"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "C'est un peu ____, non?",
+   "answer": "fou",
+   "en": "That's a bit crazy, isn't it?",
+   "gloss": "crazy (folle fem.)"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "C'est le ____ restaurant du quartier.",
+   "answer": "meilleur",
+   "en": "It's the best restaurant in the area.",
+   "gloss": "better, best (meilleure fem.)"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "Viens ____, le film commence!",
+   "answer": "vite",
+   "en": "Come quick, the movie's starting!",
+   "gloss": "quickly, fast"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "Il veut ____ médecin.",
+   "answer": "devenir",
+   "en": "He wants to become a doctor.",
+   "gloss": "to become (devenu = became)"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "Elle a les ____ bleus.",
+   "answer": "yeux",
+   "en": "She has blue eyes.",
+   "gloss": "eyes (one eye: un œil)"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "Attention, tu vas ____!",
+   "answer": "tomber",
+   "en": "Careful, you're going to fall!",
+   "gloss": "to fall (tombé = fell)"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "Une ____ de gâteau, s'il vous plaît.",
+   "answer": "part",
+   "en": "A slice of cake, please.",
+   "gloss": "share, slice; quelque part = somewhere"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "J'ai dormi ____ le film.",
+   "answer": "pendant",
+   "en": "I slept during the movie.",
+   "gloss": "during, for"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "Il fait chaud ____.",
+   "answer": "aujourd'hui",
+   "en": "It's hot today.",
+   "gloss": "today"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "On se voit ____?",
+   "answer": "demain",
+   "en": "See you tomorrow?",
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "C'est bon, ____?",
+   "answer": "hein",
+   "en": "It's good, huh?",
+   "gloss": "huh? eh? right?"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "On va ____ où?",
+   "answer": "manger",
+   "en": "Where are we going to eat?",
+   "gloss": "to eat"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "Il est ____, je rentre.",
+   "answer": "tard",
+   "en": "It's late, I'm heading home.",
+   "gloss": "late"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "On mange, ____ on sort.",
+   "answer": "puis",
+   "en": "We'll eat, then go out.",
+   "gloss": "then, next"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "Je t'ai ____ un message.",
+   "answer": "envoyé",
+   "en": "I sent you a message.",
+   "gloss": "sent (envoyer, to send)"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "C'est une longue ____.",
+   "answer": "histoire",
+   "en": "It's a long story.",
+   "gloss": "story; history"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "Cette ____, on va en Italie.",
+   "answer": "année",
+   "en": "This year we're going to Italy.",
+   "gloss": "year (the whole year)"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "____ pis, ce n'est pas grave.",
+   "answer": "Tant",
+   "en": "Too bad, it doesn't matter.",
+   "gloss": "so much; tant pis = too bad"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "Tu te ____ de moi?",
+   "answer": "souviens",
+   "en": "Do you remember me?",
+   "gloss": "remember (se souvenir; je me souviens)"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "____ coûte ce pain?",
+   "answer": "Combien",
+   "en": "How much is this bread?",
+   "gloss": "how much, how many"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "Ça n'a pas de ____.",
+   "answer": "sens",
+   "en": "That makes no sense.",
+   "gloss": "sense, meaning; direction"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "Mon ____ habite à Lyon.",
+   "answer": "frère",
+   "en": "My brother lives in Lyon.",
+   "gloss": "brother"
+  },
+  {
+   "id": "z-w-244",
+   "rank": 244,
+   "text": "Je peux ____ par carte?",
+   "answer": "payer",
+   "en": "Can I pay by card?",
+   "gloss": "to pay"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "Le concert était ____!",
+   "answer": "super",
+   "en": "The concert was great!",
+   "gloss": "great; super- (very)"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "Tu veux ____ quelque chose?",
+   "answer": "boire",
+   "en": "Do you want something to drink?",
+   "gloss": "to drink"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "Tu es pour ou ____?",
+   "answer": "contre",
+   "en": "Are you for or against?",
+   "gloss": "against"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "À la ____ prochaine!",
+   "answer": "semaine",
+   "en": "See you next week!",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "On mange ____ ce soir?",
+   "answer": "ensemble",
+   "en": "Shall we eat together tonight?",
+   "gloss": "together"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "On fait une ____ de cartes?",
+   "answer": "partie",
+   "en": "Shall we play a game of cards?",
+   "gloss": "part; game, round"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "Il y a un ____ problème.",
+   "answer": "gros",
+   "en": "There's a big problem.",
+   "gloss": "big, fat (grosse fem.)"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "L'____, c'est compliqué.",
+   "answer": "amour",
+   "en": "Love is complicated.",
+   "gloss": "love"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "Assieds-toi n'____ où.",
+   "answer": "importe",
+   "en": "Sit anywhere.",
+   "gloss": "matters (importer); n'importe quoi = anything, nonsense"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "Il faut ____, pas pousser.",
+   "answer": "tirer",
+   "en": "You have to pull, not push.",
+   "gloss": "to pull; to shoot"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "Il donne son ____ chaque année.",
+   "answer": "sang",
+   "en": "He gives blood every year.",
+   "gloss": "blood"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "Je ____ sur toi.",
+   "answer": "compte",
+   "en": "I'm counting on you.",
+   "gloss": "count (compter); noun: account"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "Ravi de vous ____.",
+   "answer": "rencontrer",
+   "en": "Nice to meet you.",
+   "gloss": "to meet"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "Tu peux me ____ la photo?",
+   "answer": "montrer",
+   "en": "Can you show me the photo?",
+   "gloss": "to show"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "En tout ____, merci beaucoup.",
+   "answer": "cas",
+   "en": "Anyway, thanks a lot.",
+   "gloss": "case; en tout cas = anyway"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "Le chat dort ____ le lit.",
+   "answer": "sous",
+   "en": "The cat sleeps under the bed.",
+   "gloss": "under"
+  },
+  {
+   "id": "z-w-261",
+   "rank": 261,
+   "text": "J'____ que tu vas bien.",
+   "answer": "espère",
+   "en": "I hope you're well.",
+   "gloss": "hope (espérer)"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "La pharmacie ____ à sept heures.",
+   "answer": "ferme",
+   "en": "The pharmacy closes at seven.",
+   "gloss": "closes (fermer); adj: firm; noun: farm"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "Ça ____ facile.",
+   "answer": "semble",
+   "en": "That seems easy.",
+   "gloss": "seems (sembler)"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "J'ai ____ le français à l'école.",
+   "answer": "appris",
+   "en": "I learned French at school.",
+   "gloss": "learned (apprendre, to learn)"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "Il fait ____ aujourd'hui.",
+   "answer": "mauvais",
+   "en": "The weather's bad today.",
+   "gloss": "bad (mauvaise fem.)"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "Qui va ____ le match?",
+   "answer": "gagner",
+   "en": "Who's going to win the game?",
+   "gloss": "to win; to earn"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "C'est un ____ bien.",
+   "answer": "type",
+   "en": "He's a good guy.",
+   "gloss": "guy (casual); type, kind"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "Ce n'est pas mon ____.",
+   "answer": "genre",
+   "en": "It's not my style.",
+   "gloss": "kind, type; gender; like (slang)"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "J'ai ____ dix euros.",
+   "answer": "seulement",
+   "en": "I only have ten euros.",
+   "gloss": "only"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "Le ____ dort enfin.",
+   "answer": "bébé",
+   "en": "The baby is finally asleep.",
+   "gloss": "baby"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "Appelez la ____!",
+   "answer": "police",
+   "en": "Call the police!",
+   "gloss": "police"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "Je vais chez ____ ce soir.",
+   "answer": "eux",
+   "en": "I'm going to their place tonight.",
+   "gloss": "them (stressed)"
+  },
+  {
+   "id": "z-w-273",
+   "rank": 273,
+   "text": "Je reste ici, ____ il pleut.",
+   "answer": "car",
+   "en": "I'm staying here, as it's raining.",
+   "gloss": "because (more formal than parce que)"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "Un steak à ____, s'il vous plaît.",
+   "answer": "point",
+   "en": "A medium steak, please.",
+   "gloss": "point; period (.); à point = medium (steak)"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "____ tout droit.",
+   "answer": "Continue",
+   "en": "Go straight ahead.",
+   "gloss": "go on, continue (continuer)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "On va en ____ cet après-midi.",
+   "answer": "ville",
+   "en": "We're going into town this afternoon.",
+   "gloss": "town, city (en ville = into town)"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "Je m'____ des enfants.",
+   "answer": "occupe",
+   "en": "I'm looking after the kids.",
+   "gloss": "occupy; s'occuper de = take care of"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "Je pars le ____ prochain.",
+   "answer": "mois",
+   "en": "I'm leaving next month.",
+   "gloss": "month"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "Vous pouvez ____.",
+   "answer": "entrer",
+   "en": "You can come in.",
+   "gloss": "to enter, to come in"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "Je connais la chanson par ____.",
+   "answer": "cœur",
+   "en": "I know the song by heart.",
+   "gloss": "heart (par cœur = by heart)"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "Je peux ____ ton téléphone?",
+   "answer": "utiliser",
+   "en": "Can I use your phone?",
+   "gloss": "to use"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "Il est encore ____.",
+   "answer": "jeune",
+   "en": "He's still young.",
+   "gloss": "young"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "Cette ____ est libre?",
+   "answer": "place",
+   "en": "Is this seat free?",
+   "gloss": "seat; room, space; town square"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "La pharmacie est à ____.",
+   "answer": "côté",
+   "en": "The pharmacy is next door.",
+   "gloss": "side (à côté de = next to)"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "Je connais un ____ sympa.",
+   "answer": "endroit",
+   "en": "I know a nice place.",
+   "gloss": "place, spot"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "Je cours ____ matin.",
+   "answer": "chaque",
+   "en": "I run every morning.",
+   "gloss": "each, every"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "Ça fait ____!",
+   "answer": "longtemps",
+   "en": "It's been a long time!",
+   "gloss": "a long time"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "De toute ____, on verra.",
+   "answer": "façon",
+   "en": "Anyway, we'll see.",
+   "gloss": "way, manner; de toute façon = anyway"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "Le restaurant est ____ ce soir.",
+   "answer": "plein",
+   "en": "The restaurant is full tonight.",
+   "gloss": "full (pleine fem.); plein de = lots of"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "____, et merci!",
+   "answer": "Au revoir",
+   "en": "Goodbye, and thanks!",
+   "gloss": "goodbye"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "Tu as le ____ de dire non.",
+   "answer": "droit",
+   "en": "You have the right to say no.",
+   "gloss": "right (to something); tout droit = straight on"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "Je ne bois ____ thé ni café.",
+   "answer": "ni",
+   "en": "I drink neither tea nor coffee.",
+   "gloss": "nor; ni ... ni = neither ... nor"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "Je suis en ____ de manger.",
+   "answer": "train",
+   "en": "I'm eating right now.",
+   "gloss": "train; en train de = busy doing"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "Je te ____ plus tard.",
+   "answer": "rappelle",
+   "en": "I'll call you back later.",
+   "gloss": "call back; remind (rappeler)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "____, c'est chaud!",
+   "answer": "Attention",
+   "en": "Careful, it's hot!",
+   "gloss": "attention; attention! = careful!"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "Parle plus ____, s'il te plaît.",
+   "answer": "fort",
+   "en": "Speak louder, please.",
+   "gloss": "strong; loud (forte fem.)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "Que veut dire ce ____?",
+   "answer": "mot",
+   "en": "What does this word mean?",
+   "gloss": "word"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "Le sport, c'est bon pour le ____.",
+   "answer": "corps",
+   "en": "Exercise is good for the body.",
+   "gloss": "body"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "____ mon numéro.",
+   "answer": "Voici",
+   "en": "Here's my number.",
+   "gloss": "here is, here are"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "C'est le livre ____ je parle.",
+   "answer": "dont",
+   "en": "That's the book I'm talking about.",
+   "gloss": "of which, whose, that"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "Leur petit ____ est adorable.",
+   "answer": "garçon",
+   "en": "Their little boy is adorable.",
+   "gloss": "boy"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "Reste ____, je reviens.",
+   "answer": "assis",
+   "en": "Stay seated, I'll be right back.",
+   "gloss": "seated, sitting (s'asseoir = to sit)"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "C'est très ____ pour moi.",
+   "answer": "important",
+   "en": "It's very important to me.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "Je vais ____, bonne nuit.",
+   "answer": "dormir",
+   "en": "I'm off to bed, good night.",
+   "gloss": "to sleep"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "Je pars demain ____.",
+   "answer": "matin",
+   "en": "I'm leaving tomorrow morning.",
+   "gloss": "morning"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "Je voudrais une ____ pour deux nuits.",
+   "answer": "chambre",
+   "en": "I'd like a room for two nights.",
+   "gloss": "bedroom; hotel room"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "Ton téléphone est par ____.",
+   "answer": "terre",
+   "en": "Your phone is on the floor.",
+   "gloss": "earth, ground; par terre = on the floor"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "C'est ____ bon!",
+   "answer": "tellement",
+   "en": "It's so good!",
+   "gloss": "so, so much"
+  },
+  {
+   "id": "z-w-313",
+   "rank": 313,
+   "text": "Ma famille me ____.",
+   "answer": "manque",
+   "en": "I miss my family.",
+   "gloss": "miss; be missing (manquer)"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "On m'a ____ mon vélo.",
+   "answer": "volé",
+   "en": "Someone stole my bike.",
+   "gloss": "stolen (voler: to steal; to fly)"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "Je suis très ____ ici.",
+   "answer": "heureux",
+   "en": "I'm very happy here.",
+   "gloss": "happy (heureuse fem.)"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "Une carafe d'____, s'il vous plaît.",
+   "answer": "eau",
+   "en": "A jug of tap water, please.",
+   "gloss": "water"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "____, c'est ma place.",
+   "answer": "Pardon",
+   "en": "Excuse me, that's my seat.",
+   "gloss": "sorry, excuse me; pardon? = what?"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "On reste ici à ____ de la pluie.",
+   "answer": "cause",
+   "en": "We're staying in because of the rain.",
+   "gloss": "cause; à cause de = because of"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "Les toilettes sont ____.",
+   "answer": "là-bas",
+   "en": "The restroom is over there.",
+   "gloss": "over there"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "J'arrive tout de ____.",
+   "answer": "suite",
+   "en": "I'm coming right away.",
+   "gloss": "rest, sequel; tout de suite = right away"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "On arrive ____ huit heures.",
+   "answer": "vers",
+   "en": "We'll arrive around eight.",
+   "gloss": "toward; around (a time)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "Il ____ un livre.",
+   "answer": "écrit",
+   "en": "He's writing a book.",
+   "gloss": "writes; written (écrire, to write)"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "Je t'attends ____ la gare.",
+   "answer": "devant",
+   "en": "I'll wait for you outside the station.",
+   "gloss": "in front of"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "À la ____ du film, j'ai pleuré.",
+   "answer": "fin",
+   "en": "At the end of the movie, I cried.",
+   "gloss": "end"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "____, tu es là!",
+   "answer": "Enfin",
+   "en": "At last, you're here!",
+   "gloss": "at last, finally; well (hesitation)"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "Son ____ est très sympa.",
+   "answer": "mari",
+   "en": "Her husband is very nice.",
+   "gloss": "husband"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "Ne ____ pas à mon café!",
+   "answer": "touche",
+   "en": "Don't touch my coffee!",
+   "gloss": "touch (toucher); noun: key (keyboard)"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "J'____ la cuisine française.",
+   "answer": "adore",
+   "en": "I love French food.",
+   "gloss": "love, adore (adorer)"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "Je dois ____ au bureau.",
+   "answer": "retourner",
+   "en": "I have to go back to the office.",
+   "gloss": "to go back; to turn over"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "Ma petite ____ arrive demain.",
+   "answer": "sœur",
+   "en": "My little sister arrives tomorrow.",
+   "gloss": "sister"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "Je peux prendre une ____?",
+   "answer": "photo",
+   "en": "Can I take a photo?",
+   "gloss": "photo"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "Je dois ____ du pain.",
+   "answer": "acheter",
+   "en": "I need to buy bread.",
+   "gloss": "to buy"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "Elle est encore au ____.",
+   "answer": "bureau",
+   "en": "She's still at the office.",
+   "gloss": "office; desk"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "C'est ____ d'ici?",
+   "answer": "loin",
+   "en": "Is it far from here?",
+   "gloss": "far"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "Je finis le ____ à cinq heures.",
+   "answer": "boulot",
+   "en": "I finish work at five.",
+   "gloss": "job, work (casual)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "C'est ____ de réserver une table?",
+   "answer": "possible",
+   "en": "Is it possible to book a table?",
+   "gloss": "possible"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "Le magasin ____ à neuf heures.",
+   "answer": "ouvre",
+   "en": "The shop opens at nine.",
+   "gloss": "opens (ouvrir)"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "____, je te ramène.",
+   "answer": "Monte",
+   "en": "Get in, I'll drive you home.",
+   "gloss": "go up; get in (monter)"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "Il fait ____ froid aujourd'hui.",
+   "answer": "plutôt",
+   "en": "It's rather cold today.",
+   "gloss": "rather, instead; quite"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "Je vous en ____.",
+   "answer": "prie",
+   "en": "You're welcome.",
+   "gloss": "beg (prier); je vous en prie = you're welcome"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "Mon ____ est en vacances.",
+   "answer": "chef",
+   "en": "My boss is on vacation.",
+   "gloss": "boss; chef"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "Les enfants sont à l'____.",
+   "answer": "école",
+   "en": "The kids are at school.",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "C'est un ____ pour enfants.",
+   "answer": "jeu",
+   "en": "It's a game for kids.",
+   "gloss": "game; play"
+  },
+  {
+   "id": "z-w-347",
+   "rank": 347,
+   "text": "Je l'ai vu ____ soir.",
+   "answer": "hier",
+   "en": "I saw him last night.",
+   "gloss": "yesterday"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "Le ____ est rouge, attends!",
+   "answer": "feu",
+   "en": "The light's red, wait!",
+   "gloss": "fire; traffic light"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____, merci beaucoup!",
+   "answer": "Parfait",
+   "en": "Perfect, thanks a lot!",
+   "gloss": "perfect"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "On descend au ____ arrêt.",
+   "answer": "prochain",
+   "en": "We get off at the next stop.",
+   "gloss": "next (prochaine fem.)"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "____, je ne sais pas.",
+   "answer": "Euh",
+   "en": "Um, I don't know.",
+   "gloss": "um, uh (while thinking)"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "On mange ____ ce soir?",
+   "answer": "dehors",
+   "en": "Shall we eat outside tonight?",
+   "gloss": "outside"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "Je te fais ____.",
+   "answer": "confiance",
+   "en": "I trust you.",
+   "gloss": "trust; faire confiance = to trust"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "J'aime ____ le soir.",
+   "answer": "lire",
+   "en": "I like reading in the evening.",
+   "gloss": "to read (lu = read)"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "Il est au ____.",
+   "answer": "téléphone",
+   "en": "He's on the phone.",
+   "gloss": "phone (au téléphone = on the phone)"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "Bonne ____, à demain!",
+   "answer": "journée",
+   "en": "Have a good day, see you tomorrow!",
+   "gloss": "day (the whole day)"
+  },
+  {
+   "id": "z-w-359",
+   "rank": 359,
+   "text": "Une ____, j'arrive!",
+   "answer": "seconde",
+   "en": "Just a second, I'm coming!",
+   "gloss": "second (said \"segonde\")"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "Dis-moi la ____.",
+   "answer": "vérité",
+   "en": "Tell me the truth.",
+   "gloss": "truth"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "Je peux ____ ton sac.",
+   "answer": "porter",
+   "en": "I can carry your bag.",
+   "gloss": "to carry; to wear"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "Le ____ était génial.",
+   "answer": "film",
+   "en": "The movie was great.",
+   "gloss": "film, movie"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "C'est mon ____ préférée.",
+   "answer": "équipe",
+   "en": "It's my favorite team.",
+   "gloss": "team"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "____, tu as faim?",
+   "answer": "À propos",
+   "en": "By the way, are you hungry?",
+   "gloss": "by the way; à propos de = about"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "Je reviens, ____!",
+   "answer": "promis",
+   "en": "I'll be back, I promise!",
+   "gloss": "promised (promettre); promis! = I promise!"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "Quel ____ village!",
+   "answer": "joli",
+   "en": "What a pretty village!",
+   "gloss": "pretty, nice (jolie fem.)"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "La chambre est très ____.",
+   "answer": "propre",
+   "en": "The room is very clean.",
+   "gloss": "clean; own (before a noun)"
+  },
+  {
+   "id": "z-w-369",
+   "rank": 369,
+   "text": "Ne ____ pas, je reviens.",
+   "answer": "bouge",
+   "en": "Don't move, I'll be back.",
+   "gloss": "move (bouger)"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "Tu as ____ mon message?",
+   "answer": "reçu",
+   "en": "Did you get my message?",
+   "gloss": "received (recevoir); noun: receipt"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "Tu as un ____ de la ville?",
+   "answer": "plan",
+   "en": "Do you have a map of the town?",
+   "gloss": "plan; map (of a town)"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "C'est ____, merci!",
+   "answer": "génial",
+   "en": "That's great, thanks!",
+   "gloss": "great, brilliant"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "Mes ____ viennent ce week-end.",
+   "answer": "parents",
+   "en": "My parents are coming this weekend.",
+   "gloss": "parents; relatives"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "Tu peux ____ ça sur la table.",
+   "answer": "poser",
+   "en": "You can put that on the table.",
+   "gloss": "to put down; to ask (a question)"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "____ à droite après la boulangerie.",
+   "answer": "Tourne",
+   "en": "Turn right after the bakery.",
+   "gloss": "turn (tourner)"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "Mon grand-père a fait la ____.",
+   "answer": "guerre",
+   "en": "My grandfather fought in the war.",
+   "gloss": "war"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "J'habite ____ d'ici.",
+   "answer": "près",
+   "en": "I live near here.",
+   "gloss": "near, close (près de)"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "Tu viens à ma ____ samedi?",
+   "answer": "fête",
+   "en": "Are you coming to my party Saturday?",
+   "gloss": "party; holiday, celebration"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "J'____ que oui.",
+   "answer": "imagine",
+   "en": "I guess so.",
+   "gloss": "imagine (imaginer)"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "Le voyage est très ____.",
+   "answer": "long",
+   "en": "The trip is very long.",
+   "gloss": "long (longue fem.)"
+  },
+  {
+   "id": "z-w-382",
+   "rank": 382,
+   "text": "Je peux t'____ à la gare.",
+   "answer": "emmener",
+   "en": "I can take you to the station.",
+   "gloss": "to take (someone somewhere)"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "Écris ton nom ____.",
+   "answer": "dessus",
+   "en": "Write your name on it.",
+   "gloss": "on it, on top (au-dessus = above)"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "Tu m'as ____!",
+   "answer": "menti",
+   "en": "You lied to me!",
+   "gloss": "lied (mentir, to lie)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "Le ____ est en juin.",
+   "answer": "mariage",
+   "en": "The wedding is in June.",
+   "gloss": "wedding; marriage"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "La chambre a une belle ____.",
+   "answer": "vue",
+   "en": "The room has a nice view.",
+   "gloss": "view, sight"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "Ton ____ est trop mignon.",
+   "answer": "chien",
+   "en": "Your dog is so cute.",
+   "gloss": "dog"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "Ce restaurant est un peu ____.",
+   "answer": "cher",
+   "en": "This restaurant is a bit expensive.",
+   "gloss": "expensive; dear (chère fem.)"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "Je suis ____ pour lui.",
+   "answer": "inquiet",
+   "en": "I'm worried about him.",
+   "gloss": "worried (inquiète fem.)"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "Tu lis quel ____ en ce moment?",
+   "answer": "livre",
+   "en": "What book are you reading right now?",
+   "gloss": "book"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "Je suis ____ de te voir.",
+   "answer": "content",
+   "en": "I'm happy to see you.",
+   "gloss": "happy, glad (contente fem.)"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "Un café ____, s'il vous plaît.",
+   "answer": "noir",
+   "en": "A black coffee, please.",
+   "gloss": "black (noire fem.)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "De quoi s'____-il?",
+   "answer": "agit",
+   "en": "What's it about?",
+   "gloss": "il s'agit de = it's about (agir)"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "Attachez votre ceinture de ____.",
+   "answer": "sécurité",
+   "en": "Fasten your seat belt.",
+   "gloss": "safety, security"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "Tu me donnes ton ____?",
+   "answer": "numéro",
+   "en": "Will you give me your number?",
+   "gloss": "number"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "C'est très ____ de ta part.",
+   "answer": "gentil",
+   "en": "That's very kind of you.",
+   "gloss": "kind, nice (gentille fem.)"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "____, c'est ça!",
+   "answer": "Exactement",
+   "en": "Exactly, that's it!",
+   "gloss": "exactly"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "Je peux te demander un ____?",
+   "answer": "service",
+   "en": "Can I ask you a favor?",
+   "gloss": "service; favor"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "Je ____ le thé.",
+   "answer": "préfère",
+   "en": "I prefer tea.",
+   "gloss": "prefer (préférer)"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "C'est ____ prêt.",
+   "answer": "presque",
+   "en": "It's almost ready.",
+   "gloss": "almost"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "Le parking est ____ l'hôtel.",
+   "answer": "derrière",
+   "en": "The parking lot is behind the hotel.",
+   "gloss": "behind"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "Pardon, ____, vous avez l'heure?",
+   "answer": "mademoiselle",
+   "en": "Excuse me, miss, do you have the time?",
+   "gloss": "miss (young woman; now dated)"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____ oui, évidemment!",
+   "answer": "Ben",
+   "en": "Well yes, obviously!",
+   "gloss": "well (casual, from bien)"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "C'est le meilleur ____ d'y aller.",
+   "answer": "moyen",
+   "en": "It's the best way to get there.",
+   "gloss": "way, means; adj: average"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "Vous avez ____?",
+   "answer": "choisi",
+   "en": "Are you ready to order?",
+   "gloss": "chosen (choisir, to choose)"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "Tout est en ____.",
+   "answer": "ordre",
+   "en": "Everything is in order.",
+   "gloss": "order"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "Ça ____, merci.",
+   "answer": "suffit",
+   "en": "That's enough, thanks.",
+   "gloss": "is enough (suffire); ça suffit! = that's enough!"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "Prends du thé au ____ du café.",
+   "answer": "lieu",
+   "en": "Have tea instead of coffee.",
+   "gloss": "place; au lieu de = instead of"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "C'est mon ____ d'aller au Japon.",
+   "answer": "rêve",
+   "en": "It's my dream to go to Japan.",
+   "gloss": "dream"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "J'ai ____ d'une glace.",
+   "answer": "envie",
+   "en": "I feel like an ice cream.",
+   "gloss": "urge; avoir envie de = to feel like"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "On y va à ____?",
+   "answer": "pied",
+   "en": "Shall we walk there?",
+   "gloss": "foot (à pied = on foot)"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "Je t'____ un verre?",
+   "answer": "offre",
+   "en": "Can I buy you a drink?",
+   "gloss": "offer; give as a gift (offrir)"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "____ tu préfères?",
+   "answer": "Lequel",
+   "en": "Which one do you prefer?",
+   "gloss": "which one (laquelle fem.)"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "Mes lunettes ont ____!",
+   "answer": "disparu",
+   "en": "My glasses have disappeared!",
+   "gloss": "disappeared (disparaître)"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "Ça ____ le coup.",
+   "answer": "vaut",
+   "en": "It's worth it.",
+   "gloss": "is worth (valoir, to be worth)"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "C'est un beau ____.",
+   "answer": "pays",
+   "en": "It's a beautiful country.",
+   "gloss": "country"
+  },
+  {
+   "id": "z-w-417",
+   "rank": 417,
+   "text": "La chambre est en ____.",
+   "answer": "haut",
+   "en": "The bedroom is upstairs.",
+   "gloss": "high, tall; en haut = upstairs"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "J'ai un ____ de français ce soir.",
+   "answer": "cours",
+   "en": "I have a French class tonight.",
+   "gloss": "class, lesson; course"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "Un ____, s'il vous plaît.",
+   "answer": "instant",
+   "en": "One moment, please.",
+   "gloss": "moment, instant"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "C'est ton ____.",
+   "answer": "tour",
+   "en": "It's your turn.",
+   "gloss": "turn; tour, trip (la tour = tower)"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "À ____, j'espère!",
+   "answer": "bientôt",
+   "en": "See you soon, I hope!",
+   "gloss": "soon (à bientôt = see you soon)"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "____ un peu ton téléphone!",
+   "answer": "Lâche",
+   "en": "Put your phone down for a bit!",
+   "gloss": "let go of, drop (lâcher); adj: cowardly"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "On est ____ ce soir.",
+   "answer": "cinq",
+   "en": "There are five of us tonight.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "____? Tu pars déjà?",
+   "answer": "Sérieux",
+   "en": "Seriously? You're leaving already?",
+   "gloss": "serious (sérieuse fem.); sérieux? = really?"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "J'ai ____ de rester.",
+   "answer": "décidé",
+   "en": "I've decided to stay.",
+   "gloss": "decided (décider, to decide)"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "Et ____ de suite.",
+   "answer": "ainsi",
+   "en": "And so on.",
+   "gloss": "thus, like this, so"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "Je ____ que oui.",
+   "answer": "suppose",
+   "en": "I suppose so.",
+   "gloss": "suppose (supposer)"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "Un aller-____ pour Lyon, s'il vous plaît.",
+   "answer": "retour",
+   "en": "A round-trip ticket to Lyon, please.",
+   "gloss": "return, way back"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "Je n'ai jamais ____ mangé.",
+   "answer": "autant",
+   "en": "I've never eaten so much.",
+   "gloss": "as much, as many; so much"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "Ce n'est pas la ____.",
+   "answer": "peine",
+   "en": "There's no need.",
+   "gloss": "trouble, sorrow; à peine = barely"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "Je peux voir la ____?",
+   "answer": "carte",
+   "en": "Can I see the menu?",
+   "gloss": "card; map; menu"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "C'est très ____ chez nous.",
+   "answer": "différent",
+   "en": "It's very different back home.",
+   "gloss": "different"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "Un verre de vin ____, s'il vous plaît.",
+   "answer": "blanc",
+   "en": "A glass of white wine, please.",
+   "gloss": "white (blanche fem.)"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "Le français, ce n'est pas ____!",
+   "answer": "facile",
+   "en": "French isn't easy!",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "C'est ____ à prononcer.",
+   "answer": "difficile",
+   "en": "It's hard to pronounce.",
+   "gloss": "difficult, hard"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "C'est une ____ de gâteau.",
+   "answer": "sorte",
+   "en": "It's a kind of cake.",
+   "gloss": "sort, kind"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "Une table pour ____?",
+   "answer": "quatre",
+   "en": "A table for four?",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "Je suis en ____.",
+   "answer": "route",
+   "en": "I'm on my way.",
+   "gloss": "road; en route = on the way"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "C'est un ____ entre nous.",
+   "answer": "secret",
+   "en": "It's a secret between us.",
+   "gloss": "secret; adj: secret"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "C'est ____ qu'hier.",
+   "answer": "pire",
+   "en": "It's worse than yesterday.",
+   "gloss": "worse, worst"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "Tu n'as pas le ____.",
+   "answer": "choix",
+   "en": "You don't have a choice.",
+   "gloss": "choice"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "Je vais ____ le dîner.",
+   "answer": "préparer",
+   "en": "I'm going to make dinner.",
+   "gloss": "to prepare, to make (a meal)"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "Le ____ est très confortable.",
+   "answer": "lit",
+   "en": "The bed is very comfortable.",
+   "gloss": "bed"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "____, je cuisine le dimanche.",
+   "answer": "Parfois",
+   "en": "Sometimes I cook on Sundays.",
+   "gloss": "sometimes"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "J'ai l'____ ailleurs aujourd'hui.",
+   "answer": "esprit",
+   "en": "My mind is elsewhere today.",
+   "gloss": "mind; spirit; wit"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "Son frère est ____.",
+   "answer": "flic",
+   "en": "His brother is a cop.",
+   "gloss": "cop (casual)"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "C'est ____, non?",
+   "answer": "bizarre",
+   "en": "That's weird, isn't it?",
+   "gloss": "strange, weird"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "____, on mange.",
+   "answer": "D'abord",
+   "en": "First, we eat.",
+   "gloss": "first, first of all"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "On change de ____?",
+   "answer": "sujet",
+   "en": "Shall we change the subject?",
+   "gloss": "subject, topic (au sujet de = about)"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "Ce n'est pas ma ____.",
+   "answer": "faute",
+   "en": "It's not my fault.",
+   "gloss": "fault; mistake"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "On prend un ____?",
+   "answer": "verre",
+   "en": "Shall we grab a drink?",
+   "gloss": "glass; a drink"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "J'____ où il habite.",
+   "answer": "ignore",
+   "en": "I don't know where he lives.",
+   "gloss": "don't know; ignore (ignorer)"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "Tu peux ____ le pain?",
+   "answer": "couper",
+   "en": "Can you cut the bread?",
+   "gloss": "to cut; to cut off"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "La voiture est en bon ____.",
+   "answer": "état",
+   "en": "The car is in good condition.",
+   "gloss": "state, condition (les États-Unis = the US)"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "Je t'attends en ____.",
+   "answer": "bas",
+   "en": "I'll wait for you downstairs.",
+   "gloss": "low; en bas = downstairs"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "Tu peux m'____ ce mot?",
+   "answer": "expliquer",
+   "en": "Can you explain this word to me?",
+   "gloss": "to explain"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "J'ai ____ un bon restaurant.",
+   "answer": "découvert",
+   "en": "I've discovered a good restaurant.",
+   "gloss": "discovered (découvrir, to discover)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "Il est vraiment ____.",
+   "answer": "drôle",
+   "en": "He's really funny.",
+   "gloss": "funny; odd"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "C'est ____ de se tromper.",
+   "answer": "humain",
+   "en": "It's only human to make mistakes.",
+   "gloss": "human"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "Non, ce numéro est ____.",
+   "answer": "faux",
+   "en": "No, that number is wrong.",
+   "gloss": "false, wrong (fausse fem.)"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "Merci, c'était un ____.",
+   "answer": "plaisir",
+   "en": "Thanks, it was a pleasure.",
+   "gloss": "pleasure (avec plaisir = gladly)"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "J'ai ____ un ami, ça va?",
+   "answer": "amené",
+   "en": "I brought a friend, is that okay?",
+   "gloss": "brought (amener, to bring someone)"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "C'est ____ de fumer ici?",
+   "answer": "permis",
+   "en": "Is smoking allowed here?",
+   "gloss": "allowed (permettre); noun: license, permit"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "Je ____ attendre.",
+   "answer": "déteste",
+   "en": "I hate waiting.",
+   "gloss": "hate (détester)"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "Ce n'est pas très ____.",
+   "answer": "clair",
+   "en": "It's not very clear.",
+   "gloss": "clear; light (color)"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____, tournez à gauche.",
+   "answer": "Ensuite",
+   "en": "Then turn left.",
+   "gloss": "then, next"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "C'est ____, on peut partir.",
+   "answer": "terminé",
+   "en": "It's over, we can leave.",
+   "gloss": "finished, over (terminer)"
+  },
+  {
+   "id": "z-w-475",
+   "rank": 475,
+   "text": "On est en ____.",
+   "answer": "avance",
+   "en": "We're early.",
+   "gloss": "moves forward (avancer); en avance = early"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "Sans ____, mais on verra.",
+   "answer": "doute",
+   "en": "Probably, but we'll see.",
+   "gloss": "doubt; sans doute = probably"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "Ma fille est ____ aujourd'hui.",
+   "answer": "malade",
+   "en": "My daughter is sick today.",
+   "gloss": "sick, ill"
+  },
+  {
+   "id": "z-w-478",
+   "rank": 478,
+   "text": "Il y a une ____ dans l'addition.",
+   "answer": "erreur",
+   "en": "There's a mistake in the bill.",
+   "gloss": "mistake, error"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "Ça n'a aucun ____.",
+   "answer": "rapport",
+   "en": "That has nothing to do with it.",
+   "gloss": "link, connection; report"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "Quelqu'un a ____ à la porte.",
+   "answer": "frappé",
+   "en": "Someone knocked at the door.",
+   "gloss": "knocked, hit (frapper)"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "Je n'ai plus la ____.",
+   "answer": "force",
+   "en": "I don't have the strength anymore.",
+   "gloss": "strength, force"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "Le ____, il est malade.",
+   "answer": "pauvre",
+   "en": "Poor guy, he's sick.",
+   "gloss": "poor"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "J'ai un ____, une seconde.",
+   "answer": "appel",
+   "en": "I've got a call, one second.",
+   "gloss": "call (phone call)"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "C'est ____, mais j'ai peur.",
+   "answer": "idiot",
+   "en": "It's silly, but I'm scared.",
+   "gloss": "stupid, silly (idiote fem.)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "Laisse-moi un ____.",
+   "answer": "message",
+   "en": "Leave me a message.",
+   "gloss": "message"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "Tu as une ____?",
+   "answer": "preuve",
+   "en": "Do you have proof?",
+   "gloss": "proof, evidence"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "Je peux te ____ chez toi.",
+   "answer": "ramener",
+   "en": "I can drive you home.",
+   "gloss": "to bring back; to take (someone) home"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "Une salade avec de l'____.",
+   "answer": "avocat",
+   "en": "A salad with avocado.",
+   "gloss": "lawyer; avocado"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "Tu sais ____?",
+   "answer": "conduire",
+   "en": "Can you drive?",
+   "gloss": "to drive"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "Le quartier est très ____.",
+   "answer": "calme",
+   "en": "The neighborhood is very quiet.",
+   "gloss": "calm, quiet"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "Je voudrais essayer ____.",
+   "answer": "ceci",
+   "en": "I'd like to try this on.",
+   "gloss": "this (careful form; spoken: ça)"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "C'est ____, je travaille demain.",
+   "answer": "impossible",
+   "en": "That's impossible, I work tomorrow.",
+   "gloss": "impossible"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "C'est ____ comme bonjour.",
+   "answer": "simple",
+   "en": "It's as easy as pie.",
+   "gloss": "simple, easy"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "Je vais ____ l'adresse.",
+   "answer": "vérifier",
+   "en": "I'll check the address.",
+   "gloss": "to check"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "Il est à l'____ depuis lundi.",
+   "answer": "hôpital",
+   "en": "He's been in the hospital since Monday.",
+   "gloss": "hospital"
+  }
+ ]
+}

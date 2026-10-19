@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,le,,part,"the (la fem., l' before vowel, les plural)",Le café est prêt.,,The coffee is ready.
+2,est,,verb,"is (être, to be; je suis, ils sont)",Il est très gentil.,,He is very nice.
+3,je,,pron,I (j' before a vowel),Je travaille demain matin.,,I work tomorrow morning.
+4,de,,prep,"of, from (d' before a vowel)",C'est la voiture de mon frère.,,It's my brother's car.
+5,a,,verb,"has (avoir, to have; j'ai, tu as)",Elle a deux enfants.,,She has two children.
+6,ce,,pron,"it, this, that (c'est; cette, cet, ces)","C'est délicieux, merci!",,"It's delicious, thanks!"
+7,que,,conj,that; what (qu' before a vowel),Je pense que c'est vrai.,,I think it's true.
+8,un,,part,"a, an, one (une fem.)",J'ai une question.,,I have a question.
+9,pas,,adv,not (ne ... pas),Je ne sais pas.,,I don't know.
+10,ne,,part,"not, with pas (n' before a vowel)",Ce n'est pas grave.,,It doesn't matter.
+11,il,,pron,"he, it (ils = they)",Il fait froid ce matin.,,It's cold this morning.
+12,vous,,pron,"you (polite, or more than one)",Vous parlez anglais?,,Do you speak English?
+13,tu,,pron,"you (a friend, family, a child)",Tu veux un café?,,Do you want a coffee?
+14,à,,prep,"to, at, in (a city)",Je vais à Paris demain.,,I'm going to Paris tomorrow.
+15,et,,conj,and,"Un café et un croissant, s'il vous plaît.",,"A coffee and a croissant, please."
+16,va,,verb,"goes (aller, to go; je vais)",Comment ça va?,,How are you?
+17,fait,,verb,"does, makes (faire, to do, make)",Il fait beau aujourd'hui.,,The weather is nice today.
+18,ça,,pron,"that, it (spoken form of cela)",Ça coûte combien?,,How much does that cost?
+19,en,,prep,"in, by; some, of it (pronoun)",Je suis en retard.,,I'm late.
+20,on,,pron,"we (spoken); one, people",On y va?,,Shall we go?
+21,me,,pron,"me, to me, myself (m' before a vowel)",Tu peux me répéter ça?,,Can you repeat that for me?
+22,pour,,prep,for; in order to,C'est pour toi.,,It's for you.
+23,te,,pron,"you, to you, yourself (t' before a vowel)",Je te présente ma sœur.,,Let me introduce my sister.
+24,mon,,adj,"my (ma fem., mes plural)",Ma voiture est en panne.,,My car has broken down.
+25,peux,,verb,can (pouvoir; il peut = he can),Je peux vous aider?,,Can I help you?
+26,dit,,verb,"said, says (dire, to say)",Qu'est-ce qu'il a dit?,,What did he say?
+27,tout,,pron,"all, everything (tous, toute, toutes)",Tout va bien.,,Everything's fine.
+28,se,,pron,"himself, herself, oneself (s' before a vowel)",Il s'appelle Marc.,,His name is Marc.
+29,des,,part,some (plural of un); of the,J'ai acheté des pommes.,,I bought some apples.
+30,veux,,verb,want (vouloir; il veut),Je veux rentrer à la maison.,,I want to go home.
+31,qui,,pron,"who; which, that",Qui veut du café?,,Who wants coffee?
+32,mais,,conj,but,"C'est cher, mais c'est bon.",,"It's expensive, but it's good."
+33,elle,,pron,"she, her, it (elles = they, fem.)",Elle parle trois langues.,,She speaks three languages.
+34,sais,,verb,"know (savoir: a fact, or how to)",Tu sais nager?,,Can you swim?
+35,dans,,prep,"in, inside; in (time from now)",Le train part dans dix minutes.,,The train leaves in ten minutes.
+36,nous,,pron,"we, us",Nous habitons ici depuis deux ans.,,We've lived here for two years.
+37,bien,,adv,"well, good; really",Tu as bien dormi?,,Did you sleep well?
+38,si,,conj,if; so; yes (to a negative question),"Si tu veux, on y va.",,"If you want, we'll go."
+39,au,,prep,to/at the (à + le; aux plural),On se retrouve au café?,,Shall we meet at the café?
+40,du,,part,some; of the (de + le),Tu veux du pain?,,Do you want some bread?
+41,y,,pron,there; it (il y a = there is),Il y a un problème.,,There's a problem.
+42,non,,interj,no,"Non merci, ça va.",,"No thanks, I'm fine."
+43,avec,,prep,with,Tu viens avec moi?,,Are you coming with me?
+44,son,,adj,"his, her, its (sa fem., ses plural)",Elle cherche son téléphone.,,She's looking for her phone.
+45,dois,,verb,"must, have to (devoir; il doit)",Je dois partir maintenant.,,I have to leave now.
+46,plus,,adv,more; ne ... plus = no longer,Je n'ai plus faim.,,I'm not hungry anymore.
+47,voir,,verb,to see (vu = seen),On va voir un film?,,Shall we go see a movie?
+48,ton,,adj,"your, to a friend (ta fem., tes plural)",C'est ton sac?,,Is this your bag?
+49,moi,,pron,me (stressed); moi aussi = me too,C'est pour moi?,,Is it for me?
+50,oui,,interj,yes,"Oui, bien sûr.",,"Yes, of course."
+51,sur,,prep,on; about,Tes clés sont sur la table.,,Your keys are on the table.
+52,quoi,,pron,"what (spoken, after a verb or alone)",Tu fais quoi ce soir?,,What are you doing tonight?
+53,votre,,adj,"your, polite or plural (vos plural)",Voici votre chambre.,,Here is your room.
+54,comme,,conj,"like, as; how (in exclamations)",Comme tu veux.,,As you like.
+55,viens,,verb,come (venir; il vient),Tu viens ce soir?,,Are you coming tonight?
+56,bon,,adj,good (bonne fem.); bon = well then,Ce gâteau est très bon.,,This cake is very good.
+57,ici,,adv,here,J'habite ici depuis un an.,,I've lived here for a year.
+58,toi,,pron,"you (stressed, to a friend)","Et toi, ça va?",,"And you, how are you?"
+59,est-ce que,,part,"question marker (lit. ""is it that"")",Est-ce que tu as faim?,,Are you hungry?
+60,lui,,pron,"him; to him, to her",Je lui parle demain.,,I'll talk to him tomorrow.
+61,pourquoi,,adv,why,Pourquoi tu ris?,,Why are you laughing?
+62,chose,,noun,thing (quelque chose = something),J'ai oublié quelque chose.,,I forgot something.
+63,pense,,verb,"think (penser, to think)",Je pense à toi.,,I'm thinking of you.
+64,parler,,verb,"to speak, to talk",Vous pouvez parler plus lentement?,,Can you speak more slowly?
+65,où,,adv,where,Où sont les toilettes?,,Where is the restroom?
+66,là,,adv,there; here (spoken),Il n'est pas là.,,He's not here.
+67,rien,,pron,nothing; de rien = you're welcome,Je n'ai rien compris.,,I didn't understand anything.
+68,prendre,,verb,"to take; to have (food, drink)",Je vais prendre un café.,,I'll have a coffee.
+69,quand,,conj,when,Tu rentres quand?,,When are you coming home?
+70,passé,,verb,"spent, passed (passer); noun: the past",J'ai passé une bonne journée.,,I had a good day.
+71,autre,,adj,"other, another",Tu veux une autre bière?,,Do you want another beer?
+72,alors,,adv,"so, then","Alors, on y va?",,"So, shall we go?"
+73,comment,,adv,"how; comment? = sorry, what?",Comment tu t'appelles?,,What's your name?
+74,par,,prep,"by, through; per",On passe par Lyon.,,We're going through Lyon.
+75,crois,,verb,"believe, think (croire)",Je crois qu'il pleut.,,I think it's raining.
+76,aime,,verb,"love, like (aimer)",J'aime beaucoup ce quartier.,,I really like this neighborhood.
+77,notre,,adj,our (nos plural),Voici notre appartement.,,Here is our apartment.
+78,ou,,conj,or (no accent; où = where),Thé ou café?,,Tea or coffee?
+79,quelque,,adj,some; quelques = a few,J'ai quelques questions.,,I have a few questions.
+80,merci,,interj,"thank you, thanks",Merci beaucoup pour le dîner.,,Thanks a lot for dinner.
+81,juste,,adv,"just, only; also adj: fair, right","Juste un petit peu, merci.",,"Just a little, thanks."
+82,très,,adv,very,La soupe est très chaude.,,The soup is very hot.
+83,trouvé,,verb,"found (trouver, to find)",J'ai trouvé mes clés!,,I found my keys!
+84,laisser,,verb,"to leave, to let",Tu peux laisser la porte ouverte.,,You can leave the door open.
+85,jamais,,adv,never (ne ... jamais); ever,Je ne bois jamais de café.,,I never drink coffee.
+86,aussi,,adv,"also, too; as (aussi ... que)","Moi aussi, j'ai faim.",,I'm hungry too.
+87,même,,adj,same; even,On a le même âge.,,We're the same age.
+88,monsieur,,noun,"sir, Mr. (written M.; messieurs plural)","Bonjour monsieur, vous désirez?",,"Hello sir, what would you like?"
+89,vraiment,,adv,"really, truly",C'est vraiment délicieux.,,It's really delicious.
+90,arrive,,verb,arrive; happen (arriver),Le train arrive à quelle heure?,,What time does the train arrive?
+91,faut,,verb,"must, it's necessary (il faut; falloir)",Il faut partir maintenant.,,We have to leave now.
+92,maintenant,,adv,now,Je suis libre maintenant.,,I'm free now.
+93,attends,,verb,"wait, wait for (attendre)",J'attends le bus depuis vingt minutes.,,I've been waiting for the bus for twenty minutes.
+94,deux,,num,two,"Deux cafés, s'il vous plaît.",,"Two coffees, please."
+95,donner,,verb,to give,Je vais te donner mon adresse.,,I'll give you my address.
+96,peu,,adv,"little, not much; un peu = a little",Je parle un peu français.,,I speak a little French.
+97,temps,,noun,time; weather,Je n'ai pas le temps.,,I don't have time.
+98,appelle,,verb,call (appeler); je m'appelle = my name is,"Je m'appelle Paul, et vous?",,"My name is Paul, and you?"
+99,petit,,adj,"small, little (petite fem.)",On a un petit appartement.,,We have a small apartment.
+100,quel,,adj,"which, what (quelle fem.)",Quelle heure est-il?,,What time is it?
+101,reste,,verb,"stay, remain (rester)",Je reste à la maison ce soir.,,I'm staying home tonight.
+102,toujours,,adv,always; still,Il est toujours en retard.,,He's always late.
+103,encore,,adv,again; still; more,Encore un peu de café?,,A bit more coffee?
+104,regarde,,verb,"look, watch (regarder)","Regarde, il neige!",,"Look, it's snowing!"
+105,besoin,,noun,need (avoir besoin de = to need),J'ai besoin d'aide.,,I need help.
+106,homme,,noun,man,Cet homme est mon voisin.,,That man is my neighbor.
+107,vie,,noun,life,C'est la vie.,,That's life.
+108,sûr,,adj,sure (sûre fem.); bien sûr = of course,"Bien sûr, avec plaisir.",,"Of course, with pleasure."
+109,leur,,pron,to them; their (leurs plural),Je leur ai donné les clés.,,I gave them the keys.
+110,d'accord,,interj,"okay, agreed","D'accord, à demain.",,"Okay, see you tomorrow."
+111,aider,,verb,to help (aide = help),"Vous pouvez m'aider, s'il vous plaît?",,"Can you help me, please?"
+112,personne,,noun,person; nobody (ne ... personne),Il n'y a personne.,,There's nobody here.
+113,arrête,,verb,stop (arrêter); arrête! = stop it!,Arrête de rire!,,Stop laughing!
+114,mettre,,verb,"to put, to put on (mis = put)",Je vais mettre un pull.,,I'm going to put on a sweater.
+115,peut-être,,adv,"maybe, perhaps","Peut-être demain, on verra.",,"Maybe tomorrow, we'll see."
+116,demande,,verb,"ask (demander, to ask)",Demande à ta mère.,,Ask your mother.
+117,partir,,verb,"to leave, to go away (parti = left)",On doit partir à huit heures.,,We have to leave at eight.
+118,seul,,adj,alone; only (seule fem.),Il vit seul à Paris.,,He lives alone in Paris.
+119,femme,,noun,woman; wife,Sa femme est médecin.,,His wife is a doctor.
+120,fois,,noun,"time, occurrence (une fois = once)",Je l'ai vu deux fois.,,I've seen it twice.
+121,mort,,adj,dead (morte fem.); noun: death,Mon téléphone est mort.,,My phone is dead.
+122,désolé,,adj,sorry (désolée fem.),"Je suis désolé, je suis en retard.",,"I'm sorry, I'm late."
+123,jour,,noun,day,Il pleut tous les jours.,,It rains every day.
+124,connais,,verb,know (connaître: a person or place),Tu connais un bon restaurant?,,Do you know a good restaurant?
+125,donc,,conj,"so, therefore","Il pleut, donc on reste ici.",,"It's raining, so we're staying here."
+126,sans,,prep,without,"Un café sans sucre, s'il vous plaît.",,"A coffee without sugar, please."
+127,monde,,noun,world; people (tout le monde = everyone),Il y a du monde ici.,,It's crowded here.
+128,comprends,,verb,understand (comprendre),Je ne comprends pas.,,I don't understand.
+129,sortir,,verb,"to go out, to leave",Tu veux sortir ce soir?,,Do you want to go out tonight?
+130,vrai,,adj,"true, real (vraie fem.)","C'est vrai, tu as raison.",,"That's true, you're right."
+131,ami,,noun,friend (amie fem.),C'est mon meilleur ami.,,He's my best friend.
+132,parce que,,conj,because,Je reste parce qu'il pleut.,,I'm staying because it's raining.
+133,avant,,prep,before,Je t'appelle avant de partir.,,I'll call you before I leave.
+134,fille,,noun,girl; daughter,Leur fille a six ans.,,Their daughter is six.
+135,trop,,adv,"too, too much",J'ai trop mangé.,,I ate too much.
+136,quelqu'un,,pron,"someone, anyone",Quelqu'un parle anglais ici?,,Does anyone speak English here?
+137,an,,noun,year (in ages and counts: ans),J'ai trente ans.,,I'm thirty.
+138,père,,noun,father,Mon père est à la retraite.,,My father is retired.
+139,essaie,,verb,try (essayer; also spelled essaye),J'essaie de comprendre.,,I'm trying to understand.
+140,écoute,,verb,listen (écouter); écoute! = listen!,"Écoute, j'ai une idée.",,"Listen, I have an idea."
+141,nouveau,,adj,new (nouvelle fem.; nouvel before a vowel),Elle a une nouvelle voiture.,,She has a new car.
+142,Dieu,,noun,God; mon Dieu = my God,"Mon Dieu, quelle chaleur!",,"My God, it's so hot!"
+143,après,,prep,after; afterwards,On mange après le film?,,Shall we eat after the movie?
+144,ouais,,interj,yeah (casual oui),"Ouais, pas de problème.",,"Yeah, no problem."
+145,celui,,pron,"the one (celle fem., ceux plural)",Je prends celui-là.,,I'll take that one.
+146,entendu,,verb,heard (entendre); bien entendu = of course,Tu as entendu ce bruit?,,Did you hear that noise?
+147,mal,,adv,badly; avoir mal = to hurt,J'ai mal au ventre.,,My stomach hurts.
+148,chez,,prep,"at the home of, at (a shop)",On dîne chez moi?,,Shall we have dinner at my place?
+149,déjà,,adv,already; ever,Tu as déjà mangé?,,Have you already eaten?
+150,depuis,,prep,"since, for (time)",J'apprends le français depuis un an.,,I've been learning French for a year.
+151,beaucoup,,adv,"a lot, much, many",Il y a beaucoup de monde.,,There are a lot of people.
+152,grand,,adj,"big, tall, great (grande fem.)",Ton fils est grand maintenant!,,Your son is big now!
+153,mère,,noun,mother,Ma mère cuisine très bien.,,My mother cooks very well.
+154,mieux,,adv,better,Ça va mieux aujourd'hui?,,Feeling better today?
+155,tiens,,verb,"hold (tenir); tiens! = here, take this","Tiens, c'est pour toi.",,"Here, this is for you."
+156,enfant,,noun,child (enfants = children),Vous avez des enfants?,,Do you have children?
+157,gens,,noun,people,Les gens sont sympas ici.,,People are nice here.
+158,heure,,noun,"hour; o'clock, time",On se voit à quelle heure?,,What time shall we meet?
+159,chercher,,verb,to look for; to pick up,Je viens te chercher à huit heures.,,I'll pick you up at eight.
+160,plaît,,verb,pleases (plaire); s'il vous plaît = please,Ça te plaît?,,Do you like it?
+161,maison,,noun,"house, home (à la maison = at home)",Je rentre à la maison.,,I'm going home.
+162,voilà,,adv,"there it is, here you are; that's it",Voilà votre café.,,Here's your coffee.
+163,dernier,,adj,last (dernière fem.),C'est le dernier train?,,Is this the last train?
+164,problème,,noun,problem,Pas de problème.,,No problem.
+165,perdu,,verb,"lost (perdre, to lose)",J'ai perdu mon portefeuille.,,I lost my wallet.
+166,aucun,,adj,"no, not any (aucune fem.)",Je n'ai aucune idée.,,I have no idea.
+167,reviens,,verb,come back (revenir),Je reviens dans cinq minutes.,,I'll be back in five minutes.
+168,soir,,noun,evening (ce soir = tonight),Je travaille le soir.,,I work in the evenings.
+169,cela,,pron,that (careful form of ça),Cela dépend du prix.,,That depends on the price.
+170,premier,,adj,first (première fem.),C'est ma première fois à Paris.,,It's my first time in Paris.
+171,nom,,noun,name; noun,Quel est votre nom de famille?,,What's your last name?
+172,beau,,adj,"beautiful, handsome (belle fem.); nice (weather)",Quelle belle journée!,,What a beautiful day!
+173,fini,,verb,"finished (finir, to finish)",Tu as fini ton travail?,,Have you finished your work?
+174,jouer,,verb,to play,Les enfants aiment jouer dehors.,,The kids like playing outside.
+175,raison,,noun,reason; avoir raison = to be right,Tu as raison.,,You're right.
+176,nuit,,noun,night (bonne nuit = good night),"Bonne nuit, dors bien.",,"Good night, sleep well."
+177,salut,,interj,hi; bye (casual),"Salut, ça va?",,"Hi, how's it going?"
+178,moment,,noun,"moment, while",C'est le bon moment?,,Is this a good time?
+179,argent,,noun,money; silver,Je n'ai pas d'argent sur moi.,,I don't have any money on me.
+180,vivre,,verb,to live (il vit = he lives),Il vit à Marseille.,,He lives in Marseille.
+181,travailler,,verb,to work (je travaille),Je dois travailler demain.,,I have to work tomorrow.
+182,truc,,noun,"thing, thingy (casual)","C'est quoi, ce truc?",,What's this thing?
+183,bonjour,,interj,"hello, good morning","Bonjour, vous allez bien?",,"Hello, how are you?"
+184,commence,,verb,"starts, begins (commencer)",Le film commence à neuf heures.,,The movie starts at nine.
+185,madame,,noun,"madam, Mrs. (written Mme; mesdames plural)","Merci, madame, bonne journée.",,"Thank you, ma'am, have a good day."
+186,moins,,adv,"less, fewer; minus",Ça coûte moins cher ici.,,It's cheaper here.
+187,maman,,noun,mom,J'appelle maman ce soir.,,I'm calling Mom tonight.
+188,air,,noun,air; look (avoir l'air = to seem),Tu as l'air fatigué.,,You look tired.
+189,marche,,verb,"walks; works, runs (marcher)",Mon téléphone ne marche pas.,,My phone isn't working.
+190,entre,,prep,"between, among","Entre nous, c'est trop cher.",,"Between us, it's too expensive."
+191,docteur,,noun,doctor (written Dr),Je dois voir le docteur.,,I need to see the doctor.
+192,papa,,noun,dad,Papa rentre à six heures.,,Dad gets home at six.
+193,affaire,,noun,"matter, deal; affaires = things, belongings","Range tes affaires, s'il te plaît.",,"Put your things away, please."
+194,rentrer,,verb,"to go home, to come back in","Je veux rentrer, il est tard.",,"I want to go home, it's late."
+195,rendre,,verb,to give back; to make (feel),Je dois rendre ce livre.,,I have to return this book.
+196,famille,,noun,family,Ma famille habite en Californie.,,My family lives in California.
+197,main,,noun,hand,Lave-toi les mains.,,Wash your hands.
+198,peur,,noun,fear (avoir peur = to be afraid),J'ai peur des chiens.,,I'm afraid of dogs.
+199,garde,,verb,keep; look after (garder),Gardez la monnaie.,,Keep the change.
+200,question,,noun,question,Je peux vous poser une question?,,Can I ask you a question?
+201,idée,,noun,idea,"Bonne idée, on y va!",,"Good idea, let's go!"
+202,jusqu'à,,prep,"until, up to, as far as",Je travaille jusqu'à six heures.,,I work until six.
+203,mec,,noun,guy (casual),C'est un mec sympa.,,He's a nice guy.
+204,voiture,,noun,car,On y va en voiture?,,Shall we drive there?
+205,gars,,noun,"guy, guys (casual)",Salut les gars!,,Hi guys!
+206,travail,,noun,"work, job",Je vais au travail à pied.,,I walk to work.
+207,tête,,noun,head,J'ai mal à la tête.,,I have a headache.
+208,fils,,noun,"son (said ""fiss"")",Mon fils a dix ans.,,My son is ten.
+209,excusez-moi,,verb,excuse me (excuser; excuse-moi to a friend),"Excusez-moi, où est la gare?",,"Excuse me, where is the station?"
+210,oublié,,verb,"forgot, forgotten (oublier, to forget)",J'ai oublié mon parapluie.,,I forgot my umbrella.
+211,prêt,,adj,ready (prête fem.),"Je suis prêt, on y va.",,"I'm ready, let's go."
+212,trois,,num,three,Il est trois heures.,,It's three o'clock.
+213,assez,,adv,"enough; fairly, quite",Tu as assez d'argent?,,Do you have enough money?
+214,changer,,verb,to change,Je dois changer de train à Lyon.,,I have to change trains in Lyon.
+215,chance,,noun,luck; chance,Bonne chance pour demain!,,Good luck for tomorrow!
+216,coup,,noun,"blow, knock; coup de main = a hand",Tu peux me donner un coup de main?,,Can you give me a hand?
+217,porte,,noun,door,Tu peux fermer la porte?,,Can you close the door?
+218,fou,,adj,crazy (folle fem.),"C'est un peu fou, non?",,"That's a bit crazy, isn't it?"
+219,minute,,noun,minute,"Attends deux minutes, s'il te plaît.",,"Wait two minutes, please."
+220,meilleur,,adj,"better, best (meilleure fem.)",C'est le meilleur restaurant du quartier.,,It's the best restaurant in the area.
+221,vite,,adv,"quickly, fast","Viens vite, le film commence!",,"Come quick, the movie's starting!"
+222,devenir,,verb,to become (devenu = became),Il veut devenir médecin.,,He wants to become a doctor.
+223,yeux,,noun,eyes (one eye: un œil),Elle a les yeux bleus.,,She has blue eyes.
+224,tomber,,verb,to fall (tombé = fell),"Attention, tu vas tomber!",,"Careful, you're going to fall!"
+225,vieux,,adj,old (vieille fem.),C'est une vieille maison.,,It's an old house.
+226,part,,noun,"share, slice; quelque part = somewhere","Une part de gâteau, s'il vous plaît.",,"A slice of cake, please."
+227,pendant,,prep,"during, for",J'ai dormi pendant le film.,,I slept during the movie.
+228,aujourd'hui,,adv,today,Il fait chaud aujourd'hui.,,It's hot today.
+229,mourir,,verb,to die (il meurt = he dies),Je meurs de faim!,,I'm starving!
+230,demain,,adv,tomorrow,On se voit demain?,,See you tomorrow?
+231,hein,,interj,huh? eh? right?,"C'est bon, hein?",,"It's good, huh?"
+232,manger,,verb,to eat,On va manger où?,,Where are we going to eat?
+233,tard,,adv,late,"Il est tard, je rentre.",,"It's late, I'm heading home."
+234,puis,,adv,"then, next","On mange, puis on sort.",,"We'll eat, then go out."
+235,envoyé,,verb,"sent (envoyer, to send)",Je t'ai envoyé un message.,,I sent you a message.
+236,histoire,,noun,story; history,C'est une longue histoire.,,It's a long story.
+237,année,,noun,year (the whole year),"Cette année, on va en Italie.",,This year we're going to Italy.
+238,tant,,adv,so much; tant pis = too bad,"Tant pis, ce n'est pas grave.",,"Too bad, it doesn't matter."
+239,souviens,,verb,remember (se souvenir; je me souviens),Tu te souviens de moi?,,Do you remember me?
+240,combien,,adv,"how much, how many",Combien coûte ce pain?,,How much is this bread?
+241,sens,,noun,"sense, meaning; direction",Ça n'a pas de sens.,,That makes no sense.
+242,frère,,noun,brother,Mon frère habite à Lyon.,,My brother lives in Lyon.
+243,chéri,,noun,"darling, honey (chérie to a woman)","Bonne nuit, ma chérie.",,"Good night, sweetheart."
+244,payer,,verb,to pay,Je peux payer par carte?,,Can I pay by card?
+245,super,,adj,great; super- (very),Le concert était super!,,The concert was great!
+246,boire,,verb,to drink,Tu veux boire quelque chose?,,Do you want something to drink?
+247,contre,,prep,against,Tu es pour ou contre?,,Are you for or against?
+248,semaine,,noun,week,À la semaine prochaine!,,See you next week!
+249,ensemble,,adv,together,On mange ensemble ce soir?,,Shall we eat together tonight?
+250,partie,,noun,"part; game, round",On fait une partie de cartes?,,Shall we play a game of cards?
+251,gros,,adj,"big, fat (grosse fem.)",Il y a un gros problème.,,There's a big problem.
+252,amour,,noun,love,"L'amour, c'est compliqué.",,Love is complicated.
+253,importe,,verb,"matters (importer); n'importe quoi = anything, nonsense",Assieds-toi n'importe où.,,Sit anywhere.
+254,tirer,,verb,to pull; to shoot,"Il faut tirer, pas pousser.",,"You have to pull, not push."
+255,sang,,noun,blood,Il donne son sang chaque année.,,He gives blood every year.
+256,compte,,verb,count (compter); noun: account,Je compte sur toi.,,I'm counting on you.
+257,rencontrer,,verb,to meet,Ravi de vous rencontrer.,,Nice to meet you.
+258,montrer,,verb,to show,Tu peux me montrer la photo?,,Can you show me the photo?
+259,cas,,noun,case; en tout cas = anyway,"En tout cas, merci beaucoup.",,"Anyway, thanks a lot."
+260,sous,,prep,under,Le chat dort sous le lit.,,The cat sleeps under the bed.
+261,espère,,verb,hope (espérer),J'espère que tu vas bien.,,I hope you're well.
+262,ferme,,verb,closes (fermer); adj: firm; noun: farm,La pharmacie ferme à sept heures.,,The pharmacy closes at seven.
+263,semble,,verb,seems (sembler),Ça semble facile.,,That seems easy.
+264,appris,,verb,"learned (apprendre, to learn)",J'ai appris le français à l'école.,,I learned French at school.
+265,mauvais,,adj,bad (mauvaise fem.),Il fait mauvais aujourd'hui.,,The weather's bad today.
+266,gagner,,verb,to win; to earn,Qui va gagner le match?,,Who's going to win the game?
+267,type,,noun,"guy (casual); type, kind",C'est un type bien.,,He's a good guy.
+268,genre,,noun,"kind, type; gender; like (slang)",Ce n'est pas mon genre.,,It's not my style.
+269,seulement,,adv,only,J'ai seulement dix euros.,,I only have ten euros.
+270,bébé,,noun,baby,Le bébé dort enfin.,,The baby is finally asleep.
+271,police,,noun,police,Appelez la police!,,Call the police!
+272,eux,,pron,them (stressed),Je vais chez eux ce soir.,,I'm going to their place tonight.
+273,car,,conj,because (more formal than parce que),"Je reste ici, car il pleut.",,"I'm staying here, as it's raining."
+274,point,,noun,point; period (.); à point = medium (steak),"Un steak à point, s'il vous plaît.",,"A medium steak, please."
+275,continue,,verb,"go on, continue (continuer)",Continue tout droit.,,Go straight ahead.
+276,ville,,noun,"town, city (en ville = into town)",On va en ville cet après-midi.,,We're going into town this afternoon.
+277,occupe,,verb,occupy; s'occuper de = take care of,Je m'occupe des enfants.,,I'm looking after the kids.
+278,mois,,noun,month,Je pars le mois prochain.,,I'm leaving next month.
+279,entrer,,verb,"to enter, to come in",Vous pouvez entrer.,,You can come in.
+280,cœur,,noun,heart (par cœur = by heart),Je connais la chanson par cœur.,,I know the song by heart.
+281,certain,,adj,"certain, sure; certains = some",Certains magasins ferment le dimanche.,,Some shops close on Sundays.
+282,utiliser,,verb,to use,Je peux utiliser ton téléphone?,,Can I use your phone?
+283,jeune,,adj,young,Il est encore jeune.,,He's still young.
+284,place,,noun,"seat; room, space; town square",Cette place est libre?,,Is this seat free?
+285,côté,,noun,side (à côté de = next to),La pharmacie est à côté.,,The pharmacy is next door.
+286,endroit,,noun,"place, spot",Je connais un endroit sympa.,,I know a nice place.
+287,sentir,,verb,to feel; to smell,Ça sent bon ici!,,It smells good in here!
+288,chaque,,adj,"each, every",Je cours chaque matin.,,I run every morning.
+289,longtemps,,adv,a long time,Ça fait longtemps!,,It's been a long time!
+290,façon,,noun,"way, manner; de toute façon = anyway","De toute façon, on verra.",,"Anyway, we'll see."
+291,plein,,adj,full (pleine fem.); plein de = lots of,Le restaurant est plein ce soir.,,The restaurant is full tonight.
+292,au revoir,,interj,goodbye,"Au revoir, et merci!",,"Goodbye, and thanks!"
+293,droit,,noun,right (to something); tout droit = straight on,Tu as le droit de dire non.,,You have the right to say no.
+294,ni,,conj,nor; ni ... ni = neither ... nor,Je ne bois ni thé ni café.,,I drink neither tea nor coffee.
+295,train,,noun,train; en train de = busy doing,Je suis en train de manger.,,I'm eating right now.
+296,rappelle,,verb,call back; remind (rappeler),Je te rappelle plus tard.,,I'll call you back later.
+297,attention,,noun,attention; attention! = careful!,"Attention, c'est chaud!",,"Careful, it's hot!"
+298,fort,,adj,strong; loud (forte fem.),"Parle plus fort, s'il te plaît.",,"Speak louder, please."
+299,dur,,adj,"hard, tough (dure fem.)",La journée a été dure.,,It's been a hard day.
+300,mot,,noun,word,Que veut dire ce mot?,,What does this word mean?
+301,corps,,noun,body,"Le sport, c'est bon pour le corps.",,Exercise is good for the body.
+302,voici,,adv,"here is, here are",Voici mon numéro.,,Here's my number.
+303,dont,,pron,"of which, whose, that",C'est le livre dont je parle.,,That's the book I'm talking about.
+304,garçon,,noun,boy,Leur petit garçon est adorable.,,Their little boy is adorable.
+305,assis,,adj,"seated, sitting (s'asseoir = to sit)","Reste assis, je reviens.",,"Stay seated, I'll be right back."
+306,important,,adj,important,C'est très important pour moi.,,It's very important to me.
+307,dormir,,verb,to sleep,"Je vais dormir, bonne nuit.",,"I'm off to bed, good night."
+308,matin,,noun,morning,Je pars demain matin.,,I'm leaving tomorrow morning.
+309,chambre,,noun,bedroom; hotel room,Je voudrais une chambre pour deux nuits.,,I'd like a room for two nights.
+310,terre,,noun,"earth, ground; par terre = on the floor",Ton téléphone est par terre.,,Your phone is on the floor.
+311,tellement,,adv,"so, so much",C'est tellement bon!,,It's so good!
+312,sauver,,verb,"to save, to rescue","Merci, tu m'as sauvé la vie!",,"Thanks, you saved my life!"
+313,manque,,verb,miss; be missing (manquer),Ma famille me manque.,,I miss my family.
+314,retrouver,,verb,find again; se retrouver = to meet up,On se retrouve devant le cinéma?,,Shall we meet in front of the cinema?
+315,volé,,verb,stolen (voler: to steal; to fly),On m'a volé mon vélo.,,Someone stole my bike.
+316,heureux,,adj,happy (heureuse fem.),Je suis très heureux ici.,,I'm very happy here.
+317,eau,,noun,water,"Une carafe d'eau, s'il vous plaît.",,"A jug of tap water, please."
+318,pardon,,interj,"sorry, excuse me; pardon? = what?","Pardon, c'est ma place.",,"Excuse me, that's my seat."
+319,cause,,noun,cause; à cause de = because of,On reste ici à cause de la pluie.,,We're staying in because of the rain.
+320,là-bas,,adv,over there,Les toilettes sont là-bas.,,The restroom is over there.
+321,suite,,noun,"rest, sequel; tout de suite = right away",J'arrive tout de suite.,,I'm coming right away.
+322,vers,,prep,toward; around (a time),On arrive vers huit heures.,,We'll arrive around eight.
+323,écrit,,verb,"writes; written (écrire, to write)",Il écrit un livre.,,He's writing a book.
+324,suivre,,verb,to follow; to take (a class),"Suivez-moi, s'il vous plaît.",,"Follow me, please."
+325,devant,,prep,in front of,Je t'attends devant la gare.,,I'll wait for you outside the station.
+326,fin,,noun,end,"À la fin du film, j'ai pleuré.",,"At the end of the movie, I cried."
+327,enfin,,adv,"at last, finally; well (hesitation)","Enfin, tu es là!",,"At last, you're here!"
+328,mari,,noun,husband,Son mari est très sympa.,,Her husband is very nice.
+329,touche,,verb,touch (toucher); noun: key (keyboard),Ne touche pas à mon café!,,Don't touch my coffee!
+330,adore,,verb,"love, adore (adorer)",J'adore la cuisine française.,,I love French food.
+331,retourner,,verb,to go back; to turn over,Je dois retourner au bureau.,,I have to go back to the office.
+332,sœur,,noun,sister,Ma petite sœur arrive demain.,,My little sister arrives tomorrow.
+333,photo,,noun,photo,Je peux prendre une photo?,,Can I take a photo?
+334,acheter,,verb,to buy,Je dois acheter du pain.,,I need to buy bread.
+335,bureau,,noun,office; desk,Elle est encore au bureau.,,She's still at the office.
+336,loin,,adv,far,C'est loin d'ici?,,Is it far from here?
+337,boulot,,noun,"job, work (casual)",Je finis le boulot à cinq heures.,,I finish work at five.
+338,possible,,adj,possible,C'est possible de réserver une table?,,Is it possible to book a table?
+339,ouvre,,verb,opens (ouvrir),Le magasin ouvre à neuf heures.,,The shop opens at nine.
+340,quitter,,verb,"to leave (a place, a person)",Ne quittez pas.,,Please hold (on the phone).
+341,monte,,verb,go up; get in (monter),"Monte, je te ramène.",,"Get in, I'll drive you home."
+342,plutôt,,adv,"rather, instead; quite",Il fait plutôt froid aujourd'hui.,,It's rather cold today.
+343,prie,,verb,beg (prier); je vous en prie = you're welcome,Je vous en prie.,,You're welcome.
+344,chef,,noun,boss; chef,Mon chef est en vacances.,,My boss is on vacation.
+345,école,,noun,school,Les enfants sont à l'école.,,The kids are at school.
+346,jeu,,noun,game; play,C'est un jeu pour enfants.,,It's a game for kids.
+347,hier,,adv,yesterday,Je l'ai vu hier soir.,,I saw him last night.
+348,servir,,verb,to serve; to be for (ça sert à),À quoi ça sert?,,What's that for?
+349,feu,,noun,fire; traffic light,"Le feu est rouge, attends!",,"The light's red, wait!"
+350,battre,,verb,to beat,Il bat toujours son frère aux échecs.,,He always beats his brother at chess.
+351,parfait,,adj,perfect,"Parfait, merci beaucoup!",,"Perfect, thanks a lot!"
+352,prochain,,adj,next (prochaine fem.),On descend au prochain arrêt.,,We get off at the next stop.
+353,euh,,interj,"um, uh (while thinking)","Euh, je ne sais pas.",,"Um, I don't know."
+354,dehors,,adv,outside,On mange dehors ce soir?,,Shall we eat outside tonight?
+355,confiance,,noun,trust; faire confiance = to trust,Je te fais confiance.,,I trust you.
+356,lire,,verb,to read (lu = read),J'aime lire le soir.,,I like reading in the evening.
+357,téléphone,,noun,phone (au téléphone = on the phone),Il est au téléphone.,,He's on the phone.
+358,journée,,noun,day (the whole day),"Bonne journée, à demain!",,"Have a good day, see you tomorrow!"
+359,seconde,,noun,"second (said ""segonde"")","Une seconde, j'arrive!",,"Just a second, I'm coming!"
+360,vérité,,noun,truth,Dis-moi la vérité.,,Tell me the truth.
+361,porter,,verb,to carry; to wear,Je peux porter ton sac.,,I can carry your bag.
+362,film,,noun,"film, movie",Le film était génial.,,The movie was great.
+363,équipe,,noun,team,C'est mon équipe préférée.,,It's my favorite team.
+364,à propos,,adv,by the way; à propos de = about,"À propos, tu as faim?",,"By the way, are you hungry?"
+365,promis,,verb,promised (promettre); promis! = I promise!,"Je reviens, promis!",,"I'll be back, I promise!"
+366,répondre,,verb,"to answer, to reply",Il ne répond pas au téléphone.,,He's not answering the phone.
+367,joli,,adj,"pretty, nice (jolie fem.)",Quel joli village!,,What a pretty village!
+368,propre,,adj,clean; own (before a noun),La chambre est très propre.,,The room is very clean.
+369,bouge,,verb,move (bouger),"Ne bouge pas, je reviens.",,"Don't move, I'll be back."
+370,reçu,,verb,received (recevoir); noun: receipt,Tu as reçu mon message?,,Did you get my message?
+371,plan,,noun,plan; map (of a town),Tu as un plan de la ville?,,Do you have a map of the town?
+372,génial,,adj,"great, brilliant","C'est génial, merci!",,"That's great, thanks!"
+373,parents,,noun,parents; relatives,Mes parents viennent ce week-end.,,My parents are coming this weekend.
+374,poser,,verb,to put down; to ask (a question),Tu peux poser ça sur la table.,,You can put that on the table.
+375,cacher,,verb,to hide,Où as-tu caché les cadeaux?,,Where did you hide the presents?
+376,tourne,,verb,turn (tourner),Tourne à droite après la boulangerie.,,Turn right after the bakery.
+377,guerre,,noun,war,Mon grand-père a fait la guerre.,,My grandfather fought in the war.
+378,près,,adv,"near, close (près de)",J'habite près d'ici.,,I live near here.
+379,fête,,noun,"party; holiday, celebration",Tu viens à ma fête samedi?,,Are you coming to my party Saturday?
+380,imagine,,verb,imagine (imaginer),J'imagine que oui.,,I guess so.
+381,long,,adj,long (longue fem.),Le voyage est très long.,,The trip is very long.
+382,emmener,,verb,to take (someone somewhere),Je peux t'emmener à la gare.,,I can take you to the station.
+383,dessus,,adv,"on it, on top (au-dessus = above)",Écris ton nom dessus.,,Write your name on it.
+384,menti,,verb,"lied (mentir, to lie)",Tu m'as menti!,,You lied to me!
+385,mariage,,noun,wedding; marriage,Le mariage est en juin.,,The wedding is in June.
+386,vue,,noun,"view, sight",La chambre a une belle vue.,,The room has a nice view.
+387,chien,,noun,dog,Ton chien est trop mignon.,,Your dog is so cute.
+388,cher,,adj,expensive; dear (chère fem.),Ce restaurant est un peu cher.,,This restaurant is a bit expensive.
+389,inquiet,,adj,worried (inquiète fem.),Je suis inquiet pour lui.,,I'm worried about him.
+390,livre,,noun,book,Tu lis quel livre en ce moment?,,What book are you reading right now?
+391,content,,adj,"happy, glad (contente fem.)",Je suis content de te voir.,,I'm happy to see you.
+392,noir,,adj,black (noire fem.),"Un café noir, s'il vous plaît.",,"A black coffee, please."
+393,agit,,verb,il s'agit de = it's about (agir),De quoi s'agit-il?,,What's it about?
+394,sécurité,,noun,"safety, security",Attachez votre ceinture de sécurité.,,Fasten your seat belt.
+395,numéro,,noun,number,Tu me donnes ton numéro?,,Will you give me your number?
+396,gentil,,adj,"kind, nice (gentille fem.)",C'est très gentil de ta part.,,That's very kind of you.
+397,exactement,,adv,exactly,"Exactement, c'est ça!",,"Exactly, that's it!"
+398,service,,noun,service; favor,Je peux te demander un service?,,Can I ask you a favor?
+399,préfère,,verb,prefer (préférer),Je préfère le thé.,,I prefer tea.
+400,presque,,adv,almost,C'est presque prêt.,,It's almost ready.
+401,derrière,,prep,behind,Le parking est derrière l'hôtel.,,The parking lot is behind the hotel.
+402,mademoiselle,,noun,miss (young woman; now dated),"Pardon, mademoiselle, vous avez l'heure?",,"Excuse me, miss, do you have the time?"
+403,ben,,interj,"well (casual, from bien)","Ben oui, évidemment!",,"Well yes, obviously!"
+404,moyen,,noun,"way, means; adj: average",C'est le meilleur moyen d'y aller.,,It's the best way to get there.
+405,choisi,,verb,"chosen (choisir, to choose)",Vous avez choisi?,,Are you ready to order?
+406,ordre,,noun,order,Tout est en ordre.,,Everything is in order.
+407,suffit,,verb,is enough (suffire); ça suffit! = that's enough!,"Ça suffit, merci.",,"That's enough, thanks."
+408,lieu,,noun,place; au lieu de = instead of,Prends du thé au lieu du café.,,Have tea instead of coffee.
+409,rêve,,noun,dream,C'est mon rêve d'aller au Japon.,,It's my dream to go to Japan.
+410,envie,,noun,urge; avoir envie de = to feel like,J'ai envie d'une glace.,,I feel like an ice cream.
+411,pied,,noun,foot (à pied = on foot),On y va à pied?,,Shall we walk there?
+412,offre,,verb,offer; give as a gift (offrir),Je t'offre un verre?,,Can I buy you a drink?
+413,lequel,,pron,which one (laquelle fem.),Lequel tu préfères?,,Which one do you prefer?
+414,disparu,,verb,disappeared (disparaître),Mes lunettes ont disparu!,,My glasses have disappeared!
+415,vaut,,verb,"is worth (valoir, to be worth)",Ça vaut le coup.,,It's worth it.
+416,pays,,noun,country,C'est un beau pays.,,It's a beautiful country.
+417,haut,,adj,"high, tall; en haut = upstairs",La chambre est en haut.,,The bedroom is upstairs.
+418,cours,,noun,"class, lesson; course",J'ai un cours de français ce soir.,,I have a French class tonight.
+419,instant,,noun,"moment, instant","Un instant, s'il vous plaît.",,"One moment, please."
+420,coucher,,verb,put to bed; se coucher = to go to bed,Je me couche tôt ce soir.,,I'm going to bed early tonight.
+421,tour,,noun,"turn; tour, trip (la tour = tower)",C'est ton tour.,,It's your turn.
+422,bientôt,,adv,soon (à bientôt = see you soon),"À bientôt, j'espère!",,"See you soon, I hope!"
+423,vendre,,verb,to sell,Ils vendent leur maison.,,They're selling their house.
+424,lâche,,verb,"let go of, drop (lâcher); adj: cowardly",Lâche un peu ton téléphone!,,Put your phone down for a bit!
+425,cinq,,num,five,On est cinq ce soir.,,There are five of us tonight.
+426,jeter,,verb,"to throw, throw away",Ne jette pas ça!,,Don't throw that away!
+427,sérieux,,adj,serious (sérieuse fem.); sérieux? = really?,Sérieux? Tu pars déjà?,,Seriously? You're leaving already?
+428,décidé,,verb,"decided (décider, to decide)",J'ai décidé de rester.,,I've decided to stay.
+429,ainsi,,adv,"thus, like this, so",Et ainsi de suite.,,And so on.
+430,suppose,,verb,suppose (supposer),Je suppose que oui.,,I suppose so.
+431,retour,,noun,"return, way back","Un aller-retour pour Lyon, s'il vous plaît.",,"A round-trip ticket to Lyon, please."
+432,autant,,adv,"as much, as many; so much",Je n'ai jamais autant mangé.,,I've never eaten so much.
+433,peine,,noun,"trouble, sorrow; à peine = barely",Ce n'est pas la peine.,,There's no need.
+434,carte,,noun,card; map; menu,Je peux voir la carte?,,Can I see the menu?
+435,différent,,adj,different,C'est très différent chez nous.,,It's very different back home.
+436,blanc,,adj,white (blanche fem.),"Un verre de vin blanc, s'il vous plaît.",,"A glass of white wine, please."
+437,facile,,adj,easy,"Le français, ce n'est pas facile!",,French isn't easy!
+438,difficile,,adj,"difficult, hard",C'est difficile à prononcer.,,It's hard to pronounce.
+439,ressemble,,verb,looks like (ressembler à),Tu ressembles à ton père.,,You look like your father.
+440,sorte,,noun,"sort, kind",C'est une sorte de gâteau.,,It's a kind of cake.
+441,quatre,,num,four,Une table pour quatre?,,A table for four?
+442,route,,noun,road; en route = on the way,Je suis en route.,,I'm on my way.
+443,secret,,noun,secret; adj: secret,C'est un secret entre nous.,,It's a secret between us.
+444,pire,,adj,"worse, worst",C'est pire qu'hier.,,It's worse than yesterday.
+445,choix,,noun,choice,Tu n'as pas le choix.,,You don't have a choice.
+446,pièce,,noun,room; coin; play; piece,L'appartement a trois pièces.,,The apartment has three rooms.
+447,préparer,,verb,"to prepare, to make (a meal)",Je vais préparer le dîner.,,I'm going to make dinner.
+448,lit,,noun,bed,Le lit est très confortable.,,The bed is very comfortable.
+449,parfois,,adv,sometimes,"Parfois, je cuisine le dimanche.",,Sometimes I cook on Sundays.
+450,esprit,,noun,mind; spirit; wit,J'ai l'esprit ailleurs aujourd'hui.,,My mind is elsewhere today.
+451,flic,,noun,cop (casual),Son frère est flic.,,His brother is a cop.
+452,bizarre,,adj,"strange, weird","C'est bizarre, non?",,"That's weird, isn't it?"
+453,d'abord,,adv,"first, first of all","D'abord, on mange.",,"First, we eat."
+454,sujet,,noun,"subject, topic (au sujet de = about)",On change de sujet?,,Shall we change the subject?
+455,faute,,noun,fault; mistake,Ce n'est pas ma faute.,,It's not my fault.
+456,verre,,noun,glass; a drink,On prend un verre?,,Shall we grab a drink?
+457,ignore,,verb,don't know; ignore (ignorer),J'ignore où il habite.,,I don't know where he lives.
+458,couper,,verb,to cut; to cut off,Tu peux couper le pain?,,Can you cut the bread?
+459,état,,noun,"state, condition (les États-Unis = the US)",La voiture est en bon état.,,The car is in good condition.
+460,bas,,adj,low; en bas = downstairs,Je t'attends en bas.,,I'll wait for you downstairs.
+461,expliquer,,verb,to explain,Tu peux m'expliquer ce mot?,,Can you explain this word to me?
+462,découvert,,verb,"discovered (découvrir, to discover)",J'ai découvert un bon restaurant.,,I've discovered a good restaurant.
+463,drôle,,adj,funny; odd,Il est vraiment drôle.,,He's really funny.
+464,humain,,adj,human,C'est humain de se tromper.,,It's only human to make mistakes.
+465,faux,,adj,"false, wrong (fausse fem.)","Non, ce numéro est faux.",,"No, that number is wrong."
+466,plaisir,,noun,pleasure (avec plaisir = gladly),"Merci, c'était un plaisir.",,"Thanks, it was a pleasure."
+467,amené,,verb,"brought (amener, to bring someone)","J'ai amené un ami, ça va?",,"I brought a friend, is that okay?"
+468,permis,,verb,"allowed (permettre); noun: license, permit",C'est permis de fumer ici?,,Is smoking allowed here?
+469,déteste,,verb,hate (détester),Je déteste attendre.,,I hate waiting.
+470,clair,,adj,clear; light (color),Ce n'est pas très clair.,,It's not very clear.
+471,ensuite,,adv,"then, next","Ensuite, tournez à gauche.",,Then turn left.
+472,terminé,,verb,"finished, over (terminer)","C'est terminé, on peut partir.",,"It's over, we can leave."
+473,raconter,,verb,"to tell (a story, news)",Raconte-moi ton voyage!,,Tell me about your trip!
+474,invité,,noun,"guest; invited (inviter, to invite)",Nous avons des invités ce soir.,,We have guests tonight.
+475,avance,,verb,moves forward (avancer); en avance = early,On est en avance.,,We're early.
+476,doute,,noun,doubt; sans doute = probably,"Sans doute, mais on verra.",,"Probably, but we'll see."
+477,malade,,adj,"sick, ill",Ma fille est malade aujourd'hui.,,My daughter is sick today.
+478,erreur,,noun,"mistake, error",Il y a une erreur dans l'addition.,,There's a mistake in the bill.
+479,rapport,,noun,"link, connection; report",Ça n'a aucun rapport.,,That has nothing to do with it.
+480,frappé,,verb,"knocked, hit (frapper)",Quelqu'un a frappé à la porte.,,Someone knocked at the door.
+481,force,,noun,"strength, force",Je n'ai plus la force.,,I don't have the strength anymore.
+482,pauvre,,adj,poor,"Le pauvre, il est malade.",,"Poor guy, he's sick."
+483,appel,,noun,call (phone call),"J'ai un appel, une seconde.",,"I've got a call, one second."
+484,idiot,,adj,"stupid, silly (idiote fem.)","C'est idiot, mais j'ai peur.",,"It's silly, but I'm scared."
+485,message,,noun,message,Laisse-moi un message.,,Leave me a message.
+486,preuve,,noun,"proof, evidence",Tu as une preuve?,,Do you have proof?
+487,ramener,,verb,to bring back; to take (someone) home,Je peux te ramener chez toi.,,I can drive you home.
+488,protéger,,verb,to protect,La crème protège du soleil.,,The cream protects you from the sun.
+489,avocat,,noun,lawyer; avocado,Une salade avec de l'avocat.,,A salad with avocado.
+490,conduire,,verb,to drive,Tu sais conduire?,,Can you drive?
+491,calme,,adj,"calm, quiet",Le quartier est très calme.,,The neighborhood is very quiet.
+492,ceci,,pron,this (careful form; spoken: ça),Je voudrais essayer ceci.,,I'd like to try this on.
+493,million,,noun,million,Paris a deux millions d'habitants.,,Paris has two million inhabitants.
+494,impossible,,adj,impossible,"C'est impossible, je travaille demain.",,"That's impossible, I work tomorrow."
+495,accepter,,verb,to accept,Vous acceptez les cartes?,,Do you take cards?
+496,enlever,,verb,"to take off, to remove","Enlève tes chaussures, s'il te plaît.",,"Take your shoes off, please."
+497,simple,,adj,"simple, easy",C'est simple comme bonjour.,,It's as easy as pie.
+498,copain,,noun,friend; boyfriend (copine fem.),Je sors avec des copains.,,I'm going out with friends.
+499,vérifier,,verb,to check,Je vais vérifier l'adresse.,,I'll check the address.
+500,hôpital,,noun,hospital,Il est à l'hôpital depuis lundi.,,He's been in the hospital since Monday.
