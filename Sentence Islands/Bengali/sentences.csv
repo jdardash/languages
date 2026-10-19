@@ -1,0 +1,121 @@
+id,topic,english,target,roman,box,due,misses,notes
+1,greetings,Hello (the usual greeting in Bangladesh).,আসসালামু আলাইকুম।,assalamu alaikum.,0,,0,SEED
+2,greetings,"Hello (the usual Hindu greeting, common in Kolkata).",নমস্কার।,nomoshkar.,0,,0,SEED
+3,greetings,How are you?,কেমন আছেন?,kæmon achhen?,0,,0,ASK
+4,greetings,I'm fine. How about you?,ভালো আছি। আপনি কেমন আছেন?,bhalo achhi. apni kæmon achhen?,0,,0,SEED
+5,greetings,What is your name?,আপনার নাম কী?,apnar nam ki?,0,,0,ASK
+6,greetings,Nice to meet you.,আপনার সাথে পরিচিত হয়ে ভালো লাগলো।,apnar shathe porichito hoye bhalo laglo.,0,,0,SEED
+7,greetings,How are things going?,দিনকাল কেমন যাচ্ছে?,dinkal kæmon jacchhe?,0,,0,ASK
+8,greetings,Excuse me (to get someone's attention).,"এই যে, শুনছেন?","ei je, shunchhen?",0,,0,SEED
+9,greetings,Long time no see!,অনেক দিন পর দেখা হলো!,onek din por dækha holo!,0,,0,SEED
+10,greetings,See you again. Take care.,আবার দেখা হবে। ভালো থাকবেন।,abar dækha hobe. bhalo thakben.,0,,0,SEED
+11,learning,Could you speak a little more slowly?,একটু আস্তে বলবেন?,ekṭu aste bolben?,0,,0,SEED
+12,learning,Could you say that once more?,আরেকবার বলবেন?,arekbar bolben?,0,,0,SEED
+13,learning,What does this word mean?,এই শব্দের মানে কী?,ei shobder mane ki?,0,,0,SEED
+14,learning,What do you call this in Bengali?,এটাকে বাংলায় কী বলে?,eṭake banglay ki bole?,0,,0,SEED
+15,learning,I'm learning Bengali so I can talk with you.,আপনার সাথে কথা বলার জন্য বাংলা শিখছি।,apnar shathe kotha bolar jonno bangla shikhchhi.,0,,0,SEED
+16,learning,"Sorry, I didn't understand.","দুঃখিত, বুঝতে পারিনি।","dukkhito, bujhte parini.",0,,0,SEED
+17,learning,I understand a little Bengali.,আমি একটু একটু বাংলা বুঝি।,ami ekṭu ekṭu bangla bujhi.,0,,0,SEED
+18,learning,Please correct me if I say it wrong.,ভুল বললে একটু শুধরে দেবেন।,bhul bolle ekṭu shudhre deben.,0,,0,SEED
+19,learning,Could you write it down for me?,একটু লিখে দেবেন?,ekṭu likhe deben?,0,,0,SEED
+20,learning,How did you learn English?,আপনি ইংরেজি কীভাবে শিখেছেন?,apni ingreji kibhabe shikhechhen?,0,,0,ASK
+21,about-me,I'm from America.,আমি আমেরিকা থেকে এসেছি।,ami amerika theke eshechhi.,0,,0,SEED
+22,about-me,I live with my family.,আমি পরিবারের সাথে থাকি।,ami poribarer shathe thaki.,0,,0,SEED
+23,about-me,I'm thirty years old.,আমার বয়স ত্রিশ বছর।,amar boyosh trish bochhor.,0,,0,SEED
+24,about-me,I have one brother and one sister.,আমার এক ভাই আর এক বোন আছে।,amar æk bhai ar æk bon achhe.,0,,0,SEED
+25,about-me,Where is your family's hometown?,আপনার দেশের বাড়ি কোথায়?,apnar desher baṛi kothay?,0,,0,ASK
+26,about-me,I like cooking.,আমার রান্না করতে ভালো লাগে।,amar ranna korte bhalo lage.,0,,0,SEED
+27,about-me,I love listening to music.,আমি গান শুনতে খুব ভালোবাসি।,ami gan shunte khub bhalobashi.,0,,0,SEED
+28,about-me,What do you like to do in your free time?,অবসর সময়ে আপনি কী করতে পছন্দ করেন?,oboshor shomoye apni ki korte pochhondo koren?,0,,0,ASK
+29,about-me,Do you have children?,আপনার ছেলেমেয়ে আছে?,apnar chhelemeye achhe?,0,,0,ASK
+30,about-me,I'm not married yet.,আমি এখনো বিয়ে করিনি।,ami ækhono biye korini.,0,,0,SEED
+31,food,I'm really hungry.,আমার খুব খিদে পেয়েছে।,amar khub khide peyechhe.,0,,0,SEED
+32,food,Could I have some water?,আমাকে একটু পানি দেবেন?,amake ekṭu pani deben?,0,,0,SEED
+33,food,The food is really tasty!,খাবারটা খুব মজা হয়েছে!,khabarṭa khub moja hoyechhe!,0,,0,SEED
+34,food,"Not too spicy, please.","বেশি ঝাল দেবেন না, প্লিজ।","beshi jhal deben na, pliz.",0,,0,SEED
+35,food,What's your favorite food?,আপনার প্রিয় খাবার কী?,apnar priyo khabar ki?,0,,0,ASK
+36,food,How do you make this?,এটা কীভাবে রান্না করেন?,eṭa kibhabe ranna koren?,0,,0,ASK
+37,food,What do you usually eat for breakfast?,সকালের নাস্তায় সাধারণত কী খান?,shokaler nastay shadharonoto ki khan?,0,,0,ASK
+38,food,"I'll have rice, dal and fish.","আমি ভাত, ডাল আর মাছ খাব।","ami bhat, ḍal ar machh khabo.",0,,0,SEED
+39,food,Could I get a cup of tea?,এক কাপ চা দেবেন?,æk kap cha deben?,0,,0,SEED
+40,food,"I'm full, thank you.","পেট ভরে গেছে, ধন্যবাদ।","peṭ bhore gechhe, dhonnobad.",0,,0,SEED
+41,directions,Where is the bathroom?,বাথরুমটা কোথায়?,bathrumṭa kothay?,0,,0,SEED
+42,directions,How do I get to the station?,স্টেশনে কীভাবে যাব?,sṭeshone kibhabe jabo?,0,,0,SEED
+43,directions,Is it far from here?,এখান থেকে কি অনেক দূর?,ekhan theke ki onek dur?,0,,0,SEED
+44,directions,Go straight and then turn left.,সোজা গিয়ে বামে যান।,shoja giye bame jan.,0,,0,SEED
+45,directions,It will be on your right.,ডান দিকে পড়বে।,ḍan dike poṛbe.,0,,0,SEED
+46,directions,I'm lost.,আমি পথ হারিয়ে ফেলেছি।,ami poth hariye felechhi.,0,,0,SEED
+47,directions,Could you show me on the map?,ম্যাপে একটু দেখিয়ে দেবেন?,mæpe ekṭu dekhiye deben?,0,,0,SEED
+48,directions,How long does it take on foot?,হেঁটে যেতে কতক্ষণ লাগবে?,heñṭe jete kotokkhon lagbe?,0,,0,SEED
+49,directions,Which bus goes to the airport?,কোন বাস এয়ারপোর্টে যায়?,kon bas eyarporṭe jay?,0,,0,SEED
+50,directions,What's the best way to get there?,ওখানে যাওয়ার সবচেয়ে ভালো উপায় কী?,okhane jawar shobcheye bhalo upay ki?,0,,0,ASK
+51,shopping,How much is this?,এটার দাম কত?,eṭar dam koto?,0,,0,SEED
+52,shopping,That's too expensive.,দাম অনেক বেশি।,dam onek beshi.,0,,0,SEED
+53,shopping,Can you go a little lower?,একটু কম রাখা যায় না?,ekṭu kom rakha jay na?,0,,0,SEED
+54,shopping,I'm just looking.,শুধু দেখছি।,shudhu dekhchhi.,0,,0,SEED
+55,shopping,Do you have a smaller one?,এর চেয়ে ছোট আছে?,er cheye chhoṭo achhe?,0,,0,SEED
+56,shopping,I'll take this one.,আমি এটা নেব।,ami eṭa nebo.,0,,0,SEED
+57,shopping,Can I pay by card?,কার্ডে দেওয়া যাবে?,karḍe dewa jabe?,0,,0,SEED
+58,shopping,Where's a good place to shop around here?,এখানে কেনাকাটার জন্য ভালো জায়গা কোনটা?,ekhane kenakaṭar jonno bhalo jayga konṭa?,0,,0,ASK
+59,shopping,Where can I get a SIM card?,সিম কার্ড কোথায় পাওয়া যাবে?,sim karḍ kothay pawa jabe?,0,,0,SEED
+60,shopping,What would be a good gift to bring?,উপহার হিসেবে কী নিয়ে যাওয়া ভালো?,upohar hishebe ki niye jawa bhalo?,0,,0,ASK
+61,time,What time is it?,কয়টা বাজে?,koyṭa baje?,0,,0,SEED
+62,time,It's three o'clock.,এখন তিনটা বাজে।,ækhon tinṭa baje.,0,,0,SEED
+63,time,What time does it open?,কয়টায় খোলে?,koyṭay khole?,0,,0,SEED
+64,time,I'll come tomorrow morning.,আমি কাল সকালে আসব।,ami kal shokale ashbo.,0,,0,SEED
+65,time,Sorry I'm late.,"দুঃখিত, দেরি হয়ে গেল।","dukkhito, deri hoye gælo.",0,,0,SEED
+66,time,Please wait five minutes.,"পাঁচ মিনিট অপেক্ষা করুন, প্লিজ।","pañch miniṭ opekkha korun, pliz.",0,,0,SEED
+67,time,What day is it today?,আজ কী বার?,aj ki bar?,0,,0,SEED
+68,time,When are you free?,আপনি কখন ফ্রি থাকবেন?,apni kokhon fri thakben?,0,,0,SEED
+69,time,See you on Friday.,শুক্রবার দেখা হবে।,shukrobar dækha hobe.,0,,0,SEED
+70,time,How long have you lived here?,আপনি কত দিন ধরে এখানে আছেন?,apni koto din dhore ekhane achhen?,0,,0,ASK
+71,plans,What are you doing tomorrow?,কাল কী করছেন?,kal ki korchhen?,0,,0,ASK
+72,plans,Let's have tea together.,"চলুন, একসাথে চা খাই।","cholun, ækshathe cha khai.",0,,0,SEED
+73,plans,I'm free on Saturday.,শনিবার আমি ফ্রি আছি।,shonibar ami fri achhi.,0,,0,SEED
+74,plans,Let's meet at six.,ছয়টায় দেখা করি।,chhoyṭay dækha kori.,0,,0,SEED
+75,plans,Where should we meet?,আমরা কোথায় দেখা করব?,amra kothay dækha korbo?,0,,0,SEED
+76,plans,I'll call you.,আমি আপনাকে ফোন করব।,ami apnake fon korbo.,0,,0,SEED
+77,plans,"Sorry, I can't come today.","দুঃখিত, আজ আসতে পারব না।","dukkhito, aj ashte parbo na.",0,,0,SEED
+78,plans,What do you usually do on your day off?,ছুটির দিনে সাধারণত কী করেন?,chhuṭir dine shadharonoto ki koren?,0,,0,ASK
+79,plans,Maybe next week.,হয়তো সামনের সপ্তাহে।,hoyto shamner shoptahe.,0,,0,SEED
+80,plans,"Okay, see you then!","ঠিক আছে, তাহলে দেখা হবে!","ṭhik achhe, tahole dækha hobe!",0,,0,SEED
+81,feelings,I'm very happy today.,আজ আমি খুব খুশি।,aj ami khub khushi.,0,,0,SEED
+82,feelings,I'm a little tired.,আমি একটু ক্লান্ত।,ami ekṭu klanto.,0,,0,SEED
+83,feelings,I'm a little scared.,আমার একটু ভয় লাগছে।,amar ekṭu bhoy lagchhe.,0,,0,SEED
+84,feelings,Don't worry.,চিন্তা করবেন না।,chinta korben na.,0,,0,SEED
+85,feelings,I really miss my family.,পরিবারের কথা খুব মনে পড়ছে।,poribarer kotha khub mone poṛchhe.,0,,0,SEED
+86,feelings,How are you feeling now?,এখন কেমন লাগছে?,ækhon kæmon lagchhe?,0,,0,ASK
+87,feelings,I'm not feeling well.,আমার শরীরটা ভালো লাগছে না।,amar shorirṭa bhalo lagchhe na.,0,,0,SEED
+88,feelings,That's great news!,খুব ভালো খবর!,khub bhalo khobor!,0,,0,SEED
+89,feelings,Why are you upset?,আপনার মন খারাপ কেন?,apnar mon kharap kæno?,0,,0,ASK
+90,feelings,I think so too.,আমারও তাই মনে হয়।,amaro tai mone hoy.,0,,0,SEED
+91,work,What do you do for work?,আপনি কী কাজ করেন?,apni ki kaj koren?,0,,0,ASK
+92,work,I work in an office.,আমি একটা অফিসে কাজ করি।,ami ækṭa ofise kaj kori.,0,,0,SEED
+93,work,I'm very busy today.,আজ আমি খুব ব্যস্ত।,aj ami khub bæsto.,0,,0,SEED
+94,work,How did you get started in this work?,এই কাজ কীভাবে শুরু করলেন?,ei kaj kibhabe shuru korlen?,0,,0,ASK
+95,work,How do you like your job?,আপনার কাজটা কেমন লাগে?,apnar kajṭa kæmon lage?,0,,0,ASK
+96,work,I have a meeting at ten.,দশটায় আমার একটা মিটিং আছে।,doshṭay amar ækṭa miṭing achhe.,0,,0,SEED
+97,work,I work from home.,আমি বাসা থেকে কাজ করি।,ami basha theke kaj kori.,0,,0,SEED
+98,work,I have the day off today.,আজ আমার ছুটি।,aj amar chhuṭi.,0,,0,SEED
+99,work,I'll send you an email.,আমি আপনাকে ইমেইল পাঠাব।,ami apnake imeil paṭhabo.,0,,0,SEED
+100,work,Let's finish this tomorrow.,"চলুন, এটা কাল শেষ করি।","cholun, eṭa kal shesh kori.",0,,0,SEED
+101,travel,I want to go to Cox's Bazar.,আমি কক্সবাজার যেতে চাই।,ami koksbajar jete chai.,0,,0,SEED
+102,travel,What places are worth seeing here?,এখানে ঘোরার মতো কী কী জায়গা আছে?,ekhane ghorar moto ki ki jayga achhe?,0,,0,ASK
+103,travel,How much is a ticket?,টিকিটের দাম কত?,ṭikiṭer dam koto?,0,,0,SEED
+104,travel,"One ticket to Dhaka, please.",ঢাকার একটা টিকিট দিন।,ḍhakar ækṭa ṭikiṭ din.,0,,0,SEED
+105,travel,When does the train leave?,ট্রেন কখন ছাড়বে?,ṭren kokhon chhaṛbe?,0,,0,SEED
+106,travel,Please stop here.,"এখানে থামুন, প্লিজ।","ekhane thamun, pliz.",0,,0,SEED
+107,travel,I'm staying at a hotel.,আমি একটা হোটেলে উঠেছি।,ami ækṭa hoṭele uṭhechhi.,0,,0,SEED
+108,travel,Have you ever been to America?,আপনি কি কখনো আমেরিকা গেছেন?,apni ki kokhono amerika gechhen?,0,,0,ASK
+109,travel,This place is very beautiful.,জায়গাটা খুব সুন্দর।,jaygaṭa khub shundor.,0,,0,SEED
+110,travel,Is it safe to walk at night?,রাতে হাঁটা কি নিরাপদ?,rate hañṭa ki nirapod?,0,,0,SEED
+111,small-talk,What's new?,কী খবর?,ki khobor?,0,,0,ASK
+112,small-talk,What did you do today?,আজ কী করলে?,aj ki korle?,0,,0,ASK
+113,small-talk,It's really hot today.,আজ খুব গরম পড়েছে।,aj khub gorom poṛechhe.,0,,0,SEED
+114,small-talk,I think it's going to rain.,মনে হয় বৃষ্টি হবে।,mone hoy brishṭi hobe.,0,,0,SEED
+115,small-talk,"Have you eaten? (literally, eaten rice?)",ভাত খেয়েছ?,bhat kheyechho?,0,,0,SEED
+116,small-talk,Do you watch cricket?,তুমি ক্রিকেট দেখো?,tumi krikeṭ dækho?,0,,0,SEED
+117,small-talk,Which team do you support?,তুমি কোন দলকে সাপোর্ট করো?,tumi kon dolke saporṭ koro?,0,,0,ASK
+118,small-talk,Let's go somewhere this week.,"চলো, এই সপ্তাহে কোথাও ঘুরে আসি।","cholo, ei shoptahe kothao ghure ashi.",0,,0,SEED
+119,small-talk,That's so funny!,কী মজার কথা!,ki mojar kotha!,0,,0,SEED
+120,small-talk,Tell me about your village home.,তোমার গ্রামের বাড়ির কথা বলো।,tomar gramer baṛir kotha bolo.,0,,0,ASK

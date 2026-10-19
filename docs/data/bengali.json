@@ -1,0 +1,1227 @@
+{
+ "language": "bengali",
+ "label": "Bengali",
+ "bcp47": "bn-BD",
+ "resources": [
+  {
+   "label": "FSI Bengali Short Course - public domain, with audio",
+   "url": "https://www.livelingua.com/course/fsi/Bengali_Short_Course",
+   "kind": "listening"
+  },
+  {
+   "label": "Peace Corps Bengali lessons (Bangladesh)",
+   "url": "https://www.livelingua.com/course/peace-corps/Bengali_Language_Lessons",
+   "kind": "listening"
+  },
+  {
+   "label": "italki - book tutor sessions (send the standing instruction first)",
+   "url": "https://www.italki.com/",
+   "kind": "tutor"
+  }
+ ],
+ "book": {
+  "title": "Complete Bengali - Radice",
+  "free": "FSI Bengali Short Course"
+ },
+ "fsiHours": 1760,
+ "target": "B1",
+ "checklists": {
+  "0": [
+   {
+    "id": "course",
+    "label": "One audio course lesson, out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say every sentence aloud",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "1": [
+   {
+    "id": "grammar",
+    "label": "Course lesson out loud - morning",
+    "href": "input.html"
+   },
+   {
+    "id": "vocab",
+    "label": "Core deck - reviews plus new words",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill - say it out loud, evening",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Audio in dead time",
+    "href": "input.html"
+   }
+  ],
+  "2": [
+   {
+    "id": "vocab",
+    "label": "Core deck - production direction",
+    "href": "vocab.html"
+   },
+   {
+    "id": "drill",
+    "label": "Island drill",
+    "href": "drill.html"
+   },
+   {
+    "id": "input",
+    "label": "Native input with captions",
+    "href": "input.html"
+   },
+   {
+    "id": "tutor",
+    "label": "Tutor session prep - bring your worst sentences",
+    "href": "index.html#tutor"
+   }
+  ]
+ },
+ "cta": {
+  "0": {
+   "href": "drill.html",
+   "label": "Start island drill"
+  }
+ },
+ "soundCheck": "Self-check: can you hear and copy the sounds your audio course keeps drilling, and read the writing system slowly (or use one romanization consistently)? There is no pairs trainer for this language yet; the course carries the sound system.",
+ "statements": {
+  "0": [
+   {
+    "id": "p0-course-sounds",
+    "text": "I hear and copy the sounds my course keeps drilling"
+   },
+   {
+    "id": "p0-script",
+    "text": "I can sound out a short written word, slowly"
+   },
+   {
+    "id": "p0-survival",
+    "text": "I can say ten survival phrases without looking"
+   },
+   {
+    "id": "p0-echo",
+    "text": "I can repeat a short unfamiliar phrase right after hearing it"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "id": "s-1",
+   "en": "Hello (the usual greeting in Bangladesh).",
+   "target": "আসসালামু আলাইকুম।",
+   "topic": "greetings",
+   "roman": "assalamu alaikum.",
+   "audio": "audio/bengali/t-1.mp3",
+   "promptAudio": "audio/bengali/e-1.mp3"
+  },
+  {
+   "id": "s-2",
+   "en": "Hello (the usual Hindu greeting, common in Kolkata).",
+   "target": "নমস্কার।",
+   "topic": "greetings",
+   "roman": "nomoshkar.",
+   "audio": "audio/bengali/t-2.mp3",
+   "promptAudio": "audio/bengali/e-2.mp3"
+  },
+  {
+   "id": "s-3",
+   "en": "How are you?",
+   "target": "কেমন আছেন?",
+   "topic": "greetings",
+   "roman": "kæmon achhen?",
+   "ask": true,
+   "audio": "audio/bengali/t-3.mp3",
+   "promptAudio": "audio/bengali/e-3.mp3"
+  },
+  {
+   "id": "s-4",
+   "en": "I'm fine. How about you?",
+   "target": "ভালো আছি। আপনি কেমন আছেন?",
+   "topic": "greetings",
+   "roman": "bhalo achhi. apni kæmon achhen?",
+   "audio": "audio/bengali/t-4.mp3",
+   "promptAudio": "audio/bengali/e-4.mp3"
+  },
+  {
+   "id": "s-5",
+   "en": "What is your name?",
+   "target": "আপনার নাম কী?",
+   "topic": "greetings",
+   "roman": "apnar nam ki?",
+   "ask": true,
+   "audio": "audio/bengali/t-5.mp3",
+   "promptAudio": "audio/bengali/e-5.mp3"
+  },
+  {
+   "id": "s-6",
+   "en": "Nice to meet you.",
+   "target": "আপনার সাথে পরিচিত হয়ে ভালো লাগলো।",
+   "topic": "greetings",
+   "roman": "apnar shathe porichito hoye bhalo laglo.",
+   "audio": "audio/bengali/t-6.mp3",
+   "promptAudio": "audio/bengali/e-6.mp3"
+  },
+  {
+   "id": "s-7",
+   "en": "How are things going?",
+   "target": "দিনকাল কেমন যাচ্ছে?",
+   "topic": "greetings",
+   "roman": "dinkal kæmon jacchhe?",
+   "ask": true,
+   "audio": "audio/bengali/t-7.mp3",
+   "promptAudio": "audio/bengali/e-7.mp3"
+  },
+  {
+   "id": "s-8",
+   "en": "Excuse me (to get someone's attention).",
+   "target": "এই যে, শুনছেন?",
+   "topic": "greetings",
+   "roman": "ei je, shunchhen?",
+   "audio": "audio/bengali/t-8.mp3",
+   "promptAudio": "audio/bengali/e-8.mp3"
+  },
+  {
+   "id": "s-9",
+   "en": "Long time no see!",
+   "target": "অনেক দিন পর দেখা হলো!",
+   "topic": "greetings",
+   "roman": "onek din por dækha holo!",
+   "audio": "audio/bengali/t-9.mp3",
+   "promptAudio": "audio/bengali/e-9.mp3"
+  },
+  {
+   "id": "s-10",
+   "en": "See you again. Take care.",
+   "target": "আবার দেখা হবে। ভালো থাকবেন।",
+   "topic": "greetings",
+   "roman": "abar dækha hobe. bhalo thakben.",
+   "audio": "audio/bengali/t-10.mp3",
+   "promptAudio": "audio/bengali/e-10.mp3"
+  },
+  {
+   "id": "s-11",
+   "en": "Could you speak a little more slowly?",
+   "target": "একটু আস্তে বলবেন?",
+   "topic": "learning",
+   "roman": "ekṭu aste bolben?",
+   "audio": "audio/bengali/t-11.mp3",
+   "promptAudio": "audio/bengali/e-11.mp3"
+  },
+  {
+   "id": "s-12",
+   "en": "Could you say that once more?",
+   "target": "আরেকবার বলবেন?",
+   "topic": "learning",
+   "roman": "arekbar bolben?",
+   "audio": "audio/bengali/t-12.mp3",
+   "promptAudio": "audio/bengali/e-12.mp3"
+  },
+  {
+   "id": "s-13",
+   "en": "What does this word mean?",
+   "target": "এই শব্দের মানে কী?",
+   "topic": "learning",
+   "roman": "ei shobder mane ki?",
+   "audio": "audio/bengali/t-13.mp3",
+   "promptAudio": "audio/bengali/e-13.mp3"
+  },
+  {
+   "id": "s-14",
+   "en": "What do you call this in Bengali?",
+   "target": "এটাকে বাংলায় কী বলে?",
+   "topic": "learning",
+   "roman": "eṭake banglay ki bole?",
+   "audio": "audio/bengali/t-14.mp3",
+   "promptAudio": "audio/bengali/e-14.mp3"
+  },
+  {
+   "id": "s-15",
+   "en": "I'm learning Bengali so I can talk with you.",
+   "target": "আপনার সাথে কথা বলার জন্য বাংলা শিখছি।",
+   "topic": "learning",
+   "roman": "apnar shathe kotha bolar jonno bangla shikhchhi.",
+   "audio": "audio/bengali/t-15.mp3",
+   "promptAudio": "audio/bengali/e-15.mp3"
+  },
+  {
+   "id": "s-16",
+   "en": "Sorry, I didn't understand.",
+   "target": "দুঃখিত, বুঝতে পারিনি।",
+   "topic": "learning",
+   "roman": "dukkhito, bujhte parini.",
+   "audio": "audio/bengali/t-16.mp3",
+   "promptAudio": "audio/bengali/e-16.mp3"
+  },
+  {
+   "id": "s-17",
+   "en": "I understand a little Bengali.",
+   "target": "আমি একটু একটু বাংলা বুঝি।",
+   "topic": "learning",
+   "roman": "ami ekṭu ekṭu bangla bujhi.",
+   "audio": "audio/bengali/t-17.mp3",
+   "promptAudio": "audio/bengali/e-17.mp3"
+  },
+  {
+   "id": "s-18",
+   "en": "Please correct me if I say it wrong.",
+   "target": "ভুল বললে একটু শুধরে দেবেন।",
+   "topic": "learning",
+   "roman": "bhul bolle ekṭu shudhre deben.",
+   "audio": "audio/bengali/t-18.mp3",
+   "promptAudio": "audio/bengali/e-18.mp3"
+  },
+  {
+   "id": "s-19",
+   "en": "Could you write it down for me?",
+   "target": "একটু লিখে দেবেন?",
+   "topic": "learning",
+   "roman": "ekṭu likhe deben?",
+   "audio": "audio/bengali/t-19.mp3",
+   "promptAudio": "audio/bengali/e-19.mp3"
+  },
+  {
+   "id": "s-20",
+   "en": "How did you learn English?",
+   "target": "আপনি ইংরেজি কীভাবে শিখেছেন?",
+   "topic": "learning",
+   "roman": "apni ingreji kibhabe shikhechhen?",
+   "ask": true,
+   "audio": "audio/bengali/t-20.mp3",
+   "promptAudio": "audio/bengali/e-20.mp3"
+  },
+  {
+   "id": "s-21",
+   "en": "I'm from America.",
+   "target": "আমি আমেরিকা থেকে এসেছি।",
+   "topic": "about-me",
+   "roman": "ami amerika theke eshechhi.",
+   "audio": "audio/bengali/t-21.mp3",
+   "promptAudio": "audio/bengali/e-21.mp3"
+  },
+  {
+   "id": "s-22",
+   "en": "I live with my family.",
+   "target": "আমি পরিবারের সাথে থাকি।",
+   "topic": "about-me",
+   "roman": "ami poribarer shathe thaki.",
+   "audio": "audio/bengali/t-22.mp3",
+   "promptAudio": "audio/bengali/e-22.mp3"
+  },
+  {
+   "id": "s-23",
+   "en": "I'm thirty years old.",
+   "target": "আমার বয়স ত্রিশ বছর।",
+   "topic": "about-me",
+   "roman": "amar boyosh trish bochhor.",
+   "audio": "audio/bengali/t-23.mp3",
+   "promptAudio": "audio/bengali/e-23.mp3"
+  },
+  {
+   "id": "s-24",
+   "en": "I have one brother and one sister.",
+   "target": "আমার এক ভাই আর এক বোন আছে।",
+   "topic": "about-me",
+   "roman": "amar æk bhai ar æk bon achhe.",
+   "audio": "audio/bengali/t-24.mp3",
+   "promptAudio": "audio/bengali/e-24.mp3"
+  },
+  {
+   "id": "s-25",
+   "en": "Where is your family's hometown?",
+   "target": "আপনার দেশের বাড়ি কোথায়?",
+   "topic": "about-me",
+   "roman": "apnar desher baṛi kothay?",
+   "ask": true,
+   "audio": "audio/bengali/t-25.mp3",
+   "promptAudio": "audio/bengali/e-25.mp3"
+  },
+  {
+   "id": "s-26",
+   "en": "I like cooking.",
+   "target": "আমার রান্না করতে ভালো লাগে।",
+   "topic": "about-me",
+   "roman": "amar ranna korte bhalo lage.",
+   "audio": "audio/bengali/t-26.mp3",
+   "promptAudio": "audio/bengali/e-26.mp3"
+  },
+  {
+   "id": "s-27",
+   "en": "I love listening to music.",
+   "target": "আমি গান শুনতে খুব ভালোবাসি।",
+   "topic": "about-me",
+   "roman": "ami gan shunte khub bhalobashi.",
+   "audio": "audio/bengali/t-27.mp3",
+   "promptAudio": "audio/bengali/e-27.mp3"
+  },
+  {
+   "id": "s-28",
+   "en": "What do you like to do in your free time?",
+   "target": "অবসর সময়ে আপনি কী করতে পছন্দ করেন?",
+   "topic": "about-me",
+   "roman": "oboshor shomoye apni ki korte pochhondo koren?",
+   "ask": true,
+   "audio": "audio/bengali/t-28.mp3",
+   "promptAudio": "audio/bengali/e-28.mp3"
+  },
+  {
+   "id": "s-29",
+   "en": "Do you have children?",
+   "target": "আপনার ছেলেমেয়ে আছে?",
+   "topic": "about-me",
+   "roman": "apnar chhelemeye achhe?",
+   "ask": true,
+   "audio": "audio/bengali/t-29.mp3",
+   "promptAudio": "audio/bengali/e-29.mp3"
+  },
+  {
+   "id": "s-30",
+   "en": "I'm not married yet.",
+   "target": "আমি এখনো বিয়ে করিনি।",
+   "topic": "about-me",
+   "roman": "ami ækhono biye korini.",
+   "audio": "audio/bengali/t-30.mp3",
+   "promptAudio": "audio/bengali/e-30.mp3"
+  },
+  {
+   "id": "s-31",
+   "en": "I'm really hungry.",
+   "target": "আমার খুব খিদে পেয়েছে।",
+   "topic": "food",
+   "roman": "amar khub khide peyechhe.",
+   "audio": "audio/bengali/t-31.mp3",
+   "promptAudio": "audio/bengali/e-31.mp3"
+  },
+  {
+   "id": "s-32",
+   "en": "Could I have some water?",
+   "target": "আমাকে একটু পানি দেবেন?",
+   "topic": "food",
+   "roman": "amake ekṭu pani deben?",
+   "audio": "audio/bengali/t-32.mp3",
+   "promptAudio": "audio/bengali/e-32.mp3"
+  },
+  {
+   "id": "s-33",
+   "en": "The food is really tasty!",
+   "target": "খাবারটা খুব মজা হয়েছে!",
+   "topic": "food",
+   "roman": "khabarṭa khub moja hoyechhe!",
+   "audio": "audio/bengali/t-33.mp3",
+   "promptAudio": "audio/bengali/e-33.mp3"
+  },
+  {
+   "id": "s-34",
+   "en": "Not too spicy, please.",
+   "target": "বেশি ঝাল দেবেন না, প্লিজ।",
+   "topic": "food",
+   "roman": "beshi jhal deben na, pliz.",
+   "audio": "audio/bengali/t-34.mp3",
+   "promptAudio": "audio/bengali/e-34.mp3"
+  },
+  {
+   "id": "s-35",
+   "en": "What's your favorite food?",
+   "target": "আপনার প্রিয় খাবার কী?",
+   "topic": "food",
+   "roman": "apnar priyo khabar ki?",
+   "ask": true,
+   "audio": "audio/bengali/t-35.mp3",
+   "promptAudio": "audio/bengali/e-35.mp3"
+  },
+  {
+   "id": "s-36",
+   "en": "How do you make this?",
+   "target": "এটা কীভাবে রান্না করেন?",
+   "topic": "food",
+   "roman": "eṭa kibhabe ranna koren?",
+   "ask": true,
+   "audio": "audio/bengali/t-36.mp3",
+   "promptAudio": "audio/bengali/e-36.mp3"
+  },
+  {
+   "id": "s-37",
+   "en": "What do you usually eat for breakfast?",
+   "target": "সকালের নাস্তায় সাধারণত কী খান?",
+   "topic": "food",
+   "roman": "shokaler nastay shadharonoto ki khan?",
+   "ask": true,
+   "audio": "audio/bengali/t-37.mp3",
+   "promptAudio": "audio/bengali/e-37.mp3"
+  },
+  {
+   "id": "s-38",
+   "en": "I'll have rice, dal and fish.",
+   "target": "আমি ভাত, ডাল আর মাছ খাব।",
+   "topic": "food",
+   "roman": "ami bhat, ḍal ar machh khabo.",
+   "audio": "audio/bengali/t-38.mp3",
+   "promptAudio": "audio/bengali/e-38.mp3"
+  },
+  {
+   "id": "s-39",
+   "en": "Could I get a cup of tea?",
+   "target": "এক কাপ চা দেবেন?",
+   "topic": "food",
+   "roman": "æk kap cha deben?",
+   "audio": "audio/bengali/t-39.mp3",
+   "promptAudio": "audio/bengali/e-39.mp3"
+  },
+  {
+   "id": "s-40",
+   "en": "I'm full, thank you.",
+   "target": "পেট ভরে গেছে, ধন্যবাদ।",
+   "topic": "food",
+   "roman": "peṭ bhore gechhe, dhonnobad.",
+   "audio": "audio/bengali/t-40.mp3",
+   "promptAudio": "audio/bengali/e-40.mp3"
+  },
+  {
+   "id": "s-41",
+   "en": "Where is the bathroom?",
+   "target": "বাথরুমটা কোথায়?",
+   "topic": "directions",
+   "roman": "bathrumṭa kothay?",
+   "audio": "audio/bengali/t-41.mp3",
+   "promptAudio": "audio/bengali/e-41.mp3"
+  },
+  {
+   "id": "s-42",
+   "en": "How do I get to the station?",
+   "target": "স্টেশনে কীভাবে যাব?",
+   "topic": "directions",
+   "roman": "sṭeshone kibhabe jabo?",
+   "audio": "audio/bengali/t-42.mp3",
+   "promptAudio": "audio/bengali/e-42.mp3"
+  },
+  {
+   "id": "s-43",
+   "en": "Is it far from here?",
+   "target": "এখান থেকে কি অনেক দূর?",
+   "topic": "directions",
+   "roman": "ekhan theke ki onek dur?",
+   "audio": "audio/bengali/t-43.mp3",
+   "promptAudio": "audio/bengali/e-43.mp3"
+  },
+  {
+   "id": "s-44",
+   "en": "Go straight and then turn left.",
+   "target": "সোজা গিয়ে বামে যান।",
+   "topic": "directions",
+   "roman": "shoja giye bame jan.",
+   "audio": "audio/bengali/t-44.mp3",
+   "promptAudio": "audio/bengali/e-44.mp3"
+  },
+  {
+   "id": "s-45",
+   "en": "It will be on your right.",
+   "target": "ডান দিকে পড়বে।",
+   "topic": "directions",
+   "roman": "ḍan dike poṛbe.",
+   "audio": "audio/bengali/t-45.mp3",
+   "promptAudio": "audio/bengali/e-45.mp3"
+  },
+  {
+   "id": "s-46",
+   "en": "I'm lost.",
+   "target": "আমি পথ হারিয়ে ফেলেছি।",
+   "topic": "directions",
+   "roman": "ami poth hariye felechhi.",
+   "audio": "audio/bengali/t-46.mp3",
+   "promptAudio": "audio/bengali/e-46.mp3"
+  },
+  {
+   "id": "s-47",
+   "en": "Could you show me on the map?",
+   "target": "ম্যাপে একটু দেখিয়ে দেবেন?",
+   "topic": "directions",
+   "roman": "mæpe ekṭu dekhiye deben?",
+   "audio": "audio/bengali/t-47.mp3",
+   "promptAudio": "audio/bengali/e-47.mp3"
+  },
+  {
+   "id": "s-48",
+   "en": "How long does it take on foot?",
+   "target": "হেঁটে যেতে কতক্ষণ লাগবে?",
+   "topic": "directions",
+   "roman": "heñṭe jete kotokkhon lagbe?",
+   "audio": "audio/bengali/t-48.mp3",
+   "promptAudio": "audio/bengali/e-48.mp3"
+  },
+  {
+   "id": "s-49",
+   "en": "Which bus goes to the airport?",
+   "target": "কোন বাস এয়ারপোর্টে যায়?",
+   "topic": "directions",
+   "roman": "kon bas eyarporṭe jay?",
+   "audio": "audio/bengali/t-49.mp3",
+   "promptAudio": "audio/bengali/e-49.mp3"
+  },
+  {
+   "id": "s-50",
+   "en": "What's the best way to get there?",
+   "target": "ওখানে যাওয়ার সবচেয়ে ভালো উপায় কী?",
+   "topic": "directions",
+   "roman": "okhane jawar shobcheye bhalo upay ki?",
+   "ask": true,
+   "audio": "audio/bengali/t-50.mp3",
+   "promptAudio": "audio/bengali/e-50.mp3"
+  },
+  {
+   "id": "s-51",
+   "en": "How much is this?",
+   "target": "এটার দাম কত?",
+   "topic": "shopping",
+   "roman": "eṭar dam koto?",
+   "audio": "audio/bengali/t-51.mp3",
+   "promptAudio": "audio/bengali/e-51.mp3"
+  },
+  {
+   "id": "s-52",
+   "en": "That's too expensive.",
+   "target": "দাম অনেক বেশি।",
+   "topic": "shopping",
+   "roman": "dam onek beshi.",
+   "audio": "audio/bengali/t-52.mp3",
+   "promptAudio": "audio/bengali/e-52.mp3"
+  },
+  {
+   "id": "s-53",
+   "en": "Can you go a little lower?",
+   "target": "একটু কম রাখা যায় না?",
+   "topic": "shopping",
+   "roman": "ekṭu kom rakha jay na?",
+   "audio": "audio/bengali/t-53.mp3",
+   "promptAudio": "audio/bengali/e-53.mp3"
+  },
+  {
+   "id": "s-54",
+   "en": "I'm just looking.",
+   "target": "শুধু দেখছি।",
+   "topic": "shopping",
+   "roman": "shudhu dekhchhi.",
+   "audio": "audio/bengali/t-54.mp3",
+   "promptAudio": "audio/bengali/e-54.mp3"
+  },
+  {
+   "id": "s-55",
+   "en": "Do you have a smaller one?",
+   "target": "এর চেয়ে ছোট আছে?",
+   "topic": "shopping",
+   "roman": "er cheye chhoṭo achhe?",
+   "audio": "audio/bengali/t-55.mp3",
+   "promptAudio": "audio/bengali/e-55.mp3"
+  },
+  {
+   "id": "s-56",
+   "en": "I'll take this one.",
+   "target": "আমি এটা নেব।",
+   "topic": "shopping",
+   "roman": "ami eṭa nebo.",
+   "audio": "audio/bengali/t-56.mp3",
+   "promptAudio": "audio/bengali/e-56.mp3"
+  },
+  {
+   "id": "s-57",
+   "en": "Can I pay by card?",
+   "target": "কার্ডে দেওয়া যাবে?",
+   "topic": "shopping",
+   "roman": "karḍe dewa jabe?",
+   "audio": "audio/bengali/t-57.mp3",
+   "promptAudio": "audio/bengali/e-57.mp3"
+  },
+  {
+   "id": "s-58",
+   "en": "Where's a good place to shop around here?",
+   "target": "এখানে কেনাকাটার জন্য ভালো জায়গা কোনটা?",
+   "topic": "shopping",
+   "roman": "ekhane kenakaṭar jonno bhalo jayga konṭa?",
+   "ask": true,
+   "audio": "audio/bengali/t-58.mp3",
+   "promptAudio": "audio/bengali/e-58.mp3"
+  },
+  {
+   "id": "s-59",
+   "en": "Where can I get a SIM card?",
+   "target": "সিম কার্ড কোথায় পাওয়া যাবে?",
+   "topic": "shopping",
+   "roman": "sim karḍ kothay pawa jabe?",
+   "audio": "audio/bengali/t-59.mp3",
+   "promptAudio": "audio/bengali/e-59.mp3"
+  },
+  {
+   "id": "s-60",
+   "en": "What would be a good gift to bring?",
+   "target": "উপহার হিসেবে কী নিয়ে যাওয়া ভালো?",
+   "topic": "shopping",
+   "roman": "upohar hishebe ki niye jawa bhalo?",
+   "ask": true,
+   "audio": "audio/bengali/t-60.mp3",
+   "promptAudio": "audio/bengali/e-60.mp3"
+  },
+  {
+   "id": "s-61",
+   "en": "What time is it?",
+   "target": "কয়টা বাজে?",
+   "topic": "time",
+   "roman": "koyṭa baje?",
+   "audio": "audio/bengali/t-61.mp3",
+   "promptAudio": "audio/bengali/e-61.mp3"
+  },
+  {
+   "id": "s-62",
+   "en": "It's three o'clock.",
+   "target": "এখন তিনটা বাজে।",
+   "topic": "time",
+   "roman": "ækhon tinṭa baje.",
+   "audio": "audio/bengali/t-62.mp3",
+   "promptAudio": "audio/bengali/e-62.mp3"
+  },
+  {
+   "id": "s-63",
+   "en": "What time does it open?",
+   "target": "কয়টায় খোলে?",
+   "topic": "time",
+   "roman": "koyṭay khole?",
+   "audio": "audio/bengali/t-63.mp3",
+   "promptAudio": "audio/bengali/e-63.mp3"
+  },
+  {
+   "id": "s-64",
+   "en": "I'll come tomorrow morning.",
+   "target": "আমি কাল সকালে আসব।",
+   "topic": "time",
+   "roman": "ami kal shokale ashbo.",
+   "audio": "audio/bengali/t-64.mp3",
+   "promptAudio": "audio/bengali/e-64.mp3"
+  },
+  {
+   "id": "s-65",
+   "en": "Sorry I'm late.",
+   "target": "দুঃখিত, দেরি হয়ে গেল।",
+   "topic": "time",
+   "roman": "dukkhito, deri hoye gælo.",
+   "audio": "audio/bengali/t-65.mp3",
+   "promptAudio": "audio/bengali/e-65.mp3"
+  },
+  {
+   "id": "s-66",
+   "en": "Please wait five minutes.",
+   "target": "পাঁচ মিনিট অপেক্ষা করুন, প্লিজ।",
+   "topic": "time",
+   "roman": "pañch miniṭ opekkha korun, pliz.",
+   "audio": "audio/bengali/t-66.mp3",
+   "promptAudio": "audio/bengali/e-66.mp3"
+  },
+  {
+   "id": "s-67",
+   "en": "What day is it today?",
+   "target": "আজ কী বার?",
+   "topic": "time",
+   "roman": "aj ki bar?",
+   "audio": "audio/bengali/t-67.mp3",
+   "promptAudio": "audio/bengali/e-67.mp3"
+  },
+  {
+   "id": "s-68",
+   "en": "When are you free?",
+   "target": "আপনি কখন ফ্রি থাকবেন?",
+   "topic": "time",
+   "roman": "apni kokhon fri thakben?",
+   "audio": "audio/bengali/t-68.mp3",
+   "promptAudio": "audio/bengali/e-68.mp3"
+  },
+  {
+   "id": "s-69",
+   "en": "See you on Friday.",
+   "target": "শুক্রবার দেখা হবে।",
+   "topic": "time",
+   "roman": "shukrobar dækha hobe.",
+   "audio": "audio/bengali/t-69.mp3",
+   "promptAudio": "audio/bengali/e-69.mp3"
+  },
+  {
+   "id": "s-70",
+   "en": "How long have you lived here?",
+   "target": "আপনি কত দিন ধরে এখানে আছেন?",
+   "topic": "time",
+   "roman": "apni koto din dhore ekhane achhen?",
+   "ask": true,
+   "audio": "audio/bengali/t-70.mp3",
+   "promptAudio": "audio/bengali/e-70.mp3"
+  },
+  {
+   "id": "s-71",
+   "en": "What are you doing tomorrow?",
+   "target": "কাল কী করছেন?",
+   "topic": "plans",
+   "roman": "kal ki korchhen?",
+   "ask": true,
+   "audio": "audio/bengali/t-71.mp3",
+   "promptAudio": "audio/bengali/e-71.mp3"
+  },
+  {
+   "id": "s-72",
+   "en": "Let's have tea together.",
+   "target": "চলুন, একসাথে চা খাই।",
+   "topic": "plans",
+   "roman": "cholun, ækshathe cha khai.",
+   "audio": "audio/bengali/t-72.mp3",
+   "promptAudio": "audio/bengali/e-72.mp3"
+  },
+  {
+   "id": "s-73",
+   "en": "I'm free on Saturday.",
+   "target": "শনিবার আমি ফ্রি আছি।",
+   "topic": "plans",
+   "roman": "shonibar ami fri achhi.",
+   "audio": "audio/bengali/t-73.mp3",
+   "promptAudio": "audio/bengali/e-73.mp3"
+  },
+  {
+   "id": "s-74",
+   "en": "Let's meet at six.",
+   "target": "ছয়টায় দেখা করি।",
+   "topic": "plans",
+   "roman": "chhoyṭay dækha kori.",
+   "audio": "audio/bengali/t-74.mp3",
+   "promptAudio": "audio/bengali/e-74.mp3"
+  },
+  {
+   "id": "s-75",
+   "en": "Where should we meet?",
+   "target": "আমরা কোথায় দেখা করব?",
+   "topic": "plans",
+   "roman": "amra kothay dækha korbo?",
+   "audio": "audio/bengali/t-75.mp3",
+   "promptAudio": "audio/bengali/e-75.mp3"
+  },
+  {
+   "id": "s-76",
+   "en": "I'll call you.",
+   "target": "আমি আপনাকে ফোন করব।",
+   "topic": "plans",
+   "roman": "ami apnake fon korbo.",
+   "audio": "audio/bengali/t-76.mp3",
+   "promptAudio": "audio/bengali/e-76.mp3"
+  },
+  {
+   "id": "s-77",
+   "en": "Sorry, I can't come today.",
+   "target": "দুঃখিত, আজ আসতে পারব না।",
+   "topic": "plans",
+   "roman": "dukkhito, aj ashte parbo na.",
+   "audio": "audio/bengali/t-77.mp3",
+   "promptAudio": "audio/bengali/e-77.mp3"
+  },
+  {
+   "id": "s-78",
+   "en": "What do you usually do on your day off?",
+   "target": "ছুটির দিনে সাধারণত কী করেন?",
+   "topic": "plans",
+   "roman": "chhuṭir dine shadharonoto ki koren?",
+   "ask": true,
+   "audio": "audio/bengali/t-78.mp3",
+   "promptAudio": "audio/bengali/e-78.mp3"
+  },
+  {
+   "id": "s-79",
+   "en": "Maybe next week.",
+   "target": "হয়তো সামনের সপ্তাহে।",
+   "topic": "plans",
+   "roman": "hoyto shamner shoptahe.",
+   "audio": "audio/bengali/t-79.mp3",
+   "promptAudio": "audio/bengali/e-79.mp3"
+  },
+  {
+   "id": "s-80",
+   "en": "Okay, see you then!",
+   "target": "ঠিক আছে, তাহলে দেখা হবে!",
+   "topic": "plans",
+   "roman": "ṭhik achhe, tahole dækha hobe!",
+   "audio": "audio/bengali/t-80.mp3",
+   "promptAudio": "audio/bengali/e-80.mp3"
+  },
+  {
+   "id": "s-81",
+   "en": "I'm very happy today.",
+   "target": "আজ আমি খুব খুশি।",
+   "topic": "feelings",
+   "roman": "aj ami khub khushi.",
+   "audio": "audio/bengali/t-81.mp3",
+   "promptAudio": "audio/bengali/e-81.mp3"
+  },
+  {
+   "id": "s-82",
+   "en": "I'm a little tired.",
+   "target": "আমি একটু ক্লান্ত।",
+   "topic": "feelings",
+   "roman": "ami ekṭu klanto.",
+   "audio": "audio/bengali/t-82.mp3",
+   "promptAudio": "audio/bengali/e-82.mp3"
+  },
+  {
+   "id": "s-83",
+   "en": "I'm a little scared.",
+   "target": "আমার একটু ভয় লাগছে।",
+   "topic": "feelings",
+   "roman": "amar ekṭu bhoy lagchhe.",
+   "audio": "audio/bengali/t-83.mp3",
+   "promptAudio": "audio/bengali/e-83.mp3"
+  },
+  {
+   "id": "s-84",
+   "en": "Don't worry.",
+   "target": "চিন্তা করবেন না।",
+   "topic": "feelings",
+   "roman": "chinta korben na.",
+   "audio": "audio/bengali/t-84.mp3",
+   "promptAudio": "audio/bengali/e-84.mp3"
+  },
+  {
+   "id": "s-85",
+   "en": "I really miss my family.",
+   "target": "পরিবারের কথা খুব মনে পড়ছে।",
+   "topic": "feelings",
+   "roman": "poribarer kotha khub mone poṛchhe.",
+   "audio": "audio/bengali/t-85.mp3",
+   "promptAudio": "audio/bengali/e-85.mp3"
+  },
+  {
+   "id": "s-86",
+   "en": "How are you feeling now?",
+   "target": "এখন কেমন লাগছে?",
+   "topic": "feelings",
+   "roman": "ækhon kæmon lagchhe?",
+   "ask": true,
+   "audio": "audio/bengali/t-86.mp3",
+   "promptAudio": "audio/bengali/e-86.mp3"
+  },
+  {
+   "id": "s-87",
+   "en": "I'm not feeling well.",
+   "target": "আমার শরীরটা ভালো লাগছে না।",
+   "topic": "feelings",
+   "roman": "amar shorirṭa bhalo lagchhe na.",
+   "audio": "audio/bengali/t-87.mp3",
+   "promptAudio": "audio/bengali/e-87.mp3"
+  },
+  {
+   "id": "s-88",
+   "en": "That's great news!",
+   "target": "খুব ভালো খবর!",
+   "topic": "feelings",
+   "roman": "khub bhalo khobor!",
+   "audio": "audio/bengali/t-88.mp3",
+   "promptAudio": "audio/bengali/e-88.mp3"
+  },
+  {
+   "id": "s-89",
+   "en": "Why are you upset?",
+   "target": "আপনার মন খারাপ কেন?",
+   "topic": "feelings",
+   "roman": "apnar mon kharap kæno?",
+   "ask": true,
+   "audio": "audio/bengali/t-89.mp3",
+   "promptAudio": "audio/bengali/e-89.mp3"
+  },
+  {
+   "id": "s-90",
+   "en": "I think so too.",
+   "target": "আমারও তাই মনে হয়।",
+   "topic": "feelings",
+   "roman": "amaro tai mone hoy.",
+   "audio": "audio/bengali/t-90.mp3",
+   "promptAudio": "audio/bengali/e-90.mp3"
+  },
+  {
+   "id": "s-91",
+   "en": "What do you do for work?",
+   "target": "আপনি কী কাজ করেন?",
+   "topic": "work",
+   "roman": "apni ki kaj koren?",
+   "ask": true,
+   "audio": "audio/bengali/t-91.mp3",
+   "promptAudio": "audio/bengali/e-91.mp3"
+  },
+  {
+   "id": "s-92",
+   "en": "I work in an office.",
+   "target": "আমি একটা অফিসে কাজ করি।",
+   "topic": "work",
+   "roman": "ami ækṭa ofise kaj kori.",
+   "audio": "audio/bengali/t-92.mp3",
+   "promptAudio": "audio/bengali/e-92.mp3"
+  },
+  {
+   "id": "s-93",
+   "en": "I'm very busy today.",
+   "target": "আজ আমি খুব ব্যস্ত।",
+   "topic": "work",
+   "roman": "aj ami khub bæsto.",
+   "audio": "audio/bengali/t-93.mp3",
+   "promptAudio": "audio/bengali/e-93.mp3"
+  },
+  {
+   "id": "s-94",
+   "en": "How did you get started in this work?",
+   "target": "এই কাজ কীভাবে শুরু করলেন?",
+   "topic": "work",
+   "roman": "ei kaj kibhabe shuru korlen?",
+   "ask": true,
+   "audio": "audio/bengali/t-94.mp3",
+   "promptAudio": "audio/bengali/e-94.mp3"
+  },
+  {
+   "id": "s-95",
+   "en": "How do you like your job?",
+   "target": "আপনার কাজটা কেমন লাগে?",
+   "topic": "work",
+   "roman": "apnar kajṭa kæmon lage?",
+   "ask": true,
+   "audio": "audio/bengali/t-95.mp3",
+   "promptAudio": "audio/bengali/e-95.mp3"
+  },
+  {
+   "id": "s-96",
+   "en": "I have a meeting at ten.",
+   "target": "দশটায় আমার একটা মিটিং আছে।",
+   "topic": "work",
+   "roman": "doshṭay amar ækṭa miṭing achhe.",
+   "audio": "audio/bengali/t-96.mp3",
+   "promptAudio": "audio/bengali/e-96.mp3"
+  },
+  {
+   "id": "s-97",
+   "en": "I work from home.",
+   "target": "আমি বাসা থেকে কাজ করি।",
+   "topic": "work",
+   "roman": "ami basha theke kaj kori.",
+   "audio": "audio/bengali/t-97.mp3",
+   "promptAudio": "audio/bengali/e-97.mp3"
+  },
+  {
+   "id": "s-98",
+   "en": "I have the day off today.",
+   "target": "আজ আমার ছুটি।",
+   "topic": "work",
+   "roman": "aj amar chhuṭi.",
+   "audio": "audio/bengali/t-98.mp3",
+   "promptAudio": "audio/bengali/e-98.mp3"
+  },
+  {
+   "id": "s-99",
+   "en": "I'll send you an email.",
+   "target": "আমি আপনাকে ইমেইল পাঠাব।",
+   "topic": "work",
+   "roman": "ami apnake imeil paṭhabo.",
+   "audio": "audio/bengali/t-99.mp3",
+   "promptAudio": "audio/bengali/e-99.mp3"
+  },
+  {
+   "id": "s-100",
+   "en": "Let's finish this tomorrow.",
+   "target": "চলুন, এটা কাল শেষ করি।",
+   "topic": "work",
+   "roman": "cholun, eṭa kal shesh kori.",
+   "audio": "audio/bengali/t-100.mp3",
+   "promptAudio": "audio/bengali/e-100.mp3"
+  },
+  {
+   "id": "s-101",
+   "en": "I want to go to Cox's Bazar.",
+   "target": "আমি কক্সবাজার যেতে চাই।",
+   "topic": "travel",
+   "roman": "ami koksbajar jete chai.",
+   "audio": "audio/bengali/t-101.mp3",
+   "promptAudio": "audio/bengali/e-101.mp3"
+  },
+  {
+   "id": "s-102",
+   "en": "What places are worth seeing here?",
+   "target": "এখানে ঘোরার মতো কী কী জায়গা আছে?",
+   "topic": "travel",
+   "roman": "ekhane ghorar moto ki ki jayga achhe?",
+   "ask": true,
+   "audio": "audio/bengali/t-102.mp3",
+   "promptAudio": "audio/bengali/e-102.mp3"
+  },
+  {
+   "id": "s-103",
+   "en": "How much is a ticket?",
+   "target": "টিকিটের দাম কত?",
+   "topic": "travel",
+   "roman": "ṭikiṭer dam koto?",
+   "audio": "audio/bengali/t-103.mp3",
+   "promptAudio": "audio/bengali/e-103.mp3"
+  },
+  {
+   "id": "s-104",
+   "en": "One ticket to Dhaka, please.",
+   "target": "ঢাকার একটা টিকিট দিন।",
+   "topic": "travel",
+   "roman": "ḍhakar ækṭa ṭikiṭ din.",
+   "audio": "audio/bengali/t-104.mp3",
+   "promptAudio": "audio/bengali/e-104.mp3"
+  },
+  {
+   "id": "s-105",
+   "en": "When does the train leave?",
+   "target": "ট্রেন কখন ছাড়বে?",
+   "topic": "travel",
+   "roman": "ṭren kokhon chhaṛbe?",
+   "audio": "audio/bengali/t-105.mp3",
+   "promptAudio": "audio/bengali/e-105.mp3"
+  },
+  {
+   "id": "s-106",
+   "en": "Please stop here.",
+   "target": "এখানে থামুন, প্লিজ।",
+   "topic": "travel",
+   "roman": "ekhane thamun, pliz.",
+   "audio": "audio/bengali/t-106.mp3",
+   "promptAudio": "audio/bengali/e-106.mp3"
+  },
+  {
+   "id": "s-107",
+   "en": "I'm staying at a hotel.",
+   "target": "আমি একটা হোটেলে উঠেছি।",
+   "topic": "travel",
+   "roman": "ami ækṭa hoṭele uṭhechhi.",
+   "audio": "audio/bengali/t-107.mp3",
+   "promptAudio": "audio/bengali/e-107.mp3"
+  },
+  {
+   "id": "s-108",
+   "en": "Have you ever been to America?",
+   "target": "আপনি কি কখনো আমেরিকা গেছেন?",
+   "topic": "travel",
+   "roman": "apni ki kokhono amerika gechhen?",
+   "ask": true,
+   "audio": "audio/bengali/t-108.mp3",
+   "promptAudio": "audio/bengali/e-108.mp3"
+  },
+  {
+   "id": "s-109",
+   "en": "This place is very beautiful.",
+   "target": "জায়গাটা খুব সুন্দর।",
+   "topic": "travel",
+   "roman": "jaygaṭa khub shundor.",
+   "audio": "audio/bengali/t-109.mp3",
+   "promptAudio": "audio/bengali/e-109.mp3"
+  },
+  {
+   "id": "s-110",
+   "en": "Is it safe to walk at night?",
+   "target": "রাতে হাঁটা কি নিরাপদ?",
+   "topic": "travel",
+   "roman": "rate hañṭa ki nirapod?",
+   "audio": "audio/bengali/t-110.mp3",
+   "promptAudio": "audio/bengali/e-110.mp3"
+  },
+  {
+   "id": "s-111",
+   "en": "What's new?",
+   "target": "কী খবর?",
+   "topic": "small-talk",
+   "roman": "ki khobor?",
+   "ask": true,
+   "audio": "audio/bengali/t-111.mp3",
+   "promptAudio": "audio/bengali/e-111.mp3"
+  },
+  {
+   "id": "s-112",
+   "en": "What did you do today?",
+   "target": "আজ কী করলে?",
+   "topic": "small-talk",
+   "roman": "aj ki korle?",
+   "ask": true,
+   "audio": "audio/bengali/t-112.mp3",
+   "promptAudio": "audio/bengali/e-112.mp3"
+  },
+  {
+   "id": "s-113",
+   "en": "It's really hot today.",
+   "target": "আজ খুব গরম পড়েছে।",
+   "topic": "small-talk",
+   "roman": "aj khub gorom poṛechhe.",
+   "audio": "audio/bengali/t-113.mp3",
+   "promptAudio": "audio/bengali/e-113.mp3"
+  },
+  {
+   "id": "s-114",
+   "en": "I think it's going to rain.",
+   "target": "মনে হয় বৃষ্টি হবে।",
+   "topic": "small-talk",
+   "roman": "mone hoy brishṭi hobe.",
+   "audio": "audio/bengali/t-114.mp3",
+   "promptAudio": "audio/bengali/e-114.mp3"
+  },
+  {
+   "id": "s-115",
+   "en": "Have you eaten? (literally, eaten rice?)",
+   "target": "ভাত খেয়েছ?",
+   "topic": "small-talk",
+   "roman": "bhat kheyechho?",
+   "audio": "audio/bengali/t-115.mp3",
+   "promptAudio": "audio/bengali/e-115.mp3"
+  },
+  {
+   "id": "s-116",
+   "en": "Do you watch cricket?",
+   "target": "তুমি ক্রিকেট দেখো?",
+   "topic": "small-talk",
+   "roman": "tumi krikeṭ dækho?",
+   "audio": "audio/bengali/t-116.mp3",
+   "promptAudio": "audio/bengali/e-116.mp3"
+  },
+  {
+   "id": "s-117",
+   "en": "Which team do you support?",
+   "target": "তুমি কোন দলকে সাপোর্ট করো?",
+   "topic": "small-talk",
+   "roman": "tumi kon dolke saporṭ koro?",
+   "ask": true,
+   "audio": "audio/bengali/t-117.mp3",
+   "promptAudio": "audio/bengali/e-117.mp3"
+  },
+  {
+   "id": "s-118",
+   "en": "Let's go somewhere this week.",
+   "target": "চলো, এই সপ্তাহে কোথাও ঘুরে আসি।",
+   "topic": "small-talk",
+   "roman": "cholo, ei shoptahe kothao ghure ashi.",
+   "audio": "audio/bengali/t-118.mp3",
+   "promptAudio": "audio/bengali/e-118.mp3"
+  },
+  {
+   "id": "s-119",
+   "en": "That's so funny!",
+   "target": "কী মজার কথা!",
+   "topic": "small-talk",
+   "roman": "ki mojar kotha!",
+   "audio": "audio/bengali/t-119.mp3",
+   "promptAudio": "audio/bengali/e-119.mp3"
+  },
+  {
+   "id": "s-120",
+   "en": "Tell me about your village home.",
+   "target": "তোমার গ্রামের বাড়ির কথা বলো।",
+   "topic": "small-talk",
+   "roman": "tomar gramer baṛir kotha bolo.",
+   "ask": true,
+   "audio": "audio/bengali/t-120.mp3",
+   "promptAudio": "audio/bengali/e-120.mp3"
+  }
+ ]
+}

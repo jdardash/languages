@@ -1,0 +1,501 @@
+rank,word,roman,pos,gloss,example,example_roman,example_en
+1,করে,kore,verb,"does; having done (করা, to do)",সে খুব ভালো রান্না করে।,she khub bhalo ranna kore.,She cooks really well.
+2,আমি,ami,pron,I,আমি বাংলা শিখছি।,ami bangla shikhchhi.,I'm learning Bengali.
+3,হবে,hobe,verb,"will be (হওয়া, to be, become)",কাল বৃষ্টি হবে।,kal brishṭi hobe.,It will rain tomorrow.
+4,না,na,part,"no, not",আমি মাছ খাই না।,ami machh khai na.,I don't eat fish.
+5,যাও,jao,verb,"go (তুমি form) (যাওয়া, to go)",তুমি এখন বাসায় যাও।,tumi ækhon bashay jao.,Go home now.
+6,তুমি,tumi,pron,"you (familiar, to friends)",তুমি কোথায় থাকো?,tumi kothay thako?,Where do you live?
+7,আমার,amar,pron,"my, mine",আমার বাসা কাছেই।,amar basha kachhei.,My place is close by.
+8,বলতে,bolte,verb,"to say, to speak (বলা)",আমি একটু বাংলা বলতে পারি।,ami ekṭu bangla bolte pari.,I can speak a little Bengali.
+9,এটা,eṭa,pron,"this, it (written এটি)",এটা কার ব্যাগ?,eṭa kar bæg?,Whose bag is this?
+10,কি,ki,part,marks a yes-or-no question,আপনি কি চা খাবেন?,apni ki cha khaben?,Would you like some tea?
+11,আছে,achhe,verb,"is, there is; has (আমার আছে, I have)",আমার একটা প্রশ্ন আছে।,amar ækṭa proshno achhe.,I have a question.
+12,দাও,dao,verb,"give (তুমি form) (দেওয়া, to give)",আমাকে পানিটা দাও।,amake paniṭa dao.,Give me the water.
+13,আর,ar,conj,"and; more, any more",চা আর বিস্কুট খাবেন?,cha ar biskuṭ khaben?,Would you like tea and biscuits?
+14,পারে,pare,verb,"can, is able (পারা)",সে খুব ভালো গান গাইতে পারে।,she khub bhalo gan gaite pare.,She can sing very well.
+15,তোমার,tomar,pron,your (familiar),তোমার বাড়ি কোথায়?,tomar baṛi kothay?,Where is your home?
+16,আসো,asho,verb,"come (তুমি form; also এসো) (আসা, to come)",আমাদের বাসায় আসো।,amader bashay asho.,Come over to our place.
+17,দেখতে,dekhte,verb,to see; to look (দেখা),ছবিটা দেখতে খুব সুন্দর।,chhobiṭa dekhte khub shundor.,The picture looks very nice.
+18,একটা,ækṭa,num,"a, one (written একটি)",একটা কলম দেবেন?,ækṭa kolom deben?,Could you give me a pen?
+19,আমরা,amra,pron,we,আমরা কাল আসব।,amra kal ashbo.,We'll come tomorrow.
+20,সে,she,pron,"he, she (familiar)",সে আমার বন্ধু।,she amar bondhu.,He's my friend.
+21,এই,ei,pron,this (before a noun),এই বাসটা কোথায় যায়?,ei basṭa kothay jay?,Where does this bus go?
+22,জন্য,jonno,prep,for; because of,এটা আপনার জন্য।,eṭa apnar jonno.,This is for you.
+23,আমাদের,amader,pron,our; us,আমাদের বাসা ঢাকায়।,amader basha ḍhakay.,Our home is in Dhaka.
+24,আমাকে,amake,pron,"me, to me",আমাকে একটু সাহায্য করবেন?,amake ekṭu shahajjo korben?,Could you help me a little?
+25,কিছু,kichhu,pron,"some, something (কিছুই না, nothing)",আপনি কিছু খাবেন?,apni kichhu khaben?,Will you have something to eat?
+26,জানি,jani,verb,"I know (জানা, to know)",আমি জানি না।,ami jani na.,I don't know.
+27,ঠিক,ṭhik,adj,"right, correct; ঠিক আছে, okay","ঠিক আছে, চলো যাই।","ṭhik achhe, cholo jai.","Okay, let's go."
+28,কিন্তু,kintu,conj,but,"চেষ্টা করেছি, কিন্তু পারিনি।","cheshṭa korechhi, kintu parini.","I tried, but I couldn't."
+29,আপনি,apni,pron,you (polite),আপনি কোথা থেকে এসেছেন?,apni kotha theke eshechhen?,Where have you come from?
+30,চাই,chai,verb,"I want (চাওয়া, to want)",আমি এক কাপ চা চাই।,ami æk kap cha chai.,I'd like a cup of tea.
+31,তো,to,part,"so, then; softens a request",চলো তো দেখি।,cholo to dekhi.,"Come on, let's see."
+32,ছিল,chhilo,verb,"was, were (past of আছে)",কাল খুব গরম ছিল।,kal khub gorom chhilo.,It was very hot yesterday.
+33,থেকে,theke,prep,from; since,অফিস থেকে কখন ফিরবেন?,ofis theke kokhon firben?,When will you be back from the office?
+34,এখানে,ekhane,adv,"here (এখান থেকে, from here)",আপনি এখানে বসুন।,apni ekhane boshun.,Please sit here.
+35,পেয়েছি,peyechhi,verb,"I got, I found (পাওয়া, to get)",আমি চাবিটা পেয়েছি।,ami chabiṭa peyechhi.,I found the key.
+36,যে,je,conj,"that; who, which",আমি জানি যে সে আসবে।,ami jani je she ashbe.,I know that he'll come.
+37,থাকে,thake,verb,"stays, lives (থাকা)",আমার ভাই ঢাকায় থাকে।,amar bhai ḍhakay thake.,My brother lives in Dhaka.
+38,তার,tar,pron,"his, her (familiar)",তার নাম কী?,tar nam ki?,What's his name?
+39,সাথে,shathe,prep,with (Kolkata often সঙ্গে),আমার সাথে চলো।,amar shathe cholo.,Come with me.
+40,ভালো,bhalo,adj,"good, well (also spelled ভাল)",আমি ভালো আছি।,ami bhalo achhi.,I'm doing well.
+41,তোমাকে,tomake,pron,"you (object, familiar)",তোমাকে অনেক ধন্যবাদ।,tomake onek dhonnobad.,Thank you so much.
+42,কথা,kotha,noun,"word, talk (কথা বলা, to talk)",তোমার সাথে কথা আছে।,tomar shathe kotha achhe.,I need to talk to you.
+43,হ্যাঁ,hæñ,interj,yes,"হ্যাঁ, আমি রাজি।","hæñ, ami raji.","Yes, I agree."
+44,কোন,kon,pron,which,কোন বাসটা ভালো?,kon basṭa bhalo?,Which bus is better?
+45,এখন,ækhon,adv,now,এখন কয়টা বাজে?,ækhon koyṭa baje?,What time is it now?
+46,মনে,mone,noun,"in mind (মনে হয়, I think)",আপনার নাম মনে আছে।,apnar nam mone achhe.,I remember your name.
+47,চলে,chole,verb,"moves; চলে যাওয়া, to leave (চলা)",সে কাল চলে যাবে।,she kal chole jabe.,She's leaving tomorrow.
+48,নাও,nao,verb,"take (তুমি form) (নেওয়া, to take)","এই নাও, তোমার চা।","ei nao, tomar cha.","Here you go, your tea."
+49,কী,ki,pron,what,আপনি কী খাবেন?,apni ki khaben?,What will you have?
+50,নেই,nei,verb,"is not, has no (Dhaka also নাই)",আমার কাছে টাকা নেই।,amar kachhe ṭaka nei.,I don't have any money on me.
+51,যদি,jodi,conj,if,"যদি সময় পাই, আসব।","jodi shomoy pai, ashbo.","If I get time, I'll come."
+52,এবং,ebong,conj,and (more formal than আর),আমি এবং আমার বোন যাব।,ami ebong amar bon jabo.,My sister and I will go.
+53,নিয়ে,niye,prep,"about; with, taking (নেওয়া)",কী নিয়ে কথা বলছ?,ki niye kotha bolchho?,What are you talking about?
+54,আপনার,apnar,pron,your (polite),আপনার ফোন নাম্বারটা কত?,apnar fon nambarṭa koto?,What's your phone number?
+55,কেন,kæno,adv,why,তুমি কেন হাসছ?,tumi kæno hashchho?,Why are you laughing?
+56,কাজ,kaj,noun,"work, job, task",আজ অনেক কাজ আছে।,aj onek kaj achhe.,There's a lot of work today.
+57,তাহলে,tahole,conj,"then, in that case",তাহলে কাল দেখা হবে।,tahole kal dækha hobe.,"See you tomorrow, then."
+58,তাকে,take,pron,"him, her (familiar)",তাকে একটা ফোন করো।,take ækṭa fon koro.,Give him a call.
+59,তারা,tara,pron,they,তারা খুব ভালো মানুষ।,tara khub bhalo manush.,They're very good people.
+60,অনেক,onek,adj,"a lot, many, very","অনেক ধন্যবাদ, ভাই।","onek dhonnobad, bhai.","Thanks a lot, brother."
+61,মতো,moto,prep,"like, similar to (also spelled মত)",তুমি তোমার বাবার মতো।,tumi tomar babar moto.,You're like your father.
+62,সব,shob,adj,"all, everything",সব ঠিক আছে?,shob ṭhik achhe?,Is everything okay?
+63,রাখো,rakho,verb,"keep, put (তুমি form) (রাখা)",ব্যাগটা এখানে রাখো।,bægṭa ekhane rakho.,Put the bag here.
+64,শুধু,shudhu,adv,"only, just",আমি শুধু চা খাব।,ami shudhu cha khabo.,I'll just have tea.
+65,কাছে,kachhe,prep,"near; with, to (a person)",দোকানটা খুব কাছে।,dokanṭa khub kachhe.,The shop is very close.
+66,তাই,tai,conj,"so, that's why","বৃষ্টি হচ্ছিল, তাই যাইনি।","brishṭi hocchhilo, tai jaini.","It was raining, so I didn't go."
+67,এক,æk,num,one,এক মিনিট দাঁড়ান।,æk miniṭ dañṛan.,Wait one minute.
+68,এর,er,pron,"of this, its; his, her (এ)",এর দাম কত?,er dam koto?,How much is this one?
+69,তাদের,tader,pron,their; them,তাদের বাড়ি অনেক বড়।,tader baṛi onek boṛo.,Their house is very big.
+70,ও,o,pron,"he, she (near); also, and (in writing)",ও আমার ছোট বোন।,o amar chhoṭo bon.,She's my younger sister.
+71,মারা,mara,verb,"hit; মারা যাওয়া, to pass away",উনার বাবা গত বছর মারা গেছেন।,unar baba goto bochhor mara gechhen.,Her father passed away last year.
+72,নয়,noy,verb,"is not (নই, I am not)",এটা আমার ব্যাগ নয়।,eṭa amar bæg noy.,This isn't my bag.
+73,শুনতে,shunte,verb,"to hear, to listen (শোনা)",আপনার কথা শুনতে পাচ্ছি না।,apnar kotha shunte pacchhi na.,I can't hear you.
+74,লাগবে,lagbe,verb,will be needed; will take (লাগা),কত টাকা লাগবে?,koto ṭaka lagbe?,How much money will it take?
+75,কে,ke,pron,who,দরজায় কে এসেছে?,dorjay ke eshechhe?,Who's at the door?
+76,সময়,shomoy,noun,time,আমার এখন সময় নেই।,amar ækhon shomoy nei.,I don't have time now.
+77,একজন,ækjon,num,"one person, someone",একজন ডাক্তার ডাকুন।,ækjon ḍaktar ḍakun.,Call a doctor.
+78,স্যার,sær,noun,"sir (to teachers, officials)","স্যার, একটা প্রশ্ন ছিল।","sær, ækṭa proshno chhilo.","Sir, I had a question."
+79,বাবা,baba,noun,"father, dad (also আব্বু in Bangladesh)",আমার বাবা শিক্ষক।,amar baba shikkhok.,My father is a teacher.
+80,আগে,age,adv,"before, earlier, first",আগে খেয়ে নাও।,age kheye nao.,Eat first.
+81,ওই,oi,pron,that (over there; also spelled ঐ),ওই বাড়িটা কার?,oi baṛiṭa kar?,Whose house is that?
+82,কোথায়,kothay,adv,where,তুমি এখন কোথায়?,tumi ækhon kothay?,Where are you now?
+83,বুঝতে,bujhte,verb,to understand (বোঝা),আমি বুঝতে পারছি।,ami bujhte parchhi.,I understand.
+84,ফেলে,fele,verb,"dropping, leaving behind (ফেলা)",ফোনটা বাসায় ফেলে এসেছি।,fonṭa bashay fele eshechhi.,I left my phone at home.
+85,দিয়ে,diye,prep,"with, by means of (দেওয়া)",আমরা হাত দিয়ে ভাত খাই।,amra hat diye bhat khai.,We eat rice with our hands.
+86,যা,ja,pron,"what, whatever",যা খুশি নাও।,ja khushi nao.,Take whatever you like.
+87,ধরে,dhore,verb,holding; for (a length of time) (ধরা),দুই বছর ধরে বাংলা শিখছি।,dui bochhor dhore bangla shikhchhi.,I've been learning Bengali for two years.
+88,কেউ,keu,pron,"someone; with না, no one",কেউ কি ইংরেজি জানেন?,keu ki ingreji janen?,Does anyone speak English?
+89,খুব,khub,adv,very,খুব ভালো লাগলো।,khub bhalo laglo.,I really enjoyed it.
+90,সেটা,sheṭa,pron,"that, it",সেটা কোথায় পাওয়া যায়?,sheṭa kothay pawa jay?,Where can you get that?
+91,শেষ,shesh,noun,"end; finished (শেষ করা, to finish)",তোমার কাজ কি শেষ?,tomar kaj ki shesh?,Is your work done?
+92,মানুষ,manush,noun,"person, people",এখানকার মানুষ খুব ভালো।,ekhankar manush khub bhalo.,People here are very nice.
+93,উনি,uni,pron,"he, she (polite; written তিনি)",উনি আমার শিক্ষক।,uni amar shikkhok.,She's my teacher.
+94,ওহ,oh,interj,oh,"ওহ, এখন বুঝেছি।","oh, ækhon bujhechhi.","Oh, now I get it."
+95,কারণ,karon,conj,because; reason,"আসিনি, কারণ অসুস্থ ছিলাম।","ashini, karon oshustho chhilam.",I didn't come because I was sick.
+96,ধন্যবাদ,dhonnobad,interj,thank you,আপনাকে অনেক ধন্যবাদ।,apnake onek dhonnobad.,Thank you very much.
+97,উপর,upor,prep,"on, above (উপরে, upstairs; also ওপর)",বইটা টেবিলের উপর রাখো।,boiṭa ṭebiler upor rakho.,Put the book on the table.
+98,যখন,jokhon,conj,when (not a question),"যখন ছোট ছিলাম, গ্রামে থাকতাম।","jokhon chhoṭo chhilam, grame thaktam.","When I was little, I lived in a village."
+99,কীভাবে,kibhabe,adv,how (also spelled কিভাবে),এটা কীভাবে খেতে হয়?,eṭa kibhabe khete hoy?,How do you eat this?
+100,নাম,nam,noun,name,এই খাবারের নাম কী?,ei khabarer nam ki?,What's this dish called?
+101,ব্যাপারে,bæpare,prep,"about, regarding (ব্যাপার, matter)",এই ব্যাপারে পরে কথা বলি।,ei bæpare pore kotha boli.,Let's talk about this later.
+102,তুই,tui,pron,"you (very familiar: close friends, kids)",তুই কোথায় যাচ্ছিস?,tui kothay jacchhish?,Where are you off to?
+103,ওকে,oke,pron,"him, her (ও); also ""okay""",ওকে বলো আমি আসছি।,oke bolo ami ashchhi.,Tell her I'm coming.
+104,ফিরে,fire,verb,"returning (ফেরা; ফিরে আসা, to come back)",আমি সাতটায় ফিরে আসব।,ami shatṭay fire ashbo.,I'll be back at seven.
+105,পড়ে,poṛe,verb,"reads; falls (পড়া, to read; to fall)",সে রোজ খবরের কাগজ পড়ে।,she roj khoborer kagoj poṛe.,He reads the newspaper every day.
+106,লোক,lok,noun,"person, people",দোকানে অনেক লোক।,dokane onek lok.,There are a lot of people in the shop.
+107,মেয়ে,meye,noun,girl; daughter,উনার একটা ছোট মেয়ে আছে।,unar ækṭa chhoṭo meye achhe.,She has a little daughter.
+108,আবার,abar,adv,again,আবার আসবেন কিন্তু!,abar ashben kintu!,Do come again!
+109,কখনো,kokhono,adv,"ever; with না, never (also কখনও)",আমি কখনো ঢাকা যাইনি।,ami kokhono ḍhaka jaini.,I've never been to Dhaka.
+110,একটু,ekṭu,adv,"a little, a bit",একটু অপেক্ষা করুন।,ekṭu opekkha korun.,Please wait a moment.
+111,মা,ma,noun,mother (also আম্মু in Bangladesh),মা রান্না করছেন।,ma ranna korchhen.,Mom is cooking.
+112,আসলে,ashole,adv,"actually, in fact",আসলে আমি ভুলে গেছি।,ashole ami bhule gechhi.,"Actually, I forgot."
+113,সবাই,shobai,pron,everyone,সবাই কেমন আছে?,shobai kæmon achhe?,How is everyone?
+114,খুঁজে,khuñje,verb,"searching; খুঁজে পাওয়া, to find (খোঁজা)",চাবিটা খুঁজে পাচ্ছি না।,chabiṭa khuñje pacchhi na.,I can't find the key.
+115,মধ্যে,moddhe,prep,"in, inside, within, among",এক ঘণ্টার মধ্যে আসছি।,æk ghonṭar moddhe ashchhi.,I'll be there within an hour.
+116,দিন,din,noun,day,আজ খুব সুন্দর দিন।,aj khub shundor din.,It's a beautiful day today.
+117,বের,ber,adv,"out; বের হওয়া, to go out",আমি এখন বের হচ্ছি।,ami ækhon ber hocchhi.,I'm heading out now.
+118,ভেবেছিলাম,bhebechhilam,verb,"I thought (ভাবা, to think)",ভেবেছিলাম তুমি আসবে না।,bhebechhilam tumi ashbe na.,I thought you wouldn't come.
+119,হাত,hat,noun,"hand, arm",হাত ধুয়ে খেতে বসো।,hat dhuye khete bosho.,Wash your hands and sit down to eat.
+120,সাহায্য,shahajjo,noun,"help (সাহায্য করা, to help)",আমার একটু সাহায্য লাগবে।,amar ekṭu shahajjo lagbe.,I need a little help.
+121,ওটা,oṭa,pron,that (one over there),ওটা আমার গাড়ি।,oṭa amar gaṛi.,That's my car.
+122,বেশি,beshi,adv,"more, too much",আজ একটু বেশি ঠান্ডা।,aj ekṭu beshi ṭhanḍa.,It's a bit colder today.
+123,ওর,or,pron,"his, her (ও)",ওর বাসা কাছেই।,or basha kachhei.,Her place is nearby.
+124,নাকি,naki,part,or; is it true that,চা খাবে নাকি কফি?,cha khabe naki kofi?,Tea or coffee?
+125,আজ,aj,adv,today (also আজকে),আজ আমার জন্মদিন।,aj amar jonmodin.,Today is my birthday.
+126,বছর,bochhor,noun,year,আমি এখানে তিন বছর ধরে আছি।,ami ekhane tin bochhor dhore achhi.,I've been here for three years.
+127,তোমরা,tomra,pron,you all (familiar),তোমরা কোথায় যাচ্ছ?,tomra kothay jacchho?,Where are you all going?
+128,এখনো,ækhono,adv,"still, yet (also এখনও)",সে এখনো ঘুমাচ্ছে।,she ækhono ghumacchhe.,He's still sleeping.
+129,খেতে,khete,verb,to eat; to drink (খাওয়া),"চলো, খেতে যাই।","cholo, khete jai.",Let's go eat.
+130,দাঁড়াও,dañṛao,verb,"wait!, stand (তুমি form) (দাঁড়ানো)","একটু দাঁড়াও, আসছি।","ekṭu dañṛao, ashchhi.","Wait a second, I'm coming."
+131,সত্যি,shotti,adj,true; really,আমি সত্যি বলছি।,ami shotti bolchhi.,I'm telling the truth.
+132,আচ্ছা,acchha,interj,"okay, I see; by the way","আচ্ছা, পরে কথা হবে।","acchha, pore kotha hobe.","Okay, talk to you later."
+133,এসব,eshob,pron,"these things, all this",এসব কোথায় পেলে?,eshob kothay pele?,Where did you get all this?
+134,আপনাকে,apnake,pron,"you (object, polite)",আপনাকে কোথায় যেন দেখেছি।,apnake kothay jæno dekhechhi.,I feel like I've seen you somewhere.
+135,আরো,aro,adv,"more, even more (also আরও)",আরো একটু ভাত নিন।,aro ekṭu bhat nin.,Have a little more rice.
+136,বসে,boshe,verb,"sitting (বসা, to sit)",আমি বাসে বসে আছি।,ami base boshe achhi.,I'm sitting on the bus.
+137,জীবন,jibon,noun,life,জীবন খুব ছোট।,jibon khub chhoṭo.,Life is very short.
+138,তা,ta,pron,"that, it",তা তো জানি।,ta to jani.,"Well, I know that."
+139,ছেড়ে,chheṛe,verb,"leaving, letting go (ছাড়া, to leave)",সে চাকরি ছেড়ে দিয়েছে।,she chakri chheṛe diyechhe.,She quit her job.
+140,ছেলে,chhele,noun,boy; son,আমার ছেলে স্কুলে যায়।,amar chhele skule jay.,My son goes to school.
+141,দিকে,dike,prep,toward; side (দিক),বাম দিকে যান।,bam dike jan.,Go to the left.
+142,দরকার,dorkar,noun,need; necessary,আমার একটা ছাতা দরকার।,amar ækṭa chhata dorkar.,I need an umbrella.
+143,বিশ্বাস,bisshash,noun,"belief, trust (বিশ্বাস করা, to believe)",আমি তোমাকে বিশ্বাস করি।,ami tomake bisshash kori.,I trust you.
+144,থামো,thamo,verb,stop! (তুমি form) (থামা),"থামো, আমার কথা শোনো।","thamo, amar kotha shono.","Stop, listen to me."
+145,সেই,shei,pron,that (one mentioned); the same,সেই দোকানটা এখনো আছে?,shei dokanṭa ækhono achhe?,Is that shop still there?
+146,শুরু,shuru,noun,"start (শুরু করা, to begin)",ক্লাস কখন শুরু হবে?,klas kokhon shuru hobe?,When does class start?
+147,দুঃখিত,dukkhito,adj,sorry,"দুঃখিত, আমি দেরি করে ফেলেছি।","dukkhito, ami deri kore felechhi.","Sorry, I'm late."
+148,মানে,mane,noun,meaning; I mean,এর মানে কী?,er mane ki?,What does this mean?
+149,তোর,tor,pron,your (তুই form),তোর ফোন বাজছে।,tor fon bajchhe.,Your phone is ringing.
+150,টাকা,ṭaka,noun,taka (currency); money,এটার দাম একশো টাকা।,eṭar dam æksho ṭaka.,This costs a hundred taka.
+151,কোনো,kono,adj,"any; with না, no (also কোনও)",কোনো সমস্যা নেই।,kono shomossha nei.,No problem.
+152,তোমাদের,tomader,pron,your; you (familiar plural),তোমাদের বাসা কোথায়?,tomader basha kothay?,Where's your place?
+153,দুই,dui,num,"two (also দু, দুটো)",আমার দুই ভাই।,amar dui bhai.,I have two brothers.
+154,বন্ধু,bondhu,noun,friend,ও আমার ছোটবেলার বন্ধু।,o amar chhoṭobelar bondhu.,He's my childhood friend.
+155,বড়,boṛo,adj,big; older,আমার বড় ভাই ডাক্তার।,amar boṛo bhai ḍaktar.,My older brother is a doctor.
+156,বন্ধ,bondho,adj,"closed, shut, off",দোকান কি বন্ধ?,dokan ki bondho?,Is the shop closed?
+157,পরে,pore,adv,"later, after",পরে কথা বলি।,pore kotha boli.,Let's talk later.
+158,উচিত,uchit,adj,"should, proper",তোমার একটু বিশ্রাম নেওয়া উচিত।,tomar ekṭu bishram newa uchit.,You should get some rest.
+159,এমন,æmon,adj,"such, like this",এমন সুন্দর জায়গা আগে দেখিনি।,æmon shundor jayga age dekhini.,I've never seen such a beautiful place.
+160,সমস্যা,shomossha,noun,problem,কোনো সমস্যা হলে বলবেন।,kono shomossha hole bolben.,Let me know if there's any problem.
+161,অবশ্যই,obosshoi,adv,"of course, certainly","হ্যাঁ, অবশ্যই আসব।","hæñ, obosshoi ashbo.","Yes, of course I'll come."
+162,সেখানে,shekhane,adv,there (a place already mentioned),সেখানে কীভাবে যাব?,shekhane kibhabe jabo?,How do I get there?
+163,নিজের,nijer,pron,one's own,এটা আমার নিজের গাড়ি।,eṭa amar nijer gaṛi.,This is my own car.
+164,জায়গা,jayga,noun,"place, space",এখানে বসার জায়গা আছে?,ekhane boshar jayga achhe?,Is there room to sit here?
+165,বেঁচে,beñche,verb,"alive; বেঁচে থাকা, to live (বাঁচা)",আমার দাদি এখনো বেঁচে আছেন।,amar dadi ækhono beñche achhen.,My grandmother is still alive.
+166,ভিতরে,bhitore,adv,inside (also ভেতরে),ভিতরে এসে বসুন।,bhitore eshe boshun.,Come in and sit down.
+167,এত,æto,adv,"so, so much",এত দাম কেন?,æto dam kæno?,Why is it so expensive?
+168,হয়তো,hoyto,adv,"maybe, perhaps",হয়তো কাল আসব।,hoyto kal ashbo.,Maybe I'll come tomorrow.
+169,ওখানে,okhane,adv,there,ওখানে কে আছে?,okhane ke achhe?,Who's there?
+170,চেষ্টা,cheshṭa,noun,"try, effort (চেষ্টা করা, to try)",আমি চেষ্টা করব।,ami cheshṭa korbo.,I'll try.
+171,তারপর,tarpor,adv,"then, after that",তারপর কী হলো?,tarpor ki holo?,Then what happened?
+172,দেখাতে,dækhate,verb,to show (দেখানো),তোমাকে একটা জিনিস দেখাতে চাই।,tomake ækṭa jinish dækhate chai.,I want to show you something.
+173,প্লিজ,pliz,interj,please (English loan; also দয়া করে),"প্লিজ, একটু আস্তে বলুন।","pliz, ekṭu aste bolun.",Please speak a little slower.
+174,বাড়ি,baṛi,noun,"house, home; hometown",আমি বাড়ি যাচ্ছি।,ami baṛi jacchhi.,I'm going home.
+175,ভাই,bhai,noun,brother; friendly address to a man,"ভাই, একটু সরে বসবেন?","bhai, ekṭu shore boshben?","Brother, could you move over a bit?"
+176,জিনিস,jinish,noun,thing,এই জিনিসটা কী?,ei jinishṭa ki?,What is this thing?
+177,অন্য,onno,adj,"other, another",অন্য একটা দেখান।,onno ækṭa dækhan.,Show me another one.
+178,খারাপ,kharap,adj,"bad; মন খারাপ, sad",আজ আবহাওয়া খারাপ।,aj abohawa kharap.,The weather is bad today.
+179,তখন,tokhon,adv,"then, at that time",তখন আমি ছোট ছিলাম।,tokhon ami chhoṭo chhilam.,I was little then.
+180,ভয়,bhoy,noun,"fear (ভয় পাওয়া, to be afraid)",আমি কুকুরকে ভয় পাই।,ami kukurke bhoy pai.,I'm afraid of dogs.
+181,কেমন,kæmon,adv,"how, what kind of",খাবার কেমন লাগলো?,khabar kæmon laglo?,How did you like the food?
+182,উঠে,uṭhe,verb,"getting up, rising (ওঠা)",সে উঠে চলে গেল।,she uṭhe chole gælo.,He got up and left.
+183,বাচ্চা,baccha,noun,"child, kid; baby",বাচ্চাটা খুব মিষ্টি।,bacchaṭa khub mishṭi.,The kid is so sweet.
+184,পছন্দ,pochhondo,noun,"liking, choice (পছন্দ করা, to like)",তোমার কোন রং পছন্দ?,tomar kon rong pochhondo?,What color do you like?
+185,ফোন,fon,noun,"phone; call (ফোন করা, to call)",আমি পরে ফোন করব।,ami pore fon korbo.,I'll call later.
+186,আনতে,ante,verb,to bring (আনা),দোকান থেকে দুধ আনতে হবে।,dokan theke dudh ante hobe.,I need to get milk from the shop.
+187,পর,por,prep,"after (পরে, later)",খাওয়ার পর একটু হাঁটি।,khawar por ekṭu hañṭi.,Let's walk a little after eating.
+188,সুন্দর,shundor,adj,"beautiful, nice",তোমার শাড়িটা খুব সুন্দর।,tomar shaṛiṭa khub shundor.,Your sari is very pretty.
+189,মাথা,matha,noun,head,আমার মাথা ব্যথা করছে।,amar matha bætha korchhe.,I have a headache.
+190,সবকিছু,shobkichhu,pron,everything,সবকিছু ঠিক আছে।,shobkichhu ṭhik achhe.,Everything is fine.
+191,গাড়ি,gaṛi,noun,"car, vehicle",গাড়িটা কোথায় রেখেছ?,gaṛiṭa kothay rekhechho?,Where did you park the car?
+192,ভুল,bhul,noun,mistake; wrong,আমার ভুল হয়ে গেছে।,amar bhul hoye gechhe.,I made a mistake.
+193,পর্যন্ত,porjonto,prep,"until, up to",রাত দশটা পর্যন্ত খোলা।,rat doshṭa porjonto khola.,It's open until ten at night.
+194,নতুন,notun,adj,new,এটা কি নতুন ফোন?,eṭa ki notun fon?,Is that a new phone?
+195,রাতে,rate,adv,"at night (রাত, night)",রাতে কী খাবে?,rate ki khabe?,What will you eat tonight?
+196,ওরা,ora,pron,they (familiar),ওরা কখন আসবে?,ora kokhon ashbe?,When will they come?
+197,ভালোবাসি,bhalobashi,verb,"I love (ভালোবাসা, to love; love)",আমি বাংলা গান ভালোবাসি।,ami bangla gan bhalobashi.,I love Bengali songs.
+198,বাইরে,baire,adv,outside; abroad,বাইরে খুব গরম।,baire khub gorom.,It's very hot outside.
+199,যেন,jæno,conj,as if; so that,মনে হচ্ছে যেন বৃষ্টি হবে।,mone hocchhe jæno brishṭi hobe.,It feels like it's going to rain.
+200,সামনে,shamne,adv,"in front, ahead (সামনের, next)",বাসাটা মসজিদের সামনে।,bashaṭa moshjider shamne.,The house is in front of the mosque.
+201,পিছনে,pichhone,adv,behind (also পেছনে),দোকানটা স্কুলের পিছনে।,dokanṭa skuler pichhone.,The shop is behind the school.
+202,কত,koto,adv,"how much, how many",রিকশা ভাড়া কত হবে?,riksha bhaṛa koto hobe?,How much will the rickshaw fare be?
+203,ছোট,chhoṭo,adj,small; younger,আমার ছোট বোন কলেজে পড়ে।,amar chhoṭo bon koleje poṛe.,My younger sister is in college.
+204,আরে,are,interj,"hey!, oh! (surprise)","আরে, তুমি এখানে!","are, tumi ekhane!","Hey, you're here!"
+205,খুলে,khule,verb,opening; taking off (খোলা),জুতা খুলে ভিতরে আসুন।,juta khule bhitore ashun.,Take off your shoes and come in.
+206,অপেক্ষা,opekkha,noun,"waiting (অপেক্ষা করা, to wait)",আমি তোমার জন্য অপেক্ষা করছি।,ami tomar jonno opekkha korchhi.,I'm waiting for you.
+207,ওদের,oder,pron,their; them (familiar),ওদের বাসায় দাওয়াত আছে।,oder bashay dawat achhe.,We're invited to their place.
+208,তৈরি,toiri,adj,"ready; made (তৈরি করা, to make)","খাবার তৈরি, চলো খাই।","khabar toiri, cholo khai.","Food's ready, let's eat."
+209,সবসময়,shobshomoy,adv,always,সে সবসময় দেরি করে।,she shobshomoy deri kore.,She's always late.
+210,চোখ,chokh,noun,eye,ওর চোখ দুটো খুব সুন্দর।,or chokh duṭo khub shundor.,Her eyes are very beautiful.
+211,নিচে,niche,adv,"below, downstairs",আমি নিচে অপেক্ষা করছি।,ami niche opekkha korchhi.,I'm waiting downstairs.
+212,চিন্তা,chinta,noun,"worry, thought (চিন্তা করা, to worry)",চিন্তা কোরো না।,chinta koro na.,Don't worry.
+213,সম্পর্কে,shomporke,prep,"about, concerning",বাংলাদেশ সম্পর্কে কিছু বলুন।,bangladesh shomporke kichhu bolun.,Tell me something about Bangladesh.
+214,মরে,more,verb,"dying (মরা, to die)",খিদেয় মরে যাচ্ছি!,khideye more jacchhi!,I'm starving!
+215,মজা,moja,noun,fun; tasty (in Bangladesh),কাল খুব মজা হয়েছে।,kal khub moja hoyechhe.,We had a lot of fun yesterday.
+216,বানিয়ে,baniye,verb,"making (বানানো, to make)",তোমার জন্য চা বানিয়ে আনি।,tomar jonno cha baniye ani.,Let me make you some tea.
+217,যেটা,jeṭa,pron,"which one, the one that","যেটা ভালো লাগে, নাও।","jeṭa bhalo lage, nao.",Take the one you like.
+218,খুবই,khubi,adv,"really, extremely",খাবারটা খুবই ভালো ছিল।,khabarṭa khubi bhalo chhilo.,The food was really good.
+219,হ্যালো,hælo,interj,hello (mostly on the phone),"হ্যালো, কে বলছেন?","hælo, ke bolchhen?","Hello, who's calling?"
+220,মিনিট,miniṭ,noun,minute,আর পাঁচ মিনিট লাগবে।,ar pañch miniṭ lagbe.,It'll take five more minutes.
+221,দূরে,dure,adv,"far, far away (দূর)",স্টেশন কি অনেক দূরে?,sṭeshon ki onek dure?,Is the station very far?
+222,এগুলো,egulo,pron,these,এগুলো কত করে?,egulo koto kore?,How much are these each?
+223,চেয়ে,cheye,prep,than,আজ কালকের চেয়ে ঠান্ডা।,aj kalker cheye ṭhanḍa.,Today is colder than yesterday.
+224,ছাড়া,chhaṛa,prep,"without, except",চিনি ছাড়া চা দেবেন।,chini chhaṛa cha deben.,"Tea without sugar, please."
+225,উনার,unar,pron,"his, her (polite; written তাঁর, Kolkata ওঁর)",উনার বাসা কোথায়?,unar basha kothay?,Where does he live?
+226,সরে,shore,verb,moving aside (সরা),একটু সরে দাঁড়ান।,ekṭu shore dañṛan.,Please step aside a little.
+227,নিশ্চিত,nishchito,adj,"sure, certain",তুমি কি নিশ্চিত?,tumi ki nishchito?,Are you sure?
+228,হলে,hole,conj,if (it is); when,সময় হলে ফোন দিও।,shomoy hole fon dio.,Give me a call when you have time.
+229,বা,ba,conj,or,চা বা কফি খাবেন?,cha ba kofi khaben?,Would you like tea or coffee?
+230,সবচেয়ে,shobcheye,adv,"most, the -est",এটা সবচেয়ে ভালো।,eṭa shobcheye bhalo.,This one is the best.
+231,প্রথম,prothom,adj,first,এটা আমার প্রথম বাংলা ক্লাস।,eṭa amar prothom bangla klas.,This is my first Bengali class.
+232,পুলিশ,pulish,noun,police,এখনই পুলিশ ডাকুন।,ækhoni pulish ḍakun.,Call the police right now.
+233,একদম,ækdom,adv,"totally, exactly",একদম ঠিক বলেছেন।,ækdom ṭhik bolechhen.,You're absolutely right.
+234,জলদি,joldi,adv,"quickly, hurry","জলদি চলো, দেরি হচ্ছে।","joldi cholo, deri hocchhe.","Hurry up, we're running late."
+235,অবস্থা,obostha,noun,"condition, situation",রাস্তার অবস্থা খুব খারাপ।,rastar obostha khub kharap.,The road is in very bad shape.
+236,প্রয়োজন,proyojon,noun,need (more formal than দরকার),আর কিছু প্রয়োজন হলে বলবেন।,ar kichhu proyojon hole bolben.,Let me know if you need anything else.
+237,এভাবে,ebhabe,adv,"like this, this way","না, এভাবে করো।","na, ebhabe koro.","No, do it like this."
+238,খেলা,khæla,noun,"game, match; to play (খেলা)",আজ রাতে খেলা আছে।,aj rate khæla achhe.,There's a match tonight.
+239,পাঠিয়ে,paṭhiye,verb,"sending (পাঠানো, to send)",ছবিটা আমাকে পাঠিয়ে দাও।,chhobiṭa amake paṭhiye dao.,Send me the photo.
+240,এরকম,erokom,adj,"like this, this kind of",এরকম আর একটা আছে?,erokom ar ækṭa achhe?,Do you have another one like this?
+241,পথ,poth,noun,"way, path, road",পথ চিনতে পারবেন?,poth chinte parben?,Will you be able to find the way?
+242,জন,jon,noun,"person (counter: দুই জন, two people)",আমরা চার জন।,amra char jon.,There are four of us.
+243,হিসেবে,hishebe,prep,as (in the role of),আমি এখানে শিক্ষক হিসেবে কাজ করি।,ami ekhane shikkhok hishebe kaj kori.,I work here as a teacher.
+244,পৃথিবী,prithibi,noun,"world, earth",পৃথিবীটা অনেক বড়।,prithibiṭa onek boṛo.,The world is a big place.
+245,দয়া,doya,noun,"kindness; দয়া করে, please",দয়া করে একটু বসুন।,doya kore ekṭu boshun.,Please have a seat.
+246,এখনই,ækhoni,adv,right now,আমাকে এখনই যেতে হবে।,amake ækhoni jete hobe.,I have to go right now.
+247,বেশ,besh,adv,"quite, fairly; fine",খাবারটা বেশ ভালো।,khabarṭa besh bhalo.,The food is quite good.
+248,হারিয়ে,hariye,verb,"losing; হারিয়ে যাওয়া, to get lost (হারানো)",আমার মানিব্যাগ হারিয়ে গেছে।,amar manibæg hariye gechhe.,I lost my wallet.
+249,এটার,eṭar,pron,"of this, its",এটার রং আমার পছন্দ।,eṭar rong amar pochhondo.,I like the color of this one.
+250,রাস্তা,rasta,noun,"road, street",এই রাস্তা দিয়ে সোজা যান।,ei rasta diye shoja jan.,Go straight down this road.
+251,পুরো,puro,adj,"whole, entire",পুরো দিন বৃষ্টি হয়েছে।,puro din brishṭi hoyechhe.,It rained the whole day.
+252,ব্যবহার,bæbohar,noun,"use; behavior (ব্যবহার করা, to use)",এটা কীভাবে ব্যবহার করতে হয়?,eṭa kibhabe bæbohar korte hoy?,How do you use this?
+253,বিয়ে,biye,noun,"wedding, marriage",আমার বোনের বিয়ে সামনের মাসে।,amar boner biye shamner mashe.,My sister's wedding is next month.
+254,একা,æka,adv,alone,আমি একা থাকি।,ami æka thaki.,I live alone.
+255,তাড়াতাড়ি,taṛataṛi,adv,"quickly, early",তাড়াতাড়ি ঘুমাতে যাও।,taṛataṛi ghumate jao.,Go to bed early.
+256,পানি,pani,noun,water (Kolkata জল),এক গ্লাস পানি দিন।,æk glas pani din.,"A glass of water, please."
+257,ঘটেছে,ghoṭechhe,verb,"has happened (ঘটা, to happen)",এখানে কী ঘটেছে?,ekhane ki ghoṭechhe?,What happened here?
+258,আশা,asha,noun,"hope (আশা করি, I hope)",আশা করি আবার দেখা হবে।,asha kori abar dækha hobe.,I hope we meet again.
+259,তোকে,toke,pron,"you (object, তুই form)",তোকে অনেক মিস করি।,toke onek mis kori.,I miss you so much.
+260,তিন,tin,num,three,তিন দিন পরে ফিরব।,tin din pore firbo.,I'll be back in three days.
+261,দরজা,dorja,noun,door,দরজাটা বন্ধ করো।,dorjaṭa bondho koro.,Close the door.
+262,যেখানে,jekhane,adv,"where, wherever (not a question)",যেখানে খুশি বসুন।,jekhane khushi boshun.,Sit wherever you like.
+263,জি,ji,interj,yes (polite; also জ্বি),"জি, আমি বুঝেছি।","ji, ami bujhechhi.","Yes, I understand."
+264,এবার,ebar,adv,this time; now,এবার তোমার পালা।,ebar tomar pala.,Now it's your turn.
+265,বিষয়,bishoy,noun,"subject, matter, topic",তোমার প্রিয় বিষয় কী ছিল?,tomar priyo bishoy ki chhilo?,What was your favorite subject?
+266,নিজে,nije,pron,"oneself, by oneself",আমি নিজে রান্না করেছি।,ami nije ranna korechhi.,I cooked it myself.
+267,ভুলে,bhule,verb,"forgetting; ভুলে যাওয়া, to forget (ভোলা)",আমি ওর নাম ভুলে গেছি।,ami or nam bhule gechhi.,I forgot her name.
+268,কাউকে,kauke,pron,"someone (object); with না, no one",কাউকে বলবেন না।,kauke bolben na.,Don't tell anyone.
+269,শহর,shohor,noun,"city, town",ঢাকা অনেক বড় শহর।,ḍhaka onek boṛo shohor.,Dhaka is a very big city.
+270,জিজ্ঞেস,jiggesh,noun,"asking (জিজ্ঞেস করা, to ask; written জিজ্ঞাসা)",একটা কথা জিজ্ঞেস করি?,ækṭa kotha jiggesh kori?,Can I ask you something?
+271,নিজেকে,nijeke,pron,oneself (object),নিজেকে বিশ্বাস করো।,nijeke bisshash koro.,Believe in yourself.
+272,যারা,jara,pron,those who,"যারা আসতে চায়, আসুক।","jara ashte chay, ashuk.",Whoever wants to come can come.
+273,ঘর,ghor,noun,room; home,আমার ঘরটা ছোট।,amar ghorṭa chhoṭo.,My room is small.
+274,নিশ্চয়ই,nishchoyi,adv,"surely, certainly",আপনি নিশ্চয়ই ক্লান্ত।,apni nishchoyi klanto.,You must be tired.
+275,সঙ্গে,shonge,prep,with (same as সাথে; common in Kolkata),আমার সঙ্গে চলুন।,amar shonge cholun.,Come with me.
+276,মাত্র,mattro,adv,only; just now,মাত্র পাঁচ মিনিট লাগবে।,mattro pañch miniṭ lagbe.,It'll take only five minutes.
+277,অথবা,othoba,conj,or (more formal than বা),কাল অথবা পরশু আসব।,kal othoba porshu ashbo.,I'll come tomorrow or the day after.
+278,মাঝে,majhe,prep,"in the middle, between; মাঝে মাঝে, sometimes",মাঝে মাঝে বাংলা সিনেমা দেখি।,majhe majhe bangla sinema dekhi.,Sometimes I watch Bengali movies.
+279,আপনাদের,apnader,pron,your; you (polite plural),আপনাদের বাসাটা খুব সুন্দর।,apnader bashaṭa khub shundor.,Your home is very beautiful.
+280,পরিবার,poribar,noun,family,আমার পরিবার আমেরিকায় থাকে।,amar poribar amerikay thake.,My family lives in America.
+281,চুপ,chup,adj,"quiet, silent (চুপ করো, be quiet)",সবাই একটু চুপ করো।,shobai ekṭu chup koro.,"Everyone, be quiet for a moment."
+282,খুশি,khushi,adj,"happy, pleased",তোমাকে দেখে খুব খুশি হলাম।,tomake dekhe khub khushi holam.,I'm so happy to see you.
+283,মুখ,mukh,noun,face; mouth,মুখ ধুয়ে আসি।,mukh dhuye ashi.,Let me go wash my face.
+284,দারুণ,darun,adj,"great, wonderful",গানটা দারুণ হয়েছে!,ganṭa darun hoyechhe!,The song turned out great!
+285,মিস,mis,verb,"miss (মিস করা, to miss someone); Miss",তোমাকে খুব মিস করছি।,tomake khub mis korchhi.,I miss you a lot.
+286,সবাইকে,shobaike,pron,everyone (object),সবাইকে আমার সালাম দিও।,shobaike amar salam dio.,Give my regards to everyone.
+287,পালিয়ে,paliye,verb,"running away (পালানো, to flee)",বিড়ালটা পালিয়ে গেছে।,biṛalṭa paliye gechhe.,The cat ran away.
+288,তবে,tobe,conj,"but, however; then","ভালো, তবে একটু ঝাল।","bhalo, tobe ekṭu jhal.","Good, but a bit spicy."
+289,চিনি,chini,verb,I know (someone) (চেনা); also sugar,আমি ওকে চিনি।,ami oke chini.,I know him.
+290,এটাকে,eṭake,pron,this (object),এটাকে কোথায় রাখব?,eṭake kothay rakhbo?,Where should I put this?
+291,সবার,shobar,pron,everyone's,সবার জন্য চা আনো।,shobar jonno cha ano.,Bring tea for everyone.
+292,প্রস্তুত,prostut,adj,"ready, prepared (more formal than রেডি)",সবাই কি প্রস্তুত?,shobai ki prostut?,Is everyone ready?
+293,মন,mon,noun,"mind, heart; মন খারাপ, sad",আজ আমার মন ভালো নেই।,aj amar mon bhalo nei.,I'm not in a good mood today.
+294,পা,pa,noun,"foot, leg",আমার পা ব্যথা করছে।,amar pa bætha korchhe.,My feet hurt.
+295,এদিকে,edike,adv,"this way, over here",একটু এদিকে আসুন।,ekṭu edike ashun.,"Come this way, please."
+296,তাকাও,takao,verb,"look (তুমি form) (তাকানো, to look)",আমার দিকে তাকাও।,amar dike takao.,Look at me.
+297,দ্রুত,druto,adv,"fast, quickly",সে খুব দ্রুত কথা বলে।,she khub druto kotha bole.,She speaks very fast.
+298,সকাল,shokal,noun,"morning (সকালে, in the morning)",কাল সকাল আটটায় দেখা হবে।,kal shokal aṭṭay dækha hobe.,See you tomorrow at eight in the morning.
+299,ঘণ্টা,ghonṭa,noun,hour; bell (also spelled ঘন্টা),ঢাকা যেতে কত ঘণ্টা লাগে?,ḍhaka jete koto ghonṭa lage?,How many hours does it take to get to Dhaka?
+300,ডাক,ḍak,noun,"call; mail (ডাকা, to call someone)",ওকে একটু ডাক দাও।,oke ekṭu ḍak dao.,Give him a shout.
+301,প্রতি,proti,prep,"per, every; toward",প্রতি কেজি কত?,proti keji koto?,How much per kilo?
+302,পাগল,pagol,adj,"crazy, mad",তুমি কি পাগল?,tumi ki pagol?,Are you crazy?
+303,চালিয়ে,chaliye,verb,"driving; keeping on (চালানো, to drive, run)","চালিয়ে যাও, ভালো হচ্ছে।","chaliye jao, bhalo hocchhe.","Keep going, it's going well."
+304,আপনারা,apnara,pron,you (polite plural),আপনারা কোথা থেকে এসেছেন?,apnara kotha theke eshechhen?,Where are you all from?
+305,প্রায়,pray,adv,almost; often,আমি প্রায় পৌঁছে গেছি।,ami pray pouñchhe gechhi.,I've almost arrived.
+306,যার,jar,pron,whose (not a question),"যার যা লাগে, নিন।","jar ja lage, nin.",Everyone take what you need.
+307,লেখা,lekha,noun,writing; to write (লেখা),তোমার হাতের লেখা সুন্দর।,tomar hater lekha shundor.,Your handwriting is beautiful.
+308,শান্ত,shanto,adj,"calm, quiet",এই গ্রামটা খুব শান্ত।,ei gramṭa khub shanto.,This village is very peaceful.
+309,শুভ,shubho,adj,"good, auspicious; শুভ জন্মদিন, happy birthday","শুভ জন্মদিন, বন্ধু!","shubho jonmodin, bondhu!","Happy birthday, my friend!"
+310,আসল,ashol,adj,"real, original",এটা কি আসল সোনা?,eṭa ki ashol shona?,Is this real gold?
+311,কেটে,keṭe,verb,"cutting (কাটা, to cut; to spend time)",পেঁয়াজটা কেটে দাও।,peñyajṭa keṭe dao.,Chop the onion.
+312,একই,eki,adj,same,আমরা একই অফিসে কাজ করি।,amra eki ofise kaj kori.,We work in the same office.
+313,খবর,khobor,noun,"news; কী খবর?, what's up?",তুমি খবরটা শুনেছ?,tumi khoborṭa shunechho?,Did you hear the news?
+314,একবার,ækbar,adv,"once, one time",একবার চেষ্টা করে দেখো।,ækbar cheshṭa kore dækho.,Give it a try once.
+315,কারো,karo,pron,"someone's, anyone's (also কারও)",এটা কি কারো ব্যাগ?,eṭa ki karo bæg?,Is this anyone's bag?
+316,তুলে,tule,verb,"picking up (তোলা; ছবি তোলা, take a photo)",আমাদের একটা ছবি তুলে দেবেন?,amader ækṭa chhobi tule deben?,Could you take a photo of us?
+317,জানাতে,janate,verb,"to let know, inform (জানানো)",তোমাকে জানাতে ভুলে গেছি।,tomake janate bhule gechhi.,I forgot to tell you.
+318,সুযোগ,shujog,noun,"chance, opportunity",এটা একটা ভালো সুযোগ।,eṭa ækṭa bhalo shujog.,This is a good opportunity.
+319,দল,dol,noun,"team, group; party",আমার প্রিয় দল বাংলাদেশ।,amar priyo dol bangladesh.,My favorite team is Bangladesh.
+320,স্কুল,skul,noun,school,স্কুল কখন ছুটি হয়?,skul kokhon chhuṭi hoy?,When does school let out?
+321,সম্ভব,shombhob,adj,possible,এটা কি সম্ভব?,eṭa ki shombhob?,Is that possible?
+322,মেনে,mene,verb,"accepting, obeying (মানা; মেনে নেওয়া, to accept)",নিয়ম মেনে চলুন।,niyom mene cholun.,Please follow the rules.
+323,মিথ্যা,mittha,noun,lie; false (also মিথ্যে),মিথ্যা বলো না।,mittha bolo na.,Don't lie.
+324,যথেষ্ট,jotheshṭo,adj,enough,"এটা যথেষ্ট, ধন্যবাদ।","eṭa jotheshṭo, dhonnobad.","That's enough, thanks."
+325,এমনকি,æmonki,adv,even,এমনকি রবিবারেও দোকান খোলা।,æmonki robibareo dokan khola.,The shop is open even on Sundays.
+326,সত্য,shotto,noun,truth; true (more formal than সত্যি),সত্য কথা বলো।,shotto kotha bolo.,Tell the truth.
+327,বাকি,baki,adj,"remaining, left; owed",আর কত টাকা বাকি?,ar koto ṭaka baki?,How much is still owed?
+328,কিনা,kina,part,whether,জানি না সে আসবে কিনা।,jani na she ashbe kina.,I don't know whether he'll come.
+329,রয়েছে,royechhe,verb,"is, there is (formal; spoken আছে)",এখানে অনেক দোকান রয়েছে।,ekhane onek dokan royechhe.,There are many shops here.
+330,যাতে,jate,conj,so that,"আস্তে বলো, যাতে আমি বুঝি।","aste bolo, jate ami bujhi.",Speak slowly so I can understand.
+331,কোথাও,kothao,adv,"somewhere, anywhere",আমার চশমা কোথাও দেখেছ?,amar choshma kothao dekhechho?,Have you seen my glasses anywhere?
+332,প্রশ্ন,proshno,noun,question,কোনো প্রশ্ন থাকলে করুন।,kono proshno thakle korun.,Ask if you have any questions.
+333,উত্তর,uttor,noun,answer; north,এর উত্তর আমি জানি না।,er uttor ami jani na.,I don't know the answer to this.
+334,সাবধানে,shabdhane,adv,"carefully (সাবধান!, careful!)",রাতে সাবধানে বাসায় যেও।,rate shabdhane bashay jeo.,Get home safely tonight.
+335,উনাকে,unake,pron,"him, her (polite; written তাঁকে)",উনাকে আমার সালাম দেবেন।,unake amar salam deben.,Please give him my regards.
+336,সোনা,shona,noun,gold; darling (to a child),"সোনা, এদিকে এসো।","shona, edike esho.","Come here, sweetheart."
+337,ইচ্ছা,icchha,noun,"wish, desire (often said ইচ্ছে)",আমার বাংলাদেশ যাওয়ার ইচ্ছা আছে।,amar bangladesh jawar icchha achhe.,I'd like to go to Bangladesh.
+338,ধরনের,dhoroner,noun,"kind of, type of (ধরন, type)",কী ধরনের খাবার পছন্দ করেন?,ki dhoroner khabar pochhondo koren?,What kind of food do you like?
+339,দেরি,deri,noun,"delay, lateness (দেরি করা, to be late)",দেরি হলে ফোন করো।,deri hole fon koro.,Call if you're running late.
+340,চমৎকার,chomotkar,adj,"wonderful, excellent",চমৎকার একটা দিন কাটালাম।,chomotkar ækṭa din kaṭalam.,We had a wonderful day.
+341,খাবার,khabar,noun,food,খাবার ঠান্ডা হয়ে যাচ্ছে।,khabar ṭhanḍa hoye jacchhe.,The food is getting cold.
+342,পাশে,pashe,adv,"beside, next to",আমার পাশে বসো।,amar pashe bosho.,Sit next to me.
+343,পরিষ্কার,porishkar,adj,clean; clear,ঘরটা খুব পরিষ্কার।,ghorṭa khub porishkar.,The room is very clean.
+344,নেমে,neme,verb,"getting off, coming down (নামা)",পরের স্টপে নেমে যাব।,porer sṭope neme jabo.,I'll get off at the next stop.
+345,কেবল,kebol,adv,only; just (more formal than শুধু),আমি কেবল এসেছি।,ami kebol eshechhi.,I've only just arrived.
+346,ভেঙ্গে,bhenge,verb,"breaking (ভাঙা, to break; also spelled ভেঙে)",গ্লাসটা ভেঙ্গে গেছে।,glasṭa bhenge gechhe.,The glass broke.
+347,শব্দ,shobdo,noun,word; sound,এই শব্দটা নতুন।,ei shobdoṭa notun.,This word is new to me.
+348,ক্ষমা,khoma,noun,"forgiveness; ক্ষমা করবেন, excuse me","ক্ষমা করবেন, আমি বুঝিনি।","khoma korben, ami bujhini.","Excuse me, I didn't understand."
+349,নষ্ট,noshṭo,adj,"broken, spoiled, wasted",আমার ফোনটা নষ্ট হয়ে গেছে।,amar fonṭa noshṭo hoye gechhe.,My phone is broken.
+350,একসাথে,ækshathe,adv,together,চলো একসাথে খাই।,cholo ækshathe khai.,Let's eat together.
+351,সম্ভবত,shombhobot,adv,probably,সম্ভবত কাল বৃষ্টি হবে।,shombhobot kal brishṭi hobe.,It'll probably rain tomorrow.
+352,সপ্তাহ,shoptaho,noun,week,এক সপ্তাহ ছুটি নিয়েছি।,æk shoptaho chhuṭi niyechhi.,I took a week off.
+353,সহজ,shohoj,adj,easy,এটা খুব সহজ রান্না।,eṭa khub shohoj ranna.,This is a very easy dish.
+354,বাসায়,bashay,adv,"at home (বাসা, home; Kolkata বাড়িতে)",আমি এখন বাসায় আছি।,ami ækhon bashay achhi.,I'm at home now.
+355,মাস,mash,noun,month,আমি এক মাস ধরে এখানে আছি।,ami æk mash dhore ekhane achhi.,I've been here for a month.
+356,কাল,kal,adv,tomorrow; yesterday,কাল দেখা হবে।,kal dækha hobe.,See you tomorrow.
+357,কঠিন,koṭhin,adj,"hard, difficult",বাংলা লেখা একটু কঠিন।,bangla lekha ekṭu koṭhin.,Writing Bengali is a bit hard.
+358,কল,kol,noun,"call; tap, faucet",একটা কল করে আসছি।,ækṭa kol kore ashchhi.,"Let me make a call, I'll be right back."
+359,নাম্বার,nambar,noun,number (phone number),আপনার নাম্বারটা দেবেন?,apnar nambarṭa deben?,Could I have your number?
+360,স্ত্রী,stri,noun,wife (formal; spoken বউ),উনি আমার স্ত্রী।,uni amar stri.,This is my wife.
+361,কষ্ট,koshṭo,noun,"trouble, hardship, pain","আপনাকে কষ্ট দিলাম, দুঃখিত।","apnake koshṭo dilam, dukkhito.",Sorry to trouble you.
+362,প্রমাণ,proman,noun,proof,এর কোনো প্রমাণ নেই।,er kono proman nei.,There's no proof of that.
+363,চুরি,churi,noun,"theft (চুরি হওয়া, to be stolen)",আমার ফোন চুরি হয়ে গেছে।,amar fon churi hoye gechhe.,My phone was stolen.
+364,একে,eke,pron,this person (object),আপনি কি একে চেনেন?,apni ki eke chenen?,Do you know this person?
+365,উপায়,upay,noun,"way, means, solution",আর কোনো উপায় নেই।,ar kono upay nei.,There's no other way.
+366,ধারণা,dharona,noun,"idea, notion",আমার কোনো ধারণা নেই।,amar kono dharona nei.,I have no idea.
+367,যেমন,jæmon,conj,"like, such as; as","তুমি যেমন বলবে, তেমন করব।","tumi jæmon bolbe, tæmon korbo.",I'll do as you say.
+368,বিদায়,biday,interj,"goodbye, farewell","বিদায়, ভালো থেকো।","biday, bhalo theko.","Goodbye, take care."
+369,রুম,rum,noun,room (English loan),আমার রুমটা দোতলায়।,amar rumṭa dotolay.,My room is on the second floor.
+370,কয়েক,koyek,adj,"a few, several",কয়েক দিন পরে আসব।,koyek din pore ashbo.,I'll come in a few days.
+371,একমাত্র,ækmattro,adj,"only, sole",ও আমার একমাত্র বোন।,o amar ækmattro bon.,She's my only sister.
+372,কম,kom,adj,"less, few; cheap",একটু কম ঝাল দিন।,ekṭu kom jhal din.,Make it a little less spicy.
+373,দেশ,desh,noun,country; home country,আপনার দেশ কোনটা?,apnar desh konṭa?,Which country are you from?
+374,কার,kar,pron,whose,এই ফোনটা কার?,ei fonṭa kar?,Whose phone is this?
+375,হাজার,hajar,num,thousand,দুই হাজার টাকা লাগবে।,dui hajar ṭaka lagbe.,It'll cost two thousand taka.
+376,পুরনো,purono,adj,"old (things, not people)",এটা অনেক পুরনো বাড়ি।,eṭa onek purono baṛi.,This is a very old house.
+377,শক্তি,shokti,noun,"strength, energy, power",আজ শরীরে একদম শক্তি নেই।,aj shorire ækdom shokti nei.,I have no energy at all today.
+378,সিদ্ধান্ত,shiddhanto,noun,decision,আমি সিদ্ধান্ত নিয়েছি।,ami shiddhanto niyechhi.,I've made a decision.
+379,নিরাপদ,nirapod,adj,safe,এই এলাকাটা কি নিরাপদ?,ei elakaṭa ki nirapod?,Is this area safe?
+380,বাদ,bad,noun,"leaving out; বাদ দাও, forget it","বাদ দাও, কিছু হয়নি।","bad dao, kichhu hoyni.","Forget it, it's nothing."
+381,শরীর,shorir,noun,body; health,আপনার শরীর এখন কেমন?,apnar shorir ækhon kæmon?,How is your health now?
+382,ছবি,chhobi,noun,"picture, photo; movie",ছবিটা খুব সুন্দর হয়েছে।,chhobiṭa khub shundor hoyechhe.,The photo came out really nice.
+383,লুকিয়ে,lukiye,verb,hiding; secretly (লুকানো),সে লুকিয়ে মিষ্টি খাচ্ছে।,she lukiye mishṭi khacchhe.,He's secretly eating sweets.
+384,কিনে,kine,verb,"buying (কেনা, to buy)",বাজার থেকে কিছু ফল কিনে আনো।,bajar theke kichhu fol kine ano.,Buy some fruit from the market.
+385,এতে,ete,pron,"in this, by this",এতে কী আছে?,ete ki achhe?,What's in this?
+386,সকল,shokol,adj,all (formal),সকল যাত্রীকে ধন্যবাদ।,shokol jatrike dhonnobad.,"Thank you, all passengers."
+387,কিসের,kisher,pron,"of what, what for",এটা কিসের শব্দ?,eṭa kisher shobdo?,What's that sound?
+388,তাইনা,taina,part,"right?, isn't it? (also তাই না)","আজ খুব গরম, তাইনা?","aj khub gorom, taina?","It's really hot today, isn't it?"
+389,ঘুরে,ghure,verb,"turning; touring (ঘোরা; ঘুরে আসা, to visit)",আমরা সিলেট ঘুরে এসেছি।,amra shileṭ ghure eshechhi.,We went on a trip to Sylhet.
+390,স্বাগতম,shagotom,interj,welcome,আপনাকে আমাদের বাসায় স্বাগতম।,apnake amader bashay shagotom.,Welcome to our home.
+391,আরেকটা,arekṭa,adj,another one,আরেকটা চা দিন।,arekṭa cha din.,"One more tea, please."
+392,বদলে,bodle,verb,changing; instead of (বদলানো),চায়ের বদলে কফি দিন।,chayer bodle kofi din.,"Coffee instead of tea, please."
+393,শিখতে,shikhte,verb,to learn (শেখা),আমি রান্না শিখতে চাই।,ami ranna shikhte chai.,I want to learn to cook.
+394,সঠিক,shoṭhik,adj,"correct, right (formal)",সঠিক উত্তর কোনটা?,shoṭhik uttor konṭa?,Which is the right answer?
+395,ঘুমাতে,ghumate,verb,to sleep (ঘুমানো),আমি এখন ঘুমাতে যাচ্ছি।,ami ækhon ghumate jacchhi.,I'm going to sleep now.
+396,মাফ,maf,noun,"pardon; মাফ করবেন, excuse me, sorry","মাফ করবেন, একটু সরবেন?","maf korben, ekṭu shorben?","Excuse me, could you move a bit?"
+397,চেক,chek,noun,"check (চেক করা, to check)",একটু চেক করে দেখি।,ekṭu chek kore dekhi.,Let me check.
+398,বিশেষ,bishesh,adj,special,আজ একটা বিশেষ দিন।,aj ækṭa bishesh din.,Today is a special day.
+399,বিপদ,bipod,noun,"danger, trouble","সাবধান, সামনে বিপদ।","shabdhan, shamne bipod.","Careful, there's danger ahead."
+400,কখন,kokhon,adv,when (a question),তুমি কখন আসবে?,tumi kokhon ashbe?,When will you come?
+401,ডাক্তার,ḍaktar,noun,doctor,আমাকে ডাক্তার দেখাতে হবে।,amake ḍaktar dækhate hobe.,I need to see a doctor.
+402,বার,bar,noun,time (occasion); day of the week,আমি দুই বার ঢাকা গেছি।,ami dui bar ḍhaka gechhi.,I've been to Dhaka twice.
+403,প্রথমে,prothome,adv,"first, at first",প্রথমে বাম দিকে যান।,prothome bam dike jan.,"First, go left."
+404,আস্তে,aste,adv,slowly; quietly,"আস্তে চালান, প্লিজ।","aste chalan, pliz.",Please drive slowly.
+405,বোন,bon,noun,sister,আমার বোন কানাডায় থাকে।,amar bon kanaḍay thake.,My sister lives in Canada.
+406,গল্প,golpo,noun,"story; chat (গল্প করা, to chat)","চলো, বসে একটু গল্প করি।","cholo, boshe ekṭu golpo kori.",Let's sit and chat a bit.
+407,গত,goto,adj,"last, past",গত সপ্তাহে আমি অসুস্থ ছিলাম।,goto shoptahe ami oshustho chhilam.,I was sick last week.
+408,ঢুকতে,ḍhukte,verb,to enter (ঢোকা),ভিতরে ঢুকতে টিকিট লাগবে?,bhitore ḍhukte ṭikiṭ lagbe?,Do you need a ticket to go in?
+409,একদিন,ækdin,adv,"one day, someday",একদিন আমাদের বাসায় আসুন।,ækdin amader bashay ashun.,Come to our place one day.
+410,আটকে,aṭke,verb,"stuck (আটকানো; আটকে যাওয়া, to get stuck)",আমি জ্যামে আটকে আছি।,ami jæme aṭke achhi.,I'm stuck in traffic.
+411,স্বপ্ন,shopno,noun,dream,কাল রাতে একটা অদ্ভুত স্বপ্ন দেখেছি।,kal rate ækṭa odbhut shopno dekhechhi.,I had a strange dream last night.
+412,প্রিয়,priyo,adj,"favorite, dear",তোমার প্রিয় গান কোনটা?,tomar priyo gan konṭa?,What's your favorite song?
+413,সাধারণ,shadharon,adj,"ordinary, simple (সাধারণত, usually)",আমি খুব সাধারণ মানুষ।,ami khub shadharon manush.,I'm a very ordinary person.
+414,খালি,khali,adj,"empty, free; only",এই সিটটা কি খালি?,ei siṭṭa ki khali?,Is this seat free?
+415,পৌঁছে,pouñchhe,verb,"arriving, reaching (পৌঁছানো)",পৌঁছে আমাকে জানাবেন।,pouñchhe amake janaben.,Let me know when you arrive.
+416,অদ্ভুত,odbhut,adj,"strange, weird",কী অদ্ভুত ব্যাপার!,ki odbhut bæpar!,How strange!
+417,গান,gan,noun,"song; music (গান গাওয়া, to sing)",এই গানটা আমার খুব প্রিয়।,ei ganṭa amar khub priyo.,I really love this song.
+418,এগিয়ে,egiye,verb,going forward (এগোনো),আরেকটু এগিয়ে যান।,arekṭu egiye jan.,Go a little further ahead.
+419,ব্যথা,bætha,noun,"pain, ache (also spelled ব্যাথা)",আমার পেটে ব্যথা।,amar peṭe bætha.,I have a stomachache.
+420,গুরুত্বপূর্ণ,guruttopurno,adj,important,এটা খুব গুরুত্বপূর্ণ।,eṭa khub guruttopurno.,This is very important.
+421,এজন্য,ejonno,adv,"that's why, for this reason","বৃষ্টি হচ্ছিল, এজন্য দেরি হলো।","brishṭi hocchhilo, ejonno deri holo.","It was raining, that's why I was late."
+422,অংশ,ongsho,noun,"part, portion",কেকের একটা অংশ তোমার জন্য।,keker ækṭa ongsho tomar jonno.,A piece of the cake is for you.
+423,আলাদা,alada,adj,"separate, different",এটা একদম আলাদা জিনিস।,eṭa ækdom alada jinish.,This is a totally different thing.
+424,যদিও,jodio,conj,although,"যদিও দেরি হয়েছে, আমি আসব।","jodio deri hoyechhe, ami ashbo.","Even though it's late, I'll come."
+425,লাভ,labh,noun,"profit, gain; use, point",কেঁদে কোনো লাভ নেই।,keñde kono labh nei.,There's no use crying.
+426,বাজে,baje,adj,"bad, awful; (clock) strikes: কয়টা বাজে?",খুব বাজে আবহাওয়া।,khub baje abohawa.,Really awful weather.
+427,সাহস,shahosh,noun,courage,তোমার অনেক সাহস।,tomar onek shahosh.,You're very brave.
+428,ধীরে,dhire,adv,"slowly (ধীরে ধীরে, gradually)",ধীরে ধীরে বাংলা শিখছি।,dhire dhire bangla shikhchhi.,I'm slowly learning Bengali.
+429,তথ্য,tottho,noun,information,আরো তথ্য কোথায় পাব?,aro tottho kothay pabo?,Where can I get more information?
+430,গাছ,gachh,noun,"tree, plant",বাড়ির সামনে একটা আম গাছ আছে।,baṛir shamne ækṭa am gachh achhe.,There's a mango tree in front of the house.
+431,ভবিষ্যৎ,bhobisshot,noun,future,তোমার ভবিষ্যৎ পরিকল্পনা কী?,tomar bhobisshot porikolpona ki?,What are your plans for the future?
+432,গ্রাম,gram,noun,village,এটা একটা ছোট গ্রাম।,eṭa ækṭa chhoṭo gram.,This is a small village.
+433,প্রেম,prem,noun,"romantic love (প্রেম করা, to date)",ওরা কলেজে প্রেম করত।,ora koleje prem korto.,They dated in college.
+434,মুহূর্তে,muhurte,adv,"at the moment (মুহূর্ত, moment)",এই মুহূর্তে উনি বাসায় নেই।,ei muhurte uni bashay nei.,He isn't home at the moment.
+435,দোস্ত,dost,noun,"buddy, pal (Bangladesh slang)","কী রে দোস্ত, কেমন আছিস?","ki re dost, kæmon achhish?","Hey buddy, how are you doing?"
+436,তাতে,tate,pron,"in that, by that; so what",তাতে কী হয়েছে?,tate ki hoyechhe?,So what?
+437,নিজেদের,nijeder,pron,"our own, their own",আমরা নিজেদের গাড়িতে যাব।,amra nijeder gaṛite jabo.,We'll go in our own car.
+438,এরা,era,pron,"these people, they (near)",এরা আমার বন্ধু।,era amar bondhu.,These are my friends.
+439,চালু,chalu,adj,"running, switched on",ফ্যানটা চালু করো।,fænṭa chalu koro.,Turn on the fan.
+440,গোপন,gopon,adj,secret,এটা একটা গোপন কথা।,eṭa ækṭa gopon kotha.,This is a secret.
+441,দোষ,dosh,noun,"fault, blame",এটা আমার দোষ।,eṭa amar dosh.,It's my fault.
+442,পরিবর্তন,poriborton,noun,change,শহরটার অনেক পরিবর্তন হয়েছে।,shohorṭar onek poriborton hoyechhe.,The city has changed a lot.
+443,বিরুদ্ধে,biruddhe,prep,against,আজ বাংলাদেশ ভারতের বিরুদ্ধে খেলবে।,aj bangladesh bharoter biruddhe khelbe.,Bangladesh plays against India today.
+444,অনুভব,onubhob,noun,"feeling (অনুভব করা, to feel)",এখন অনেক ভালো অনুভব করছি।,ækhon onek bhalo onubhob korchhi.,I feel much better now.
+445,অন্তত,ontoto,adv,at least,অন্তত একবার চেষ্টা করো।,ontoto ækbar cheshṭa koro.,At least try once.
+446,দৌড়াও,douṛao,verb,run (তুমি form) (দৌড়ানো),"জলদি দৌড়াও, বাস ছেড়ে দিচ্ছে!","joldi douṛao, bas chheṛe dicchhe!","Run, quick, the bus is leaving!"
+447,পরীক্ষা,porikkha,noun,"exam, test",কাল আমার পরীক্ষা।,kal amar porikkha.,I have an exam tomorrow.
+448,বয়স,boyosh,noun,age,আপনার বয়স কত?,apnar boyosh koto?,How old are you?
+449,যত,joto,adv,"as much as, however many","যত তাড়াতাড়ি পারো, এসো।","joto taṛataṛi paro, esho.",Come as soon as you can.
+450,অসম্ভব,oshombhob,adj,impossible,এটা অসম্ভব না।,eṭa oshombhob na.,It's not impossible.
+451,সেরা,shera,adj,best,এটা শহরের সেরা রেস্টুরেন্ট।,eṭa shohorer shera resṭurenṭ.,This is the best restaurant in town.
+452,এইতো,eito,part,here it is; just so (also এই তো),"এইতো, ভালোই চলছে।","eito, bhaloi cholchhe.","Oh, things are going fine."
+453,ব্যবস্থা,bæbostha,noun,"arrangement (ব্যবস্থা করা, to arrange)",থাকার ব্যবস্থা হয়েছে?,thakar bæbostha hoyechhe?,Has a place to stay been arranged?
+454,খেয়াল,kheyal,noun,"attention, care (খেয়াল রাখা, to look after)",নিজের খেয়াল রেখো।,nijer kheyal rekho.,Take care of yourself.
+455,মহিলা,mohila,noun,"woman, lady",ওই মহিলা কে?,oi mohila ke?,Who is that lady?
+456,সামলে,shamle,verb,"handling, managing (সামলানো)",আমি সব সামলে নেব।,ami shob shamle nebo.,I'll handle everything.
+457,তেমন,tæmon,adv,"that much, so (with না, not really)",তেমন কিছু না।,tæmon kichhu na.,Nothing much.
+458,সামান্য,shamanno,adj,"a little, slight",সামান্য একটু চিনি দিন।,shamanno ekṭu chini din.,"Just a little sugar, please."
+459,অসাধারণ,oshadharon,adj,"extraordinary, amazing",এখানকার দৃশ্যটা অসাধারণ!,ekhankar drisshoṭa oshadharon!,The view here is amazing!
+460,কালো,kalo,adj,black,আমার কালো ব্যাগটা কোথায়?,amar kalo bægṭa kothay?,Where's my black bag?
+461,বোকা,boka,adj,"silly, foolish",আমি কী বোকা!,ami ki boka!,How silly of me!
+462,ফেরত,ferot,noun,"return (ফেরত দেওয়া, to give back)",টাকাটা কাল ফেরত দেব।,ṭakaṭa kal ferot debo.,I'll pay the money back tomorrow.
+463,অনুমতি,onumoti,noun,permission,ছবি তোলার অনুমতি আছে?,chhobi tolar onumoti achhe?,Is it okay to take photos?
+464,চিৎকার,chitkar,noun,"shout (চিৎকার করা, to shout)","চিৎকার করো না, বাচ্চা ঘুমাচ্ছে।","chitkar koro na, baccha ghumacchhe.","Don't shout, the baby's sleeping."
+465,সোজা,shoja,adv,straight; simple,সোজা গিয়ে ডানে যান।,shoja giye ḍane jan.,Go straight and then turn right.
+466,ডলার,ḍolar,noun,dollar,এক ডলারে কত টাকা?,æk ḍolare koto ṭaka?,How many taka to a dollar?
+467,অধিকার,odhikar,noun,"right (legal, moral)",সবার কথা বলার অধিকার আছে।,shobar kotha bolar odhikar achhe.,Everyone has the right to speak.
+468,বিক্রি,bikri,noun,"sale (বিক্রি করা, to sell)",এখানে কি সিম বিক্রি হয়?,ekhane ki sim bikri hoy?,Do they sell SIM cards here?
+469,অফিস,ofis,noun,office,আমার অফিস নয়টায় শুরু।,amar ofis noyṭay shuru.,My office starts at nine.
+470,ভাষা,bhasha,noun,language,বাংলা খুব মিষ্টি ভাষা।,bangla khub mishṭi bhasha.,Bengali is a very sweet language.
+471,ঠান্ডা,ṭhanḍa,adj,cold,ঠান্ডা পানি আছে?,ṭhanḍa pani achhe?,Do you have cold water?
+472,সন্দেহ,shondeho,noun,"doubt, suspicion",এতে কোনো সন্দেহ নেই।,ete kono shondeho nei.,There's no doubt about it.
+473,মিলে,mile,verb,"together; matching (মেলা, to match)",আমরা সবাই মিলে রান্না করব।,amra shobai mile ranna korbo.,We'll all cook together.
+474,জাহাজ,jahaj,noun,ship,নদীতে একটা বড় জাহাজ দেখলাম।,nodite ækṭa boṛo jahaj dekhlam.,I saw a big ship on the river.
+475,ঘটনা,ghoṭona,noun,"event, incident",ঘটনাটা খুলে বলো।,ghoṭonaṭa khule bolo.,Tell me exactly what happened.
+476,চার,char,num,four,আমাদের পরিবারে চার জন।,amader poribare char jon.,There are four people in our family.
+477,সেকেন্ড,sekenḍ,noun,second (time),"এক সেকেন্ড, আসছি।","æk sekenḍ, ashchhi.","One second, I'm coming."
+478,ট্রেন,ṭren,noun,train,ট্রেনটা কয়টায় ছাড়বে?,ṭrenṭa koyṭay chhaṛbe?,What time does the train leave?
+479,চেহারা,chehara,noun,"face, looks",তোমার চেহারা ক্লান্ত লাগছে।,tomar chehara klanto lagchhe.,You look tired.
+480,উনারা,unara,pron,they (polite; written তাঁরা),উনারা কাল আসবেন।,unara kal ashben.,They'll come tomorrow.
+481,সারা,shara,adj,"whole, all over",সারা দিন বাসায় ছিলাম।,shara din bashay chhilam.,I was home all day.
+482,জরুরি,joruri,adj,urgent,একটা জরুরি ফোন এসেছে।,ækṭa joruri fon eshechhe.,An urgent call came in.
+483,মাধ্যমে,maddhome,prep,"through, by means of",বন্ধুর মাধ্যমে আমাদের পরিচয়।,bondhur maddhome amader porichoy.,We met through a friend.
+484,প্রতিটি,protiṭi,adj,"each, every (spoken প্রতিটা)",প্রতিটি দিন নতুন কিছু শিখি।,protiṭi din notun kichhu shikhi.,I learn something new every day.
+485,পাঁচ,pañch,num,five,আমার মেয়ের বয়স পাঁচ বছর।,amar meyer boyosh pañch bochhor.,My daughter is five years old.
+486,হায়,hay,interj,"oh no, alas (হায় হায়!)","হায় হায়, দেরি হয়ে গেল!","hay hay, deri hoye gælo!","Oh no, we're late!"
+487,পরিকল্পনা,porikolpona,noun,plan (spoken also প্ল্যান),ছুটির পরিকল্পনা কী?,chhuṭir porikolpona ki?,What are your holiday plans?
+488,যাকে,jake,pron,whom (not a question),"যাকে খুঁজছিলেন, উনি এসেছেন।","jake khuñjchhilen, uni eshechhen.",The person you were looking for is here.
+489,দায়িত্ব,dayitto,noun,"responsibility, duty",এটা আমার দায়িত্ব।,eṭa amar dayitto.,This is my responsibility.
+490,জেগে,jege,verb,"awake (জাগা; জেগে থাকা, to stay up)",তুমি এখনো জেগে আছ?,tumi ækhono jege achho?,Are you still awake?
+491,সম্মান,shomman,noun,"respect, honor",বড়দের সম্মান করা উচিত।,boṛoder shomman kora uchit.,You should respect your elders.
+492,উনাদের,unader,pron,their; them (polite; written তাঁদের),উনাদের জন্য মিষ্টি নিয়ে যাব।,unader jonno mishṭi niye jabo.,I'll take sweets for them.
+493,প্রধান,prodhan,adj,"main, chief",শহরের প্রধান রাস্তা কোনটা?,shohorer prodhan rasta konṭa?,Which is the main road in town?
+494,যেকোনো,jekono,adj,"any, whichever",যেকোনো সময় ফোন দিও।,jekono shomoy fon dio.,Call any time.
+495,পরিচয়,porichoy,noun,"acquaintance, introduction (পরিচয় করানো, to introduce)","চলো, বাবার সাথে পরিচয় করিয়ে দিই।","cholo, babar shathe porichoy koriye dii.","Come, let me introduce you to my dad."
+496,ভাগ্য,bhaggo,noun,"luck, fate",আজ আমার ভাগ্য ভালো।,aj amar bhaggo bhalo.,I'm lucky today.
+497,ঝামেলা,jhamela,noun,"hassle, trouble",কোনো ঝামেলা নেই।,kono jhamela nei.,No hassle at all.
+498,যোগাযোগ,jogajog,noun,"contact (যোগাযোগ করা, to get in touch)",যোগাযোগ রাখবেন কিন্তু।,jogajog rakhben kintu.,Do keep in touch.
+499,বাস,bas,noun,bus,বাস স্ট্যান্ডটা কোথায়?,bas sṭænḍṭa kothay?,Where's the bus stand?
+500,ভাগ,bhag,noun,"share, part (ভাগ করা, to share, divide)","চলো, ভাগ করে খাই।","cholo, bhag kore khai.",Let's share it.

@@ -1,0 +1,3894 @@
+{
+ "language": "bengali",
+ "bcp47": "bn-BD",
+ "items": [
+  {
+   "id": "z-w-1",
+   "rank": 1,
+   "text": "সে খুব ভালো রান্না ____।",
+   "answer": "করে",
+   "en": "She cooks really well.",
+   "gloss": "does; having done (করা, to do)"
+  },
+  {
+   "id": "z-w-2",
+   "rank": 2,
+   "text": "____ বাংলা শিখছি।",
+   "answer": "আমি",
+   "en": "I'm learning Bengali.",
+   "gloss": "I"
+  },
+  {
+   "id": "z-w-3",
+   "rank": 3,
+   "text": "কাল বৃষ্টি ____।",
+   "answer": "হবে",
+   "en": "It will rain tomorrow.",
+   "gloss": "will be (হওয়া, to be, become)"
+  },
+  {
+   "id": "z-w-4",
+   "rank": 4,
+   "text": "আমি মাছ খাই ____।",
+   "answer": "না",
+   "en": "I don't eat fish.",
+   "gloss": "no, not"
+  },
+  {
+   "id": "z-w-5",
+   "rank": 5,
+   "text": "তুমি এখন বাসায় ____।",
+   "answer": "যাও",
+   "en": "Go home now.",
+   "gloss": "go (তুমি form) (যাওয়া, to go)"
+  },
+  {
+   "id": "z-w-6",
+   "rank": 6,
+   "text": "____ কোথায় থাকো?",
+   "answer": "তুমি",
+   "en": "Where do you live?",
+   "gloss": "you (familiar, to friends)"
+  },
+  {
+   "id": "z-w-7",
+   "rank": 7,
+   "text": "____ বাসা কাছেই।",
+   "answer": "আমার",
+   "en": "My place is close by.",
+   "gloss": "my, mine"
+  },
+  {
+   "id": "z-w-8",
+   "rank": 8,
+   "text": "আমি একটু বাংলা ____ পারি।",
+   "answer": "বলতে",
+   "en": "I can speak a little Bengali.",
+   "gloss": "to say, to speak (বলা)"
+  },
+  {
+   "id": "z-w-9",
+   "rank": 9,
+   "text": "____ কার ব্যাগ?",
+   "answer": "এটা",
+   "en": "Whose bag is this?",
+   "gloss": "this, it (written এটি)"
+  },
+  {
+   "id": "z-w-10",
+   "rank": 10,
+   "text": "আপনি ____ চা খাবেন?",
+   "answer": "কি",
+   "en": "Would you like some tea?",
+   "gloss": "marks a yes-or-no question"
+  },
+  {
+   "id": "z-w-11",
+   "rank": 11,
+   "text": "আমার একটা প্রশ্ন ____।",
+   "answer": "আছে",
+   "en": "I have a question.",
+   "gloss": "is, there is; has (আমার আছে, I have)"
+  },
+  {
+   "id": "z-w-12",
+   "rank": 12,
+   "text": "আমাকে পানিটা ____।",
+   "answer": "দাও",
+   "en": "Give me the water.",
+   "gloss": "give (তুমি form) (দেওয়া, to give)"
+  },
+  {
+   "id": "z-w-13",
+   "rank": 13,
+   "text": "চা ____ বিস্কুট খাবেন?",
+   "answer": "আর",
+   "en": "Would you like tea and biscuits?",
+   "gloss": "and; more, any more"
+  },
+  {
+   "id": "z-w-14",
+   "rank": 14,
+   "text": "সে খুব ভালো গান গাইতে ____।",
+   "answer": "পারে",
+   "en": "She can sing very well.",
+   "gloss": "can, is able (পারা)"
+  },
+  {
+   "id": "z-w-15",
+   "rank": 15,
+   "text": "____ বাড়ি কোথায়?",
+   "answer": "তোমার",
+   "en": "Where is your home?",
+   "gloss": "your (familiar)"
+  },
+  {
+   "id": "z-w-16",
+   "rank": 16,
+   "text": "আমাদের বাসায় ____।",
+   "answer": "আসো",
+   "en": "Come over to our place.",
+   "gloss": "come (তুমি form; also এসো) (আসা, to come)"
+  },
+  {
+   "id": "z-w-17",
+   "rank": 17,
+   "text": "ছবিটা ____ খুব সুন্দর।",
+   "answer": "দেখতে",
+   "en": "The picture looks very nice.",
+   "gloss": "to see; to look (দেখা)"
+  },
+  {
+   "id": "z-w-18",
+   "rank": 18,
+   "text": "____ কলম দেবেন?",
+   "answer": "একটা",
+   "en": "Could you give me a pen?",
+   "gloss": "a, one (written একটি)"
+  },
+  {
+   "id": "z-w-19",
+   "rank": 19,
+   "text": "____ কাল আসব।",
+   "answer": "আমরা",
+   "en": "We'll come tomorrow.",
+   "gloss": "we"
+  },
+  {
+   "id": "z-w-20",
+   "rank": 20,
+   "text": "____ আমার বন্ধু।",
+   "answer": "সে",
+   "en": "He's my friend.",
+   "gloss": "he, she (familiar)"
+  },
+  {
+   "id": "z-w-21",
+   "rank": 21,
+   "text": "____ বাসটা কোথায় যায়?",
+   "answer": "এই",
+   "en": "Where does this bus go?",
+   "gloss": "this (before a noun)"
+  },
+  {
+   "id": "z-w-22",
+   "rank": 22,
+   "text": "এটা আপনার ____।",
+   "answer": "জন্য",
+   "en": "This is for you.",
+   "gloss": "for; because of"
+  },
+  {
+   "id": "z-w-23",
+   "rank": 23,
+   "text": "____ বাসা ঢাকায়।",
+   "answer": "আমাদের",
+   "en": "Our home is in Dhaka.",
+   "gloss": "our; us"
+  },
+  {
+   "id": "z-w-24",
+   "rank": 24,
+   "text": "____ একটু সাহায্য করবেন?",
+   "answer": "আমাকে",
+   "en": "Could you help me a little?",
+   "gloss": "me, to me"
+  },
+  {
+   "id": "z-w-25",
+   "rank": 25,
+   "text": "আপনি ____ খাবেন?",
+   "answer": "কিছু",
+   "en": "Will you have something to eat?",
+   "gloss": "some, something (কিছুই না, nothing)"
+  },
+  {
+   "id": "z-w-26",
+   "rank": 26,
+   "text": "আমি ____ না।",
+   "answer": "জানি",
+   "en": "I don't know.",
+   "gloss": "I know (জানা, to know)"
+  },
+  {
+   "id": "z-w-27",
+   "rank": 27,
+   "text": "____ আছে, চলো যাই।",
+   "answer": "ঠিক",
+   "en": "Okay, let's go.",
+   "gloss": "right, correct; ঠিক আছে, okay"
+  },
+  {
+   "id": "z-w-28",
+   "rank": 28,
+   "text": "চেষ্টা করেছি, ____ পারিনি।",
+   "answer": "কিন্তু",
+   "en": "I tried, but I couldn't.",
+   "gloss": "but"
+  },
+  {
+   "id": "z-w-29",
+   "rank": 29,
+   "text": "____ কোথা থেকে এসেছেন?",
+   "answer": "আপনি",
+   "en": "Where have you come from?",
+   "gloss": "you (polite)"
+  },
+  {
+   "id": "z-w-30",
+   "rank": 30,
+   "text": "আমি এক কাপ চা ____।",
+   "answer": "চাই",
+   "en": "I'd like a cup of tea.",
+   "gloss": "I want (চাওয়া, to want)"
+  },
+  {
+   "id": "z-w-31",
+   "rank": 31,
+   "text": "চলো ____ দেখি।",
+   "answer": "তো",
+   "en": "Come on, let's see.",
+   "gloss": "so, then; softens a request"
+  },
+  {
+   "id": "z-w-32",
+   "rank": 32,
+   "text": "কাল খুব গরম ____।",
+   "answer": "ছিল",
+   "en": "It was very hot yesterday.",
+   "gloss": "was, were (past of আছে)"
+  },
+  {
+   "id": "z-w-33",
+   "rank": 33,
+   "text": "অফিস ____ কখন ফিরবেন?",
+   "answer": "থেকে",
+   "en": "When will you be back from the office?",
+   "gloss": "from; since"
+  },
+  {
+   "id": "z-w-34",
+   "rank": 34,
+   "text": "আপনি ____ বসুন।",
+   "answer": "এখানে",
+   "en": "Please sit here.",
+   "gloss": "here (এখান থেকে, from here)"
+  },
+  {
+   "id": "z-w-35",
+   "rank": 35,
+   "text": "আমি চাবিটা ____।",
+   "answer": "পেয়েছি",
+   "en": "I found the key.",
+   "gloss": "I got, I found (পাওয়া, to get)"
+  },
+  {
+   "id": "z-w-36",
+   "rank": 36,
+   "text": "আমি জানি ____ সে আসবে।",
+   "answer": "যে",
+   "en": "I know that he'll come.",
+   "gloss": "that; who, which"
+  },
+  {
+   "id": "z-w-37",
+   "rank": 37,
+   "text": "আমার ভাই ঢাকায় ____।",
+   "answer": "থাকে",
+   "en": "My brother lives in Dhaka.",
+   "gloss": "stays, lives (থাকা)"
+  },
+  {
+   "id": "z-w-38",
+   "rank": 38,
+   "text": "____ নাম কী?",
+   "answer": "তার",
+   "en": "What's his name?",
+   "gloss": "his, her (familiar)"
+  },
+  {
+   "id": "z-w-39",
+   "rank": 39,
+   "text": "আমার ____ চলো।",
+   "answer": "সাথে",
+   "en": "Come with me.",
+   "gloss": "with (Kolkata often সঙ্গে)"
+  },
+  {
+   "id": "z-w-40",
+   "rank": 40,
+   "text": "আমি ____ আছি।",
+   "answer": "ভালো",
+   "en": "I'm doing well.",
+   "gloss": "good, well (also spelled ভাল)"
+  },
+  {
+   "id": "z-w-41",
+   "rank": 41,
+   "text": "____ অনেক ধন্যবাদ।",
+   "answer": "তোমাকে",
+   "en": "Thank you so much.",
+   "gloss": "you (object, familiar)"
+  },
+  {
+   "id": "z-w-42",
+   "rank": 42,
+   "text": "তোমার সাথে ____ আছে।",
+   "answer": "কথা",
+   "en": "I need to talk to you.",
+   "gloss": "word, talk (কথা বলা, to talk)"
+  },
+  {
+   "id": "z-w-43",
+   "rank": 43,
+   "text": "____, আমি রাজি।",
+   "answer": "হ্যাঁ",
+   "en": "Yes, I agree.",
+   "gloss": "yes"
+  },
+  {
+   "id": "z-w-44",
+   "rank": 44,
+   "text": "____ বাসটা ভালো?",
+   "answer": "কোন",
+   "en": "Which bus is better?",
+   "gloss": "which"
+  },
+  {
+   "id": "z-w-45",
+   "rank": 45,
+   "text": "____ কয়টা বাজে?",
+   "answer": "এখন",
+   "en": "What time is it now?",
+   "gloss": "now"
+  },
+  {
+   "id": "z-w-46",
+   "rank": 46,
+   "text": "আপনার নাম ____ আছে।",
+   "answer": "মনে",
+   "en": "I remember your name.",
+   "gloss": "in mind (মনে হয়, I think)"
+  },
+  {
+   "id": "z-w-47",
+   "rank": 47,
+   "text": "সে কাল ____ যাবে।",
+   "answer": "চলে",
+   "en": "She's leaving tomorrow.",
+   "gloss": "moves; চলে যাওয়া, to leave (চলা)"
+  },
+  {
+   "id": "z-w-48",
+   "rank": 48,
+   "text": "এই ____, তোমার চা।",
+   "answer": "নাও",
+   "en": "Here you go, your tea.",
+   "gloss": "take (তুমি form) (নেওয়া, to take)"
+  },
+  {
+   "id": "z-w-49",
+   "rank": 49,
+   "text": "আপনি ____ খাবেন?",
+   "answer": "কী",
+   "en": "What will you have?",
+   "gloss": "what"
+  },
+  {
+   "id": "z-w-50",
+   "rank": 50,
+   "text": "আমার কাছে টাকা ____।",
+   "answer": "নেই",
+   "en": "I don't have any money on me.",
+   "gloss": "is not, has no (Dhaka also নাই)"
+  },
+  {
+   "id": "z-w-51",
+   "rank": 51,
+   "text": "____ সময় পাই, আসব।",
+   "answer": "যদি",
+   "en": "If I get time, I'll come.",
+   "gloss": "if"
+  },
+  {
+   "id": "z-w-52",
+   "rank": 52,
+   "text": "আমি ____ আমার বোন যাব।",
+   "answer": "এবং",
+   "en": "My sister and I will go.",
+   "gloss": "and (more formal than আর)"
+  },
+  {
+   "id": "z-w-53",
+   "rank": 53,
+   "text": "কী ____ কথা বলছ?",
+   "answer": "নিয়ে",
+   "en": "What are you talking about?",
+   "gloss": "about; with, taking (নেওয়া)"
+  },
+  {
+   "id": "z-w-54",
+   "rank": 54,
+   "text": "____ ফোন নাম্বারটা কত?",
+   "answer": "আপনার",
+   "en": "What's your phone number?",
+   "gloss": "your (polite)"
+  },
+  {
+   "id": "z-w-55",
+   "rank": 55,
+   "text": "তুমি ____ হাসছ?",
+   "answer": "কেন",
+   "en": "Why are you laughing?",
+   "gloss": "why"
+  },
+  {
+   "id": "z-w-56",
+   "rank": 56,
+   "text": "আজ অনেক ____ আছে।",
+   "answer": "কাজ",
+   "en": "There's a lot of work today.",
+   "gloss": "work, job, task"
+  },
+  {
+   "id": "z-w-57",
+   "rank": 57,
+   "text": "____ কাল দেখা হবে।",
+   "answer": "তাহলে",
+   "en": "See you tomorrow, then.",
+   "gloss": "then, in that case"
+  },
+  {
+   "id": "z-w-58",
+   "rank": 58,
+   "text": "____ একটা ফোন করো।",
+   "answer": "তাকে",
+   "en": "Give him a call.",
+   "gloss": "him, her (familiar)"
+  },
+  {
+   "id": "z-w-59",
+   "rank": 59,
+   "text": "____ খুব ভালো মানুষ।",
+   "answer": "তারা",
+   "en": "They're very good people.",
+   "gloss": "they"
+  },
+  {
+   "id": "z-w-60",
+   "rank": 60,
+   "text": "____ ধন্যবাদ, ভাই।",
+   "answer": "অনেক",
+   "en": "Thanks a lot, brother.",
+   "gloss": "a lot, many, very"
+  },
+  {
+   "id": "z-w-61",
+   "rank": 61,
+   "text": "তুমি তোমার বাবার ____।",
+   "answer": "মতো",
+   "en": "You're like your father.",
+   "gloss": "like, similar to (also spelled মত)"
+  },
+  {
+   "id": "z-w-62",
+   "rank": 62,
+   "text": "____ ঠিক আছে?",
+   "answer": "সব",
+   "en": "Is everything okay?",
+   "gloss": "all, everything"
+  },
+  {
+   "id": "z-w-63",
+   "rank": 63,
+   "text": "ব্যাগটা এখানে ____।",
+   "answer": "রাখো",
+   "en": "Put the bag here.",
+   "gloss": "keep, put (তুমি form) (রাখা)"
+  },
+  {
+   "id": "z-w-64",
+   "rank": 64,
+   "text": "আমি ____ চা খাব।",
+   "answer": "শুধু",
+   "en": "I'll just have tea.",
+   "gloss": "only, just"
+  },
+  {
+   "id": "z-w-65",
+   "rank": 65,
+   "text": "দোকানটা খুব ____।",
+   "answer": "কাছে",
+   "en": "The shop is very close.",
+   "gloss": "near; with, to (a person)"
+  },
+  {
+   "id": "z-w-66",
+   "rank": 66,
+   "text": "বৃষ্টি হচ্ছিল, ____ যাইনি।",
+   "answer": "তাই",
+   "en": "It was raining, so I didn't go.",
+   "gloss": "so, that's why"
+  },
+  {
+   "id": "z-w-67",
+   "rank": 67,
+   "text": "____ মিনিট দাঁড়ান।",
+   "answer": "এক",
+   "en": "Wait one minute.",
+   "gloss": "one"
+  },
+  {
+   "id": "z-w-68",
+   "rank": 68,
+   "text": "____ দাম কত?",
+   "answer": "এর",
+   "en": "How much is this one?",
+   "gloss": "of this, its; his, her (এ)"
+  },
+  {
+   "id": "z-w-69",
+   "rank": 69,
+   "text": "____ বাড়ি অনেক বড়।",
+   "answer": "তাদের",
+   "en": "Their house is very big.",
+   "gloss": "their; them"
+  },
+  {
+   "id": "z-w-70",
+   "rank": 70,
+   "text": "____ আমার ছোট বোন।",
+   "answer": "ও",
+   "en": "She's my younger sister.",
+   "gloss": "he, she (near); also, and (in writing)"
+  },
+  {
+   "id": "z-w-71",
+   "rank": 71,
+   "text": "উনার বাবা গত বছর ____ গেছেন।",
+   "answer": "মারা",
+   "en": "Her father passed away last year.",
+   "gloss": "hit; মারা যাওয়া, to pass away"
+  },
+  {
+   "id": "z-w-72",
+   "rank": 72,
+   "text": "এটা আমার ব্যাগ ____।",
+   "answer": "নয়",
+   "en": "This isn't my bag.",
+   "gloss": "is not (নই, I am not)"
+  },
+  {
+   "id": "z-w-73",
+   "rank": 73,
+   "text": "আপনার কথা ____ পাচ্ছি না।",
+   "answer": "শুনতে",
+   "en": "I can't hear you.",
+   "gloss": "to hear, to listen (শোনা)"
+  },
+  {
+   "id": "z-w-74",
+   "rank": 74,
+   "text": "কত টাকা ____?",
+   "answer": "লাগবে",
+   "en": "How much money will it take?",
+   "gloss": "will be needed; will take (লাগা)"
+  },
+  {
+   "id": "z-w-75",
+   "rank": 75,
+   "text": "দরজায় ____ এসেছে?",
+   "answer": "কে",
+   "en": "Who's at the door?",
+   "gloss": "who"
+  },
+  {
+   "id": "z-w-76",
+   "rank": 76,
+   "text": "আমার এখন ____ নেই।",
+   "answer": "সময়",
+   "en": "I don't have time now.",
+   "gloss": "time"
+  },
+  {
+   "id": "z-w-77",
+   "rank": 77,
+   "text": "____ ডাক্তার ডাকুন।",
+   "answer": "একজন",
+   "en": "Call a doctor.",
+   "gloss": "one person, someone"
+  },
+  {
+   "id": "z-w-78",
+   "rank": 78,
+   "text": "____, একটা প্রশ্ন ছিল।",
+   "answer": "স্যার",
+   "en": "Sir, I had a question.",
+   "gloss": "sir (to teachers, officials)"
+  },
+  {
+   "id": "z-w-79",
+   "rank": 79,
+   "text": "আমার ____ শিক্ষক।",
+   "answer": "বাবা",
+   "en": "My father is a teacher.",
+   "gloss": "father, dad (also আব্বু in Bangladesh)"
+  },
+  {
+   "id": "z-w-80",
+   "rank": 80,
+   "text": "____ খেয়ে নাও।",
+   "answer": "আগে",
+   "en": "Eat first.",
+   "gloss": "before, earlier, first"
+  },
+  {
+   "id": "z-w-81",
+   "rank": 81,
+   "text": "____ বাড়িটা কার?",
+   "answer": "ওই",
+   "en": "Whose house is that?",
+   "gloss": "that (over there; also spelled ঐ)"
+  },
+  {
+   "id": "z-w-82",
+   "rank": 82,
+   "text": "তুমি এখন ____?",
+   "answer": "কোথায়",
+   "en": "Where are you now?",
+   "gloss": "where"
+  },
+  {
+   "id": "z-w-83",
+   "rank": 83,
+   "text": "আমি ____ পারছি।",
+   "answer": "বুঝতে",
+   "en": "I understand.",
+   "gloss": "to understand (বোঝা)"
+  },
+  {
+   "id": "z-w-84",
+   "rank": 84,
+   "text": "ফোনটা বাসায় ____ এসেছি।",
+   "answer": "ফেলে",
+   "en": "I left my phone at home.",
+   "gloss": "dropping, leaving behind (ফেলা)"
+  },
+  {
+   "id": "z-w-85",
+   "rank": 85,
+   "text": "আমরা হাত ____ ভাত খাই।",
+   "answer": "দিয়ে",
+   "en": "We eat rice with our hands.",
+   "gloss": "with, by means of (দেওয়া)"
+  },
+  {
+   "id": "z-w-86",
+   "rank": 86,
+   "text": "____ খুশি নাও।",
+   "answer": "যা",
+   "en": "Take whatever you like.",
+   "gloss": "what, whatever"
+  },
+  {
+   "id": "z-w-87",
+   "rank": 87,
+   "text": "দুই বছর ____ বাংলা শিখছি।",
+   "answer": "ধরে",
+   "en": "I've been learning Bengali for two years.",
+   "gloss": "holding; for (a length of time) (ধরা)"
+  },
+  {
+   "id": "z-w-88",
+   "rank": 88,
+   "text": "____ কি ইংরেজি জানেন?",
+   "answer": "কেউ",
+   "en": "Does anyone speak English?",
+   "gloss": "someone; with না, no one"
+  },
+  {
+   "id": "z-w-89",
+   "rank": 89,
+   "text": "____ ভালো লাগলো।",
+   "answer": "খুব",
+   "en": "I really enjoyed it.",
+   "gloss": "very"
+  },
+  {
+   "id": "z-w-90",
+   "rank": 90,
+   "text": "____ কোথায় পাওয়া যায়?",
+   "answer": "সেটা",
+   "en": "Where can you get that?",
+   "gloss": "that, it"
+  },
+  {
+   "id": "z-w-91",
+   "rank": 91,
+   "text": "তোমার কাজ কি ____?",
+   "answer": "শেষ",
+   "en": "Is your work done?",
+   "gloss": "end; finished (শেষ করা, to finish)"
+  },
+  {
+   "id": "z-w-92",
+   "rank": 92,
+   "text": "এখানকার ____ খুব ভালো।",
+   "answer": "মানুষ",
+   "en": "People here are very nice.",
+   "gloss": "person, people"
+  },
+  {
+   "id": "z-w-93",
+   "rank": 93,
+   "text": "____ আমার শিক্ষক।",
+   "answer": "উনি",
+   "en": "She's my teacher.",
+   "gloss": "he, she (polite; written তিনি)"
+  },
+  {
+   "id": "z-w-94",
+   "rank": 94,
+   "text": "____, এখন বুঝেছি।",
+   "answer": "ওহ",
+   "en": "Oh, now I get it.",
+   "gloss": "oh"
+  },
+  {
+   "id": "z-w-95",
+   "rank": 95,
+   "text": "আসিনি, ____ অসুস্থ ছিলাম।",
+   "answer": "কারণ",
+   "en": "I didn't come because I was sick.",
+   "gloss": "because; reason"
+  },
+  {
+   "id": "z-w-96",
+   "rank": 96,
+   "text": "আপনাকে অনেক ____।",
+   "answer": "ধন্যবাদ",
+   "en": "Thank you very much.",
+   "gloss": "thank you"
+  },
+  {
+   "id": "z-w-97",
+   "rank": 97,
+   "text": "বইটা টেবিলের ____ রাখো।",
+   "answer": "উপর",
+   "en": "Put the book on the table.",
+   "gloss": "on, above (উপরে, upstairs; also ওপর)"
+  },
+  {
+   "id": "z-w-98",
+   "rank": 98,
+   "text": "____ ছোট ছিলাম, গ্রামে থাকতাম।",
+   "answer": "যখন",
+   "en": "When I was little, I lived in a village.",
+   "gloss": "when (not a question)"
+  },
+  {
+   "id": "z-w-99",
+   "rank": 99,
+   "text": "এটা ____ খেতে হয়?",
+   "answer": "কীভাবে",
+   "en": "How do you eat this?",
+   "gloss": "how (also spelled কিভাবে)"
+  },
+  {
+   "id": "z-w-100",
+   "rank": 100,
+   "text": "এই খাবারের ____ কী?",
+   "answer": "নাম",
+   "en": "What's this dish called?",
+   "gloss": "name"
+  },
+  {
+   "id": "z-w-101",
+   "rank": 101,
+   "text": "এই ____ পরে কথা বলি।",
+   "answer": "ব্যাপারে",
+   "en": "Let's talk about this later.",
+   "gloss": "about, regarding (ব্যাপার, matter)"
+  },
+  {
+   "id": "z-w-102",
+   "rank": 102,
+   "text": "____ কোথায় যাচ্ছিস?",
+   "answer": "তুই",
+   "en": "Where are you off to?",
+   "gloss": "you (very familiar: close friends, kids)"
+  },
+  {
+   "id": "z-w-103",
+   "rank": 103,
+   "text": "____ বলো আমি আসছি।",
+   "answer": "ওকে",
+   "en": "Tell her I'm coming.",
+   "gloss": "him, her (ও); also \"okay\""
+  },
+  {
+   "id": "z-w-104",
+   "rank": 104,
+   "text": "আমি সাতটায় ____ আসব।",
+   "answer": "ফিরে",
+   "en": "I'll be back at seven.",
+   "gloss": "returning (ফেরা; ফিরে আসা, to come back)"
+  },
+  {
+   "id": "z-w-105",
+   "rank": 105,
+   "text": "সে রোজ খবরের কাগজ ____।",
+   "answer": "পড়ে",
+   "en": "He reads the newspaper every day.",
+   "gloss": "reads; falls (পড়া, to read; to fall)"
+  },
+  {
+   "id": "z-w-106",
+   "rank": 106,
+   "text": "দোকানে অনেক ____।",
+   "answer": "লোক",
+   "en": "There are a lot of people in the shop.",
+   "gloss": "person, people"
+  },
+  {
+   "id": "z-w-107",
+   "rank": 107,
+   "text": "উনার একটা ছোট ____ আছে।",
+   "answer": "মেয়ে",
+   "en": "She has a little daughter.",
+   "gloss": "girl; daughter"
+  },
+  {
+   "id": "z-w-108",
+   "rank": 108,
+   "text": "____ আসবেন কিন্তু!",
+   "answer": "আবার",
+   "en": "Do come again!",
+   "gloss": "again"
+  },
+  {
+   "id": "z-w-109",
+   "rank": 109,
+   "text": "আমি ____ ঢাকা যাইনি।",
+   "answer": "কখনো",
+   "en": "I've never been to Dhaka.",
+   "gloss": "ever; with না, never (also কখনও)"
+  },
+  {
+   "id": "z-w-110",
+   "rank": 110,
+   "text": "____ অপেক্ষা করুন।",
+   "answer": "একটু",
+   "en": "Please wait a moment.",
+   "gloss": "a little, a bit"
+  },
+  {
+   "id": "z-w-111",
+   "rank": 111,
+   "text": "____ রান্না করছেন।",
+   "answer": "মা",
+   "en": "Mom is cooking.",
+   "gloss": "mother (also আম্মু in Bangladesh)"
+  },
+  {
+   "id": "z-w-112",
+   "rank": 112,
+   "text": "____ আমি ভুলে গেছি।",
+   "answer": "আসলে",
+   "en": "Actually, I forgot.",
+   "gloss": "actually, in fact"
+  },
+  {
+   "id": "z-w-113",
+   "rank": 113,
+   "text": "____ কেমন আছে?",
+   "answer": "সবাই",
+   "en": "How is everyone?",
+   "gloss": "everyone"
+  },
+  {
+   "id": "z-w-114",
+   "rank": 114,
+   "text": "চাবিটা ____ পাচ্ছি না।",
+   "answer": "খুঁজে",
+   "en": "I can't find the key.",
+   "gloss": "searching; খুঁজে পাওয়া, to find (খোঁজা)"
+  },
+  {
+   "id": "z-w-115",
+   "rank": 115,
+   "text": "এক ঘণ্টার ____ আসছি।",
+   "answer": "মধ্যে",
+   "en": "I'll be there within an hour.",
+   "gloss": "in, inside, within, among"
+  },
+  {
+   "id": "z-w-116",
+   "rank": 116,
+   "text": "আজ খুব সুন্দর ____।",
+   "answer": "দিন",
+   "en": "It's a beautiful day today.",
+   "gloss": "day"
+  },
+  {
+   "id": "z-w-117",
+   "rank": 117,
+   "text": "আমি এখন ____ হচ্ছি।",
+   "answer": "বের",
+   "en": "I'm heading out now.",
+   "gloss": "out; বের হওয়া, to go out"
+  },
+  {
+   "id": "z-w-118",
+   "rank": 118,
+   "text": "____ তুমি আসবে না।",
+   "answer": "ভেবেছিলাম",
+   "en": "I thought you wouldn't come.",
+   "gloss": "I thought (ভাবা, to think)"
+  },
+  {
+   "id": "z-w-119",
+   "rank": 119,
+   "text": "____ ধুয়ে খেতে বসো।",
+   "answer": "হাত",
+   "en": "Wash your hands and sit down to eat.",
+   "gloss": "hand, arm"
+  },
+  {
+   "id": "z-w-120",
+   "rank": 120,
+   "text": "আমার একটু ____ লাগবে।",
+   "answer": "সাহায্য",
+   "en": "I need a little help.",
+   "gloss": "help (সাহায্য করা, to help)"
+  },
+  {
+   "id": "z-w-121",
+   "rank": 121,
+   "text": "____ আমার গাড়ি।",
+   "answer": "ওটা",
+   "en": "That's my car.",
+   "gloss": "that (one over there)"
+  },
+  {
+   "id": "z-w-122",
+   "rank": 122,
+   "text": "আজ একটু ____ ঠান্ডা।",
+   "answer": "বেশি",
+   "en": "It's a bit colder today.",
+   "gloss": "more, too much"
+  },
+  {
+   "id": "z-w-123",
+   "rank": 123,
+   "text": "____ বাসা কাছেই।",
+   "answer": "ওর",
+   "en": "Her place is nearby.",
+   "gloss": "his, her (ও)"
+  },
+  {
+   "id": "z-w-124",
+   "rank": 124,
+   "text": "চা খাবে ____ কফি?",
+   "answer": "নাকি",
+   "en": "Tea or coffee?",
+   "gloss": "or; is it true that"
+  },
+  {
+   "id": "z-w-125",
+   "rank": 125,
+   "text": "____ আমার জন্মদিন।",
+   "answer": "আজ",
+   "en": "Today is my birthday.",
+   "gloss": "today (also আজকে)"
+  },
+  {
+   "id": "z-w-126",
+   "rank": 126,
+   "text": "আমি এখানে তিন ____ ধরে আছি।",
+   "answer": "বছর",
+   "en": "I've been here for three years.",
+   "gloss": "year"
+  },
+  {
+   "id": "z-w-127",
+   "rank": 127,
+   "text": "____ কোথায় যাচ্ছ?",
+   "answer": "তোমরা",
+   "en": "Where are you all going?",
+   "gloss": "you all (familiar)"
+  },
+  {
+   "id": "z-w-128",
+   "rank": 128,
+   "text": "সে ____ ঘুমাচ্ছে।",
+   "answer": "এখনো",
+   "en": "He's still sleeping.",
+   "gloss": "still, yet (also এখনও)"
+  },
+  {
+   "id": "z-w-129",
+   "rank": 129,
+   "text": "চলো, ____ যাই।",
+   "answer": "খেতে",
+   "en": "Let's go eat.",
+   "gloss": "to eat; to drink (খাওয়া)"
+  },
+  {
+   "id": "z-w-130",
+   "rank": 130,
+   "text": "একটু ____, আসছি।",
+   "answer": "দাঁড়াও",
+   "en": "Wait a second, I'm coming.",
+   "gloss": "wait!, stand (তুমি form) (দাঁড়ানো)"
+  },
+  {
+   "id": "z-w-131",
+   "rank": 131,
+   "text": "আমি ____ বলছি।",
+   "answer": "সত্যি",
+   "en": "I'm telling the truth.",
+   "gloss": "true; really"
+  },
+  {
+   "id": "z-w-132",
+   "rank": 132,
+   "text": "____, পরে কথা হবে।",
+   "answer": "আচ্ছা",
+   "en": "Okay, talk to you later.",
+   "gloss": "okay, I see; by the way"
+  },
+  {
+   "id": "z-w-133",
+   "rank": 133,
+   "text": "____ কোথায় পেলে?",
+   "answer": "এসব",
+   "en": "Where did you get all this?",
+   "gloss": "these things, all this"
+  },
+  {
+   "id": "z-w-134",
+   "rank": 134,
+   "text": "____ কোথায় যেন দেখেছি।",
+   "answer": "আপনাকে",
+   "en": "I feel like I've seen you somewhere.",
+   "gloss": "you (object, polite)"
+  },
+  {
+   "id": "z-w-135",
+   "rank": 135,
+   "text": "____ একটু ভাত নিন।",
+   "answer": "আরো",
+   "en": "Have a little more rice.",
+   "gloss": "more, even more (also আরও)"
+  },
+  {
+   "id": "z-w-136",
+   "rank": 136,
+   "text": "আমি বাসে ____ আছি।",
+   "answer": "বসে",
+   "en": "I'm sitting on the bus.",
+   "gloss": "sitting (বসা, to sit)"
+  },
+  {
+   "id": "z-w-137",
+   "rank": 137,
+   "text": "____ খুব ছোট।",
+   "answer": "জীবন",
+   "en": "Life is very short.",
+   "gloss": "life"
+  },
+  {
+   "id": "z-w-138",
+   "rank": 138,
+   "text": "____ তো জানি।",
+   "answer": "তা",
+   "en": "Well, I know that.",
+   "gloss": "that, it"
+  },
+  {
+   "id": "z-w-139",
+   "rank": 139,
+   "text": "সে চাকরি ____ দিয়েছে।",
+   "answer": "ছেড়ে",
+   "en": "She quit her job.",
+   "gloss": "leaving, letting go (ছাড়া, to leave)"
+  },
+  {
+   "id": "z-w-140",
+   "rank": 140,
+   "text": "আমার ____ স্কুলে যায়।",
+   "answer": "ছেলে",
+   "en": "My son goes to school.",
+   "gloss": "boy; son"
+  },
+  {
+   "id": "z-w-141",
+   "rank": 141,
+   "text": "বাম ____ যান।",
+   "answer": "দিকে",
+   "en": "Go to the left.",
+   "gloss": "toward; side (দিক)"
+  },
+  {
+   "id": "z-w-142",
+   "rank": 142,
+   "text": "আমার একটা ছাতা ____।",
+   "answer": "দরকার",
+   "en": "I need an umbrella.",
+   "gloss": "need; necessary"
+  },
+  {
+   "id": "z-w-143",
+   "rank": 143,
+   "text": "আমি তোমাকে ____ করি।",
+   "answer": "বিশ্বাস",
+   "en": "I trust you.",
+   "gloss": "belief, trust (বিশ্বাস করা, to believe)"
+  },
+  {
+   "id": "z-w-144",
+   "rank": 144,
+   "text": "____, আমার কথা শোনো।",
+   "answer": "থামো",
+   "en": "Stop, listen to me.",
+   "gloss": "stop! (তুমি form) (থামা)"
+  },
+  {
+   "id": "z-w-145",
+   "rank": 145,
+   "text": "____ দোকানটা এখনো আছে?",
+   "answer": "সেই",
+   "en": "Is that shop still there?",
+   "gloss": "that (one mentioned); the same"
+  },
+  {
+   "id": "z-w-146",
+   "rank": 146,
+   "text": "ক্লাস কখন ____ হবে?",
+   "answer": "শুরু",
+   "en": "When does class start?",
+   "gloss": "start (শুরু করা, to begin)"
+  },
+  {
+   "id": "z-w-147",
+   "rank": 147,
+   "text": "____, আমি দেরি করে ফেলেছি।",
+   "answer": "দুঃখিত",
+   "en": "Sorry, I'm late.",
+   "gloss": "sorry"
+  },
+  {
+   "id": "z-w-148",
+   "rank": 148,
+   "text": "এর ____ কী?",
+   "answer": "মানে",
+   "en": "What does this mean?",
+   "gloss": "meaning; I mean"
+  },
+  {
+   "id": "z-w-149",
+   "rank": 149,
+   "text": "____ ফোন বাজছে।",
+   "answer": "তোর",
+   "en": "Your phone is ringing.",
+   "gloss": "your (তুই form)"
+  },
+  {
+   "id": "z-w-150",
+   "rank": 150,
+   "text": "এটার দাম একশো ____।",
+   "answer": "টাকা",
+   "en": "This costs a hundred taka.",
+   "gloss": "taka (currency); money"
+  },
+  {
+   "id": "z-w-151",
+   "rank": 151,
+   "text": "____ সমস্যা নেই।",
+   "answer": "কোনো",
+   "en": "No problem.",
+   "gloss": "any; with না, no (also কোনও)"
+  },
+  {
+   "id": "z-w-152",
+   "rank": 152,
+   "text": "____ বাসা কোথায়?",
+   "answer": "তোমাদের",
+   "en": "Where's your place?",
+   "gloss": "your; you (familiar plural)"
+  },
+  {
+   "id": "z-w-153",
+   "rank": 153,
+   "text": "আমার ____ ভাই।",
+   "answer": "দুই",
+   "en": "I have two brothers.",
+   "gloss": "two (also দু, দুটো)"
+  },
+  {
+   "id": "z-w-154",
+   "rank": 154,
+   "text": "ও আমার ছোটবেলার ____।",
+   "answer": "বন্ধু",
+   "en": "He's my childhood friend.",
+   "gloss": "friend"
+  },
+  {
+   "id": "z-w-155",
+   "rank": 155,
+   "text": "আমার ____ ভাই ডাক্তার।",
+   "answer": "বড়",
+   "en": "My older brother is a doctor.",
+   "gloss": "big; older"
+  },
+  {
+   "id": "z-w-156",
+   "rank": 156,
+   "text": "দোকান কি ____?",
+   "answer": "বন্ধ",
+   "en": "Is the shop closed?",
+   "gloss": "closed, shut, off"
+  },
+  {
+   "id": "z-w-157",
+   "rank": 157,
+   "text": "____ কথা বলি।",
+   "answer": "পরে",
+   "en": "Let's talk later.",
+   "gloss": "later, after"
+  },
+  {
+   "id": "z-w-158",
+   "rank": 158,
+   "text": "তোমার একটু বিশ্রাম নেওয়া ____।",
+   "answer": "উচিত",
+   "en": "You should get some rest.",
+   "gloss": "should, proper"
+  },
+  {
+   "id": "z-w-159",
+   "rank": 159,
+   "text": "____ সুন্দর জায়গা আগে দেখিনি।",
+   "answer": "এমন",
+   "en": "I've never seen such a beautiful place.",
+   "gloss": "such, like this"
+  },
+  {
+   "id": "z-w-160",
+   "rank": 160,
+   "text": "কোনো ____ হলে বলবেন।",
+   "answer": "সমস্যা",
+   "en": "Let me know if there's any problem.",
+   "gloss": "problem"
+  },
+  {
+   "id": "z-w-161",
+   "rank": 161,
+   "text": "হ্যাঁ, ____ আসব।",
+   "answer": "অবশ্যই",
+   "en": "Yes, of course I'll come.",
+   "gloss": "of course, certainly"
+  },
+  {
+   "id": "z-w-162",
+   "rank": 162,
+   "text": "____ কীভাবে যাব?",
+   "answer": "সেখানে",
+   "en": "How do I get there?",
+   "gloss": "there (a place already mentioned)"
+  },
+  {
+   "id": "z-w-163",
+   "rank": 163,
+   "text": "এটা আমার ____ গাড়ি।",
+   "answer": "নিজের",
+   "en": "This is my own car.",
+   "gloss": "one's own"
+  },
+  {
+   "id": "z-w-164",
+   "rank": 164,
+   "text": "এখানে বসার ____ আছে?",
+   "answer": "জায়গা",
+   "en": "Is there room to sit here?",
+   "gloss": "place, space"
+  },
+  {
+   "id": "z-w-165",
+   "rank": 165,
+   "text": "আমার দাদি এখনো ____ আছেন।",
+   "answer": "বেঁচে",
+   "en": "My grandmother is still alive.",
+   "gloss": "alive; বেঁচে থাকা, to live (বাঁচা)"
+  },
+  {
+   "id": "z-w-166",
+   "rank": 166,
+   "text": "____ এসে বসুন।",
+   "answer": "ভিতরে",
+   "en": "Come in and sit down.",
+   "gloss": "inside (also ভেতরে)"
+  },
+  {
+   "id": "z-w-167",
+   "rank": 167,
+   "text": "____ দাম কেন?",
+   "answer": "এত",
+   "en": "Why is it so expensive?",
+   "gloss": "so, so much"
+  },
+  {
+   "id": "z-w-168",
+   "rank": 168,
+   "text": "____ কাল আসব।",
+   "answer": "হয়তো",
+   "en": "Maybe I'll come tomorrow.",
+   "gloss": "maybe, perhaps"
+  },
+  {
+   "id": "z-w-169",
+   "rank": 169,
+   "text": "____ কে আছে?",
+   "answer": "ওখানে",
+   "en": "Who's there?",
+   "gloss": "there"
+  },
+  {
+   "id": "z-w-170",
+   "rank": 170,
+   "text": "আমি ____ করব।",
+   "answer": "চেষ্টা",
+   "en": "I'll try.",
+   "gloss": "try, effort (চেষ্টা করা, to try)"
+  },
+  {
+   "id": "z-w-171",
+   "rank": 171,
+   "text": "____ কী হলো?",
+   "answer": "তারপর",
+   "en": "Then what happened?",
+   "gloss": "then, after that"
+  },
+  {
+   "id": "z-w-172",
+   "rank": 172,
+   "text": "তোমাকে একটা জিনিস ____ চাই।",
+   "answer": "দেখাতে",
+   "en": "I want to show you something.",
+   "gloss": "to show (দেখানো)"
+  },
+  {
+   "id": "z-w-173",
+   "rank": 173,
+   "text": "____, একটু আস্তে বলুন।",
+   "answer": "প্লিজ",
+   "en": "Please speak a little slower.",
+   "gloss": "please (English loan; also দয়া করে)"
+  },
+  {
+   "id": "z-w-174",
+   "rank": 174,
+   "text": "আমি ____ যাচ্ছি।",
+   "answer": "বাড়ি",
+   "en": "I'm going home.",
+   "gloss": "house, home; hometown"
+  },
+  {
+   "id": "z-w-175",
+   "rank": 175,
+   "text": "____, একটু সরে বসবেন?",
+   "answer": "ভাই",
+   "en": "Brother, could you move over a bit?",
+   "gloss": "brother; friendly address to a man"
+  },
+  {
+   "id": "z-w-177",
+   "rank": 177,
+   "text": "____ একটা দেখান।",
+   "answer": "অন্য",
+   "en": "Show me another one.",
+   "gloss": "other, another"
+  },
+  {
+   "id": "z-w-178",
+   "rank": 178,
+   "text": "আজ আবহাওয়া ____।",
+   "answer": "খারাপ",
+   "en": "The weather is bad today.",
+   "gloss": "bad; মন খারাপ, sad"
+  },
+  {
+   "id": "z-w-179",
+   "rank": 179,
+   "text": "____ আমি ছোট ছিলাম।",
+   "answer": "তখন",
+   "en": "I was little then.",
+   "gloss": "then, at that time"
+  },
+  {
+   "id": "z-w-180",
+   "rank": 180,
+   "text": "আমি কুকুরকে ____ পাই।",
+   "answer": "ভয়",
+   "en": "I'm afraid of dogs.",
+   "gloss": "fear (ভয় পাওয়া, to be afraid)"
+  },
+  {
+   "id": "z-w-181",
+   "rank": 181,
+   "text": "খাবার ____ লাগলো?",
+   "answer": "কেমন",
+   "en": "How did you like the food?",
+   "gloss": "how, what kind of"
+  },
+  {
+   "id": "z-w-182",
+   "rank": 182,
+   "text": "সে ____ চলে গেল।",
+   "answer": "উঠে",
+   "en": "He got up and left.",
+   "gloss": "getting up, rising (ওঠা)"
+  },
+  {
+   "id": "z-w-184",
+   "rank": 184,
+   "text": "তোমার কোন রং ____?",
+   "answer": "পছন্দ",
+   "en": "What color do you like?",
+   "gloss": "liking, choice (পছন্দ করা, to like)"
+  },
+  {
+   "id": "z-w-185",
+   "rank": 185,
+   "text": "আমি পরে ____ করব।",
+   "answer": "ফোন",
+   "en": "I'll call later.",
+   "gloss": "phone; call (ফোন করা, to call)"
+  },
+  {
+   "id": "z-w-186",
+   "rank": 186,
+   "text": "দোকান থেকে দুধ ____ হবে।",
+   "answer": "আনতে",
+   "en": "I need to get milk from the shop.",
+   "gloss": "to bring (আনা)"
+  },
+  {
+   "id": "z-w-187",
+   "rank": 187,
+   "text": "খাওয়ার ____ একটু হাঁটি।",
+   "answer": "পর",
+   "en": "Let's walk a little after eating.",
+   "gloss": "after (পরে, later)"
+  },
+  {
+   "id": "z-w-188",
+   "rank": 188,
+   "text": "তোমার শাড়িটা খুব ____।",
+   "answer": "সুন্দর",
+   "en": "Your sari is very pretty.",
+   "gloss": "beautiful, nice"
+  },
+  {
+   "id": "z-w-189",
+   "rank": 189,
+   "text": "আমার ____ ব্যথা করছে।",
+   "answer": "মাথা",
+   "en": "I have a headache.",
+   "gloss": "head"
+  },
+  {
+   "id": "z-w-190",
+   "rank": 190,
+   "text": "____ ঠিক আছে।",
+   "answer": "সবকিছু",
+   "en": "Everything is fine.",
+   "gloss": "everything"
+  },
+  {
+   "id": "z-w-192",
+   "rank": 192,
+   "text": "আমার ____ হয়ে গেছে।",
+   "answer": "ভুল",
+   "en": "I made a mistake.",
+   "gloss": "mistake; wrong"
+  },
+  {
+   "id": "z-w-193",
+   "rank": 193,
+   "text": "রাত দশটা ____ খোলা।",
+   "answer": "পর্যন্ত",
+   "en": "It's open until ten at night.",
+   "gloss": "until, up to"
+  },
+  {
+   "id": "z-w-194",
+   "rank": 194,
+   "text": "এটা কি ____ ফোন?",
+   "answer": "নতুন",
+   "en": "Is that a new phone?",
+   "gloss": "new"
+  },
+  {
+   "id": "z-w-195",
+   "rank": 195,
+   "text": "____ কী খাবে?",
+   "answer": "রাতে",
+   "en": "What will you eat tonight?",
+   "gloss": "at night (রাত, night)"
+  },
+  {
+   "id": "z-w-196",
+   "rank": 196,
+   "text": "____ কখন আসবে?",
+   "answer": "ওরা",
+   "en": "When will they come?",
+   "gloss": "they (familiar)"
+  },
+  {
+   "id": "z-w-197",
+   "rank": 197,
+   "text": "আমি বাংলা গান ____।",
+   "answer": "ভালোবাসি",
+   "en": "I love Bengali songs.",
+   "gloss": "I love (ভালোবাসা, to love; love)"
+  },
+  {
+   "id": "z-w-198",
+   "rank": 198,
+   "text": "____ খুব গরম।",
+   "answer": "বাইরে",
+   "en": "It's very hot outside.",
+   "gloss": "outside; abroad"
+  },
+  {
+   "id": "z-w-199",
+   "rank": 199,
+   "text": "মনে হচ্ছে ____ বৃষ্টি হবে।",
+   "answer": "যেন",
+   "en": "It feels like it's going to rain.",
+   "gloss": "as if; so that"
+  },
+  {
+   "id": "z-w-200",
+   "rank": 200,
+   "text": "বাসাটা মসজিদের ____।",
+   "answer": "সামনে",
+   "en": "The house is in front of the mosque.",
+   "gloss": "in front, ahead (সামনের, next)"
+  },
+  {
+   "id": "z-w-201",
+   "rank": 201,
+   "text": "দোকানটা স্কুলের ____।",
+   "answer": "পিছনে",
+   "en": "The shop is behind the school.",
+   "gloss": "behind (also পেছনে)"
+  },
+  {
+   "id": "z-w-202",
+   "rank": 202,
+   "text": "রিকশা ভাড়া ____ হবে?",
+   "answer": "কত",
+   "en": "How much will the rickshaw fare be?",
+   "gloss": "how much, how many"
+  },
+  {
+   "id": "z-w-203",
+   "rank": 203,
+   "text": "আমার ____ বোন কলেজে পড়ে।",
+   "answer": "ছোট",
+   "en": "My younger sister is in college.",
+   "gloss": "small; younger"
+  },
+  {
+   "id": "z-w-204",
+   "rank": 204,
+   "text": "____, তুমি এখানে!",
+   "answer": "আরে",
+   "en": "Hey, you're here!",
+   "gloss": "hey!, oh! (surprise)"
+  },
+  {
+   "id": "z-w-205",
+   "rank": 205,
+   "text": "জুতা ____ ভিতরে আসুন।",
+   "answer": "খুলে",
+   "en": "Take off your shoes and come in.",
+   "gloss": "opening; taking off (খোলা)"
+  },
+  {
+   "id": "z-w-206",
+   "rank": 206,
+   "text": "আমি তোমার জন্য ____ করছি।",
+   "answer": "অপেক্ষা",
+   "en": "I'm waiting for you.",
+   "gloss": "waiting (অপেক্ষা করা, to wait)"
+  },
+  {
+   "id": "z-w-207",
+   "rank": 207,
+   "text": "____ বাসায় দাওয়াত আছে।",
+   "answer": "ওদের",
+   "en": "We're invited to their place.",
+   "gloss": "their; them (familiar)"
+  },
+  {
+   "id": "z-w-208",
+   "rank": 208,
+   "text": "খাবার ____, চলো খাই।",
+   "answer": "তৈরি",
+   "en": "Food's ready, let's eat.",
+   "gloss": "ready; made (তৈরি করা, to make)"
+  },
+  {
+   "id": "z-w-209",
+   "rank": 209,
+   "text": "সে ____ দেরি করে।",
+   "answer": "সবসময়",
+   "en": "She's always late.",
+   "gloss": "always"
+  },
+  {
+   "id": "z-w-210",
+   "rank": 210,
+   "text": "ওর ____ দুটো খুব সুন্দর।",
+   "answer": "চোখ",
+   "en": "Her eyes are very beautiful.",
+   "gloss": "eye"
+  },
+  {
+   "id": "z-w-211",
+   "rank": 211,
+   "text": "আমি ____ অপেক্ষা করছি।",
+   "answer": "নিচে",
+   "en": "I'm waiting downstairs.",
+   "gloss": "below, downstairs"
+  },
+  {
+   "id": "z-w-212",
+   "rank": 212,
+   "text": "____ কোরো না।",
+   "answer": "চিন্তা",
+   "en": "Don't worry.",
+   "gloss": "worry, thought (চিন্তা করা, to worry)"
+  },
+  {
+   "id": "z-w-213",
+   "rank": 213,
+   "text": "বাংলাদেশ ____ কিছু বলুন।",
+   "answer": "সম্পর্কে",
+   "en": "Tell me something about Bangladesh.",
+   "gloss": "about, concerning"
+  },
+  {
+   "id": "z-w-214",
+   "rank": 214,
+   "text": "খিদেয় ____ যাচ্ছি!",
+   "answer": "মরে",
+   "en": "I'm starving!",
+   "gloss": "dying (মরা, to die)"
+  },
+  {
+   "id": "z-w-215",
+   "rank": 215,
+   "text": "কাল খুব ____ হয়েছে।",
+   "answer": "মজা",
+   "en": "We had a lot of fun yesterday.",
+   "gloss": "fun; tasty (in Bangladesh)"
+  },
+  {
+   "id": "z-w-216",
+   "rank": 216,
+   "text": "তোমার জন্য চা ____ আনি।",
+   "answer": "বানিয়ে",
+   "en": "Let me make you some tea.",
+   "gloss": "making (বানানো, to make)"
+  },
+  {
+   "id": "z-w-217",
+   "rank": 217,
+   "text": "____ ভালো লাগে, নাও।",
+   "answer": "যেটা",
+   "en": "Take the one you like.",
+   "gloss": "which one, the one that"
+  },
+  {
+   "id": "z-w-218",
+   "rank": 218,
+   "text": "খাবারটা ____ ভালো ছিল।",
+   "answer": "খুবই",
+   "en": "The food was really good.",
+   "gloss": "really, extremely"
+  },
+  {
+   "id": "z-w-219",
+   "rank": 219,
+   "text": "____, কে বলছেন?",
+   "answer": "হ্যালো",
+   "en": "Hello, who's calling?",
+   "gloss": "hello (mostly on the phone)"
+  },
+  {
+   "id": "z-w-220",
+   "rank": 220,
+   "text": "আর পাঁচ ____ লাগবে।",
+   "answer": "মিনিট",
+   "en": "It'll take five more minutes.",
+   "gloss": "minute"
+  },
+  {
+   "id": "z-w-221",
+   "rank": 221,
+   "text": "স্টেশন কি অনেক ____?",
+   "answer": "দূরে",
+   "en": "Is the station very far?",
+   "gloss": "far, far away (দূর)"
+  },
+  {
+   "id": "z-w-222",
+   "rank": 222,
+   "text": "____ কত করে?",
+   "answer": "এগুলো",
+   "en": "How much are these each?",
+   "gloss": "these"
+  },
+  {
+   "id": "z-w-223",
+   "rank": 223,
+   "text": "আজ কালকের ____ ঠান্ডা।",
+   "answer": "চেয়ে",
+   "en": "Today is colder than yesterday.",
+   "gloss": "than"
+  },
+  {
+   "id": "z-w-224",
+   "rank": 224,
+   "text": "চিনি ____ চা দেবেন।",
+   "answer": "ছাড়া",
+   "en": "Tea without sugar, please.",
+   "gloss": "without, except"
+  },
+  {
+   "id": "z-w-225",
+   "rank": 225,
+   "text": "____ বাসা কোথায়?",
+   "answer": "উনার",
+   "en": "Where does he live?",
+   "gloss": "his, her (polite; written তাঁর, Kolkata ওঁর)"
+  },
+  {
+   "id": "z-w-226",
+   "rank": 226,
+   "text": "একটু ____ দাঁড়ান।",
+   "answer": "সরে",
+   "en": "Please step aside a little.",
+   "gloss": "moving aside (সরা)"
+  },
+  {
+   "id": "z-w-227",
+   "rank": 227,
+   "text": "তুমি কি ____?",
+   "answer": "নিশ্চিত",
+   "en": "Are you sure?",
+   "gloss": "sure, certain"
+  },
+  {
+   "id": "z-w-228",
+   "rank": 228,
+   "text": "সময় ____ ফোন দিও।",
+   "answer": "হলে",
+   "en": "Give me a call when you have time.",
+   "gloss": "if (it is); when"
+  },
+  {
+   "id": "z-w-229",
+   "rank": 229,
+   "text": "চা ____ কফি খাবেন?",
+   "answer": "বা",
+   "en": "Would you like tea or coffee?",
+   "gloss": "or"
+  },
+  {
+   "id": "z-w-230",
+   "rank": 230,
+   "text": "এটা ____ ভালো।",
+   "answer": "সবচেয়ে",
+   "en": "This one is the best.",
+   "gloss": "most, the -est"
+  },
+  {
+   "id": "z-w-231",
+   "rank": 231,
+   "text": "এটা আমার ____ বাংলা ক্লাস।",
+   "answer": "প্রথম",
+   "en": "This is my first Bengali class.",
+   "gloss": "first"
+  },
+  {
+   "id": "z-w-232",
+   "rank": 232,
+   "text": "এখনই ____ ডাকুন।",
+   "answer": "পুলিশ",
+   "en": "Call the police right now.",
+   "gloss": "police"
+  },
+  {
+   "id": "z-w-233",
+   "rank": 233,
+   "text": "____ ঠিক বলেছেন।",
+   "answer": "একদম",
+   "en": "You're absolutely right.",
+   "gloss": "totally, exactly"
+  },
+  {
+   "id": "z-w-234",
+   "rank": 234,
+   "text": "____ চলো, দেরি হচ্ছে।",
+   "answer": "জলদি",
+   "en": "Hurry up, we're running late.",
+   "gloss": "quickly, hurry"
+  },
+  {
+   "id": "z-w-235",
+   "rank": 235,
+   "text": "রাস্তার ____ খুব খারাপ।",
+   "answer": "অবস্থা",
+   "en": "The road is in very bad shape.",
+   "gloss": "condition, situation"
+  },
+  {
+   "id": "z-w-236",
+   "rank": 236,
+   "text": "আর কিছু ____ হলে বলবেন।",
+   "answer": "প্রয়োজন",
+   "en": "Let me know if you need anything else.",
+   "gloss": "need (more formal than দরকার)"
+  },
+  {
+   "id": "z-w-237",
+   "rank": 237,
+   "text": "না, ____ করো।",
+   "answer": "এভাবে",
+   "en": "No, do it like this.",
+   "gloss": "like this, this way"
+  },
+  {
+   "id": "z-w-238",
+   "rank": 238,
+   "text": "আজ রাতে ____ আছে।",
+   "answer": "খেলা",
+   "en": "There's a match tonight.",
+   "gloss": "game, match; to play (খেলা)"
+  },
+  {
+   "id": "z-w-239",
+   "rank": 239,
+   "text": "ছবিটা আমাকে ____ দাও।",
+   "answer": "পাঠিয়ে",
+   "en": "Send me the photo.",
+   "gloss": "sending (পাঠানো, to send)"
+  },
+  {
+   "id": "z-w-240",
+   "rank": 240,
+   "text": "____ আর একটা আছে?",
+   "answer": "এরকম",
+   "en": "Do you have another one like this?",
+   "gloss": "like this, this kind of"
+  },
+  {
+   "id": "z-w-241",
+   "rank": 241,
+   "text": "____ চিনতে পারবেন?",
+   "answer": "পথ",
+   "en": "Will you be able to find the way?",
+   "gloss": "way, path, road"
+  },
+  {
+   "id": "z-w-242",
+   "rank": 242,
+   "text": "আমরা চার ____।",
+   "answer": "জন",
+   "en": "There are four of us.",
+   "gloss": "person (counter: দুই জন, two people)"
+  },
+  {
+   "id": "z-w-243",
+   "rank": 243,
+   "text": "আমি এখানে শিক্ষক ____ কাজ করি।",
+   "answer": "হিসেবে",
+   "en": "I work here as a teacher.",
+   "gloss": "as (in the role of)"
+  },
+  {
+   "id": "z-w-245",
+   "rank": 245,
+   "text": "____ করে একটু বসুন।",
+   "answer": "দয়া",
+   "en": "Please have a seat.",
+   "gloss": "kindness; দয়া করে, please"
+  },
+  {
+   "id": "z-w-246",
+   "rank": 246,
+   "text": "আমাকে ____ যেতে হবে।",
+   "answer": "এখনই",
+   "en": "I have to go right now.",
+   "gloss": "right now"
+  },
+  {
+   "id": "z-w-247",
+   "rank": 247,
+   "text": "খাবারটা ____ ভালো।",
+   "answer": "বেশ",
+   "en": "The food is quite good.",
+   "gloss": "quite, fairly; fine"
+  },
+  {
+   "id": "z-w-248",
+   "rank": 248,
+   "text": "আমার মানিব্যাগ ____ গেছে।",
+   "answer": "হারিয়ে",
+   "en": "I lost my wallet.",
+   "gloss": "losing; হারিয়ে যাওয়া, to get lost (হারানো)"
+  },
+  {
+   "id": "z-w-249",
+   "rank": 249,
+   "text": "____ রং আমার পছন্দ।",
+   "answer": "এটার",
+   "en": "I like the color of this one.",
+   "gloss": "of this, its"
+  },
+  {
+   "id": "z-w-250",
+   "rank": 250,
+   "text": "এই ____ দিয়ে সোজা যান।",
+   "answer": "রাস্তা",
+   "en": "Go straight down this road.",
+   "gloss": "road, street"
+  },
+  {
+   "id": "z-w-251",
+   "rank": 251,
+   "text": "____ দিন বৃষ্টি হয়েছে।",
+   "answer": "পুরো",
+   "en": "It rained the whole day.",
+   "gloss": "whole, entire"
+  },
+  {
+   "id": "z-w-252",
+   "rank": 252,
+   "text": "এটা কীভাবে ____ করতে হয়?",
+   "answer": "ব্যবহার",
+   "en": "How do you use this?",
+   "gloss": "use; behavior (ব্যবহার করা, to use)"
+  },
+  {
+   "id": "z-w-253",
+   "rank": 253,
+   "text": "আমার বোনের ____ সামনের মাসে।",
+   "answer": "বিয়ে",
+   "en": "My sister's wedding is next month.",
+   "gloss": "wedding, marriage"
+  },
+  {
+   "id": "z-w-254",
+   "rank": 254,
+   "text": "আমি ____ থাকি।",
+   "answer": "একা",
+   "en": "I live alone.",
+   "gloss": "alone"
+  },
+  {
+   "id": "z-w-255",
+   "rank": 255,
+   "text": "____ ঘুমাতে যাও।",
+   "answer": "তাড়াতাড়ি",
+   "en": "Go to bed early.",
+   "gloss": "quickly, early"
+  },
+  {
+   "id": "z-w-256",
+   "rank": 256,
+   "text": "এক গ্লাস ____ দিন।",
+   "answer": "পানি",
+   "en": "A glass of water, please.",
+   "gloss": "water (Kolkata জল)"
+  },
+  {
+   "id": "z-w-257",
+   "rank": 257,
+   "text": "এখানে কী ____?",
+   "answer": "ঘটেছে",
+   "en": "What happened here?",
+   "gloss": "has happened (ঘটা, to happen)"
+  },
+  {
+   "id": "z-w-258",
+   "rank": 258,
+   "text": "____ করি আবার দেখা হবে।",
+   "answer": "আশা",
+   "en": "I hope we meet again.",
+   "gloss": "hope (আশা করি, I hope)"
+  },
+  {
+   "id": "z-w-259",
+   "rank": 259,
+   "text": "____ অনেক মিস করি।",
+   "answer": "তোকে",
+   "en": "I miss you so much.",
+   "gloss": "you (object, তুই form)"
+  },
+  {
+   "id": "z-w-260",
+   "rank": 260,
+   "text": "____ দিন পরে ফিরব।",
+   "answer": "তিন",
+   "en": "I'll be back in three days.",
+   "gloss": "three"
+  },
+  {
+   "id": "z-w-262",
+   "rank": 262,
+   "text": "____ খুশি বসুন।",
+   "answer": "যেখানে",
+   "en": "Sit wherever you like.",
+   "gloss": "where, wherever (not a question)"
+  },
+  {
+   "id": "z-w-263",
+   "rank": 263,
+   "text": "____, আমি বুঝেছি।",
+   "answer": "জি",
+   "en": "Yes, I understand.",
+   "gloss": "yes (polite; also জ্বি)"
+  },
+  {
+   "id": "z-w-264",
+   "rank": 264,
+   "text": "____ তোমার পালা।",
+   "answer": "এবার",
+   "en": "Now it's your turn.",
+   "gloss": "this time; now"
+  },
+  {
+   "id": "z-w-265",
+   "rank": 265,
+   "text": "তোমার প্রিয় ____ কী ছিল?",
+   "answer": "বিষয়",
+   "en": "What was your favorite subject?",
+   "gloss": "subject, matter, topic"
+  },
+  {
+   "id": "z-w-266",
+   "rank": 266,
+   "text": "আমি ____ রান্না করেছি।",
+   "answer": "নিজে",
+   "en": "I cooked it myself.",
+   "gloss": "oneself, by oneself"
+  },
+  {
+   "id": "z-w-267",
+   "rank": 267,
+   "text": "আমি ওর নাম ____ গেছি।",
+   "answer": "ভুলে",
+   "en": "I forgot her name.",
+   "gloss": "forgetting; ভুলে যাওয়া, to forget (ভোলা)"
+  },
+  {
+   "id": "z-w-268",
+   "rank": 268,
+   "text": "____ বলবেন না।",
+   "answer": "কাউকে",
+   "en": "Don't tell anyone.",
+   "gloss": "someone (object); with না, no one"
+  },
+  {
+   "id": "z-w-269",
+   "rank": 269,
+   "text": "ঢাকা অনেক বড় ____।",
+   "answer": "শহর",
+   "en": "Dhaka is a very big city.",
+   "gloss": "city, town"
+  },
+  {
+   "id": "z-w-270",
+   "rank": 270,
+   "text": "একটা কথা ____ করি?",
+   "answer": "জিজ্ঞেস",
+   "en": "Can I ask you something?",
+   "gloss": "asking (জিজ্ঞেস করা, to ask; written জিজ্ঞাসা)"
+  },
+  {
+   "id": "z-w-271",
+   "rank": 271,
+   "text": "____ বিশ্বাস করো।",
+   "answer": "নিজেকে",
+   "en": "Believe in yourself.",
+   "gloss": "oneself (object)"
+  },
+  {
+   "id": "z-w-272",
+   "rank": 272,
+   "text": "____ আসতে চায়, আসুক।",
+   "answer": "যারা",
+   "en": "Whoever wants to come can come.",
+   "gloss": "those who"
+  },
+  {
+   "id": "z-w-274",
+   "rank": 274,
+   "text": "আপনি ____ ক্লান্ত।",
+   "answer": "নিশ্চয়ই",
+   "en": "You must be tired.",
+   "gloss": "surely, certainly"
+  },
+  {
+   "id": "z-w-275",
+   "rank": 275,
+   "text": "আমার ____ চলুন।",
+   "answer": "সঙ্গে",
+   "en": "Come with me.",
+   "gloss": "with (same as সাথে; common in Kolkata)"
+  },
+  {
+   "id": "z-w-276",
+   "rank": 276,
+   "text": "____ পাঁচ মিনিট লাগবে।",
+   "answer": "মাত্র",
+   "en": "It'll take only five minutes.",
+   "gloss": "only; just now"
+  },
+  {
+   "id": "z-w-277",
+   "rank": 277,
+   "text": "কাল ____ পরশু আসব।",
+   "answer": "অথবা",
+   "en": "I'll come tomorrow or the day after.",
+   "gloss": "or (more formal than বা)"
+  },
+  {
+   "id": "z-w-278",
+   "rank": 278,
+   "text": "____ মাঝে বাংলা সিনেমা দেখি।",
+   "answer": "মাঝে",
+   "en": "Sometimes I watch Bengali movies.",
+   "gloss": "in the middle, between; মাঝে মাঝে, sometimes"
+  },
+  {
+   "id": "z-w-279",
+   "rank": 279,
+   "text": "____ বাসাটা খুব সুন্দর।",
+   "answer": "আপনাদের",
+   "en": "Your home is very beautiful.",
+   "gloss": "your; you (polite plural)"
+  },
+  {
+   "id": "z-w-280",
+   "rank": 280,
+   "text": "আমার ____ আমেরিকায় থাকে।",
+   "answer": "পরিবার",
+   "en": "My family lives in America.",
+   "gloss": "family"
+  },
+  {
+   "id": "z-w-281",
+   "rank": 281,
+   "text": "সবাই একটু ____ করো।",
+   "answer": "চুপ",
+   "en": "Everyone, be quiet for a moment.",
+   "gloss": "quiet, silent (চুপ করো, be quiet)"
+  },
+  {
+   "id": "z-w-282",
+   "rank": 282,
+   "text": "তোমাকে দেখে খুব ____ হলাম।",
+   "answer": "খুশি",
+   "en": "I'm so happy to see you.",
+   "gloss": "happy, pleased"
+  },
+  {
+   "id": "z-w-283",
+   "rank": 283,
+   "text": "____ ধুয়ে আসি।",
+   "answer": "মুখ",
+   "en": "Let me go wash my face.",
+   "gloss": "face; mouth"
+  },
+  {
+   "id": "z-w-284",
+   "rank": 284,
+   "text": "গানটা ____ হয়েছে!",
+   "answer": "দারুণ",
+   "en": "The song turned out great!",
+   "gloss": "great, wonderful"
+  },
+  {
+   "id": "z-w-285",
+   "rank": 285,
+   "text": "তোমাকে খুব ____ করছি।",
+   "answer": "মিস",
+   "en": "I miss you a lot.",
+   "gloss": "miss (মিস করা, to miss someone); Miss"
+  },
+  {
+   "id": "z-w-286",
+   "rank": 286,
+   "text": "____ আমার সালাম দিও।",
+   "answer": "সবাইকে",
+   "en": "Give my regards to everyone.",
+   "gloss": "everyone (object)"
+  },
+  {
+   "id": "z-w-287",
+   "rank": 287,
+   "text": "বিড়ালটা ____ গেছে।",
+   "answer": "পালিয়ে",
+   "en": "The cat ran away.",
+   "gloss": "running away (পালানো, to flee)"
+  },
+  {
+   "id": "z-w-288",
+   "rank": 288,
+   "text": "ভালো, ____ একটু ঝাল।",
+   "answer": "তবে",
+   "en": "Good, but a bit spicy.",
+   "gloss": "but, however; then"
+  },
+  {
+   "id": "z-w-289",
+   "rank": 289,
+   "text": "আমি ওকে ____।",
+   "answer": "চিনি",
+   "en": "I know him.",
+   "gloss": "I know (someone) (চেনা); also sugar"
+  },
+  {
+   "id": "z-w-290",
+   "rank": 290,
+   "text": "____ কোথায় রাখব?",
+   "answer": "এটাকে",
+   "en": "Where should I put this?",
+   "gloss": "this (object)"
+  },
+  {
+   "id": "z-w-291",
+   "rank": 291,
+   "text": "____ জন্য চা আনো।",
+   "answer": "সবার",
+   "en": "Bring tea for everyone.",
+   "gloss": "everyone's"
+  },
+  {
+   "id": "z-w-292",
+   "rank": 292,
+   "text": "সবাই কি ____?",
+   "answer": "প্রস্তুত",
+   "en": "Is everyone ready?",
+   "gloss": "ready, prepared (more formal than রেডি)"
+  },
+  {
+   "id": "z-w-293",
+   "rank": 293,
+   "text": "আজ আমার ____ ভালো নেই।",
+   "answer": "মন",
+   "en": "I'm not in a good mood today.",
+   "gloss": "mind, heart; মন খারাপ, sad"
+  },
+  {
+   "id": "z-w-294",
+   "rank": 294,
+   "text": "আমার ____ ব্যথা করছে।",
+   "answer": "পা",
+   "en": "My feet hurt.",
+   "gloss": "foot, leg"
+  },
+  {
+   "id": "z-w-295",
+   "rank": 295,
+   "text": "একটু ____ আসুন।",
+   "answer": "এদিকে",
+   "en": "Come this way, please.",
+   "gloss": "this way, over here"
+  },
+  {
+   "id": "z-w-296",
+   "rank": 296,
+   "text": "আমার দিকে ____।",
+   "answer": "তাকাও",
+   "en": "Look at me.",
+   "gloss": "look (তুমি form) (তাকানো, to look)"
+  },
+  {
+   "id": "z-w-297",
+   "rank": 297,
+   "text": "সে খুব ____ কথা বলে।",
+   "answer": "দ্রুত",
+   "en": "She speaks very fast.",
+   "gloss": "fast, quickly"
+  },
+  {
+   "id": "z-w-298",
+   "rank": 298,
+   "text": "কাল ____ আটটায় দেখা হবে।",
+   "answer": "সকাল",
+   "en": "See you tomorrow at eight in the morning.",
+   "gloss": "morning (সকালে, in the morning)"
+  },
+  {
+   "id": "z-w-299",
+   "rank": 299,
+   "text": "ঢাকা যেতে কত ____ লাগে?",
+   "answer": "ঘণ্টা",
+   "en": "How many hours does it take to get to Dhaka?",
+   "gloss": "hour; bell (also spelled ঘন্টা)"
+  },
+  {
+   "id": "z-w-300",
+   "rank": 300,
+   "text": "ওকে একটু ____ দাও।",
+   "answer": "ডাক",
+   "en": "Give him a shout.",
+   "gloss": "call; mail (ডাকা, to call someone)"
+  },
+  {
+   "id": "z-w-301",
+   "rank": 301,
+   "text": "____ কেজি কত?",
+   "answer": "প্রতি",
+   "en": "How much per kilo?",
+   "gloss": "per, every; toward"
+  },
+  {
+   "id": "z-w-302",
+   "rank": 302,
+   "text": "তুমি কি ____?",
+   "answer": "পাগল",
+   "en": "Are you crazy?",
+   "gloss": "crazy, mad"
+  },
+  {
+   "id": "z-w-303",
+   "rank": 303,
+   "text": "____ যাও, ভালো হচ্ছে।",
+   "answer": "চালিয়ে",
+   "en": "Keep going, it's going well.",
+   "gloss": "driving; keeping on (চালানো, to drive, run)"
+  },
+  {
+   "id": "z-w-304",
+   "rank": 304,
+   "text": "____ কোথা থেকে এসেছেন?",
+   "answer": "আপনারা",
+   "en": "Where are you all from?",
+   "gloss": "you (polite plural)"
+  },
+  {
+   "id": "z-w-305",
+   "rank": 305,
+   "text": "আমি ____ পৌঁছে গেছি।",
+   "answer": "প্রায়",
+   "en": "I've almost arrived.",
+   "gloss": "almost; often"
+  },
+  {
+   "id": "z-w-306",
+   "rank": 306,
+   "text": "____ যা লাগে, নিন।",
+   "answer": "যার",
+   "en": "Everyone take what you need.",
+   "gloss": "whose (not a question)"
+  },
+  {
+   "id": "z-w-307",
+   "rank": 307,
+   "text": "তোমার হাতের ____ সুন্দর।",
+   "answer": "লেখা",
+   "en": "Your handwriting is beautiful.",
+   "gloss": "writing; to write (লেখা)"
+  },
+  {
+   "id": "z-w-308",
+   "rank": 308,
+   "text": "এই গ্রামটা খুব ____।",
+   "answer": "শান্ত",
+   "en": "This village is very peaceful.",
+   "gloss": "calm, quiet"
+  },
+  {
+   "id": "z-w-309",
+   "rank": 309,
+   "text": "____ জন্মদিন, বন্ধু!",
+   "answer": "শুভ",
+   "en": "Happy birthday, my friend!",
+   "gloss": "good, auspicious; শুভ জন্মদিন, happy birthday"
+  },
+  {
+   "id": "z-w-310",
+   "rank": 310,
+   "text": "এটা কি ____ সোনা?",
+   "answer": "আসল",
+   "en": "Is this real gold?",
+   "gloss": "real, original"
+  },
+  {
+   "id": "z-w-311",
+   "rank": 311,
+   "text": "পেঁয়াজটা ____ দাও।",
+   "answer": "কেটে",
+   "en": "Chop the onion.",
+   "gloss": "cutting (কাটা, to cut; to spend time)"
+  },
+  {
+   "id": "z-w-312",
+   "rank": 312,
+   "text": "আমরা ____ অফিসে কাজ করি।",
+   "answer": "একই",
+   "en": "We work in the same office.",
+   "gloss": "same"
+  },
+  {
+   "id": "z-w-314",
+   "rank": 314,
+   "text": "____ চেষ্টা করে দেখো।",
+   "answer": "একবার",
+   "en": "Give it a try once.",
+   "gloss": "once, one time"
+  },
+  {
+   "id": "z-w-315",
+   "rank": 315,
+   "text": "এটা কি ____ ব্যাগ?",
+   "answer": "কারো",
+   "en": "Is this anyone's bag?",
+   "gloss": "someone's, anyone's (also কারও)"
+  },
+  {
+   "id": "z-w-316",
+   "rank": 316,
+   "text": "আমাদের একটা ছবি ____ দেবেন?",
+   "answer": "তুলে",
+   "en": "Could you take a photo of us?",
+   "gloss": "picking up (তোলা; ছবি তোলা, take a photo)"
+  },
+  {
+   "id": "z-w-317",
+   "rank": 317,
+   "text": "তোমাকে ____ ভুলে গেছি।",
+   "answer": "জানাতে",
+   "en": "I forgot to tell you.",
+   "gloss": "to let know, inform (জানানো)"
+  },
+  {
+   "id": "z-w-318",
+   "rank": 318,
+   "text": "এটা একটা ভালো ____।",
+   "answer": "সুযোগ",
+   "en": "This is a good opportunity.",
+   "gloss": "chance, opportunity"
+  },
+  {
+   "id": "z-w-319",
+   "rank": 319,
+   "text": "আমার প্রিয় ____ বাংলাদেশ।",
+   "answer": "দল",
+   "en": "My favorite team is Bangladesh.",
+   "gloss": "team, group; party"
+  },
+  {
+   "id": "z-w-320",
+   "rank": 320,
+   "text": "____ কখন ছুটি হয়?",
+   "answer": "স্কুল",
+   "en": "When does school let out?",
+   "gloss": "school"
+  },
+  {
+   "id": "z-w-321",
+   "rank": 321,
+   "text": "এটা কি ____?",
+   "answer": "সম্ভব",
+   "en": "Is that possible?",
+   "gloss": "possible"
+  },
+  {
+   "id": "z-w-322",
+   "rank": 322,
+   "text": "নিয়ম ____ চলুন।",
+   "answer": "মেনে",
+   "en": "Please follow the rules.",
+   "gloss": "accepting, obeying (মানা; মেনে নেওয়া, to accept)"
+  },
+  {
+   "id": "z-w-323",
+   "rank": 323,
+   "text": "____ বলো না।",
+   "answer": "মিথ্যা",
+   "en": "Don't lie.",
+   "gloss": "lie; false (also মিথ্যে)"
+  },
+  {
+   "id": "z-w-324",
+   "rank": 324,
+   "text": "এটা ____, ধন্যবাদ।",
+   "answer": "যথেষ্ট",
+   "en": "That's enough, thanks.",
+   "gloss": "enough"
+  },
+  {
+   "id": "z-w-325",
+   "rank": 325,
+   "text": "____ রবিবারেও দোকান খোলা।",
+   "answer": "এমনকি",
+   "en": "The shop is open even on Sundays.",
+   "gloss": "even"
+  },
+  {
+   "id": "z-w-326",
+   "rank": 326,
+   "text": "____ কথা বলো।",
+   "answer": "সত্য",
+   "en": "Tell the truth.",
+   "gloss": "truth; true (more formal than সত্যি)"
+  },
+  {
+   "id": "z-w-327",
+   "rank": 327,
+   "text": "আর কত টাকা ____?",
+   "answer": "বাকি",
+   "en": "How much is still owed?",
+   "gloss": "remaining, left; owed"
+  },
+  {
+   "id": "z-w-328",
+   "rank": 328,
+   "text": "জানি না সে আসবে ____।",
+   "answer": "কিনা",
+   "en": "I don't know whether he'll come.",
+   "gloss": "whether"
+  },
+  {
+   "id": "z-w-329",
+   "rank": 329,
+   "text": "এখানে অনেক দোকান ____।",
+   "answer": "রয়েছে",
+   "en": "There are many shops here.",
+   "gloss": "is, there is (formal; spoken আছে)"
+  },
+  {
+   "id": "z-w-330",
+   "rank": 330,
+   "text": "আস্তে বলো, ____ আমি বুঝি।",
+   "answer": "যাতে",
+   "en": "Speak slowly so I can understand.",
+   "gloss": "so that"
+  },
+  {
+   "id": "z-w-331",
+   "rank": 331,
+   "text": "আমার চশমা ____ দেখেছ?",
+   "answer": "কোথাও",
+   "en": "Have you seen my glasses anywhere?",
+   "gloss": "somewhere, anywhere"
+  },
+  {
+   "id": "z-w-332",
+   "rank": 332,
+   "text": "কোনো ____ থাকলে করুন।",
+   "answer": "প্রশ্ন",
+   "en": "Ask if you have any questions.",
+   "gloss": "question"
+  },
+  {
+   "id": "z-w-333",
+   "rank": 333,
+   "text": "এর ____ আমি জানি না।",
+   "answer": "উত্তর",
+   "en": "I don't know the answer to this.",
+   "gloss": "answer; north"
+  },
+  {
+   "id": "z-w-334",
+   "rank": 334,
+   "text": "রাতে ____ বাসায় যেও।",
+   "answer": "সাবধানে",
+   "en": "Get home safely tonight.",
+   "gloss": "carefully (সাবধান!, careful!)"
+  },
+  {
+   "id": "z-w-335",
+   "rank": 335,
+   "text": "____ আমার সালাম দেবেন।",
+   "answer": "উনাকে",
+   "en": "Please give him my regards.",
+   "gloss": "him, her (polite; written তাঁকে)"
+  },
+  {
+   "id": "z-w-336",
+   "rank": 336,
+   "text": "____, এদিকে এসো।",
+   "answer": "সোনা",
+   "en": "Come here, sweetheart.",
+   "gloss": "gold; darling (to a child)"
+  },
+  {
+   "id": "z-w-337",
+   "rank": 337,
+   "text": "আমার বাংলাদেশ যাওয়ার ____ আছে।",
+   "answer": "ইচ্ছা",
+   "en": "I'd like to go to Bangladesh.",
+   "gloss": "wish, desire (often said ইচ্ছে)"
+  },
+  {
+   "id": "z-w-338",
+   "rank": 338,
+   "text": "কী ____ খাবার পছন্দ করেন?",
+   "answer": "ধরনের",
+   "en": "What kind of food do you like?",
+   "gloss": "kind of, type of (ধরন, type)"
+  },
+  {
+   "id": "z-w-339",
+   "rank": 339,
+   "text": "____ হলে ফোন করো।",
+   "answer": "দেরি",
+   "en": "Call if you're running late.",
+   "gloss": "delay, lateness (দেরি করা, to be late)"
+  },
+  {
+   "id": "z-w-340",
+   "rank": 340,
+   "text": "____ একটা দিন কাটালাম।",
+   "answer": "চমৎকার",
+   "en": "We had a wonderful day.",
+   "gloss": "wonderful, excellent"
+  },
+  {
+   "id": "z-w-341",
+   "rank": 341,
+   "text": "____ ঠান্ডা হয়ে যাচ্ছে।",
+   "answer": "খাবার",
+   "en": "The food is getting cold.",
+   "gloss": "food"
+  },
+  {
+   "id": "z-w-342",
+   "rank": 342,
+   "text": "আমার ____ বসো।",
+   "answer": "পাশে",
+   "en": "Sit next to me.",
+   "gloss": "beside, next to"
+  },
+  {
+   "id": "z-w-343",
+   "rank": 343,
+   "text": "ঘরটা খুব ____।",
+   "answer": "পরিষ্কার",
+   "en": "The room is very clean.",
+   "gloss": "clean; clear"
+  },
+  {
+   "id": "z-w-344",
+   "rank": 344,
+   "text": "পরের স্টপে ____ যাব।",
+   "answer": "নেমে",
+   "en": "I'll get off at the next stop.",
+   "gloss": "getting off, coming down (নামা)"
+  },
+  {
+   "id": "z-w-345",
+   "rank": 345,
+   "text": "আমি ____ এসেছি।",
+   "answer": "কেবল",
+   "en": "I've only just arrived.",
+   "gloss": "only; just (more formal than শুধু)"
+  },
+  {
+   "id": "z-w-346",
+   "rank": 346,
+   "text": "গ্লাসটা ____ গেছে।",
+   "answer": "ভেঙ্গে",
+   "en": "The glass broke.",
+   "gloss": "breaking (ভাঙা, to break; also spelled ভেঙে)"
+  },
+  {
+   "id": "z-w-348",
+   "rank": 348,
+   "text": "____ করবেন, আমি বুঝিনি।",
+   "answer": "ক্ষমা",
+   "en": "Excuse me, I didn't understand.",
+   "gloss": "forgiveness; ক্ষমা করবেন, excuse me"
+  },
+  {
+   "id": "z-w-349",
+   "rank": 349,
+   "text": "আমার ফোনটা ____ হয়ে গেছে।",
+   "answer": "নষ্ট",
+   "en": "My phone is broken.",
+   "gloss": "broken, spoiled, wasted"
+  },
+  {
+   "id": "z-w-350",
+   "rank": 350,
+   "text": "চলো ____ খাই।",
+   "answer": "একসাথে",
+   "en": "Let's eat together.",
+   "gloss": "together"
+  },
+  {
+   "id": "z-w-351",
+   "rank": 351,
+   "text": "____ কাল বৃষ্টি হবে।",
+   "answer": "সম্ভবত",
+   "en": "It'll probably rain tomorrow.",
+   "gloss": "probably"
+  },
+  {
+   "id": "z-w-352",
+   "rank": 352,
+   "text": "এক ____ ছুটি নিয়েছি।",
+   "answer": "সপ্তাহ",
+   "en": "I took a week off.",
+   "gloss": "week"
+  },
+  {
+   "id": "z-w-353",
+   "rank": 353,
+   "text": "এটা খুব ____ রান্না।",
+   "answer": "সহজ",
+   "en": "This is a very easy dish.",
+   "gloss": "easy"
+  },
+  {
+   "id": "z-w-354",
+   "rank": 354,
+   "text": "আমি এখন ____ আছি।",
+   "answer": "বাসায়",
+   "en": "I'm at home now.",
+   "gloss": "at home (বাসা, home; Kolkata বাড়িতে)"
+  },
+  {
+   "id": "z-w-355",
+   "rank": 355,
+   "text": "আমি এক ____ ধরে এখানে আছি।",
+   "answer": "মাস",
+   "en": "I've been here for a month.",
+   "gloss": "month"
+  },
+  {
+   "id": "z-w-356",
+   "rank": 356,
+   "text": "____ দেখা হবে।",
+   "answer": "কাল",
+   "en": "See you tomorrow.",
+   "gloss": "tomorrow; yesterday"
+  },
+  {
+   "id": "z-w-357",
+   "rank": 357,
+   "text": "বাংলা লেখা একটু ____।",
+   "answer": "কঠিন",
+   "en": "Writing Bengali is a bit hard.",
+   "gloss": "hard, difficult"
+  },
+  {
+   "id": "z-w-358",
+   "rank": 358,
+   "text": "একটা ____ করে আসছি।",
+   "answer": "কল",
+   "en": "Let me make a call, I'll be right back.",
+   "gloss": "call; tap, faucet"
+  },
+  {
+   "id": "z-w-360",
+   "rank": 360,
+   "text": "উনি আমার ____।",
+   "answer": "স্ত্রী",
+   "en": "This is my wife.",
+   "gloss": "wife (formal; spoken বউ)"
+  },
+  {
+   "id": "z-w-361",
+   "rank": 361,
+   "text": "আপনাকে ____ দিলাম, দুঃখিত।",
+   "answer": "কষ্ট",
+   "en": "Sorry to trouble you.",
+   "gloss": "trouble, hardship, pain"
+  },
+  {
+   "id": "z-w-362",
+   "rank": 362,
+   "text": "এর কোনো ____ নেই।",
+   "answer": "প্রমাণ",
+   "en": "There's no proof of that.",
+   "gloss": "proof"
+  },
+  {
+   "id": "z-w-363",
+   "rank": 363,
+   "text": "আমার ফোন ____ হয়ে গেছে।",
+   "answer": "চুরি",
+   "en": "My phone was stolen.",
+   "gloss": "theft (চুরি হওয়া, to be stolen)"
+  },
+  {
+   "id": "z-w-364",
+   "rank": 364,
+   "text": "আপনি কি ____ চেনেন?",
+   "answer": "একে",
+   "en": "Do you know this person?",
+   "gloss": "this person (object)"
+  },
+  {
+   "id": "z-w-365",
+   "rank": 365,
+   "text": "আর কোনো ____ নেই।",
+   "answer": "উপায়",
+   "en": "There's no other way.",
+   "gloss": "way, means, solution"
+  },
+  {
+   "id": "z-w-366",
+   "rank": 366,
+   "text": "আমার কোনো ____ নেই।",
+   "answer": "ধারণা",
+   "en": "I have no idea.",
+   "gloss": "idea, notion"
+  },
+  {
+   "id": "z-w-367",
+   "rank": 367,
+   "text": "তুমি ____ বলবে, তেমন করব।",
+   "answer": "যেমন",
+   "en": "I'll do as you say.",
+   "gloss": "like, such as; as"
+  },
+  {
+   "id": "z-w-368",
+   "rank": 368,
+   "text": "____, ভালো থেকো।",
+   "answer": "বিদায়",
+   "en": "Goodbye, take care.",
+   "gloss": "goodbye, farewell"
+  },
+  {
+   "id": "z-w-370",
+   "rank": 370,
+   "text": "____ দিন পরে আসব।",
+   "answer": "কয়েক",
+   "en": "I'll come in a few days.",
+   "gloss": "a few, several"
+  },
+  {
+   "id": "z-w-371",
+   "rank": 371,
+   "text": "ও আমার ____ বোন।",
+   "answer": "একমাত্র",
+   "en": "She's my only sister.",
+   "gloss": "only, sole"
+  },
+  {
+   "id": "z-w-372",
+   "rank": 372,
+   "text": "একটু ____ ঝাল দিন।",
+   "answer": "কম",
+   "en": "Make it a little less spicy.",
+   "gloss": "less, few; cheap"
+  },
+  {
+   "id": "z-w-373",
+   "rank": 373,
+   "text": "আপনার ____ কোনটা?",
+   "answer": "দেশ",
+   "en": "Which country are you from?",
+   "gloss": "country; home country"
+  },
+  {
+   "id": "z-w-374",
+   "rank": 374,
+   "text": "এই ফোনটা ____?",
+   "answer": "কার",
+   "en": "Whose phone is this?",
+   "gloss": "whose"
+  },
+  {
+   "id": "z-w-375",
+   "rank": 375,
+   "text": "দুই ____ টাকা লাগবে।",
+   "answer": "হাজার",
+   "en": "It'll cost two thousand taka.",
+   "gloss": "thousand"
+  },
+  {
+   "id": "z-w-376",
+   "rank": 376,
+   "text": "এটা অনেক ____ বাড়ি।",
+   "answer": "পুরনো",
+   "en": "This is a very old house.",
+   "gloss": "old (things, not people)"
+  },
+  {
+   "id": "z-w-377",
+   "rank": 377,
+   "text": "আজ শরীরে একদম ____ নেই।",
+   "answer": "শক্তি",
+   "en": "I have no energy at all today.",
+   "gloss": "strength, energy, power"
+  },
+  {
+   "id": "z-w-378",
+   "rank": 378,
+   "text": "আমি ____ নিয়েছি।",
+   "answer": "সিদ্ধান্ত",
+   "en": "I've made a decision.",
+   "gloss": "decision"
+  },
+  {
+   "id": "z-w-379",
+   "rank": 379,
+   "text": "এই এলাকাটা কি ____?",
+   "answer": "নিরাপদ",
+   "en": "Is this area safe?",
+   "gloss": "safe"
+  },
+  {
+   "id": "z-w-380",
+   "rank": 380,
+   "text": "____ দাও, কিছু হয়নি।",
+   "answer": "বাদ",
+   "en": "Forget it, it's nothing.",
+   "gloss": "leaving out; বাদ দাও, forget it"
+  },
+  {
+   "id": "z-w-381",
+   "rank": 381,
+   "text": "আপনার ____ এখন কেমন?",
+   "answer": "শরীর",
+   "en": "How is your health now?",
+   "gloss": "body; health"
+  },
+  {
+   "id": "z-w-383",
+   "rank": 383,
+   "text": "সে ____ মিষ্টি খাচ্ছে।",
+   "answer": "লুকিয়ে",
+   "en": "He's secretly eating sweets.",
+   "gloss": "hiding; secretly (লুকানো)"
+  },
+  {
+   "id": "z-w-384",
+   "rank": 384,
+   "text": "বাজার থেকে কিছু ফল ____ আনো।",
+   "answer": "কিনে",
+   "en": "Buy some fruit from the market.",
+   "gloss": "buying (কেনা, to buy)"
+  },
+  {
+   "id": "z-w-385",
+   "rank": 385,
+   "text": "____ কী আছে?",
+   "answer": "এতে",
+   "en": "What's in this?",
+   "gloss": "in this, by this"
+  },
+  {
+   "id": "z-w-386",
+   "rank": 386,
+   "text": "____ যাত্রীকে ধন্যবাদ।",
+   "answer": "সকল",
+   "en": "Thank you, all passengers.",
+   "gloss": "all (formal)"
+  },
+  {
+   "id": "z-w-387",
+   "rank": 387,
+   "text": "এটা ____ শব্দ?",
+   "answer": "কিসের",
+   "en": "What's that sound?",
+   "gloss": "of what, what for"
+  },
+  {
+   "id": "z-w-388",
+   "rank": 388,
+   "text": "আজ খুব গরম, ____?",
+   "answer": "তাইনা",
+   "en": "It's really hot today, isn't it?",
+   "gloss": "right?, isn't it? (also তাই না)"
+  },
+  {
+   "id": "z-w-389",
+   "rank": 389,
+   "text": "আমরা সিলেট ____ এসেছি।",
+   "answer": "ঘুরে",
+   "en": "We went on a trip to Sylhet.",
+   "gloss": "turning; touring (ঘোরা; ঘুরে আসা, to visit)"
+  },
+  {
+   "id": "z-w-390",
+   "rank": 390,
+   "text": "আপনাকে আমাদের বাসায় ____।",
+   "answer": "স্বাগতম",
+   "en": "Welcome to our home.",
+   "gloss": "welcome"
+  },
+  {
+   "id": "z-w-391",
+   "rank": 391,
+   "text": "____ চা দিন।",
+   "answer": "আরেকটা",
+   "en": "One more tea, please.",
+   "gloss": "another one"
+  },
+  {
+   "id": "z-w-392",
+   "rank": 392,
+   "text": "চায়ের ____ কফি দিন।",
+   "answer": "বদলে",
+   "en": "Coffee instead of tea, please.",
+   "gloss": "changing; instead of (বদলানো)"
+  },
+  {
+   "id": "z-w-393",
+   "rank": 393,
+   "text": "আমি রান্না ____ চাই।",
+   "answer": "শিখতে",
+   "en": "I want to learn to cook.",
+   "gloss": "to learn (শেখা)"
+  },
+  {
+   "id": "z-w-394",
+   "rank": 394,
+   "text": "____ উত্তর কোনটা?",
+   "answer": "সঠিক",
+   "en": "Which is the right answer?",
+   "gloss": "correct, right (formal)"
+  },
+  {
+   "id": "z-w-395",
+   "rank": 395,
+   "text": "আমি এখন ____ যাচ্ছি।",
+   "answer": "ঘুমাতে",
+   "en": "I'm going to sleep now.",
+   "gloss": "to sleep (ঘুমানো)"
+  },
+  {
+   "id": "z-w-396",
+   "rank": 396,
+   "text": "____ করবেন, একটু সরবেন?",
+   "answer": "মাফ",
+   "en": "Excuse me, could you move a bit?",
+   "gloss": "pardon; মাফ করবেন, excuse me, sorry"
+  },
+  {
+   "id": "z-w-397",
+   "rank": 397,
+   "text": "একটু ____ করে দেখি।",
+   "answer": "চেক",
+   "en": "Let me check.",
+   "gloss": "check (চেক করা, to check)"
+  },
+  {
+   "id": "z-w-398",
+   "rank": 398,
+   "text": "আজ একটা ____ দিন।",
+   "answer": "বিশেষ",
+   "en": "Today is a special day.",
+   "gloss": "special"
+  },
+  {
+   "id": "z-w-399",
+   "rank": 399,
+   "text": "সাবধান, সামনে ____।",
+   "answer": "বিপদ",
+   "en": "Careful, there's danger ahead.",
+   "gloss": "danger, trouble"
+  },
+  {
+   "id": "z-w-400",
+   "rank": 400,
+   "text": "তুমি ____ আসবে?",
+   "answer": "কখন",
+   "en": "When will you come?",
+   "gloss": "when (a question)"
+  },
+  {
+   "id": "z-w-401",
+   "rank": 401,
+   "text": "আমাকে ____ দেখাতে হবে।",
+   "answer": "ডাক্তার",
+   "en": "I need to see a doctor.",
+   "gloss": "doctor"
+  },
+  {
+   "id": "z-w-402",
+   "rank": 402,
+   "text": "আমি দুই ____ ঢাকা গেছি।",
+   "answer": "বার",
+   "en": "I've been to Dhaka twice.",
+   "gloss": "time (occasion); day of the week"
+  },
+  {
+   "id": "z-w-403",
+   "rank": 403,
+   "text": "____ বাম দিকে যান।",
+   "answer": "প্রথমে",
+   "en": "First, go left.",
+   "gloss": "first, at first"
+  },
+  {
+   "id": "z-w-404",
+   "rank": 404,
+   "text": "____ চালান, প্লিজ।",
+   "answer": "আস্তে",
+   "en": "Please drive slowly.",
+   "gloss": "slowly; quietly"
+  },
+  {
+   "id": "z-w-405",
+   "rank": 405,
+   "text": "আমার ____ কানাডায় থাকে।",
+   "answer": "বোন",
+   "en": "My sister lives in Canada.",
+   "gloss": "sister"
+  },
+  {
+   "id": "z-w-406",
+   "rank": 406,
+   "text": "চলো, বসে একটু ____ করি।",
+   "answer": "গল্প",
+   "en": "Let's sit and chat a bit.",
+   "gloss": "story; chat (গল্প করা, to chat)"
+  },
+  {
+   "id": "z-w-407",
+   "rank": 407,
+   "text": "____ সপ্তাহে আমি অসুস্থ ছিলাম।",
+   "answer": "গত",
+   "en": "I was sick last week.",
+   "gloss": "last, past"
+  },
+  {
+   "id": "z-w-408",
+   "rank": 408,
+   "text": "ভিতরে ____ টিকিট লাগবে?",
+   "answer": "ঢুকতে",
+   "en": "Do you need a ticket to go in?",
+   "gloss": "to enter (ঢোকা)"
+  },
+  {
+   "id": "z-w-409",
+   "rank": 409,
+   "text": "____ আমাদের বাসায় আসুন।",
+   "answer": "একদিন",
+   "en": "Come to our place one day.",
+   "gloss": "one day, someday"
+  },
+  {
+   "id": "z-w-410",
+   "rank": 410,
+   "text": "আমি জ্যামে ____ আছি।",
+   "answer": "আটকে",
+   "en": "I'm stuck in traffic.",
+   "gloss": "stuck (আটকানো; আটকে যাওয়া, to get stuck)"
+  },
+  {
+   "id": "z-w-411",
+   "rank": 411,
+   "text": "কাল রাতে একটা অদ্ভুত ____ দেখেছি।",
+   "answer": "স্বপ্ন",
+   "en": "I had a strange dream last night.",
+   "gloss": "dream"
+  },
+  {
+   "id": "z-w-412",
+   "rank": 412,
+   "text": "তোমার ____ গান কোনটা?",
+   "answer": "প্রিয়",
+   "en": "What's your favorite song?",
+   "gloss": "favorite, dear"
+  },
+  {
+   "id": "z-w-413",
+   "rank": 413,
+   "text": "আমি খুব ____ মানুষ।",
+   "answer": "সাধারণ",
+   "en": "I'm a very ordinary person.",
+   "gloss": "ordinary, simple (সাধারণত, usually)"
+  },
+  {
+   "id": "z-w-414",
+   "rank": 414,
+   "text": "এই সিটটা কি ____?",
+   "answer": "খালি",
+   "en": "Is this seat free?",
+   "gloss": "empty, free; only"
+  },
+  {
+   "id": "z-w-415",
+   "rank": 415,
+   "text": "____ আমাকে জানাবেন।",
+   "answer": "পৌঁছে",
+   "en": "Let me know when you arrive.",
+   "gloss": "arriving, reaching (পৌঁছানো)"
+  },
+  {
+   "id": "z-w-416",
+   "rank": 416,
+   "text": "কী ____ ব্যাপার!",
+   "answer": "অদ্ভুত",
+   "en": "How strange!",
+   "gloss": "strange, weird"
+  },
+  {
+   "id": "z-w-418",
+   "rank": 418,
+   "text": "আরেকটু ____ যান।",
+   "answer": "এগিয়ে",
+   "en": "Go a little further ahead.",
+   "gloss": "going forward (এগোনো)"
+  },
+  {
+   "id": "z-w-419",
+   "rank": 419,
+   "text": "আমার পেটে ____।",
+   "answer": "ব্যথা",
+   "en": "I have a stomachache.",
+   "gloss": "pain, ache (also spelled ব্যাথা)"
+  },
+  {
+   "id": "z-w-420",
+   "rank": 420,
+   "text": "এটা খুব ____।",
+   "answer": "গুরুত্বপূর্ণ",
+   "en": "This is very important.",
+   "gloss": "important"
+  },
+  {
+   "id": "z-w-421",
+   "rank": 421,
+   "text": "বৃষ্টি হচ্ছিল, ____ দেরি হলো।",
+   "answer": "এজন্য",
+   "en": "It was raining, that's why I was late.",
+   "gloss": "that's why, for this reason"
+  },
+  {
+   "id": "z-w-422",
+   "rank": 422,
+   "text": "কেকের একটা ____ তোমার জন্য।",
+   "answer": "অংশ",
+   "en": "A piece of the cake is for you.",
+   "gloss": "part, portion"
+  },
+  {
+   "id": "z-w-423",
+   "rank": 423,
+   "text": "এটা একদম ____ জিনিস।",
+   "answer": "আলাদা",
+   "en": "This is a totally different thing.",
+   "gloss": "separate, different"
+  },
+  {
+   "id": "z-w-424",
+   "rank": 424,
+   "text": "____ দেরি হয়েছে, আমি আসব।",
+   "answer": "যদিও",
+   "en": "Even though it's late, I'll come.",
+   "gloss": "although"
+  },
+  {
+   "id": "z-w-425",
+   "rank": 425,
+   "text": "কেঁদে কোনো ____ নেই।",
+   "answer": "লাভ",
+   "en": "There's no use crying.",
+   "gloss": "profit, gain; use, point"
+  },
+  {
+   "id": "z-w-426",
+   "rank": 426,
+   "text": "খুব ____ আবহাওয়া।",
+   "answer": "বাজে",
+   "en": "Really awful weather.",
+   "gloss": "bad, awful; (clock) strikes: কয়টা বাজে?"
+  },
+  {
+   "id": "z-w-427",
+   "rank": 427,
+   "text": "তোমার অনেক ____।",
+   "answer": "সাহস",
+   "en": "You're very brave.",
+   "gloss": "courage"
+  },
+  {
+   "id": "z-w-428",
+   "rank": 428,
+   "text": "____ ধীরে বাংলা শিখছি।",
+   "answer": "ধীরে",
+   "en": "I'm slowly learning Bengali.",
+   "gloss": "slowly (ধীরে ধীরে, gradually)"
+  },
+  {
+   "id": "z-w-429",
+   "rank": 429,
+   "text": "আরো ____ কোথায় পাব?",
+   "answer": "তথ্য",
+   "en": "Where can I get more information?",
+   "gloss": "information"
+  },
+  {
+   "id": "z-w-430",
+   "rank": 430,
+   "text": "বাড়ির সামনে একটা আম ____ আছে।",
+   "answer": "গাছ",
+   "en": "There's a mango tree in front of the house.",
+   "gloss": "tree, plant"
+  },
+  {
+   "id": "z-w-431",
+   "rank": 431,
+   "text": "তোমার ____ পরিকল্পনা কী?",
+   "answer": "ভবিষ্যৎ",
+   "en": "What are your plans for the future?",
+   "gloss": "future"
+  },
+  {
+   "id": "z-w-432",
+   "rank": 432,
+   "text": "এটা একটা ছোট ____।",
+   "answer": "গ্রাম",
+   "en": "This is a small village.",
+   "gloss": "village"
+  },
+  {
+   "id": "z-w-433",
+   "rank": 433,
+   "text": "ওরা কলেজে ____ করত।",
+   "answer": "প্রেম",
+   "en": "They dated in college.",
+   "gloss": "romantic love (প্রেম করা, to date)"
+  },
+  {
+   "id": "z-w-434",
+   "rank": 434,
+   "text": "এই ____ উনি বাসায় নেই।",
+   "answer": "মুহূর্তে",
+   "en": "He isn't home at the moment.",
+   "gloss": "at the moment (মুহূর্ত, moment)"
+  },
+  {
+   "id": "z-w-435",
+   "rank": 435,
+   "text": "কী রে ____, কেমন আছিস?",
+   "answer": "দোস্ত",
+   "en": "Hey buddy, how are you doing?",
+   "gloss": "buddy, pal (Bangladesh slang)"
+  },
+  {
+   "id": "z-w-436",
+   "rank": 436,
+   "text": "____ কী হয়েছে?",
+   "answer": "তাতে",
+   "en": "So what?",
+   "gloss": "in that, by that; so what"
+  },
+  {
+   "id": "z-w-437",
+   "rank": 437,
+   "text": "আমরা ____ গাড়িতে যাব।",
+   "answer": "নিজেদের",
+   "en": "We'll go in our own car.",
+   "gloss": "our own, their own"
+  },
+  {
+   "id": "z-w-438",
+   "rank": 438,
+   "text": "____ আমার বন্ধু।",
+   "answer": "এরা",
+   "en": "These are my friends.",
+   "gloss": "these people, they (near)"
+  },
+  {
+   "id": "z-w-439",
+   "rank": 439,
+   "text": "ফ্যানটা ____ করো।",
+   "answer": "চালু",
+   "en": "Turn on the fan.",
+   "gloss": "running, switched on"
+  },
+  {
+   "id": "z-w-440",
+   "rank": 440,
+   "text": "এটা একটা ____ কথা।",
+   "answer": "গোপন",
+   "en": "This is a secret.",
+   "gloss": "secret"
+  },
+  {
+   "id": "z-w-441",
+   "rank": 441,
+   "text": "এটা আমার ____।",
+   "answer": "দোষ",
+   "en": "It's my fault.",
+   "gloss": "fault, blame"
+  },
+  {
+   "id": "z-w-442",
+   "rank": 442,
+   "text": "শহরটার অনেক ____ হয়েছে।",
+   "answer": "পরিবর্তন",
+   "en": "The city has changed a lot.",
+   "gloss": "change"
+  },
+  {
+   "id": "z-w-443",
+   "rank": 443,
+   "text": "আজ বাংলাদেশ ভারতের ____ খেলবে।",
+   "answer": "বিরুদ্ধে",
+   "en": "Bangladesh plays against India today.",
+   "gloss": "against"
+  },
+  {
+   "id": "z-w-444",
+   "rank": 444,
+   "text": "এখন অনেক ভালো ____ করছি।",
+   "answer": "অনুভব",
+   "en": "I feel much better now.",
+   "gloss": "feeling (অনুভব করা, to feel)"
+  },
+  {
+   "id": "z-w-445",
+   "rank": 445,
+   "text": "____ একবার চেষ্টা করো।",
+   "answer": "অন্তত",
+   "en": "At least try once.",
+   "gloss": "at least"
+  },
+  {
+   "id": "z-w-446",
+   "rank": 446,
+   "text": "জলদি ____, বাস ছেড়ে দিচ্ছে!",
+   "answer": "দৌড়াও",
+   "en": "Run, quick, the bus is leaving!",
+   "gloss": "run (তুমি form) (দৌড়ানো)"
+  },
+  {
+   "id": "z-w-447",
+   "rank": 447,
+   "text": "কাল আমার ____।",
+   "answer": "পরীক্ষা",
+   "en": "I have an exam tomorrow.",
+   "gloss": "exam, test"
+  },
+  {
+   "id": "z-w-448",
+   "rank": 448,
+   "text": "আপনার ____ কত?",
+   "answer": "বয়স",
+   "en": "How old are you?",
+   "gloss": "age"
+  },
+  {
+   "id": "z-w-449",
+   "rank": 449,
+   "text": "____ তাড়াতাড়ি পারো, এসো।",
+   "answer": "যত",
+   "en": "Come as soon as you can.",
+   "gloss": "as much as, however many"
+  },
+  {
+   "id": "z-w-450",
+   "rank": 450,
+   "text": "এটা ____ না।",
+   "answer": "অসম্ভব",
+   "en": "It's not impossible.",
+   "gloss": "impossible"
+  },
+  {
+   "id": "z-w-451",
+   "rank": 451,
+   "text": "এটা শহরের ____ রেস্টুরেন্ট।",
+   "answer": "সেরা",
+   "en": "This is the best restaurant in town.",
+   "gloss": "best"
+  },
+  {
+   "id": "z-w-452",
+   "rank": 452,
+   "text": "____, ভালোই চলছে।",
+   "answer": "এইতো",
+   "en": "Oh, things are going fine.",
+   "gloss": "here it is; just so (also এই তো)"
+  },
+  {
+   "id": "z-w-453",
+   "rank": 453,
+   "text": "থাকার ____ হয়েছে?",
+   "answer": "ব্যবস্থা",
+   "en": "Has a place to stay been arranged?",
+   "gloss": "arrangement (ব্যবস্থা করা, to arrange)"
+  },
+  {
+   "id": "z-w-454",
+   "rank": 454,
+   "text": "নিজের ____ রেখো।",
+   "answer": "খেয়াল",
+   "en": "Take care of yourself.",
+   "gloss": "attention, care (খেয়াল রাখা, to look after)"
+  },
+  {
+   "id": "z-w-455",
+   "rank": 455,
+   "text": "ওই ____ কে?",
+   "answer": "মহিলা",
+   "en": "Who is that lady?",
+   "gloss": "woman, lady"
+  },
+  {
+   "id": "z-w-456",
+   "rank": 456,
+   "text": "আমি সব ____ নেব।",
+   "answer": "সামলে",
+   "en": "I'll handle everything.",
+   "gloss": "handling, managing (সামলানো)"
+  },
+  {
+   "id": "z-w-457",
+   "rank": 457,
+   "text": "____ কিছু না।",
+   "answer": "তেমন",
+   "en": "Nothing much.",
+   "gloss": "that much, so (with না, not really)"
+  },
+  {
+   "id": "z-w-458",
+   "rank": 458,
+   "text": "____ একটু চিনি দিন।",
+   "answer": "সামান্য",
+   "en": "Just a little sugar, please.",
+   "gloss": "a little, slight"
+  },
+  {
+   "id": "z-w-459",
+   "rank": 459,
+   "text": "এখানকার দৃশ্যটা ____!",
+   "answer": "অসাধারণ",
+   "en": "The view here is amazing!",
+   "gloss": "extraordinary, amazing"
+  },
+  {
+   "id": "z-w-460",
+   "rank": 460,
+   "text": "আমার ____ ব্যাগটা কোথায়?",
+   "answer": "কালো",
+   "en": "Where's my black bag?",
+   "gloss": "black"
+  },
+  {
+   "id": "z-w-461",
+   "rank": 461,
+   "text": "আমি কী ____!",
+   "answer": "বোকা",
+   "en": "How silly of me!",
+   "gloss": "silly, foolish"
+  },
+  {
+   "id": "z-w-462",
+   "rank": 462,
+   "text": "টাকাটা কাল ____ দেব।",
+   "answer": "ফেরত",
+   "en": "I'll pay the money back tomorrow.",
+   "gloss": "return (ফেরত দেওয়া, to give back)"
+  },
+  {
+   "id": "z-w-463",
+   "rank": 463,
+   "text": "ছবি তোলার ____ আছে?",
+   "answer": "অনুমতি",
+   "en": "Is it okay to take photos?",
+   "gloss": "permission"
+  },
+  {
+   "id": "z-w-464",
+   "rank": 464,
+   "text": "____ করো না, বাচ্চা ঘুমাচ্ছে।",
+   "answer": "চিৎকার",
+   "en": "Don't shout, the baby's sleeping.",
+   "gloss": "shout (চিৎকার করা, to shout)"
+  },
+  {
+   "id": "z-w-465",
+   "rank": 465,
+   "text": "____ গিয়ে ডানে যান।",
+   "answer": "সোজা",
+   "en": "Go straight and then turn right.",
+   "gloss": "straight; simple"
+  },
+  {
+   "id": "z-w-466",
+   "rank": 466,
+   "text": "এক ____ে কত টাকা?",
+   "answer": "ডলার",
+   "en": "How many taka to a dollar?",
+   "gloss": "dollar"
+  },
+  {
+   "id": "z-w-467",
+   "rank": 467,
+   "text": "সবার কথা বলার ____ আছে।",
+   "answer": "অধিকার",
+   "en": "Everyone has the right to speak.",
+   "gloss": "right (legal, moral)"
+  },
+  {
+   "id": "z-w-468",
+   "rank": 468,
+   "text": "এখানে কি সিম ____ হয়?",
+   "answer": "বিক্রি",
+   "en": "Do they sell SIM cards here?",
+   "gloss": "sale (বিক্রি করা, to sell)"
+  },
+  {
+   "id": "z-w-469",
+   "rank": 469,
+   "text": "আমার ____ নয়টায় শুরু।",
+   "answer": "অফিস",
+   "en": "My office starts at nine.",
+   "gloss": "office"
+  },
+  {
+   "id": "z-w-470",
+   "rank": 470,
+   "text": "বাংলা খুব মিষ্টি ____।",
+   "answer": "ভাষা",
+   "en": "Bengali is a very sweet language.",
+   "gloss": "language"
+  },
+  {
+   "id": "z-w-471",
+   "rank": 471,
+   "text": "____ পানি আছে?",
+   "answer": "ঠান্ডা",
+   "en": "Do you have cold water?",
+   "gloss": "cold"
+  },
+  {
+   "id": "z-w-472",
+   "rank": 472,
+   "text": "এতে কোনো ____ নেই।",
+   "answer": "সন্দেহ",
+   "en": "There's no doubt about it.",
+   "gloss": "doubt, suspicion"
+  },
+  {
+   "id": "z-w-473",
+   "rank": 473,
+   "text": "আমরা সবাই ____ রান্না করব।",
+   "answer": "মিলে",
+   "en": "We'll all cook together.",
+   "gloss": "together; matching (মেলা, to match)"
+  },
+  {
+   "id": "z-w-474",
+   "rank": 474,
+   "text": "নদীতে একটা বড় ____ দেখলাম।",
+   "answer": "জাহাজ",
+   "en": "I saw a big ship on the river.",
+   "gloss": "ship"
+  },
+  {
+   "id": "z-w-476",
+   "rank": 476,
+   "text": "আমাদের পরিবারে ____ জন।",
+   "answer": "চার",
+   "en": "There are four people in our family.",
+   "gloss": "four"
+  },
+  {
+   "id": "z-w-477",
+   "rank": 477,
+   "text": "এক ____, আসছি।",
+   "answer": "সেকেন্ড",
+   "en": "One second, I'm coming.",
+   "gloss": "second (time)"
+  },
+  {
+   "id": "z-w-479",
+   "rank": 479,
+   "text": "তোমার ____ ক্লান্ত লাগছে।",
+   "answer": "চেহারা",
+   "en": "You look tired.",
+   "gloss": "face, looks"
+  },
+  {
+   "id": "z-w-480",
+   "rank": 480,
+   "text": "____ কাল আসবেন।",
+   "answer": "উনারা",
+   "en": "They'll come tomorrow.",
+   "gloss": "they (polite; written তাঁরা)"
+  },
+  {
+   "id": "z-w-481",
+   "rank": 481,
+   "text": "____ দিন বাসায় ছিলাম।",
+   "answer": "সারা",
+   "en": "I was home all day.",
+   "gloss": "whole, all over"
+  },
+  {
+   "id": "z-w-482",
+   "rank": 482,
+   "text": "একটা ____ ফোন এসেছে।",
+   "answer": "জরুরি",
+   "en": "An urgent call came in.",
+   "gloss": "urgent"
+  },
+  {
+   "id": "z-w-483",
+   "rank": 483,
+   "text": "বন্ধুর ____ আমাদের পরিচয়।",
+   "answer": "মাধ্যমে",
+   "en": "We met through a friend.",
+   "gloss": "through, by means of"
+  },
+  {
+   "id": "z-w-484",
+   "rank": 484,
+   "text": "____ দিন নতুন কিছু শিখি।",
+   "answer": "প্রতিটি",
+   "en": "I learn something new every day.",
+   "gloss": "each, every (spoken প্রতিটা)"
+  },
+  {
+   "id": "z-w-485",
+   "rank": 485,
+   "text": "আমার মেয়ের বয়স ____ বছর।",
+   "answer": "পাঁচ",
+   "en": "My daughter is five years old.",
+   "gloss": "five"
+  },
+  {
+   "id": "z-w-486",
+   "rank": 486,
+   "text": "____ হায়, দেরি হয়ে গেল!",
+   "answer": "হায়",
+   "en": "Oh no, we're late!",
+   "gloss": "oh no, alas (হায় হায়!)"
+  },
+  {
+   "id": "z-w-487",
+   "rank": 487,
+   "text": "ছুটির ____ কী?",
+   "answer": "পরিকল্পনা",
+   "en": "What are your holiday plans?",
+   "gloss": "plan (spoken also প্ল্যান)"
+  },
+  {
+   "id": "z-w-488",
+   "rank": 488,
+   "text": "____ খুঁজছিলেন, উনি এসেছেন।",
+   "answer": "যাকে",
+   "en": "The person you were looking for is here.",
+   "gloss": "whom (not a question)"
+  },
+  {
+   "id": "z-w-489",
+   "rank": 489,
+   "text": "এটা আমার ____।",
+   "answer": "দায়িত্ব",
+   "en": "This is my responsibility.",
+   "gloss": "responsibility, duty"
+  },
+  {
+   "id": "z-w-490",
+   "rank": 490,
+   "text": "তুমি এখনো ____ আছ?",
+   "answer": "জেগে",
+   "en": "Are you still awake?",
+   "gloss": "awake (জাগা; জেগে থাকা, to stay up)"
+  },
+  {
+   "id": "z-w-491",
+   "rank": 491,
+   "text": "বড়দের ____ করা উচিত।",
+   "answer": "সম্মান",
+   "en": "You should respect your elders.",
+   "gloss": "respect, honor"
+  },
+  {
+   "id": "z-w-492",
+   "rank": 492,
+   "text": "____ জন্য মিষ্টি নিয়ে যাব।",
+   "answer": "উনাদের",
+   "en": "I'll take sweets for them.",
+   "gloss": "their; them (polite; written তাঁদের)"
+  },
+  {
+   "id": "z-w-493",
+   "rank": 493,
+   "text": "শহরের ____ রাস্তা কোনটা?",
+   "answer": "প্রধান",
+   "en": "Which is the main road in town?",
+   "gloss": "main, chief"
+  },
+  {
+   "id": "z-w-494",
+   "rank": 494,
+   "text": "____ সময় ফোন দিও।",
+   "answer": "যেকোনো",
+   "en": "Call any time.",
+   "gloss": "any, whichever"
+  },
+  {
+   "id": "z-w-495",
+   "rank": 495,
+   "text": "চলো, বাবার সাথে ____ করিয়ে দিই।",
+   "answer": "পরিচয়",
+   "en": "Come, let me introduce you to my dad.",
+   "gloss": "acquaintance, introduction (পরিচয় করানো, to introduce)"
+  },
+  {
+   "id": "z-w-496",
+   "rank": 496,
+   "text": "আজ আমার ____ ভালো।",
+   "answer": "ভাগ্য",
+   "en": "I'm lucky today.",
+   "gloss": "luck, fate"
+  },
+  {
+   "id": "z-w-497",
+   "rank": 497,
+   "text": "কোনো ____ নেই।",
+   "answer": "ঝামেলা",
+   "en": "No hassle at all.",
+   "gloss": "hassle, trouble"
+  },
+  {
+   "id": "z-w-498",
+   "rank": 498,
+   "text": "____ রাখবেন কিন্তু।",
+   "answer": "যোগাযোগ",
+   "en": "Do keep in touch.",
+   "gloss": "contact (যোগাযোগ করা, to get in touch)"
+  },
+  {
+   "id": "z-w-499",
+   "rank": 499,
+   "text": "____ স্ট্যান্ডটা কোথায়?",
+   "answer": "বাস",
+   "en": "Where's the bus stand?",
+   "gloss": "bus"
+  },
+  {
+   "id": "z-w-500",
+   "rank": 500,
+   "text": "চলো, ____ করে খাই।",
+   "answer": "ভাগ",
+   "en": "Let's share it.",
+   "gloss": "share, part (ভাগ করা, to share, divide)"
+  }
+ ]
+}
