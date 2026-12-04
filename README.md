@@ -1,5 +1,7 @@
 # Languages
 
+[![CI](https://img.shields.io/github/actions/workflow/status/jdardash/languages/ci.yml?branch=main&label=CI)](https://github.com/jdardash/languages/actions/workflows/ci.yml)
+
 **Live app: <https://jdardash.github.io/languages/>**
 
 An offline-first study app that turns four evidence-backed interventions into one
@@ -23,7 +25,7 @@ loads every language's generated data the way the pages do.
 - **Conflict-free multi-device sync without a backend.** State merges per key with
   day-level ORing of activity flags, so two devices that worked the same day both
   keep their work. The merge is idempotent and tested against divergent histories.
-- **A scheduler under test.** 95 unit tests run on `node --test` with no test
+- **A scheduler under test.** Unit tests run on `node --test` with no test
   framework installed: deck scheduling, review forecasting, phase gating,
   dictation scoring, statistics and sync merges.
 - **A generated data layer.** Python builders turn `sentences.csv`, open dictionary
@@ -32,7 +34,9 @@ loads every language's generated data the way the pages do.
 
 ```sh
 python -m http.server 8000 --directory docs   # run the site locally
-npm test                                       # 95 unit tests, plus a data check per language
+npm ci                                         # install dev tooling (eslint only)
+npm run lint                                   # eslint over the app and tests
+npm test                                       # unit tests, plus a data check per language
 python "Sentence Islands/tools/build_site_data.py"   # regenerate site data
 ```
 
