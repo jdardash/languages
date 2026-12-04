@@ -39,3 +39,10 @@ Sentence Islands/tools/vendor-data/
 # Session tooling scratch
 .superpowers/
 .playwright-mcp/
+
+# Node
+node_modules/
+.env.*
+!.env.example
+dist/
+build/
